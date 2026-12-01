@@ -3,7 +3,8 @@ var dk = require('../assets/deneme-kulubu-data.js');
 
 var EKIM = Date.parse('2026-10-15T12:00:00+03:00');
 var KASIM = Date.parse('2026-11-15T12:00:00+03:00');
-var ARALIK = Date.parse('2026-12-01T00:00:01+03:00');
+var ARALIK = Date.parse('2026-12-15T12:00:00+03:00');
+var OCAK = Date.parse('2027-01-01T00:00:01+03:00');
 var EYLUL = Date.parse('2026-09-30T23:59:59+03:00');
 
 /** Kurumun verdiği fiyatlar — normal / %50 kampanyalı */
@@ -37,12 +38,16 @@ Object.keys(BEKLENEN).forEach(function (slug) {
   var ks = dk.priceFor(pkg, KASIM);
   assert.strictEqual(ks.current, indirimli, slug + ' kasimda da kampanyali fiyat');
   assert.strictEqual(ks.discounted, true, slug + ' kasimda indirimli olmali');
+
+  var ar = dk.priceFor(pkg, ARALIK);
+  assert.strictEqual(ar.current, indirimli, slug + ' aralikta da kampanyali fiyat');
+  assert.strictEqual(ar.discounted, true, slug + ' aralikta indirimli olmali');
 });
 
 // Kampanya bitince indirim kalkar, normal fiyat gosterilir
 Object.keys(BEKLENEN).forEach(function (slug) {
   var pkg = dk.bySlug(slug);
-  [ARALIK, EYLUL].forEach(function (t) {
+  [OCAK, EYLUL].forEach(function (t) {
     var p = dk.priceFor(pkg, t);
     assert.strictEqual(p.discounted, false, slug + ' kampanya disi indirimsiz');
     assert.strictEqual(p.current, p.normal, slug + ' kampanya disi normal fiyat');
@@ -51,9 +56,10 @@ Object.keys(BEKLENEN).forEach(function (slug) {
 });
 
 // Son saniye dahil, bir saniye sonrasi haric
-assert.strictEqual(dk.campaignActiveAt(Date.parse('2026-11-30T23:59:59+03:00')), true, 'son saniye dahil');
+assert.strictEqual(dk.campaignActiveAt(Date.parse('2026-12-31T23:59:59+03:00')), true, 'son saniye dahil');
+assert.strictEqual(dk.campaignActiveAt(Date.parse('2026-12-01T00:00:00+03:00')), true, 'aralik basi dahil');
 assert.strictEqual(dk.campaignActiveAt(Date.parse('2026-11-01T00:00:00+03:00')), true, 'kasim basi dahil');
-assert.strictEqual(dk.campaignActiveAt(Date.parse('2026-12-01T00:00:00+03:00')), false, 'bitisten sonra');
+assert.strictEqual(dk.campaignActiveAt(Date.parse('2027-01-01T00:00:00+03:00')), false, 'bitisten sonra');
 assert.strictEqual(dk.campaignActiveAt(Date.parse('2026-10-01T00:00:00+03:00')), true, 'baslangic dahil');
 assert.strictEqual(dk.campaignActiveAt(Date.parse('2026-09-30T23:59:59+03:00')), false, 'baslangictan once');
 
@@ -92,6 +98,7 @@ assert.strictEqual(dk.formatTl(16500), '16.500 ₺');
 var prod = require('../api/_lib/products.js');
 var EKIM_D = new Date('2026-10-15T12:00:00+03:00');
 var ARALIK_D = new Date('2026-12-05T12:00:00+03:00');
+var OCAK_D = new Date('2027-01-05T12:00:00+03:00');
 
 dk.PACKAGES.forEach(function (pkg) {
   var id = prod.denemeProductId(pkg);
@@ -103,7 +110,13 @@ dk.PACKAGES.forEach(function (pkg) {
     id + ' ekimde odenecek tutar kampanyali olmali');
 
   var aralik = prod.resolveLineItems([{ id: id, qty: 1 }], ARALIK_D)[0];
-  assert.strictEqual(aralik.unitAmount, pkg.normalPrice * 100,
+  assert.strictEqual(aralik.unitAmount, dk.priceFor(pkg, ARALIK_D.getTime()).current * 100,
+    id + ' aralikta odenecek tutar kampanyali olmali');
+  assert.strictEqual(aralik.unitAmount, pkg.normalPrice * 50,
+    id + ' aralikta %50 indirimli');
+
+  var ocak = prod.resolveLineItems([{ id: id, qty: 1 }], OCAK_D)[0];
+  assert.strictEqual(ocak.unitAmount, pkg.normalPrice * 100,
     id + ' kampanya bitince normal fiyat');
 });
 
