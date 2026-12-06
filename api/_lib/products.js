@@ -48,7 +48,7 @@ const PRODUCTS = {
   yaziliOrtaokulPaket: { id: 'yaziliOrtaokulPaket', name: 'Yazılıya Hazırlık Kampı — Ortaokul · 4 Dönem Paketi', price: 9990 },
   kitap: { id: 'kitap', name: 'Kitap Atölyesi', price: 12000 },
   start: { id: 'start', name: 'VIP Start Paketi', price: 28000 },
-  kocluk: { id: 'kocluk', name: 'Yıllık Premium Eğitim Koçluğu', price: 39900 },
+  kocluk: { id: 'kocluk', name: 'Yıllık Premium Eğitim Koçluğu', price: 27930 },
   'ders-1': { id: 'ders-1', name: 'Premium Özel Ders — 1 Ders', price: 1100 },
   'ders-3': { id: 'ders-3', name: 'Premium Özel Ders — 3 Ders', price: 3000 },
   'ders-5': { id: 'ders-5', name: 'Premium Özel Ders — 5 Ders', price: 4900 },

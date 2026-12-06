@@ -328,9 +328,9 @@
     kocluk: {
       id: 'kocluk',
       name: 'Yıllık Premium Eğitim Koçluğu',
-      subtitle: 'Yıllık birebir koçluk · Tek çekim veya taksit',
-      price: 39900,
-      period: 'yıl',
+      subtitle: 'Aralık–Haziran (7 ay) birebir koçluk · Tek çekim veya taksit',
+      price: 27930,
+      period: '7 ay',
       slug: 'programlar/kocluk.html',
     },
     'ders-1': {
