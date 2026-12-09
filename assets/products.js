@@ -57,10 +57,12 @@
     },
     sinif2: {
       id: 'sinif2',
+      dynamicAcademicPricing: true,
       name: '2. Sınıf Canlı Dönem Programı',
       subtitle: 'İlkokul 2. Sınıf · Yıllık paket',
       price: 59900,
       period: 'yıl',
+      educationMonths: 10,
       slug: 'programlar/sinif-2.html',
     },
     yksMatGeo: {

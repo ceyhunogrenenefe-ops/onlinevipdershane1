@@ -14,6 +14,7 @@ const PRODUCTS = {
   ortaokul: { id: 'ortaokul', dynamicAcademicPricing: true, name: '5-6-7. Sınıf VIP Paketi', price: 98000 },
   lise: { id: 'lise', dynamicAcademicPricing: true, name: '9-10-11. Sınıf Programı', price: 112000 },
   ilkokul: { id: 'ilkokul', dynamicAcademicPricing: true, name: '3-4. Sınıf Programı', price: 84000 },
+  sinif2: { id: 'sinif2', dynamicAcademicPricing: true, name: '2. Sınıf Canlı Dönem Programı', price: 59900 },
   yksMatGeo: { id: 'yksMatGeo', name: 'YKS Matematik & Geometri VIP Grup', price: 44900 },
   brans1: { id: 'brans1', dynamicAcademicPricing: true, name: 'VIP Branş Dersleri — 1 Branş', price: 25000, branchCount: 1 },
   brans2: { id: 'brans2', dynamicAcademicPricing: true, name: 'VIP Branş Dersleri — 2 Branş', price: 40000, branchCount: 2 },
