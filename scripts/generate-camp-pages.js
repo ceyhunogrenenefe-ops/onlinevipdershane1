@@ -157,7 +157,7 @@ function showToast(){
 </script>
 <script src="../assets/program-nav.js?v=20260922d" defer></script>
 <script src="../assets/icons.js" defer></script>
-<script src="../assets/products.js?v=20260922c"></script>
+<script src="../assets/products.js?v=20261215"></script>
 <script src="../assets/cart.js?v=20260922c"></script>
 <script src="../assets/camps-data.js"></script>
 <script src="../assets/camp-detail.js"></script>

@@ -44,7 +44,7 @@ const PRODUCTS = {
   // Kasım 2026 ara tatil kampları (tek seferlik, sabit fiyat)
   araTatilMatematik: { id: 'araTatilMatematik', name: 'Ara Tatil Matematik Kampı — 17-21 Kasım · 10 Ders', price: 7500, listPrice: 10000 },
   araTatilParagraf: { id: 'araTatilParagraf', name: 'Ara Tatil Paragraf Teknikleri Kampı — 17-20 Kasım · 7-8. Sınıf', price: 7500, listPrice: 10000 },
-  yaziliOrtaokul: { id: 'yaziliOrtaokul', name: 'Yazılıya Hazırlık Kampı — Ortaokul (5-6-7-8)', price: 3000 },
+  yaziliOrtaokul: { id: 'yaziliOrtaokul', name: 'Yazılıya Hazırlık Kampı — Ortaokul (5-6-7)', price: 3500 },
   yaziliLisePaket: { id: 'yaziliLisePaket', name: 'Yazılıya Hazırlık Kampı — Lise · 4 Dönem Paketi', price: 11990 },
   yaziliOrtaokulPaket: { id: 'yaziliOrtaokulPaket', name: 'Yazılıya Hazırlık Kampı — Ortaokul · 4 Dönem Paketi', price: 9990 },
   kitap: { id: 'kitap', name: 'Kitap Atölyesi', price: 12000 },
