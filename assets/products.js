@@ -207,8 +207,8 @@
     yaziliOrtaokul: {
       id: 'yaziliOrtaokul',
       name: 'Yazılıya Hazırlık Kampı — Ortaokul',
-      subtitle: '5-6-7-8. Sınıf · tek dönem · 27 ders saati',
-      price: 3000,
+      subtitle: '5-6-7. Sınıf · tek dönem · 27 ders saati',
+      price: 3500,
       period: 'dönem',
       slug: 'programlar/yazili.html',
       chooseOnPage: 'programlar/yazili.html#fiyatlar',
