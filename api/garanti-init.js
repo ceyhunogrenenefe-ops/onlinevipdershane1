@@ -1,3 +1,4 @@
+const { postPanelWebhook } = require('./_lib/panel-webhook');
 const { resolveChargedItems, releaseCoupon } = require('./_lib/checkout-amount');
 const {
   garantiConfig,
@@ -38,10 +39,7 @@ async function notifyPanelLead({
 
   const packageId = productIds ? productIds.split(',')[0] : null;
 
-  await fetch(`${url.replace(/\/$/, '')}/api/ozel-ders-talepleri?op=webhook`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'x-webhook-secret': secret },
-    body: JSON.stringify({
+  return postPanelWebhook({
       event: 'order_created',
       merchant_oid: merchantOid,
       parent_name: parentName,
@@ -54,8 +52,7 @@ async function notifyPanelLead({
       amount_kurus: amountKurus,
       source: 'onlinevipdershane.com',
       payment_provider: 'garanti',
-    }),
-  });
+    }, { tag: 'garanti-init' });
 }
 
 function getOrigin(req) {
@@ -157,7 +154,7 @@ module.exports = async function handler(req, res) {
       })
     );
 
-    notifyPanelLead({
+    await notifyPanelLead({
       merchantOid: orderId,
       parentName,
       phone,

@@ -1,3 +1,4 @@
+const { postPanelWebhook } = require('./_lib/panel-webhook');
 const { resolveChargedItems, releaseCoupon } = require('./_lib/checkout-amount');
 const {
   paytrConfig,
@@ -40,10 +41,7 @@ async function notifyPanelLead({
 
   const packageId = productIds ? productIds.split(',')[0] : null;
 
-  await fetch(`${url.replace(/\/$/, '')}/api/ozel-ders-talepleri?op=webhook`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'x-webhook-secret': secret },
-    body: JSON.stringify({
+  return postPanelWebhook({
       event: 'order_created',
       merchant_oid: merchantOid,
       parent_name: parentName,
@@ -55,8 +53,7 @@ async function notifyPanelLead({
       package_title: packageTitle,
       amount_kurus: amountKurus,
       source: 'onlinevipdershane.com',
-    }),
-  });
+    }, { tag: 'paytr-token' });
 }
 
 function getOrigin(req) {
@@ -165,7 +162,7 @@ module.exports = async function handler(req, res) {
     }
 
     // Panele talep kaydı gönder (başarısız olsa da ödemeyi engelleme)
-    notifyPanelLead({
+    await notifyPanelLead({
       merchantOid,
       parentName,
       phone,

@@ -1,3 +1,4 @@
+const { postPanelWebhook } = require('./_lib/panel-webhook');
 const {
   garantiConfig,
   verifyCallbackHash,
@@ -57,17 +58,13 @@ async function notifyPanelPaid({ merchantOid, totalAmount }) {
   const url = process.env.KOCLUK_PANEL_URL;
   const secret = process.env.OZEL_DERS_WEBHOOK_SECRET;
   if (!url || !secret) return;
-  await fetch(`${url.replace(/\/$/, '')}/api/ozel-ders-talepleri?op=webhook`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'x-webhook-secret': secret },
-    body: JSON.stringify({
+  return postPanelWebhook({
       event: 'order_paid',
       merchant_oid: merchantOid,
       amount_kurus: Number(totalAmount) || null,
       source: 'onlinevipdershane.com',
       payment_provider: 'garanti',
-    }),
-  });
+    }, { tag: 'garanti-callback' });
 }
 
 async function notifyPaidOrder({ merchantOid, totalAmount }) {
@@ -196,7 +193,7 @@ module.exports = async function handler(req, res) {
           cap.response ||
           (cap.proc ? `Provizyon yok (kod ${cap.proc})` : '3D doğrulandı ancak karttan tahsilat yapılamadı');
         console.log('garanti-callback: 3D ok but not captured', orderId, cap.proc, cap.err, cap.response);
-        releaseCoupon(orderId).catch((err) => console.warn('garanti-callback coupon release', err));
+        await releaseCoupon(orderId).catch((err) => console.warn('garanti-callback coupon release', err));
         res.setHeader('Content-Type', 'text/html; charset=utf-8');
         return res.status(200).send(
           redirectHtml(failRedirectUrl(origin, body, reason, sourceHint, orderId))
@@ -227,13 +224,12 @@ module.exports = async function handler(req, res) {
           console.error('garanti-callback commerce', err);
         }
       } else {
-        notifyPaidOrder({ merchantOid: orderId, totalAmount: amount }).catch((err) =>
-          console.error('garanti-callback notify', err)
-        );
-        confirmCoupon(orderId).catch((err) => console.warn('garanti-callback coupon', err));
-        notifyPanelPaid({ merchantOid: orderId, totalAmount: amount }).catch((err) =>
-          console.warn('garanti-callback panel', err)
-        );
+        // Vercel yanıt dönünce fonksiyonu dondurur; bildirimler yarıda kalmasın diye bekleniyor.
+        await Promise.allSettled([
+          notifyPaidOrder({ merchantOid: orderId, totalAmount: amount }).catch((err) => console.error('garanti-callback notify', err)),
+          confirmCoupon(orderId).catch((err) => console.warn('garanti-callback coupon', err)),
+          notifyPanelPaid({ merchantOid: orderId, totalAmount: amount }).catch((err) => console.warn('garanti-callback panel', err)),
+        ]);
       }
       const okParams = new URLSearchParams();
       okParams.set('provider', 'garanti');
@@ -245,7 +241,7 @@ module.exports = async function handler(req, res) {
       return res.status(200).send(redirectHtml(okUrl));
     }
 
-    releaseCoupon(orderId).catch((err) => console.warn('garanti-callback coupon release', err));
+    await releaseCoupon(orderId).catch((err) => console.warn('garanti-callback coupon release', err));
     console.log(
       'garanti-callback: fail',
       orderId,

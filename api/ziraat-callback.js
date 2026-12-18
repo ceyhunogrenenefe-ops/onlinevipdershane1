@@ -1,3 +1,4 @@
+const { postPanelWebhook } = require('./_lib/panel-webhook');
 const {
   ziraatConfig,
   verifyCallbackHash,
@@ -59,21 +60,19 @@ function safeCallbackLog(body) {
   return copy;
 }
 
-async function notifyPanelPaid({ merchantOid, totalAmount }) {
+async function notifyPanelPaid({ merchantOid, totalAmount, parentName, email }) {
   const url = process.env.KOCLUK_PANEL_URL;
   const secret = process.env.OZEL_DERS_WEBHOOK_SECRET;
   if (!url || !secret) return;
-  await fetch(`${url.replace(/\/$/, '')}/api/ozel-ders-talepleri?op=webhook`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'x-webhook-secret': secret },
-    body: JSON.stringify({
+  return postPanelWebhook({
       event: 'order_paid',
       merchant_oid: merchantOid,
       amount_kurus: Number(totalAmount) || null,
       source: 'onlinevipdershane.com',
       payment_provider: 'ziraat',
-    }),
-  });
+      parent_name: parentName ? String(parentName).trim() : undefined,
+      email: email ? String(email).trim().toLowerCase() : undefined,
+    }, { tag: 'ziraat-callback' });
 }
 
 async function notifyPaidOrder({ merchantOid, totalAmount }) {
@@ -236,19 +235,18 @@ module.exports = async function handler(req, res) {
             );
         }
       } else {
-        notifyPaidOrder({ merchantOid: orderId, totalAmount: amountKurus }).catch((err) =>
-          console.error('ziraat-callback notify', err)
-        );
-        confirmCoupon(orderId).catch((err) => console.warn('ziraat-callback coupon', err));
-        notifyPanelPaid({ merchantOid: orderId, totalAmount: amountKurus }).catch((err) =>
-          console.warn('ziraat-callback panel', err)
-        );
+        // Vercel yanıt dönünce fonksiyonu dondurur; bildirimler yarıda kalmasın diye bekleniyor.
+        await Promise.allSettled([
+          notifyPaidOrder({ merchantOid: orderId, totalAmount: amountKurus }).catch((err) => console.error('ziraat-callback notify', err)),
+          confirmCoupon(orderId).catch((err) => console.warn('ziraat-callback coupon', err)),
+          notifyPanelPaid({ merchantOid: orderId, totalAmount: amountKurus, parentName: body.BillToName || body.billtoname, email: body.email }).catch((err) => console.warn('ziraat-callback panel', err)),
+        ]);
       }
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       return res.status(200).send(redirectHtml(okUrl));
     }
 
-    releaseCoupon(orderId).catch((err) => console.warn('ziraat-callback coupon release', err));
+    await releaseCoupon(orderId).catch((err) => console.warn('ziraat-callback coupon release', err));
     console.log(
       'ziraat-callback: fail',
       orderId,

@@ -1,3 +1,4 @@
+const { postPanelWebhook } = require('./_lib/panel-webhook');
 const { paytrConfig, verifyCallbackHash } = require('./_lib/paytr');
 const { confirmCoupon, releaseCoupon } = require('./_lib/checkout-amount');
 const { createKommoLead } = require('./_lib/kommo');
@@ -7,16 +8,12 @@ async function notifyPanelPaid({ merchantOid, totalAmount }) {
   const url = process.env.KOCLUK_PANEL_URL;
   const secret = process.env.OZEL_DERS_WEBHOOK_SECRET;
   if (!url || !secret) return;
-  await fetch(`${url.replace(/\/$/, '')}/api/ozel-ders-talepleri?op=webhook`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'x-webhook-secret': secret },
-    body: JSON.stringify({
+  return postPanelWebhook({
       event: 'order_paid',
       merchant_oid: merchantOid,
       amount_kurus: Number(totalAmount) || null,
       source: 'onlinevipdershane.com',
-    }),
-  });
+    }, { tag: 'paytr-callback' });
 }
 
 const FORMSPREE_ID = process.env.FORMSPREE_FORM_ID || 'mpqnjdwd';
@@ -102,17 +99,16 @@ module.exports = async function handler(req, res) {
           return res.status(500).send('ERR');
         }
       } else {
-        notifyPaidOrder({ merchantOid, totalAmount }).catch((err) =>
-          console.error('paytr-callback notify', err)
-        );
-        confirmCoupon(merchantOid).catch((err) => console.warn('paytr-callback coupon', err));
-        notifyPanelPaid({ merchantOid, totalAmount }).catch((err) =>
-          console.warn('paytr-callback panel notify', err)
-        );
+        // Vercel yanıt dönünce fonksiyonu dondurur; bildirimler yarıda kalmasın diye bekleniyor.
+        await Promise.allSettled([
+          notifyPaidOrder({ merchantOid, totalAmount }).catch((err) => console.error('paytr-callback notify', err)),
+          confirmCoupon(merchantOid).catch((err) => console.warn('paytr-callback coupon', err)),
+          notifyPanelPaid({ merchantOid, totalAmount }).catch((err) => console.warn('paytr-callback panel', err)),
+        ]);
       }
     } else {
       console.log('paytr-callback: failed', merchantOid, status);
-      releaseCoupon(merchantOid).catch((err) => console.warn('paytr-callback coupon release', err));
+      await releaseCoupon(merchantOid).catch((err) => console.warn('paytr-callback coupon release', err));
     }
 
     return res.status(200).send('OK');
