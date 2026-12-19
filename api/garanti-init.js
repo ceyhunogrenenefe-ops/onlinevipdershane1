@@ -1,3 +1,4 @@
+const { sanitizeBilling } = require('./_lib/billing');
 const { postPanelWebhook } = require('./_lib/panel-webhook');
 const { resolveChargedItems, releaseCoupon } = require('./_lib/checkout-amount');
 const {
@@ -26,6 +27,7 @@ async function notifyPanelLead({
   productIds,
   packageTitle,
   amountKurus,
+  billing,
 }) {
   const url = process.env.KOCLUK_PANEL_URL;
   const secret = process.env.OZEL_DERS_WEBHOOK_SECRET;
@@ -50,6 +52,7 @@ async function notifyPanelLead({
       package_id: packageId,
       package_title: packageTitle,
       amount_kurus: amountKurus,
+      billing,
       source: 'onlinevipdershane.com',
       payment_provider: 'garanti',
     }, { tag: 'garanti-init' });
@@ -164,6 +167,7 @@ module.exports = async function handler(req, res) {
       productIds: resolved.map((r) => r.product.id).join(','),
       packageTitle: resolved.map((r) => r.product.name).join(', '),
       amountKurus: paymentAmount,
+      billing: sanitizeBilling(customer),
     }).catch((err) => console.warn('[garanti-init] panel lead notify failed', err));
 
     return res.status(200).json({

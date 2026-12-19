@@ -52,6 +52,8 @@ h1{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(28px,4vw,36px);m
 @media(max-width:520px){.row2{grid-template-columns:1fr;}}
 .ship-box{margin:4px 0 14px;padding:14px;border:1px solid #fcd34d;border-radius:12px;background:#fffbeb;}
 .ship-box h3{font-size:13px;font-weight:800;margin-bottom:10px;color:#92400e;}
+.bill-box{margin:4px 0 14px;padding:14px;border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc;}
+.bill-box h3{font-size:13px;font-weight:800;margin-bottom:10px;color:#334155;}
 .coupon-box{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--border);}
 .coupon-box label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;}
 .coupon-row{display:flex;gap:8px;}
@@ -155,6 +157,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </div>
       </div>
+      <div id="bill-fields" class="bill-box">
+        <h3>🧾 Fatura bilgileri</h3>
+        <div class="row2" id="bill-city-row">
+          <div class="field">
+            <label for="billDistrict">İlçe *</label>
+            <input id="billDistrict" name="billDistrict" autocomplete="address-level2" placeholder="İlçe">
+          </div>
+          <div class="field">
+            <label for="billCity">İl *</label>
+            <input id="billCity" name="billCity" autocomplete="address-level1" placeholder="İl">
+          </div>
+        </div>
+        <div class="field">
+          <label for="billTaxId">TC Kimlik No veya Vergi No (isteğe bağlı)</label>
+          <input id="billTaxId" name="billTaxId" inputmode="numeric" maxlength="11" autocomplete="off" placeholder="Boş bırakabilirsiniz">
+          <small>e-Arşiv faturanız ödemeden hemen sonra e-posta adresinize gönderilir. Şirket adına fatura için 10 haneli vergi numarasını yazın.</small>
+        </div>
+        <div class="field" id="bill-taxoffice-row" style="display:none">
+          <label for="billTaxOffice">Vergi dairesi *</label>
+          <input id="billTaxOffice" name="billTaxOffice" autocomplete="off" placeholder="Örn. Batman">
+        </div>
+      </div>
       <div class="field">
         <label for="studentInfo">Öğrenci Bilgisi (isteğe bağlı)</label>
         <textarea id="studentInfo" name="studentInfo" rows="3" placeholder="Öğrenci adı, sınıf seviyesi vb."></textarea>
@@ -253,6 +277,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.getElementById('addressLine1').required=show;
     document.getElementById('district').required=show;
     document.getElementById('city').required=show;
+    var billRow=document.getElementById('bill-city-row');
+    if(billRow) billRow.style.display=show?'none':'';
     if(show){
       var lead=document.getElementById('pay-lead');
       if(lead) lead.textContent='Deneme Kulübü ve kargo ürünleri için teslimat adresi zorunludur. Veli bilgilerinizi girin; ardından güvenli ödemeye geçin.';
@@ -265,6 +291,45 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       district:document.getElementById('district').value.trim(),
       city:document.getElementById('city').value.trim()
     };
+  }
+
+  function billingTaxDigits(){
+    return document.getElementById('billTaxId').value.replace(/\D/g,'');
+  }
+
+  function syncTaxOffice(){
+    var row=document.getElementById('bill-taxoffice-row');
+    if(row) row.style.display=billingTaxDigits().length===10?'block':'none';
+  }
+
+  function billingPayload(){
+    var ship=needsShipping();
+    var addr=addressPayload();
+    var digits=billingTaxDigits();
+    return {
+      tax_id:digits,
+      tax_office:digits.length===10?document.getElementById('billTaxOffice').value.trim():'',
+      address:ship?addr.address_line1:'',
+      district:ship?addr.district:document.getElementById('billDistrict').value.trim(),
+      city:ship?addr.city:document.getElementById('billCity').value.trim()
+    };
+  }
+
+  function assertBilling(){
+    var b=billingPayload();
+    if(!needsShipping() && (!b.city || !b.district)){
+      showError('Fatura için il ve ilçe zorunludur.');
+      return false;
+    }
+    if(b.tax_id && b.tax_id.length!==10 && b.tax_id.length!==11){
+      showError('TC kimlik no 11, vergi no 10 haneli olmalıdır. Emin değilseniz alanı boş bırakın.');
+      return false;
+    }
+    if(b.tax_id.length===10 && !b.tax_office){
+      showError('Şirket adına fatura için vergi dairesini yazın.');
+      return false;
+    }
+    return true;
   }
 
   function assertShipping(){
@@ -402,7 +467,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       address:addr,
       address_line1:addr.address_line1,
       district:addr.district,
-      city:addr.city
+      city:addr.city,
+      billing:billingPayload()
     };
   }
 
@@ -482,6 +548,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     ensurePackageFromQuery();
     renderSummary();
     syncShipFields();
+    var taxInput=document.getElementById('billTaxId');
+    if(taxInput) taxInput.addEventListener('input', syncTaxOffice);
     var couponBtn=document.getElementById('coupon-apply');
     if(couponBtn) couponBtn.addEventListener('click', function(){ applyCoupon().catch(function(){}); });
     try{
@@ -551,7 +619,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       btn.disabled=true;
       btn.textContent='Yönlendiriliyor...';
       try{
-        if(!assertShipping()){
+        if(!assertShipping() || !assertBilling()){
           btn.disabled=false;
           btn.textContent='🔒 Kredi Kartı ile Öde';
           return;
