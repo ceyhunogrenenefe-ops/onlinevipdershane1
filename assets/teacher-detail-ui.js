@@ -750,11 +750,10 @@
         var t = data.teacher;
         if (!t) throw new Error('not_found');
         var slots = data.availability_slots || t.availability_slots || [];
-        document.title = (titleCaseTr(t.name) || t.name || 'Öğretmen') + ' — Online VIP Dershane';
-        var desc = document.querySelector('meta[name="description"]');
-        if (desc && t.short_bio) desc.setAttribute('content', t.short_bio.slice(0, 160));
         if (status) status.classList.add('hidden');
         if (box) {
+          var ssr = document.getElementById('teacherSsr');
+          if (ssr) ssr.remove();
           box.innerHTML = render(t, slots);
           box.classList.remove('hidden');
           bindHoverVideo();
@@ -771,7 +770,8 @@
       })
       .catch(function () {
         if (status) status.classList.add('hidden');
-        if (missing) missing.classList.remove('hidden');
+        // Panelde kaydı olmayan kadro öğretmeni: sunucunun yazdığı profil ekranda kalır.
+        if (missing && !document.getElementById('teacherSsr')) missing.classList.remove('hidden');
       });
   }
 
