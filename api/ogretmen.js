@@ -69,7 +69,7 @@ function fromPanel(t) {
 function fromKadro(k) {
   const [title] = k.role.split(' · ');
   return {
-    slug: k.slug, name: k.name, branch: title.replace(/\s*Öğretmeni$/, ''), title,
+    slug: k.slug, name: k.name, branch: /Öğretmeni$/.test(title) ? title.replace(/\s*Öğretmeni$/, '') : '', title, job: title,
     bio: clean(k.bio), photo: k.photo, university: '', years: 0, grades: [], fee: 0, minutes: 0,
   };
 }
@@ -105,7 +105,7 @@ function othersHtml(t, others) {
 
 function page(t, others) {
   const url = `${SITE}/ozel-ders/ogretmen/${t.slug}`;
-  const what = t.branch ? `${t.branch} Öğretmeni` : 'Öğretmen';
+  const what = t.job || (t.branch ? `${t.branch} Öğretmeni` : 'Öğretmen');
   const title = `${t.name} — ${what} | Online VIP Dershane`;
   const desc = clip(t.bio || `${t.name}, ${what}. Online VIP Dershane’de canlı ders veriyor.`, 155);
   const img = t.photo ? abs(t.photo) : `${SITE}/assets/img/hero/slide-ana.jpg`;
