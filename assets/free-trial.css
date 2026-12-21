@@ -266,18 +266,32 @@
   border-top: 1px solid #e5e5e7;
   box-shadow: 0 -8px 24px rgba(26, 31, 54, 0.08);
 }
+.ovd-ft-bar a,
 .ovd-ft-bar button {
-  width: 100%;
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 48px;
   border: none;
   border-radius: 12px;
-  padding: 13px 14px;
-  background: linear-gradient(135deg, #e8232a, #c8191f);
+  padding: 12px 10px;
   color: #fff;
   font-family: Nunito, system-ui, sans-serif;
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
   cursor: pointer;
-  box-shadow: 0 6px 18px rgba(232, 35, 42, 0.3);
+}
+.ovd-ft-bar a {
+  background: #0b7a55;
+}
+.ovd-ft-bar button {
+  background: #d71f26;
 }
 
 /* Hero campaign card */
@@ -351,25 +365,15 @@
     display: none !important;
   }
   .ovd-ft-bar {
-    display: block;
+    display: flex;
+    gap: 10px;
   }
   body.has-ovd-ft-bar {
     padding-bottom: 72px;
   }
+  /* WhatsApp çubukta olduğu için telefonda ayrı balon gösterilmez */
   body.has-ovd-ft-bar .ovd-wa-float {
-    bottom: 78px;
-  }
-  body.has-ovd-ft-bar.has-assess-sticky {
-    padding-bottom: 148px;
-  }
-  body.has-ovd-ft-bar.has-assess-sticky .ovd-ft-bar {
-    bottom: 76px;
-  }
-  body.has-ovd-ft-bar.has-assess-sticky .ovd-wa-float {
-    bottom: 154px;
-  }
-  body.has-ovd-ft-bar.has-assess-sticky .ovd-trial-float {
-    display: none !important;
+    display: none;
   }
 }
 

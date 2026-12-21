@@ -12,6 +12,11 @@
       'Merhaba, 3 günlük ücretsiz deneme dersime kaydoldum. Canlı derse erişim için yönlendirir misiniz?'
     );
 
+  // Telefondaki alt çubuk: deneme kaydı yapmamış ziyaretçinin genel sorusu
+  var WA_ASK_URL =
+    'https://wa.me/905061877494?text=' +
+    encodeURIComponent('Merhaba, Online VIP Dershane hakkında bilgi almak istiyorum.');
+
   function assetBase() {
     var scripts = document.getElementsByTagName('script');
     for (var i = scripts.length - 1; i >= 0; i--) {
@@ -28,7 +33,7 @@
     var l = document.createElement('link');
     l.id = 'ovd-ft-css';
     l.rel = 'stylesheet';
-    l.href = assetBase() + 'free-trial.css?v=20260830b';
+    l.href = assetBase() + 'free-trial.css?v=20261221b';
     document.head.appendChild(l);
   }
 
@@ -110,7 +115,8 @@
       bar.id = 'ovdFtBar';
       bar.className = 'ovd-ft-bar';
       bar.innerHTML =
-        '<button type="button" data-open-ft>3 Gün Ücretsiz Deneyin (Kredi Kartı Gerekmez)</button>';
+        '<a class="ovd-ft-bar-wa" href="' + WA_ASK_URL + '" target="_blank" rel="noopener">WhatsApp’tan Sor</a>' +
+        '<button type="button" data-open-ft>Ücretsiz Dene</button>';
       document.body.appendChild(bar);
       document.body.classList.add('has-ovd-ft-bar');
     }
