@@ -23,6 +23,21 @@
       "permanent": true
     },
     {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/programlar/gece-etutu.html",
+      "destination": "/programlar/kitap.html",
+      "permanent": true
+    },
+    {
       "source": "/deneme-dersi-formu",
       "destination": "/?deneme=1",
       "permanent": false
@@ -139,7 +154,7 @@
     },
     {
       "source": "/gece-etutu.html",
-      "destination": "/programlar/gece-etutu.html",
+      "destination": "/programlar/kitap.html",
       "permanent": true
     },
     {
@@ -344,12 +359,12 @@
     },
     {
       "source": "/hakkimizda",
-      "destination": "/index.html#hakkimizda",
+      "destination": "/hakkimizda.html",
       "permanent": true
     },
     {
       "source": "/hakkimizda/",
-      "destination": "/index.html#hakkimizda",
+      "destination": "/hakkimizda.html",
       "permanent": true
     },
     {
@@ -444,27 +459,17 @@
     },
     {
       "source": "/blog-ve-haberler",
-      "destination": "/blog.html",
+      "destination": "/blog",
       "permanent": true
     },
     {
       "source": "/blog-ve-haberler/",
-      "destination": "/blog.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog",
-      "destination": "/blog.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/",
-      "destination": "/blog.html",
+      "destination": "/blog",
       "permanent": true
     },
     {
       "source": "/haber/:slug*",
-      "destination": "/blog.html",
+      "destination": "/blog",
       "permanent": true
     },
     {
@@ -753,6 +758,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/blog",
+      "destination": "/api/blog-post"
+    },
     {
       "source": "/blog/:slug([a-z0-9-]+)",
       "destination": "/api/blog-post?slug=:slug"
