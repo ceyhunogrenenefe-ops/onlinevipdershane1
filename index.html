@@ -726,6 +726,22 @@ button{font-family:'Nunito',sans-serif;cursor:pointer;}
 .step-item h4{font-size:15px;font-weight:700;margin-bottom:5px;color:var(--text);}
 .step-item p{font-size:14px;color:var(--muted);line-height:1.7;}
 
+/* ── SINIF SEÇİMİ */
+.grade-pick{background:#f7f9ff;border-top:1px solid #eef2fb;padding:32px 0;}
+.grade-pick h2{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(22px,3vw,30px);font-weight:800;color:#1a1f36;line-height:1.2;}
+.grade-pick p{font-size:15px;color:#5b6170;margin:4px 0 16px;}
+.grade-pick-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;}
+.grade-pick-grid a{display:block;background:#fff;border:1.5px solid #dde6ff;border-radius:14px;padding:14px 12px;color:#1a1f36;text-decoration:none;}
+.grade-pick-grid a:hover,.now-open a:hover{border-color:#1a3fad;}
+.grade-pick-grid strong{display:block;font-size:16px;font-weight:800;color:#1a3fad;line-height:1.25;}
+.grade-pick-grid span,.now-open span{display:block;font-size:13px;color:#5b6170;line-height:1.4;margin-top:3px;}
+.now-open{display:grid;grid-template-columns:auto 1fr 1fr;gap:12px;align-items:center;margin-top:18px;}
+.now-open h3{font-size:15px;font-weight:800;color:#1a1f36;}
+.now-open a{display:block;background:#fff;border:1.5px solid #f6c9cb;border-radius:14px;padding:12px 14px;color:#1a1f36;text-decoration:none;}
+.now-open strong{display:block;font-size:15px;font-weight:800;line-height:1.3;}
+@media(max-width:960px){.grade-pick-grid{grid-template-columns:repeat(3,1fr);}.now-open{grid-template-columns:1fr;}}
+@media(max-width:560px){.grade-pick-grid{grid-template-columns:1fr 1fr;}}
+
 /* ── YORUMLAR */
 .testimonials-grid{
   display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
@@ -871,10 +887,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <span class="prog-list-icon" data-icon="tent"></span>
           <span class="prog-list-info"><span class="prog-list-name">YKS Ara Tatil Kampları</span><span class="prog-list-price"><span class="prog-list-old">10.000₺</span>7.500₺ · 16-31 Ocak</span></span>
         </a>
-        <a href="/programlar/kamplar.html">
-          <span class="prog-list-icon" data-icon="tent"></span>
-          <span class="prog-list-info"><span class="prog-list-name">Yaz Kampları</span><span class="prog-list-price">5.000₺'den · Temmuz-Ağustos</span></span>
-        </a>
         <a href="/programlar/yazili.html">
           <span class="prog-list-icon" data-icon="pen"></span>
           <span class="prog-list-info"><span class="prog-list-name">Yazılıya Hazırlık</span><span class="prog-list-price">3.500₺ · 27 Ders Saati</span></span>
@@ -949,7 +961,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div style="position:absolute;top:0;right:0;width:4px;height:100%;background:linear-gradient(to bottom,#e8232a,#1a3fad);"></div>
         <div class="hero-content">
           <div class="hero-text">
-            <div class="hero-badge">2025–26 sezon kayıtları açık</div>
+            <div class="hero-badge">2026–27 dönemi kayıtları açık</div>
             <h1 class="hero-title">Evden canlı ders,<br><span style="color:#1a3fad;">küçük gruplarda</span> <span style="color:#e8232a;">gerçek takip</span></h1>
             <p class="hero-desc">En fazla 10 kişilik sınıflar, haftalık birebir koçluk ve takıldığınız sorular için öğretmen desteği. LGS, YKS ve okul derslerinde yanınızdayız.</p>
             <div class="hero-btns">
@@ -977,230 +989,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </div>
       </div>
-
-      <!-- Slide: YKS Ara Tatil Kampları (16-31 Ocak 2027) -->
-      <div class="hero-slide" style="min-width:100%;background:#fff;position:relative;overflow:hidden;">
-        <div style="position:absolute;top:-100px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(26,63,173,.07) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;bottom:-80px;left:-60px;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(232,35,42,.05) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;top:0;right:0;width:4px;height:100%;background:linear-gradient(to bottom,#e8232a,#1a3fad);"></div>
-        <div class="hero-content">
-          <div class="hero-text">
-            <div class="hero-badge" style="background:rgba(232,35,42,.08);border-color:rgba(232,35,42,.15);color:#e8232a;">YKS · 16-31 Ocak · En fazla 10 kişi</div>
-            <h2 class="hero-title">YKS Ara Tatil<br><span style="color:#1a3fad;">Kampları</span> <span style="color:#e8232a;">başlıyor</span></h2>
-            <p class="hero-desc">8 saatlik Paragrafın Şifreleri ve 12 saatlik Problemlerin Şifreleri. Evden canlı ders, en fazla 10 kişilik sınıf. Her kamp <s>10.000₺</s> yerine 7.500₺, ikisi birlikte 10.000₺.</p>
-            <div class="hero-btns">
-              <a href="programlar/ara-tatil-kamplari.html" class="hbtn-red">Kampları İncele</a>
-              <a href="programlar/ara-tatil-kamplari.html#fiyatlar" class="hbtn-outline" style="color:#1a3fad;border-color:#1a3fad;">Satın Al →</a>
-            </div>
-          </div>
-          <div class="hero-visual hero-visual--posters">
-            <img src="assets/img/programlar/yks-sifreleri-paragraf.jpg?v=20261217" alt="YKS Paragrafın Şifreleri Kampı — 16-31 Ocak, 10.000₺ yerine 7.500₺" loading="lazy" decoding="async" width="1080" height="1350">
-            <img src="assets/img/programlar/yks-sifreleri-matematik.jpg?v=20261217" alt="YKS Problemlerin Şifreleri Kampı — 16-31 Ocak, 10.000₺ yerine 7.500₺" loading="lazy" decoding="async" width="1080" height="1350">
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide: YKS Matematik & Geometri VIP Grup -->
-      <div class="hero-slide" style="min-width:100%;background:#fff;position:relative;overflow:hidden;">
-        <div style="position:absolute;top:-100px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(26,63,173,.07) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;bottom:-80px;right:-40px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(232,35,42,.05) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(to bottom,#1a3fad,#e8232a);"></div>
-        <div class="hero-content">
-          <div class="hero-text">
-            <div class="hero-badge" style="background:rgba(232,35,42,.08);border-color:rgba(232,35,42,.15);color:#e8232a;">YKS 2027 · Kontenjan sınırlı</div>
-            <h2 class="hero-title">YKS’de <span style="color:#1a3fad;">matematiği</span><br><span style="color:#e8232a;">halletmek</span> istiyorsan</h2>
-            <p class="hero-desc">Haftada 2 saat matematik + 2 saat geometri, sınava kadar kesintisiz. Minimal VIP gruplar, kayıtlı dersler ve soru çözüm desteği. Aylık 4.990₺.</p>
-            <div class="hero-btns">
-              <a href="programlar/yks-matematik-geometri.html" class="hbtn-red">Programı İncele</a>
-              <a href="kayit.html?program=yks-matematik" class="hbtn-outline" style="color:#1a3fad;border-color:#1a3fad;">Ön Kayıt →</a>
-            </div>
-          </div>
-          <div class="hero-visual">
-            <img src="assets/img/hero/slide-yks-matematik.jpg" alt="YKS matematik ve geometri — öğrenci masada ders çalışıyor" class="hero-visual-img" loading="lazy" decoding="async" width="1200" height="800">
-            <div class="hero-visual-overlay">
-              <div class="hero-feature-box hero-feature-box--deep hero-overlay-strip">
-                <strong>YKS Matematik &amp; Geometri</strong>
-                <span class="hero-feature-chip">4 saat / hafta</span>
-                <span class="hero-feature-chip hero-feature-chip--accent">4.990₺ / ay</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 2: Erken Kayıt %30 -->
-      <div class="hero-slide" style="min-width:100%;background:#fff;position:relative;overflow:hidden;">
-        <div style="position:absolute;top:-100px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(232,35,42,.06) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;bottom:-80px;left:-60px;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(26,63,173,.05) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;top:0;right:0;width:4px;height:100%;background:linear-gradient(to bottom,#e8232a,#1a3fad);"></div>
-        <div class="hero-content">
-          <div class="hero-text">
-            <div class="hero-badge">Erken kayıt · Sınırlı kontenjan</div>
-            <h2 class="hero-title">Yeni sezona<br><span style="color:#1a3fad;">%30</span> <span style="color:#e8232a;">indirimle</span> başla</h2>
-            <p class="hero-desc">Erken kayıt fırsatıyla LGS, YKS ve okul programlarında kontenjanı şimdi garantile. Küçük grup, canlı ders ve birebir takip aynı sistemde.</p>
-            <div class="hero-btns">
-              <a href="kayit.html" class="hbtn-red">Hemen Kayıt Ol</a>
-              <a href="iletisim.html" class="hbtn-outline" style="color:#e8232a;border-color:#e8232a;">Bilgi Al →</a>
-            </div>
-          </div>
-          <div class="hero-visual hero-visual--erken">
-            <img src="assets/img/hero/slide-erken-kayit.jpg" alt="Erken kayıt — öğrenci canlı ders çalışıyor" class="hero-visual-img" loading="lazy" decoding="async" width="1200" height="800">
-            <div class="hero-visual-overlay">
-              <div class="hero-feature-box hero-feature-box--red hero-overlay-strip">
-                <strong>%30 indirim</strong>
-                <span class="hero-feature-chip">Erken kayıt</span>
-                <span class="hero-feature-chip hero-feature-chip--accent">Kontenjan sınırlı</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 3: Yaz kampı -->
-      <div class="hero-slide" style="min-width:100%;background:#fff;position:relative;overflow:hidden;">
-        <div style="position:absolute;top:-100px;left:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(26,63,173,.06) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(to bottom,#1a3fad,#e8232a);"></div>
-        <div class="hero-content">
-          <div class="hero-text">
-            <div class="hero-badge" style="background:rgba(26,63,173,.08);border-color:rgba(26,63,173,.15);color:#1a3fad;">Yaz kampı · Temmuz–Ağustos</div>
-            <h2 class="hero-title">Yaz tatilini<br><span style="color:#1a3fad;">boş</span> <span style="color:#e8232a;">geçirme</span></h2>
-            <p class="hero-desc">5–7 ve 9–11. sınıflar için yoğunlaştırılmış online yaz programı. Eksik konuları kapat, yeni sezona hazır gir.</p>
-            <div class="hero-btns">
-              <a href="programlar/kamplar.html" class="hbtn-red" style="background:#1a3fad;">Kamp Detayları</a>
-              <a href="iletisim.html" class="hbtn-outline" style="color:#e8232a;border-color:#e8232a;">Bilgi Al →</a>
-            </div>
-          </div>
-          <div class="hero-visual hero-visual--outdoor">
-            <img src="assets/img/hero/slide-yaz-kampi.jpg" alt="Yaz kampı — öğrenciler dışarıda ders çalışıyor" class="hero-visual-img" loading="lazy" decoding="async" width="1200" height="800">
-            <div class="hero-visual-overlay">
-              <div class="hero-camp-box hero-overlay-strip">
-                <strong>Yaz Kampı 2025</strong>
-                <span class="hero-feature-chip">9 hafta</span>
-                <span class="hero-feature-chip hero-feature-chip--accent">5–7 ve 9–11. sınıf</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 3: LGS -->
-      <div class="hero-slide" style="min-width:100%;background:#fff;position:relative;overflow:hidden;">
-        <div style="position:absolute;top:-100px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(232,35,42,.06) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;bottom:-80px;left:-60px;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(26,63,173,.05) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;top:0;right:0;width:4px;height:100%;background:linear-gradient(to bottom,#e8232a,#1a3fad);"></div>
-        <div class="hero-content">
-          <div class="hero-text">
-            <div class="hero-badge">2026-2027 · 8. Sınıf · LGS</div>
-            <h2 class="hero-title">LGS'ye giden yolda<br><span style="color:#1a3fad;">gerçek</span> <span style="color:#e8232a;">takip</span></h2>
-            <p class="hero-desc">Haftalık deneme analizi, canlı dersler ve birebir koçluk. Maarif Modeli uyumlu, en fazla 10 kişilik VIP gruplar.</p>
-            <div class="hero-btns">
-              <a href="kayit.html" class="hbtn-red">Hemen Kayıt Ol</a>
-              <a href="programlar/lgs.html" class="hbtn-outline">Program Detayı →</a>
-            </div>
-          </div>
-          <div class="hero-visual hero-visual--face-left">
-            <img src="assets/img/hero/slide-lgs.jpg" alt="LGS hazırlık — öğrenci sınıfta ders çalışıyor" class="hero-visual-img" loading="lazy" decoding="async" width="1200" height="800">
-            <div class="hero-visual-overlay">
-              <div class="hero-feature-box hero-feature-box--navy hero-overlay-strip">
-                <strong>LGS Online Paket</strong>
-                <span class="hero-feature-chip">Haftalık deneme</span>
-                <span class="hero-feature-chip hero-feature-chip--accent">Max 10 kişi</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 4: 5-6-7. Sınıf -->
-      <div class="hero-slide" style="min-width:100%;background:#fff;position:relative;overflow:hidden;">
-        <div style="position:absolute;top:-100px;left:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(26,63,173,.07) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(to bottom,#1a3fad,#e8232a);"></div>
-        <div class="hero-content">
-          <div class="hero-text">
-            <div class="hero-badge" style="background:rgba(26,63,173,.08);border-color:rgba(26,63,173,.15);color:#1a3fad;">5-6-7. Sınıf · Online VIP</div>
-            <h2 class="hero-title">Ortaokulda<br><span style="color:#1a3fad;">başarıyı</span> <span style="color:#e8232a;">birlikte</span> büyütelim</h2>
-            <p class="hero-desc">Haftalık canlı dersler, düzenli koçluk ve veliyle şeffaf iletişim. Akademik alışkanlığı erken yaşta kazandırıyoruz.</p>
-            <div class="hero-btns">
-              <a href="programlar/ortaokul.html" class="hbtn-red" style="background:#1a3fad;">Programı İncele</a>
-              <a href="iletisim.html" class="hbtn-outline">Ücretsiz Tanışma →</a>
-            </div>
-          </div>
-          <div class="hero-visual hero-visual--group">
-            <img src="assets/img/hero/slide-ortaokul.jpg" alt="5-6-7. sınıf online ders — öğretmen ve öğrenci" class="hero-visual-img" loading="lazy" decoding="async" width="1200" height="800">
-            <div class="hero-visual-overlay">
-              <div class="hero-feature-box hero-feature-box--deep hero-overlay-strip">
-                <strong>5-6-7. Sınıf VIP</strong>
-                <span class="hero-feature-chip">9 saat canlı</span>
-                <span class="hero-feature-chip hero-feature-chip--accent">Birebir koçluk</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 5: VIP Start -->
-      <div class="hero-slide" style="min-width:100%;background:#fff;position:relative;overflow:hidden;">
-        <div style="position:absolute;top:-100px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(232,35,42,.06) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;bottom:-80px;right:-40px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(26,63,173,.05) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(to bottom,#e8232a,#1a3fad);"></div>
-        <div class="hero-content">
-          <div class="hero-text">
-            <div class="hero-badge" style="background:rgba(232,35,42,.08);border-color:rgba(232,35,42,.15);color:#e8232a;">Yıl boyu · Tam entegre sistem</div>
-            <h2 class="hero-title">VIP Start ile<br><span style="color:#1a3fad;">sistemli</span> <span style="color:#e8232a;">çalış</span></h2>
-            <p class="hero-desc">Yazılı hazırlık, deneme kulübü, etüt desteği ve 1.000.000+ soru havuzu. Okul sonrası birebir takip tek pakette.</p>
-            <div class="hero-btns">
-              <a href="programlar/start.html" class="hbtn-red">VIP Start Detayı</a>
-              <a href="kayit.html" class="hbtn-outline" style="color:#e8232a;border-color:#e8232a;">Kayıt Ol →</a>
-            </div>
-          </div>
-          <div class="hero-visual hero-visual--subject-left">
-            <img src="assets/img/hero/slide-vip-start.jpg" alt="VIP Start — öğrenci masada ders çalışıyor" class="hero-visual-img" loading="lazy" decoding="async" width="1200" height="800">
-            <div class="hero-visual-overlay">
-              <div class="hero-feature-box hero-feature-box--red hero-overlay-strip">
-                <strong>VIP Start Paketi</strong>
-                <span class="hero-feature-chip">1M+ soru</span>
-                <span class="hero-feature-chip hero-feature-chip--accent">Yazılı + deneme + etüt</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 6: Yazılıya Hazırlık Kampı -->
-      <div class="hero-slide" style="min-width:100%;background:#fff;position:relative;overflow:hidden;">
-        <div style="position:absolute;top:-100px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(26,63,173,.07) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;bottom:-80px;left:-60px;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(232,35,42,.05) 0%,transparent 70%);pointer-events:none;"></div>
-        <div style="position:absolute;top:0;right:0;width:4px;height:100%;background:linear-gradient(to bottom,#e8232a,#1a3fad);"></div>
-        <div class="hero-content">
-          <div class="hero-text">
-            <div class="hero-badge" style="background:rgba(232,35,42,.08);border-color:rgba(232,35,42,.15);color:#e8232a;">Yazılılar kapıda 📝 · Kontenjan sınırlı</div>
-            <h2 class="hero-title">Yazılıya Hazırlık<br><span style="color:#1a3fad;">Kampı</span> <span style="color:#e8232a;">başlıyor</span></h2>
-            <p class="hero-desc">3 haftada 27 ders saati. Konu tekrarı, soru çözümü ve yazılı provalarıyla sınavlara güvenle hazırlan. Canlı dersler, etütler, öğretmen destekli soru odaları ve PDF kaynaklar tek kampta.</p>
-            <div class="hero-btns">
-              <a href="programlar/yazili.html" class="hbtn-red">Kampları İncele</a>
-              <a href="programlar/yazili.html#fiyatlar" class="hbtn-outline" style="color:#1a3fad;border-color:#1a3fad;">Ücretleri Gör →</a>
-            </div>
-          </div>
-          <div class="hero-visual hero-visual--face-left">
-            <img src="assets/img/hero/slide-yazili-kampi.jpg" alt="Yazılıya hazırlık kampı — öğrenci masasında yazılıya çalışıyor" class="hero-visual-img" loading="lazy" decoding="async" width="1200" height="675">
-            <div class="hero-visual-overlay">
-              <div class="hero-feature-box hero-feature-box--navy hero-overlay-strip">
-                <strong>Yazılıya Hazırlık Kampı</strong>
-                <span class="hero-feature-chip">3 hafta · 27 ders saati</span>
-                <span class="hero-feature-chip hero-feature-chip--accent">Canlı ders + etüt + soru odası</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
     </div>
+  </div>
+</section>
 
-    <div class="hero-arrows">
-      <button class="hero-arrow" onclick="heroSlide(-1)" aria-label="Önceki">‹</button>
-      <button class="hero-arrow" onclick="heroSlide(1)" aria-label="Sonraki">›</button>
+<section class="grade-pick" aria-labelledby="gradePickTitle">
+  <div class="container">
+    <h2 id="gradePickTitle">Çocuğunuz kaçıncı sınıfta?</h2>
+    <p>Sınıfını seçin, doğrudan ona uygun programa gidin.</p>
+    <div class="grade-pick-grid">
+      <a href="/programlar/sinif-2.html"><strong>2. sınıf</strong><span>Matematik, kodlama, İngilizce</span></a>
+      <a href="/programlar/ilkokul.html"><strong>3–4. sınıf</strong><span>İlkokul desteği</span></a>
+      <a href="/programlar/ortaokul.html"><strong>5–6–7. sınıf</strong><span>Okul dersleri ve koçluk</span></a>
+      <a href="/programlar/lgs.html"><strong>8. sınıf</strong><span>LGS hazırlık</span></a>
+      <a href="/programlar/lise.html"><strong>9–10–11. sınıf</strong><span>Lise dersleri ve koçluk</span></a>
+      <a href="/programlar/yks.html"><strong>12. sınıf ve mezun</strong><span>YKS (TYT–AYT)</span></a>
     </div>
-    <div class="hero-dots" id="heroDots"></div>
+    <div class="now-open">
+      <h3>Yaklaşan kamplar</h3>
+      <a href="/programlar/yazili.html"><strong>Yazılıya Hazırlık Kampı</strong><span>28 Aralık’ta başlıyor · 27 ders saati · 3.500 ₺</span></a>
+      <a href="/programlar/ara-tatil-kamplari.html"><strong>YKS Ara Tatil Kampları</strong><span>16–31 Ocak · Paragraf ve Problemler · 7.500 ₺</span></a>
+    </div>
   </div>
 </section>
 
@@ -1213,36 +1022,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </div>
 
-<script>
-var heroIdx=0, heroSlides=document.querySelectorAll('.hero-slide'), heroTimer;
-function loadHeroImg(n){
-  var slide=heroSlides[n]; if(!slide) return;
-  var img=slide.querySelector('.hero-visual-img[data-src]');
-  if(!img) return;
-  img.src=img.getAttribute('data-src');
-  img.removeAttribute('data-src');
-}
-function buildHeroDots(){
-  var d=document.getElementById('heroDots');
-  heroSlides.forEach(function(_,i){
-    var b=document.createElement('button');
-    b.className='hero-dot'+(i===0?' active':'');
-    b.onclick=function(){gotoHeroSlide(i);};
-    d.appendChild(b);
-  });
-}
-function gotoHeroSlide(n){
-  heroIdx=(n+heroSlides.length)%heroSlides.length;
-  loadHeroImg(heroIdx);
-  loadHeroImg((heroIdx+1)%heroSlides.length);
-  document.getElementById('heroSlider').style.transform='translateX(-'+heroIdx*100+'%)';
-  document.querySelectorAll('.hero-dot').forEach(function(d,i){d.className='hero-dot'+(i===heroIdx?' active':'');});
-}
-function heroSlide(dir){gotoHeroSlide(heroIdx+dir);resetTimer();}
-function resetTimer(){clearInterval(heroTimer);heroTimer=setInterval(function(){gotoHeroSlide(heroIdx+1);},5000);}
-buildHeroDots();resetTimer();
-if('requestIdleCallback' in window){requestIdleCallback(function(){loadHeroImg(1);},{timeout:3000});}
-</script>
 
 <section class="section" id="ucretsiz-analiz" style="background:linear-gradient(180deg,#f4f7ff 0%,#ffffff 100%);padding-top:48px;">
   <div class="container" style="max-width:860px;text-align:center;">
@@ -1514,17 +1293,6 @@ if('requestIdleCallback' in window){requestIdleCallback(function(){loadHeroImg(1
         <span class="prog-arrow">→</span>
         </div>
       </a>
-      <a href="/programlar/kamplar.html" class="prog-card">
-        <div class="prog-thumb">
-          <img src="assets/img/programlar/kamp-9-hazirlik.jpg" alt="Online Yaz Kampları — 9. Sınıfa Hazırlık" loading="lazy" width="400" height="500">
-        </div>
-        <div class="prog-card-body">
-        <h3>Online Yaz Kampları</h3>
-        <p>9. Sınıfa Hazırlık Kampı (5.000₺), LGS, 5-6. sınıf, geçiş ve TYT yaz kampları.</p>
-        <div class="prog-price">5.000₺ <span>/ program</span></div>
-        <span class="prog-arrow">→</span>
-        </div>
-      </a>
       <a href="/programlar/yazili.html" class="prog-card">
         <div class="prog-thumb has-prog-video" data-prog-video="https://www.instagram.com/reel/DQQ82tlDDxA/">
           <img src="assets/img/programlar/yazili.jpg" alt="Yazılıya Hazırlık Kampı" loading="lazy" width="400" height="500">
@@ -1535,7 +1303,7 @@ if('requestIdleCallback' in window){requestIdleCallback(function(){loadHeroImg(1
         <div class="prog-card-body">
         <h3>Yazılıya Hazırlık Kampı</h3>
         <p>3 haftada 27 ders saati. Canlı ders, etüt, soru odası ve PDF desteği.</p>
-        <div class="prog-price">3.000₺'den <span>/ dönem</span></div>
+        <div class="prog-price">3.500₺ <span>/ dönem</span></div>
         <span class="prog-arrow">→</span>
         </div>
       </a>
@@ -1709,7 +1477,7 @@ if('requestIdleCallback' in window){requestIdleCallback(function(){loadHeroImg(1
     <div class="sec-head">
       <div class="sec-label">Blog & Makaleler</div>
       <h2 class="sec-title">Sınav ve çalışma <span>notları</span></h2>
-      <p class="sec-sub">Öğretmenlerimizin yazdığı kısa rehberler. (Okuma sayıları gerçek veriyle güncellenebilir.)</p>
+      <p class="sec-sub">Öğretmenlerimizin yazdığı kısa rehberler.</p>
     </div>
     <a href="/blog/ara-tatil-bulteni-2026" style="display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px;justify-content:space-between;background:linear-gradient(135deg,#1a3fad,#0f2244);color:#fff;border-radius:18px;padding:22px 26px;margin-bottom:24px;text-decoration:none;box-shadow:0 10px 30px rgba(26,63,173,.18);">
       <div style="flex:1 1 320px;">
@@ -1720,18 +1488,18 @@ if('requestIdleCallback' in window){requestIdleCallback(function(){loadHeroImg(1
       <span style="background:#e8232a;color:#fff;font-weight:800;font-size:14px;padding:12px 20px;border-radius:999px;white-space:nowrap;">⬇ Bülteni İndir</span>
     </a>
     <div class="blog-grid">
-      <a href="/blog.html#lgs-hazirlik" class="blog-card">
+      <a href="/blog/lgs-hazirlik" class="blog-card">
         <div class="blog-img"><span class="blog-cat">LGS Hazırlık</span></div>
         <div class="blog-body">
-          <div class="blog-meta">16 Mayıs 2025 · 8 dk okuma · 845 okuma</div>
+          <div class="blog-meta">16 Mayıs 2025 · 8 dk okuma</div>
           <h3>LGS'de Yüksek Net İçin 5 Altın Kural: Hedef Liseye Nasıl Ulaşırsın?</h3>
           <p>Haftalık tekrar sistemi, deneme analizi ve soru çözüm teknikleriyle LGS'de fark yaratmanın yolları.</p>
         </div>
       </a>
-      <a href="/blog.html#yks-son-ay" class="blog-card">
+      <a href="/blog/yks-son-ay" class="blog-card">
         <div class="blog-img" style="background:linear-gradient(135deg,#0f2244,#e8232a);"><span class="blog-cat" style="background:var(--accent);">YKS Son 1 Ay</span></div>
         <div class="blog-body">
-          <div class="blog-meta">20 Mayıs 2025 · 9 dk okuma · 2.340 okuma</div>
+          <div class="blog-meta">20 Mayıs 2025 · 9 dk okuma</div>
           <h3>YKS'ye 1 Ay Kala Ne Yapmalısın? Gün Gün Strateji Rehberi</h3>
           <p>Son 30 günde doğru strateji: haftalık plan, deneme yönetimi ve zihin hazırlığı.</p>
         </div>
@@ -1775,7 +1543,6 @@ if('requestIdleCallback' in window){requestIdleCallback(function(){loadHeroImg(1
       <a href="/programlar/sinif-2.html">2. Sınıf Canlı Dönem</a>
       <a href="/programlar/ilkokul.html">3-4. Sınıf</a>
       <a href="/deneme-kulubu">Deneme Kulübü</a>
-      <a href="/programlar/kamplar.html">Yaz Kampları</a>
       <a href="/programlar/yazili.html">Yazılıya Hazırlık</a>
       <a href="/programlar/start.html">VIP Start Paketi</a>
       <a href="/programlar/kocluk.html">Yıllık Premium Koçluk</a>
@@ -1805,7 +1572,7 @@ if('requestIdleCallback' in window){requestIdleCallback(function(){loadHeroImg(1
     </div>
   </div>
   <div class="foot-bottom">
-    <p>© 2025 Online VIP Dershane. Tüm hakları saklıdır.</p>
+    <p>© 2026 Online VIP Dershane. Tüm hakları saklıdır.</p>
     <p>Online eğitim · LGS, YKS ve okul desteği</p>
   </div>
 </footer>
