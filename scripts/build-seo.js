@@ -7,6 +7,8 @@ const path = require('path');
 const vm = require('vm');
 const { execSync } = require('child_process');
 
+require('./ders-programi.js');
+
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://onlinevipdershane.com';
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
