@@ -28,7 +28,10 @@
 .dk-hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:22px;backdrop-filter:blur(8px);}
 .dk-hero-card h3{margin:0 0 14px;font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.72);}
 .dk-mini{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
-.dk-mini div{background:rgba(255,255,255,.1);border-radius:12px;padding:12px;}
+.dk-mini div,.dk-mini a{background:rgba(255,255,255,.1);border-radius:12px;padding:12px;}
+.dk-mini a{color:inherit;text-decoration:none;}
+.dk-mini a:hover{background:rgba(255,255,255,.18);}
+#nasil,#karne{scroll-margin-top:84px;}
 .dk-mini b{display:block;font-size:22px;font-family:'Bricolage Grotesque',system-ui,sans-serif;}
 .dk-mini span{font-size:12px;color:rgba(255,255,255,.78);}
 
@@ -45,6 +48,11 @@
 .dk-chip{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:4px 9px;border-radius:999px;background:#eef2ff;color:var(--navy2,#0f2a7a);}
 .dk-card h3{margin:0;font-size:19px;font-family:'Bricolage Grotesque',system-ui,sans-serif;color:var(--navy3,#0a1a4e);}
 .dk-card p{margin:0;font-size:14px;line-height:1.55;color:var(--muted,#6e6e73);flex:1;}
+.dk-card-link{color:inherit;text-decoration:none;}
+/* Kartin tamami (gorsel, fiyat, aciklama) sinif sayfasini acar; dugmeler ustte kalir. */
+.dk-card-link::after{content:"";position:absolute;inset:0;border-radius:16px;}
+.dk-card-link:focus-visible::after{outline:3px solid var(--navy,#1a3fad);outline-offset:2px;}
+.dk-card .dk-btn,.dk-card .dk-cal-link{position:relative;z-index:1;}
 .dk-count{font-size:13px;font-weight:700;color:var(--navy,#1a3fad);}
 .dk-cal-link{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--navy,#1a3fad);text-decoration:underline;text-underline-offset:3px;padding:2px 0;}
 .dk-cal-link:hover{color:var(--accent2,#c8191f);}

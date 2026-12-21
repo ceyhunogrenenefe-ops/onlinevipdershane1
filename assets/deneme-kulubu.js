@@ -91,7 +91,7 @@
       return '<article class="dk-card' + (p.featured ? ' dk-card--featured' : '') + '">'
         + img
         + '<div class="dk-card-top"><span class="dk-chip">' + esc(p.groupLabel) + '</span></div>'
-        + '<h3>' + esc(p.short) + '</h3>'
+        + '<h3><a class="dk-card-link" href="' + esc(p.url) + '">' + esc(p.short) + '</a></h3>'
         + countLabel(p)
         + '<a class="dk-cal-link" data-level="' + esc(p.level) + '" href="/deneme-kulubu/' + esc(p.slug) + '#takvim">'
         + '📅 Deneme takvimi ve yayınlar</a>'
