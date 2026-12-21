@@ -701,6 +701,18 @@
       "source": "/sepet/",
       "destination": "/sepet.html",
       "permanent": true
+    },
+    {
+      "source": "/ozel-ders-ogretmen.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "(?<s>[a-z0-9-]+)"
+        }
+      ],
+      "destination": "/ozel-ders/ogretmen/:s",
+      "permanent": true
     }
   ],
   "headers": [
@@ -759,6 +771,10 @@
   ],
   "rewrites": [
     {
+      "source": "/sitemap-ogretmenler.xml",
+      "destination": "/api/ogretmen?sitemap=1"
+    },
+    {
       "source": "/blog",
       "destination": "/api/blog-post"
     },
@@ -788,11 +804,11 @@
     },
     {
       "source": "/ozel-ders/ogretmen/:slug",
-      "destination": "/ozel-ders-ogretmen.html?slug=:slug"
+      "destination": "/api/ogretmen?slug=:slug"
     },
     {
       "source": "/ozel-ders/ogretmen/:slug/",
-      "destination": "/ozel-ders-ogretmen.html?slug=:slug"
+      "destination": "/api/ogretmen?slug=:slug"
     },
     {
       "source": "/odeme/kitap",
@@ -806,6 +822,9 @@
   "functions": {
     "api/blog-post.js": {
       "includeFiles": "blog.html"
+    },
+    "api/ogretmen.js": {
+      "includeFiles": "{ozel-ders-ogretmen.html,assets/kadro.js}"
     }
   }
 }

@@ -64,6 +64,9 @@ const crumbs = (items) => ({
 
 setLd('index.html', [ORG, { '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: 'Online VIP Dershane', inLanguage: 'tr-TR', publisher: ref }]);
 setLd('hakkimizda.html', [ORG, { '@type': 'AboutPage', url: `${SITE}/hakkimizda.html`, name: 'Hakkımızda', about: ref, inLanguage: 'tr-TR' }, crumbs([['Ana Sayfa', '/'], ['Hakkımızda', '/hakkimizda.html']])]);
+for (const [f, name] of [['online-matematik-ozel-ders.html', 'Online matematik özel ders'], ['9-sinif-online-ders.html', '9. sınıf online ders']]) {
+  setLd(f, [ORG, { '@type': 'WebPage', url: `${SITE}/${f}`, name, description: pick(read(f), /<meta name="description" content="([^"]*)"/), inLanguage: 'tr-TR', publisher: ref }, crumbs([['Ana Sayfa', '/'], [name, `/${f}`]])]);
+}
 setLd('kadromuz.html', [
   ORG,
   ...kadro.team.map((t) => ({ '@type': 'Person', name: t.name, jobTitle: t.role.split(' · ')[0], description: t.short, image: `${SITE}/${t.photo}`, worksFor: ref })),
@@ -101,7 +104,7 @@ const lastmod = (file) => {
   } catch (_) { return ''; }
 };
 const pages = [['/', 'index.html']];
-for (const f of ['hakkimizda', 'kadromuz', 'ozel-ders', 'premium-paketler', 'basarilarimiz', 'videolar', 'iletisim', 'kayit', 'ucretsiz-ogrenci-analizi', 'kitap-atolyesi', 'kariyer', 'gizlilik', 'cerez', 'satis', 'iade', 'kullanici']) pages.push([`/${f}.html`, `${f}.html`]);
+for (const f of ['hakkimizda', 'kadromuz', 'ozel-ders', 'online-matematik-ozel-ders', '9-sinif-online-ders', 'premium-paketler', 'basarilarimiz', 'videolar', 'iletisim', 'kayit', 'ucretsiz-ogrenci-analizi', 'kitap-atolyesi', 'kariyer', 'gizlilik', 'cerez', 'satis', 'iade', 'kullanici']) pages.push([`/${f}.html`, `${f}.html`]);
 for (const f of fs.readdirSync(path.join(ROOT, 'programlar')).sort()) if (f.endsWith('.html')) pages.push([`/programlar/${f}`, `programlar/${f}`]);
 pages.push(['/deneme-kulubu', 'deneme-kulubu.html']);
 for (const f of fs.readdirSync(path.join(ROOT, 'deneme-kulubu')).sort()) if (f.endsWith('.html')) pages.push([`/deneme-kulubu/${f.replace('.html', '')}`, `deneme-kulubu/${f}`]);

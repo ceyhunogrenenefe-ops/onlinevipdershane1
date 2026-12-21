@@ -154,3 +154,5 @@
     grid-template-columns: 1fr;
   }
 }
+
+.team-profile{display:inline-block;margin-top:10px;padding:8px 0;font-size:14px;font-weight:700;color:#1a3fad;text-decoration:underline;text-underline-offset:3px;}

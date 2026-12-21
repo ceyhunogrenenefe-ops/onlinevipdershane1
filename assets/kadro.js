@@ -201,6 +201,11 @@
       member.role +
       '</div>' +
       body +
+      '<a class="team-profile" href="/ozel-ders/ogretmen/' +
+      member.slug +
+      '" aria-label="' +
+      member.name +
+      ' profilini aç">Profili aç</a>' +
       '</article>'
     );
   }
