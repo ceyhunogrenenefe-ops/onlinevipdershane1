@@ -179,7 +179,7 @@
     paragrafKampi: {
       id: 'paragrafKampi',
       name: 'Paragraf Kampı',
-      subtitle: 'LGS · YKS · 8 ders saati · 8 kişilik grup',
+      subtitle: 'LGS · YKS · 8 ders saati · 10 kişilik grup',
       price: 3500,
       period: 'kamp',
       slug: 'programlar/paragraf-kampi.html',

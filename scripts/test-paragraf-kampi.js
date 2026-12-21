@@ -5,7 +5,7 @@ var products = require('../api/_lib/products.js');
 
 var html = fs.readFileSync(path.join(__dirname, '..', 'programlar', 'paragraf-kampi.html'), 'utf8');
 
-/** Paragraf Kampı: 8 ders saati, 8 kişilik grup, 4 KTT, 3.500 TL */
+/** Paragraf Kampı: 8 ders saati, 10 kişilik grup, 4 KTT, 3.500 TL */
 var p = products.PRODUCTS.paragrafKampi;
 assert.ok(p, 'paragrafKampi katalogda yok');
 assert.strictEqual(p.price, 3500, 'paragrafKampi katalog fiyati');
