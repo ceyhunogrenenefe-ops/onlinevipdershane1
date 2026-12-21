@@ -13,10 +13,6 @@
       }));
     }
   } catch (e) {}
-  var POP_KEY = 'ovd_assess_popup_at';
-  var started = Date.now();
-  var shown = false;
-
   function cssHref() {
     return path.indexOf('/programlar/') !== -1 ? '../assets/assessment.css' : '/assets/assessment.css';
   }
@@ -41,19 +37,6 @@
     }).catch(function () {});
   }
 
-  function canPopup() {
-    try {
-      var prev = Number(localStorage.getItem(POP_KEY) || 0);
-      return Date.now() - prev > 7 * 24 * 60 * 60 * 1000;
-    } catch (e) {
-      return true;
-    }
-  }
-
-  function markPopup() {
-    try { localStorage.setItem(POP_KEY, String(Date.now())); } catch (e) {}
-  }
-
   function sticky() {
     if (innerWidth >= 720) return;
     loadCss();
@@ -64,52 +47,9 @@
     document.body.appendChild(bar);
   }
 
-  function popup() {
-    if (shown) return;
-    if (!canPopup()) return;
-    if (document.getElementById('welcomeModal')) return;
-    shown = true;
-    loadCss();
-    var wrap = document.createElement('div');
-    wrap.className = 'assess-popup';
-    wrap.setAttribute('role', 'dialog');
-    wrap.innerHTML =
-      '<div class="assess-popup-card">' +
-      '<h3>Eksikleri Tahmin Etmeyin, Birlikte Belirleyelim</h3>' +
-      '<p class="assess-lead">Öğrencinizin sınıfını ve mevcut durumunu öğrenelim; size özel akademik yol haritasını ücretsiz hazırlayalım.</p>' +
-      '<a class="assess-cta" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="' + href + '">Ücretsiz Analizi Başlat</a>' +
-      '<button type="button" class="assess-back" style="width:100%">Şimdi değil</button>' +
-      '</div>';
-    document.body.appendChild(wrap);
-    function close() {
-      wrap.classList.remove('open');
-    }
-    wrap.querySelector('.assess-back').addEventListener('click', close);
-    wrap.addEventListener('click', function (e) { if (e.target === wrap) close(); });
-    wrap.classList.add('open');
-    markPopup();
-    track('assessment_popup_view');
-  }
-
-  function onScrollMid() {
-    if (window.__ovdAssessMid) return;
-    var y = window.scrollY || document.documentElement.scrollTop;
-    var h = document.documentElement.scrollHeight - innerHeight;
-    if (h > 0 && y / h >= 0.35) {
-      window.__ovdAssessMid = true;
-      popup();
-    }
-  }
-
+  // Kendiliğinden açılan analiz penceresi yok: ziyaretçi yalnız düğmeyle analize gider.
   document.addEventListener('DOMContentLoaded', function () {
     track('assessment_offer_view');
     sticky();
-    setTimeout(function () {
-      if (Date.now() - started >= 12000) popup();
-    }, 12000);
-    document.addEventListener('scroll', onScrollMid, { passive: true });
-    document.addEventListener('mouseout', function (e) {
-      if (!e.relatedTarget && e.clientY < 8 && innerWidth >= 720) popup();
-    });
   });
 })();

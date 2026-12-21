@@ -31,7 +31,7 @@
   // Deneme dersi modal + FAB (site geneli)
   if (!window.__ovdFreeTrialReady) {
     var ft = document.createElement('script');
-    ft.src = jsBase + 'free-trial.js?v=20260830b';
+    ft.src = jsBase + 'free-trial.js?v=20261221a';
     ft.defer = true;
     document.head.appendChild(ft);
   }

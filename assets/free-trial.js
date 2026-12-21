@@ -1,12 +1,11 @@
 /**
  * 3 Günlük Ücretsiz Deneme Dersi
- * Modal + FAB + exit-intent — site genelinde yeniden kullanılabilir.
+ * Modal + FAB — yalnız düğmeyle ya da deneme linkiyle açılır, kendiliğinden açılmaz.
  */
 (function () {
   if (window.__ovdFreeTrialReady) return;
   window.__ovdFreeTrialReady = true;
 
-  var EXIT_KEY = 'ovd_ft_exit_at';
   var WA_URL =
     'https://wa.me/905061877494?text=' +
     encodeURIComponent(
@@ -40,21 +39,6 @@
     if (d.charAt(0) === '0') d = d.slice(1);
     if (d.length === 11 && d.indexOf('95') === 0) d = d.slice(1);
     return /^5\d{9}$/.test(d);
-  }
-
-  function canExit() {
-    try {
-      var prev = Number(localStorage.getItem(EXIT_KEY) || 0);
-      return Date.now() - prev > 3 * 24 * 60 * 60 * 1000;
-    } catch (e) {
-      return true;
-    }
-  }
-
-  function markExit() {
-    try {
-      localStorage.setItem(EXIT_KEY, String(Date.now()));
-    } catch (e) {}
   }
 
   function ensureModal() {
@@ -132,20 +116,10 @@
     }
   }
 
-  function openModal(opts) {
+  function openModal() {
     ensureModal();
     var m = document.getElementById('ovdFreeTrial');
     if (!m) return;
-    if (opts && opts.exit) {
-      var title = m.querySelector('#ovdFtTitle');
-      var lead = m.querySelector('.ovd-ft-card > p');
-      if (title) title.textContent = 'Ayrılmadan önce: 3 günlük ücretsiz deneme';
-      if (lead) {
-        lead.textContent =
-          'Çocuğunuz için canlı deneme dersini şimdi başlatın. Kredi kartı ve taahhüt yok.';
-      }
-      markExit();
-    }
     m.classList.add('open');
     m.setAttribute('aria-hidden', 'false');
     var first = m.querySelector('input');
@@ -160,8 +134,8 @@
     m.setAttribute('aria-hidden', 'true');
   }
 
-  window.OVD_openFreeTrial = function (opts) {
-    openModal(opts || {});
+  window.OVD_openFreeTrial = function () {
+    openModal();
   };
 
   function showSuccess(form) {
@@ -254,37 +228,6 @@
     });
   }
 
-  function setupExitIntent() {
-    var fired = false;
-    var started = Date.now();
-    function tryExit() {
-      if (fired) return;
-      if (!canExit()) return;
-      if (document.getElementById('welcomeModal')) return;
-      if (document.querySelector('.assess-popup.open')) return;
-      var ft = document.getElementById('ovdFreeTrial');
-      if (ft && ft.classList.contains('open')) return;
-      var cb = document.getElementById('ovdCallback');
-      if (cb && cb.classList.contains('open')) return;
-      fired = true;
-      openModal({ exit: true });
-    }
-
-    setTimeout(function () {
-      tryExit();
-    }, 45000);
-
-    document.addEventListener('mouseout', function (e) {
-      if (e.relatedTarget || e.clientY >= 8 || innerWidth < 720) return;
-      // Analiz popup'ı henüz çıkmadıysa çakışmayı önle
-      if (Date.now() - started < 20000) return;
-      try {
-        if (!localStorage.getItem('ovd_assess_popup_at') && Date.now() - started < 50000) return;
-      } catch (err) {}
-      tryExit();
-    });
-  }
-
   // Instagram vb. linklerden doğrudan açılış: /#deneme-dersi-formu, /#deneme veya ?deneme=1
   function wantsTrialFromUrl() {
     if (/^#deneme(-dersi(-formu)?)?$/i.test(location.hash || '')) return true;
@@ -296,7 +239,6 @@
     ensureModal();
     ensureFab();
     bind();
-    setupExitIntent();
     if (wantsTrialFromUrl()) openModal();
     window.addEventListener('hashchange', function () {
       if (wantsTrialFromUrl()) openModal();

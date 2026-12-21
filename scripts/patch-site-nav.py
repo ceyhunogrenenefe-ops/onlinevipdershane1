@@ -5,7 +5,6 @@ ROOT = Path(__file__).resolve().parents[1]
 LOGO_SNIPPET = '<img src="{prefix}assets/img/ovd-logo.png" alt="Online VIP Dershane" width="280" height="68" decoding="async">'
 NAV_LOGO_CSS = '<link rel="stylesheet" href="{prefix}assets/nav-logo.css">'
 WELCOME_CSS = '<link rel="stylesheet" href="{prefix}assets/welcome-modal.css">'
-WELCOME_JS = '<script src="{prefix}assets/welcome-modal.js"></script>'
 
 
 def prefix_for(path: Path) -> str:
@@ -18,14 +17,11 @@ def prefix_for(path: Path) -> str:
 def ensure_assets(html: str, prefix: str) -> str:
     nav_css = NAV_LOGO_CSS.format(prefix=prefix)
     welcome_css = WELCOME_CSS.format(prefix=prefix)
-    welcome_js = WELCOME_JS.format(prefix=prefix)
 
     if "assets/nav-logo.css" not in html:
         html = html.replace("</head>", f"  {nav_css}\n</head>", 1)
     if "assets/welcome-modal.css" not in html:
         html = html.replace("</head>", f"  {welcome_css}\n</head>", 1)
-    if "assets/welcome-modal.js" not in html and "</body>" in html:
-        html = html.replace("</body>", f"  {welcome_js}\n</body>", 1)
     return html
 
 
