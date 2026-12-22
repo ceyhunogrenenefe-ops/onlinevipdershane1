@@ -207,7 +207,7 @@
     yksParagrafSifreleri: {
       id: 'yksParagrafSifreleri',
       name: 'YKS Paragrafın Şifreleri Kampı',
-      subtitle: '16-31 Ocak · 8 saat · en fazla 10 kişi',
+      subtitle: '22-31 Ocak · 8 saat · en fazla 10 kişi',
       price: 7500,
       listPrice: 10000,
       period: 'kamp',
@@ -217,7 +217,7 @@
     yksProblemSifreleri: {
       id: 'yksProblemSifreleri',
       name: 'YKS Problemlerin Şifreleri Kampı',
-      subtitle: '16-31 Ocak · 12 saat · en fazla 10 kişi',
+      subtitle: '22 Ocak - 7 Şubat · 12 saat · en fazla 10 kişi',
       price: 7500,
       listPrice: 10000,
       period: 'kamp',
@@ -227,7 +227,7 @@
     yksSifrelerPaket: {
       id: 'yksSifrelerPaket',
       name: 'YKS Şifreler Paketi (2 kamp)',
-      subtitle: 'Paragraf + Problemler · 16-31 Ocak · 20 saat',
+      subtitle: 'Paragraf + Problemler · 22 Ocak - 7 Şubat · 20 saat',
       price: 10000,
       listPrice: 15000,
       period: 'paket',
