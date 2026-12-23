@@ -4,6 +4,7 @@
  * Yeni dönem ekleme:
  *   1. yazili-sorulari/veri.json içine dönemi ekleyin (en yeni en üstte)
  *   2. her set için: python scripts/yazili-pdf-ekle.py ...
+ *      konu özeti varsa: python scripts/yazili-pdf-ekle.py --ozet ...
  *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
  *   4. npm run yazili:build && npm run seo:build && npm test
  *
@@ -146,13 +147,14 @@ function kart(d, s, ilk) {
   const kok = `assets/yazili-sorulari/${d.id}/${s.dosya}`;
   const cevap = cevapPdf(s.cevap);
   const ad = `${s.sinif}. sınıf ${s.ders}`;
+  const ozet = s.ozet && `assets/yazili-sorulari/${d.id}/${s.ozet.dosya}.pdf`;
   return `<article class="ys-kart">
 <img src="/${kok}.webp?v=${surum(`${kok}.webp`)}" width="480" height="679" alt="${esc(ad)} ${adi(d).toLowerCase()} sorularından bir sayfa"${ilk ? '' : ' loading="lazy"'}>
 <div class="ys-metin">
 <div><h3>${esc(s.ders)}</h3>
-<p class="ys-bilgi">${s.soru} açık uçlu soru · ${s.sayfa} sayfa · ${boyut(`${kok}.pdf`).replace(" ", "&nbsp;")}</p>${s.not ? `\n<p class="ys-not">${esc(s.not)}</p>` : ''}</div>
+<p class="ys-bilgi">${s.soru} açık uçlu soru · ${s.sayfa} sayfa · ${boyut(`${kok}.pdf`).replace(" ", "&nbsp;")}</p>${s.ozet ? `\n<p class="ys-bilgi">${s.ozet.sayfa} sayfa konu özeti · ${s.ozet.pratik} pratik soru</p>` : ''}${s.not ? `\n<p class="ys-not">${esc(s.not)}</p>` : ''}</div>
 <details><summary>Konular</summary><ul>${s.konular.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></details>
-<div class="ys-dugme"><a class="ys-b ana" href="/${kok}.pdf" download aria-label="${esc(ad)} sorularını indir">Soruları indir</a><a class="ys-b" href="/${cevap}" download aria-label="${esc(ad)} cevap anahtarını indir">Cevapları indir</a></div>
+<div class="ys-dugme">${ozet ? `<a class="ys-b" href="/${ozet}" download aria-label="${esc(ad)} konu özetini indir">Konu özeti</a>` : ''}<a class="ys-b ana" href="/${kok}.pdf" download aria-label="${esc(ad)} sorularını indir">Sorular</a><a class="ys-b" href="/${cevap}" download aria-label="${esc(ad)} cevap anahtarını indir">Cevaplar</a></div>
 <a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">Çözümlere ekrandan bak</a>
 </div>
 </article>`;
@@ -165,7 +167,7 @@ function donemSayfasi(d) {
   return sayfa({
     url,
     title: `${adi(d)} Soruları ve Cevapları ${d.yil} (PDF) | Online VIP Dershane`,
-    desc: `${d.yil} ${adi(d).toLowerCase()} soruları: ${liste(sn.map((n) => `${n}.`))} sınıf ${liste(dersler)}. Açık uçlu sorular, adım adım cevap anahtarı, ücretsiz PDF.`,
+    desc: `${d.yil} ${adi(d).toLowerCase()} soruları: ${liste(sn.map((n) => `${n}.`))} sınıf ${liste(dersler)}. ${d.setler.some((s) => s.ozet) ? 'Konu özeti, açık' : 'Açık'} uçlu sorular, adım adım cevap anahtarı, ücretsiz PDF.`,
     image: `assets/yazili-sorulari/${d.id}/paylasim.jpg`,
     ld: [
       yol(['Ana Sayfa', '/'], ['Yazılı Soruları', '/yazili-sorulari'], [`${d.yil} ${adi(d)}`, url]),
@@ -176,7 +178,7 @@ function donemSayfasi(d) {
     body: `<header class="ys-hero"><div class="ys-in">
 <p class="ys-yol"><a href="/">Ana Sayfa</a> › <a href="/yazili-sorulari">Yazılı Soruları</a> › ${d.yil}</p>
 <h1>${d.yil} ${adi(d)} Soruları</h1>
-<p>Sınıfını seç, dersinin PDF’ini ücretsiz indir. Her setin adım adım puanlanmış cevap anahtarı var.${d.tarih ? ` Yazılılar ${esc(d.tarih)} tarihlerinde.` : ''}</p>
+<p>Sınıfını seç, dersinin ${d.setler.some((s) => s.ozet) ? 'konu özetini ve sorularını' : 'PDF’ini'} ücretsiz indir. Her setin adım adım puanlanmış cevap anahtarı var.${d.tarih ? ` Yazılılar ${esc(d.tarih)} tarihlerinde.` : ''}</p>
 <nav class="ys-sinif" aria-label="Sınıflar">${sn.map((n) => `<a href="#${n}-sinif">${n}. sınıf</a>`).join('')}</nav>
 </div></header>
 ${sn.map((n, i) => `<section class="ys-sec" id="${n}-sinif"><div class="ys-in">
@@ -186,7 +188,8 @@ ${setleri(d, n).map((s) => kart(d, s, i === 0)).join('\n')}
 </div></div></section>`).join('\n')}
 <section class="ys-nasil"><div class="ys-in">
 <h2>Nasıl çalışmalısın?</h2>
-<p>Setlerin ilk sayfasında, hangi senaryoda ya da denemede hangi soruları çözeceğini gösteren bir tablo var. Okulunun hangi senaryoyu uygulayacağını öğretmenine sor, önce o soruları çöz.</p>
+${d.setler.some((s) => s.ozet) ? `<p>Önce konu özetini oku ve sonundaki pratik soruları çöz. Zorlandığın konuya özetten geri dön, sonra yazılı setine geç.</p>
+` : ''}<p>Setlerin ilk sayfasında, hangi senaryoda ya da denemede hangi soruları çözeceğini gösteren bir tablo var. Okulunun hangi senaryoyu uygulayacağını öğretmenine sor, önce o soruları çöz.</p>
 <p>Soruları cevaplara bakmadan çöz. Sonra PDF’teki karekodu okut ya da cevap anahtarını indir; her adımın kaç puan ettiğini görürsün.</p>
 <p>Sorular Online VIP Dershane’nin hazırladığı özgün çalışma sorularıdır, okulunun yazılısındaki sorular değildir.</p>
 </div></section>`,
@@ -198,7 +201,7 @@ function merkez() {
   return sayfa({
     url,
     title: 'Yazılı Soruları ve Cevap Anahtarları (Ücretsiz PDF) | Online VIP Dershane',
-    desc: 'Ortaokul ve lise yazılı soruları, dönem dönem ve ders ders. Açık uçlu sorular ve adım adım cevap anahtarları ücretsiz PDF olarak indirilebilir.',
+    desc: 'Ortaokul ve lise yazılı soruları, dönem dönem ve ders ders. Konu özetleri, açık uçlu sorular ve adım adım cevap anahtarları ücretsiz PDF.',
     image: `assets/yazili-sorulari/${donemler[0].id}/paylasim.jpg`,
     ld: [
       yol(['Ana Sayfa', '/'], ['Yazılı Soruları', url]),
@@ -207,7 +210,7 @@ function merkez() {
     body: `<header class="ys-hero"><div class="ys-in">
 <p class="ys-yol"><a href="/">Ana Sayfa</a> › Yazılı Soruları</p>
 <h1>Yazılı Soruları</h1>
-<p>Açık uçlu yazılı soruları ve cevap anahtarları. Hepsi ücretsiz, indirip yazdırabilirsin.</p>
+<p>Konu özetleri, açık uçlu yazılı soruları ve cevap anahtarları. Hepsi ücretsiz, indirip yazdırabilirsin.</p>
 </div></header>
 <section class="ys-sec"><div class="ys-in">
 ${donemler.map((d) => {

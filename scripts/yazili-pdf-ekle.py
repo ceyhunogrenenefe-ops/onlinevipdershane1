@@ -1,6 +1,7 @@
 """Yazili Sorulari bolumune PDF ekler ya da var olani yeniler.
 
   python scripts/yazili-pdf-ekle.py <donem> <sinif> <ders> <cevap-adresi> <sorular.pdf> <soru sayisi> "konu 1; konu 2; ..." [--yildiz "not"]
+  python scripts/yazili-pdf-ekle.py --ozet <donem> <sinif> <ders> <konu-ozeti.pdf> <pratik soru sayisi>   # set eklendikten sonra
   python scripts/yazili-pdf-ekle.py --paylasim <donem>      # WhatsApp/Instagram paylasim gorselini uretir
 
 Ornek donem: 2026-2027-1-donem-2-yazili (once yazili-sorulari/veri.json icinde tanimli olmali)
@@ -47,9 +48,25 @@ def ekle(kimlik, sinif, ders, cevap, pdf, soru, konular, yildiz=None):
              'sayfa': len(doc), 'konular': [k.strip() for k in konular.split(';') if k.strip()]}
     if yildiz:
         kayit['not'] = yildiz
+    eski = next((s for s in d['setler'] if (s['sinif'], s['ders']) == (int(sinif), ders)), {})
+    if 'ozet' in eski:
+        kayit['ozet'] = eski['ozet']
     d['setler'] = [s for s in d['setler'] if (s['sinif'], s['ders']) != (int(sinif), ders)] + [kayit]
     VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(f'{sinif}. sinif {ders}: {len(doc)} sayfa, {soru} soru')
+
+
+def ozet_ekle(kimlik, sinif, ders, pdf, pratik):
+    veri = json.loads(VERI.read_text(encoding='utf-8'))
+    d = donem_bul(veri, kimlik)
+    kayit = next((s for s in d['setler'] if (s['sinif'], s['ders']) == (int(sinif), ders)), None)
+    if not kayit:
+        sys.exit(f'{sinif}. sinif {ders} seti yok; once sorulari ekleyin')
+    temel = f'{sinif}-sinif-{ad(ders)}-{d["donem"]}-donem-{d["yazili"]}-yazili-konu-ozeti'
+    shutil.copyfile(pdf, KOK / 'assets' / 'yazili-sorulari' / kimlik / f'{temel}.pdf')
+    kayit['ozet'] = {'dosya': temel, 'sayfa': len(pymupdf.open(pdf)), 'pratik': int(pratik)}
+    VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    print(f'{sinif}. sinif {ders} ozeti: {kayit["ozet"]["sayfa"]} sayfa, {pratik} pratik soru')
 
 
 def paylasim(kimlik):
@@ -75,7 +92,7 @@ def paylasim(kimlik):
     c.text((60, 205), f'{d["donem"]}. Dönem {d["yazili"]}. Yazılı', font=yazi(58), fill='#1F478F')
     c.text((60, 275), 'Soruları', font=yazi(58), fill='#1F478F')
     c.rectangle((60, 362, 180, 368), fill='#E8322F')
-    c.text((60, 392), 'Cevap anahtarlı PDF', font=yazi(34), fill='#1B2536')
+    c.text((60, 392), 'Konu özeti ve cevap anahtarı', font=yazi(34), fill='#1B2536')
     c.text((60, 440), 'Ücretsiz indir', font=yazi(34), fill='#1B2536')
     c.text((60, 548), 'onlinevipdershane.com/yazili-sorulari', font=yazi(24, False), fill='#1F478F')
     g.save(kok / 'paylasim.jpg', quality=88)
@@ -85,6 +102,8 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if len(a) == 2 and a[0] == '--paylasim':
         paylasim(a[1])
+    elif len(a) == 6 and a[0] == '--ozet':
+        ozet_ekle(*a[1:])
     elif len(a) == 7 or (len(a) == 9 and a[7] == '--yildiz'):
         ekle(*a[:7], *(a[8:]))
     else:

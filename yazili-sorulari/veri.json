@@ -24,7 +24,12 @@
             "Sürtünme kuvveti",
             "Bitki ve hayvan hücreleri",
             "Hücre, doku, organ, sistem, organizma"
-          ]
+          ],
+          "ozet": {
+            "dosya": "5-sinif-fen-bilimleri-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
         },
         {
           "sinif": 9,
@@ -43,7 +48,12 @@
             "Denklem ve eşitsizlik problemleri",
             "Üçgende açı ve kenar özellikleri"
           ],
-          "not": "6 Ocak’taki ülke geneli ortak sınava hazırlık için 3 deneme"
+          "not": "6 Ocak’taki ülke geneli ortak sınava hazırlık için 3 deneme",
+          "ozet": {
+            "dosya": "9-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
         },
         {
           "sinif": 9,
@@ -62,7 +72,12 @@
             "Doğadaki temel kuvvetler",
             "Hareketin temel kavramları",
             "Hareket türleri"
-          ]
+          ],
+          "ozet": {
+            "dosya": "9-sinif-fizik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
         },
         {
           "sinif": 9,
@@ -81,7 +96,12 @@
             "Metalik bağ",
             "İyonik bağ",
             "Kovalent bağ"
-          ]
+          ],
+          "ozet": {
+            "dosya": "9-sinif-kimya-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
         },
         {
           "sinif": 9,
@@ -95,7 +115,12 @@
             "Bilimsel araştırma süreçleri ve bilimin doğası",
             "Canlıların özelliklerini gözlemleme",
             "İnorganik moleküller: su ve mineraller"
-          ]
+          ],
+          "ozet": {
+            "dosya": "9-sinif-biyoloji-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
         },
         {
           "sinif": 9,
@@ -108,7 +133,12 @@
             "“Sözün İnceliği” (1. tema): şiir ve denemede anlam oluşturma",
             "“Sözün İnceliği” (1. tema): edebî yazıda kural uygulama",
             "“Anlam Arayışı” (2. tema): hikâye ve anıda anlam oluşturma"
-          ]
+          ],
+          "ozet": {
+            "dosya": "9-sinif-edebiyat-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
         },
         {
           "sinif": 10,
@@ -129,7 +159,12 @@
             "Bölünebilme ve kalanlar",
             "Fonksiyon olma şartları, nitel özellikler",
             "Karesel fonksiyon ve nitel özellikleri"
-          ]
+          ],
+          "ozet": {
+            "dosya": "10-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 5,
+            "pratik": 14
+          }
         },
         {
           "sinif": 10,
@@ -147,7 +182,12 @@
             "Enerji biçimleri",
             "Mekanik enerji",
             "Enerji kaynakları"
-          ]
+          ],
+          "ozet": {
+            "dosya": "10-sinif-fizik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
         },
         {
           "sinif": 10,
@@ -165,7 +205,12 @@
             "Gazların özellikleri ve kinetik moleküler teori",
             "Gaz yasaları",
             "İdeal gaz denklemi"
-          ]
+          ],
+          "ozet": {
+            "dosya": "10-sinif-kimya-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
         },
         {
           "sinif": 10,
@@ -181,7 +226,12 @@
             "İnsanda sindirim, emilim ve taşıma",
             "Besinlerin solunuma katılma yolları",
             "Fermantasyon deneyleri"
-          ]
+          ],
+          "ozet": {
+            "dosya": "10-sinif-biyoloji-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
         },
         {
           "sinif": 10,
@@ -197,7 +247,12 @@
             "“Kelimelerin Ritmi” (2. tema): gazel ve saf şiiri çözümleme",
             "“Kelimelerin Ritmi” (2. tema): okuma sürecini değerlendirme",
             "Öğretici metni edebî metne dönüştürme ve yazım kuralları"
-          ]
+          ],
+          "ozet": {
+            "dosya": "10-sinif-edebiyat-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
         },
         {
           "sinif": 11,
@@ -215,7 +270,12 @@
             "Dışbükey çokgenlerin özellikleri",
             "Çokgenlerle ilgili problemler",
             "Trigonometrik fonksiyonlar"
-          ]
+          ],
+          "ozet": {
+            "dosya": "11-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
         },
         {
           "sinif": 11,
@@ -237,7 +297,12 @@
             "Çembersel hareketin değişkenleri",
             "Elektriksel kuvvet",
             "Elektriksel alan"
-          ]
+          ],
+          "ozet": {
+            "dosya": "11-sinif-fizik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 5,
+            "pratik": 14
+          }
         },
         {
           "sinif": 11,
@@ -256,7 +321,12 @@
             "Tersinir tepkimeler",
             "Denge süreci",
             "Denge sabiti ifadesi"
-          ]
+          ],
+          "ozet": {
+            "dosya": "11-sinif-kimya-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
         },
         {
           "sinif": 11,
@@ -274,7 +344,12 @@
             "İnsan sinir sisteminin yapısı",
             "Refleksler",
             "Kemik, eklem ve kasların birlikte çalışması"
-          ]
+          ],
+          "ozet": {
+            "dosya": "11-sinif-biyoloji-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
         },
         {
           "sinif": 11,
@@ -290,7 +365,12 @@
             "“Kültür Yolculuğu” (2. tema): hikâye, lehçe ve yazıtta anlam oluşturma",
             "“Kültür Yolculuğu” (2. tema): yazıt, anı, hikâye ve fiil çatısını çözümleme",
             "“Kültür Yolculuğu” (2. tema): okuma sürecini değerlendirme"
-          ]
+          ],
+          "ozet": {
+            "dosya": "11-sinif-edebiyat-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
         }
       ]
     }
