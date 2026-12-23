@@ -5,6 +5,7 @@
  *   1. yazili-sorulari/veri.json içine dönemi ekleyin (en yeni en üstte)
  *   2. her set için: python scripts/yazili-pdf-ekle.py ...
  *      konu özeti varsa: python scripts/yazili-pdf-ekle.py --ozet ...
+ *      100 soruluk set varsa: python scripts/yazili-pdf-ekle.py --yuz ...
  *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
  *   4. npm run yazili:build && npm run seo:build && npm test
  *
@@ -19,7 +20,7 @@ const SITE = 'https://onlinevipdershane.com';
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const { donemler } = JSON.parse(read('yazili-sorulari/veri.json'));
-const SIRA = ['Türkçe', 'Edebiyat', 'Matematik', 'Fen Bilimleri', 'Fizik', 'Kimya', 'Biyoloji', 'Sosyal Bilgiler', 'Tarih', 'Coğrafya', 'İngilizce', 'Din Kültürü'];
+const SIRA = ['Türkçe', 'Edebiyat', 'Matematik', 'Fen Bilimleri', 'Fizik', 'Kimya', 'Biyoloji', 'Sosyal Bilgiler', 'İnkılap Tarihi', 'Tarih', 'Coğrafya', 'İngilizce', 'Din Kültürü'];
 
 // ---------- ortak menü ve alt bilgi
 const kaynak = read('programlar/yazili.html');
@@ -75,6 +76,7 @@ h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-bottom:12px}
 .ys-b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;font-weight:700;font-size:15px;border:1.5px solid #1a3fad;color:#1a3fad;background:#fff}
 .ys-b:hover{background:#eef3ff}.ys-b.ana{background:#1a3fad;color:#fff}.ys-b.ana:hover{background:#15338c}
 .ys-ekran{display:inline-block;margin-top:8px;padding:4px 0;font-size:14px;color:#1a3fad;text-decoration:underline;text-underline-offset:3px}
+.ys-yuz{margin-top:8px;font-size:14px;color:#434a5e}.ys-yuz a{display:inline-block;padding:4px 0;color:#1a3fad;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .ys-nasil{padding:44px 5% 8px}.ys-nasil h2{font-size:clamp(22px,2.8vw,28px);margin-bottom:12px}
 .ys-nasil p{max-width:720px;margin-bottom:10px;color:#434a5e}
 .ys-kamp{margin:44px 5% 56px}.ys-kamp>div{background:#0a1a4e;color:#fff;border-radius:18px;padding:30px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
@@ -86,7 +88,7 @@ h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-bottom:12px}
 .ys-donem dl a{color:#1a3fad;font-weight:700;text-decoration:underline;text-underline-offset:3px}.ys-donem dt{display:inline}.ys-donem dd{display:inline;color:#434a5e}
 a:focus-visible,summary:focus-visible{outline:3px solid #e8232a;outline-offset:2px}
 @media(max-width:760px){.ys-donem{grid-template-columns:1fr}.ys-donem img{order:-1}}
-@media(max-width:520px){.ys-sinif{gap:8px}.ys-sinif a{padding:10px 0;flex:1 1 70px;text-align:center;font-size:15px}.ys-kart{grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px}.ys-dugme .ys-b{flex:1 1 100%}.ys-kart .ys-dugme,.ys-kart details,.ys-kart .ys-ekran{grid-column:1/-1}.ys-metin{display:contents}.ys-kart .ys-dugme,.ys-kart details{margin-top:0}}
+@media(max-width:520px){.ys-sinif{gap:8px}.ys-sinif a{padding:10px 0;flex:1 1 70px;text-align:center;font-size:15px}.ys-kart{grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px}.ys-dugme .ys-b{flex:1 1 100%}.ys-kart .ys-dugme,.ys-kart details,.ys-kart .ys-ekran,.ys-kart .ys-yuz{grid-column:1/-1}.ys-metin{display:contents}.ys-kart .ys-dugme,.ys-kart details{margin-top:0}}
 `;
 
 function sayfa({ url, title, desc, image, ld, body }) {
@@ -155,7 +157,8 @@ function kart(d, s, ilk) {
 <p class="ys-bilgi">${s.soru} açık uçlu soru · ${s.sayfa} sayfa · ${boyut(`${kok}.pdf`).replace(" ", "&nbsp;")}</p>${s.ozet ? `\n<p class="ys-bilgi">${s.ozet.sayfa} sayfa konu özeti · ${s.ozet.pratik} pratik soru</p>` : ''}${s.not ? `\n<p class="ys-not">${esc(s.not)}</p>` : ''}</div>
 <details><summary>Konular</summary><ul>${s.konular.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></details>
 <div class="ys-dugme">${ozet ? `<a class="ys-b" href="/${ozet}" download aria-label="${esc(ad)} konu özetini indir">Konu özeti</a>` : ''}<a class="ys-b ana" href="/${kok}.pdf" download aria-label="${esc(ad)} sorularını indir">Sorular</a><a class="ys-b" href="/${cevap}" download aria-label="${esc(ad)} cevap anahtarını indir">Cevaplar</a></div>
-<a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">Çözümlere ekrandan bak</a>
+<a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">Çözümlere ekrandan bak</a>${s.yuz ? `
+<p class="ys-yuz">100 Soruda ${esc(s.ders)}: <a href="/assets/yazili-sorulari/${d.id}/${s.yuz.dosya}.pdf" download aria-label="${esc(ad)} 100 soruluk seti indir">Sorular</a> · <a href="/cevap/${s.yuz.cevap}" aria-label="${esc(ad)} 100 soruluk setin çözümleri">Çözümler</a></p>` : ''}
 </div>
 </article>`;
 }

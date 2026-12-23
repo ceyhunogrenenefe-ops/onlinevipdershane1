@@ -2,6 +2,7 @@
 
   python scripts/yazili-pdf-ekle.py <donem> <sinif> <ders> <cevap-adresi> <sorular.pdf> <soru sayisi> "konu 1; konu 2; ..." [--yildiz "not"]
   python scripts/yazili-pdf-ekle.py --ozet <donem> <sinif> <ders> <konu-ozeti.pdf> <pratik soru sayisi>   # set eklendikten sonra
+  python scripts/yazili-pdf-ekle.py --yuz <donem> <sinif> <ders> <cevap-adresi> <100-soruda-sorular.pdf>        # set eklendikten sonra
   python scripts/yazili-pdf-ekle.py --paylasim <donem>      # WhatsApp/Instagram paylasim gorselini uretir
 
 Ornek donem: 2026-2027-1-donem-2-yazili (once yazili-sorulari/veri.json icinde tanimli olmali)
@@ -49,8 +50,9 @@ def ekle(kimlik, sinif, ders, cevap, pdf, soru, konular, yildiz=None):
     if yildiz:
         kayit['not'] = yildiz
     eski = next((s for s in d['setler'] if (s['sinif'], s['ders']) == (int(sinif), ders)), {})
-    if 'ozet' in eski:
-        kayit['ozet'] = eski['ozet']
+    for alan in ('ozet', 'yuz'):
+        if alan in eski:
+            kayit[alan] = eski[alan]
     d['setler'] = [s for s in d['setler'] if (s['sinif'], s['ders']) != (int(sinif), ders)] + [kayit]
     VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(f'{sinif}. sinif {ders}: {len(doc)} sayfa, {soru} soru')
@@ -67,6 +69,21 @@ def ozet_ekle(kimlik, sinif, ders, pdf, pratik):
     kayit['ozet'] = {'dosya': temel, 'sayfa': len(pymupdf.open(pdf)), 'pratik': int(pratik)}
     VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(f'{sinif}. sinif {ders} ozeti: {kayit["ozet"]["sayfa"]} sayfa, {pratik} pratik soru')
+
+
+def yuz_ekle(kimlik, sinif, ders, cevap, pdf):
+    veri = json.loads(VERI.read_text(encoding='utf-8'))
+    d = donem_bul(veri, kimlik)
+    kayit = next((s for s in d['setler'] if (s['sinif'], s['ders']) == (int(sinif), ders)), None)
+    if not kayit:
+        sys.exit(f'{sinif}. sinif {ders} seti yok; once sorulari ekleyin')
+    if not (KOK / 'cevap' / cevap / 'index.html').exists():
+        sys.exit(f'cevap/{cevap} sayfasi yok')
+    temel = f'{sinif}-sinif-{ad(ders)}-{d["donem"]}-donem-{d["yazili"]}-yazili-100-soruda'
+    shutil.copyfile(pdf, KOK / 'assets' / 'yazili-sorulari' / kimlik / f'{temel}.pdf')
+    kayit['yuz'] = {'dosya': temel, 'cevap': cevap}
+    VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    print(f'{sinif}. sinif {ders}: 100 soruda eklendi')
 
 
 def paylasim(kimlik):
@@ -104,6 +121,8 @@ if __name__ == '__main__':
         paylasim(a[1])
     elif len(a) == 6 and a[0] == '--ozet':
         ozet_ekle(*a[1:])
+    elif len(a) == 6 and a[0] == '--yuz':
+        yuz_ekle(*a[1:])
     elif len(a) == 7 or (len(a) == 9 and a[7] == '--yildiz'):
         ekle(*a[:7], *(a[8:]))
     else:

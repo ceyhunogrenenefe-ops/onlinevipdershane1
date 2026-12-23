@@ -19,6 +19,7 @@ for (const d of donemler) {
     assert.ok(!cevaplar.has(s.cevap), `${ad}: cevap adresi iki kez kullanilmis`);
     cevaplar.add(s.cevap);
     if (s.ozet) assert.ok(s.ozet.sayfa > 0 && s.ozet.pratik > 0 && s.ozet.dosya === s.dosya.replace(/sorulari$/, 'konu-ozeti'), `${ad}: ozet bilgisi hatali`);
+    if (s.yuz) assert.ok(read(`cevap/${s.yuz.cevap}/index.html`).includes(`<h1>${s.sinif}. Sınıf ${s.ders} 100 Soruda ${d.donem}. Dönem ${d.yazili}. Yazılı: Çözümler</h1>`), `${ad}: 100 soruda cevap sayfasi baska sete ait`);
     // Soru ve cevap ayni sinif, ders ve yaziliya ait olmali
     const h1 = read(`cevap/${s.cevap}/index.html`).match(/<h1>(.*?)<\/h1>/)[1];
     assert.strictEqual(h1, `${s.sinif}. Sınıf ${s.ders} ${d.donem}. Dönem ${d.yazili}. Yazılı: Cevap Anahtarı`, ad);
