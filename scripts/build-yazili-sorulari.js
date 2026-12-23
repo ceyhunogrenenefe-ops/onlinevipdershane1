@@ -189,7 +189,7 @@ ${setleri(d, n).map((s) => kart(d, s, i === 0)).join('\n')}
 <section class="ys-nasil"><div class="ys-in">
 <h2>Nasıl çalışmalısın?</h2>
 ${d.setler.some((s) => s.ozet) ? `<p>Önce konu özetini oku ve sonundaki pratik soruları çöz. Zorlandığın konuya özetten geri dön, sonra yazılı setine geç.</p>
-` : ''}<p>Setlerin ilk sayfasında, hangi senaryoda ya da denemede hangi soruları çözeceğini gösteren bir tablo var. Okulunun hangi senaryoyu uygulayacağını öğretmenine sor, önce o soruları çöz.</p>
+` : ''}<p>Setlerin ilk sayfasında, hangi senaryoda hangi soruları çözeceğini gösteren bir tablo var. Okulunun hangi senaryoyu uygulayacağını öğretmenine sor, önce o soruları çöz.</p>
 <p>Soruları cevaplara bakmadan çöz. Sonra PDF’teki karekodu okut ya da cevap anahtarını indir; her adımın kaç puan ettiğini görürsün.</p>
 <p>Sorular Online VIP Dershane’nin hazırladığı özgün çalışma sorularıdır, okulunun yazılısındaki sorular değildir.</p>
 </div></section>`,

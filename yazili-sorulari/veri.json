@@ -33,30 +33,6 @@
         },
         {
           "sinif": 9,
-          "ders": "Matematik",
-          "cevap": "matematik-9-1d2y",
-          "dosya": "9-sinif-matematik-1-donem-2-yazili-sorulari",
-          "soru": 16,
-          "sayfa": 13,
-          "konular": [
-            "Üslü ve köklü gösterimler",
-            "Gerçek sayı aralıkları ve küme işlemleri",
-            "Sayı kümeleri ve özellikleri",
-            "İşlem özellikleri ve özdeşlikler",
-            "Doğrusal fonksiyonlar",
-            "Mutlak değer fonksiyonu",
-            "Denklem ve eşitsizlik problemleri",
-            "Üçgende açı ve kenar özellikleri"
-          ],
-          "not": "6 Ocak’taki ülke geneli ortak sınava hazırlık için 3 deneme",
-          "ozet": {
-            "dosya": "9-sinif-matematik-1-donem-2-yazili-konu-ozeti",
-            "sayfa": 4,
-            "pratik": 14
-          }
-        },
-        {
-          "sinif": 9,
           "ders": "Fizik",
           "cevap": "fizik-9-1d2y",
           "dosya": "9-sinif-fizik-1-donem-2-yazili-sorulari",
@@ -370,6 +346,30 @@
             "dosya": "11-sinif-edebiyat-1-donem-2-yazili-konu-ozeti",
             "sayfa": 4,
             "pratik": 12
+          }
+        },
+        {
+          "sinif": 9,
+          "ders": "Matematik",
+          "cevap": "matematik-9-1d2y",
+          "dosya": "9-sinif-matematik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 13,
+          "konular": [
+            "Üslü ve köklü gösterimler",
+            "Gerçek sayı aralıkları ve küme işlemleri",
+            "Sayı kümeleri ve özellikleri",
+            "İşlem özellikleri ve özdeşlikler",
+            "Doğrusal fonksiyonlar",
+            "Mutlak değer fonksiyonu",
+            "Denklem ve eşitsizlik problemleri",
+            "Üçgende açı ve kenar özellikleri"
+          ],
+          "not": "6 Ocak’taki ülke geneli ortak sınava hazırlık",
+          "ozet": {
+            "dosya": "9-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
           }
         }
       ]
