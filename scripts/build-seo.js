@@ -85,7 +85,7 @@ const COURSES = {
   'programlar/ilkokul.html': '3 ve 4. Sınıf Programı',
   'programlar/sinif-2.html': '2. Sınıf Canlı Dönem Programı',
   'programlar/yazili.html': 'Yazılıya Hazırlık Kampı',
-  'programlar/ara-tatil-kamplari.html': 'YKS Ara Tatil Kampları',
+  'programlar/ara-tatil-kamplari.html': 'Ara Tatil Kampları',
   'programlar/paragraf-kampi.html': 'Paragraf Kampı',
   'programlar/start.html': 'VIP Start Eğitim Paketi',
   'programlar/kocluk.html': 'Yıllık Eğitim Koçluğu',

@@ -8,7 +8,8 @@ var index = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
 var when = new Date('2026-12-20T12:00:00+03:00');
 
 /** YKS ara tatil kamplari (Paragraf 22-31 Ocak, Problemler 22 Ocak - 7 Subat 2027): her kamp 10.000 yerine 7.500 TL, ikisi birlikte 10.000 TL */
-[['yksParagrafSifreleri', 750000], ['yksProblemSifreleri', 750000], ['yksSifrelerPaket', 1000000]].forEach(function (c) {
+[['yksParagrafSifreleri', 750000], ['yksProblemSifreleri', 750000], ['yksSifrelerPaket', 1000000],
+  ['araTatil7Paragraf', 750000], ['araTatil8Paragraf', 750000], ['araTatil8Matematik', 900000], ['araTatilLiseMatematik', 500000]].forEach(function (c) {
   var p = products.PRODUCTS[c[0]];
   assert.ok(p, c[0] + ' katalogda yok');
   var satir = products.resolveLineItems([{ id: c[0], qty: 1 }], when)[0];
@@ -24,7 +25,7 @@ assert.ok(html.indexOf('7.500 &#8378;') !== -1 && html.indexOf('10.000 &#8378;')
 assert.ok(html.indexOf('Kasım') === -1, 'eski Kasim kampi sayfada kalmis');
 assert.ok(html.indexOf('905061877494') !== -1, 'WhatsApp numarasi 0506 olmali');
 assert.ok(html.indexOf('wa.me/90') === html.indexOf('wa.me/905061877494'), 'baska WhatsApp numarasi var');
-['yks-sifreleri-paragraf.jpg', 'yks-sifreleri-matematik.jpg'].forEach(function (img) {
+['yks-sifreleri-paragraf.jpg', 'yks-sifreleri-matematik.jpg', 'ara-tatil-7-paragraf.jpg', 'ara-tatil-8-paragraf.jpg', 'ara-tatil-8-matematik.jpg', 'ara-tatil-lise-matematik.jpg'].forEach(function (img) {
   assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'img', 'programlar', img)), img + ' yok');
   assert.ok(index.indexOf(img) !== -1, img + ' ana sayfada yok');
 });
