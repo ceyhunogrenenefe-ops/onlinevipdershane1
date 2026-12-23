@@ -6,6 +6,7 @@
  *   2. her set için: python scripts/yazili-pdf-ekle.py ...
  *      konu özeti varsa: python scripts/yazili-pdf-ekle.py --ozet ...
  *      100 soruluk set varsa: python scripts/yazili-pdf-ekle.py --yuz ...
+ *      video çözüm geldiyse: python scripts/yazili-pdf-ekle.py --video ...  (cevap sayfasındaki düğmeleri 4. adım koyar)
  *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
  *   4. npm run yazili:build && npm run seo:build && npm test
  *
@@ -154,10 +155,10 @@ function kart(d, s, ilk) {
 <img src="/${kok}.webp?v=${surum(`${kok}.webp`)}" width="480" height="679" alt="${esc(ad)} ${adi(d).toLowerCase()} sorularından bir sayfa"${ilk ? '' : ' loading="lazy"'}>
 <div class="ys-metin">
 <div><h3>${esc(s.ders)}</h3>
-<p class="ys-bilgi">${s.soru} açık uçlu soru · ${s.sayfa} sayfa · ${boyut(`${kok}.pdf`).replace(" ", "&nbsp;")}</p>${s.ozet ? `\n<p class="ys-bilgi">${s.ozet.sayfa} sayfa konu özeti · ${s.ozet.pratik} pratik soru</p>` : ''}${s.not ? `\n<p class="ys-not">${esc(s.not)}</p>` : ''}</div>
+<p class="ys-bilgi">${s.soru} açık uçlu soru · ${s.sayfa} sayfa · ${boyut(`${kok}.pdf`).replace(" ", "&nbsp;")}</p>${s.ozet ? `\n<p class="ys-bilgi">${s.ozet.sayfa} sayfa konu özeti · ${s.ozet.pratik} pratik soru</p>` : ''}${s.video ? `\n<p class="ys-bilgi">${Object.keys(s.video.sureler).length} soruda video çözüm</p>` : ''}${s.not ? `\n<p class="ys-not">${esc(s.not)}</p>` : ''}</div>
 <details><summary>Konular</summary><ul>${s.konular.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></details>
 <div class="ys-dugme">${ozet ? `<a class="ys-b" href="/${ozet}" download aria-label="${esc(ad)} konu özetini indir">Konu özeti</a>` : ''}<a class="ys-b ana" href="/${kok}.pdf" download aria-label="${esc(ad)} sorularını indir">Sorular</a><a class="ys-b" href="/${cevap}" download aria-label="${esc(ad)} cevap anahtarını indir">Cevaplar</a></div>
-<a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">Çözümlere ekrandan bak</a>${s.yuz ? `
+<a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">${s.video ? 'Çözümlere ve videolara bak' : 'Çözümlere ekrandan bak'}</a>${s.yuz ? `
 <p class="ys-yuz">100 Soruda ${esc(s.ders)}: <a href="/assets/yazili-sorulari/${d.id}/${s.yuz.dosya}.pdf" download aria-label="${esc(ad)} 100 soruluk seti indir">Sorular</a> · <a href="/cevap/${s.yuz.cevap}" aria-label="${esc(ad)} 100 soruluk setin çözümleri">Çözümler</a></p>` : ''}
 </div>
 </article>`;
@@ -228,6 +229,31 @@ ${donemler.map((d) => {
   });
 }
 
+// ---------- video çözümler: cevap sayfalarına soru soru düğme
+const V = (s) => `<!--video-->${s}<!--/video-->`;
+const V_STIL = V('<style>.vc{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;margin:0 0 10px;background:#1F478F;color:#fff;font-weight:700;text-decoration:none}figure .vc{margin:0}article .vc{border-radius:8px}.vc:hover{background:#173870}.vc[hidden]{display:none}.vk{display:block;width:100%;aspect-ratio:16/9;border:0;margin-bottom:10px}.vl{margin:12px 0 0!important}.vl a{color:#1F478F;font-weight:700;display:inline-block;padding:4px 5px}</style>');
+const V_KOD = V('<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.vc");if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();document.querySelectorAll("iframe.vk").forEach(function(f){f.previousElementSibling.hidden=false;f.remove()});var f=document.createElement("iframe");f.className="vk";f.title=a.textContent;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.src=a.dataset.v;a.after(f);a.hidden=true;f.focus()})</script>');
+
+/** Cevap sayfasındaki eski video düğmelerini siler, video varsa yenilerini koyar. */
+function videolu(html, video) {
+  let h = html.replace(/<!--video-->[\s\S]*?<!--\/video-->/g, '');
+  if (!video) return h;
+  const koy = (aranan, yeni) => {
+    if (h.split(aranan).length !== 2) throw new Error(`cevap sayfasında "${aranan}" bir kez geçmeli`);
+    h = h.replace(aranan, () => yeni);
+  };
+  const sirali = Object.entries(video.sureler).map(([n, t]) => [Number(n), t]).sort((a, b) => a[1] - b[1]);
+  sirali.forEach(([n, t], i) => {
+    const etiket = h.includes(`<figure id="s${n}">`) ? `<figure id="s${n}">` : `<article id="s${n}">`;
+    const son = sirali[i + 1] ? `&end=${sirali[i + 1][1]}` : '';
+    koy(etiket, etiket + V(`<a class="vc" href="https://youtu.be/${video.youtube}?t=${t}" target="_blank" rel="noopener" data-v="https://www.youtube-nocookie.com/embed/${video.youtube}?start=${t}${son}&autoplay=1&rel=0&playsinline=1"><span aria-hidden="true">▶</span> ${n}. sorunun video çözümü</a>`));
+  });
+  koy('</head>', `${V_STIL}</head>`);
+  koy('</header>', `${V(`<p class="vl">Video çözümü olan sorular: ${sirali.map(([n]) => n).sort((a, b) => a - b).map((n) => `<a href="#s${n}">${n}</a>`).join(' ')}</p>`)}</header>`);
+  koy('</body>', `${V_KOD}</body>`);
+  return h;
+}
+
 function yaz(p, s) {
   fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursive: true });
   fs.writeFileSync(path.join(ROOT, p), s, 'utf8');
@@ -235,6 +261,12 @@ function yaz(p, s) {
 if (require.main === module) {
   yaz('yazili-sorulari/index.html', merkez());
   for (const d of donemler) yaz(`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d));
+  for (const s of donemler.flatMap((d) => d.setler)) {
+    const p = `cevap/${s.cevap}/index.html`;
+    const eski = read(p);
+    const yeni = videolu(eski, s.video);
+    if (yeni !== eski) yaz(p, yeni);
+  }
   console.log(`yazili sorulari: ${donemler.length} donem, ${donemler.reduce((t, d) => t + d.setler.length, 0)} set`);
 }
-module.exports = { donemler, cevapPdf, merkez, donemSayfasi, adres };
+module.exports = { videolu, donemler, cevapPdf, merkez, donemSayfasi, adres };
