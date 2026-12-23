@@ -3,12 +3,13 @@
   python scripts/yazili-pdf-ekle.py <donem> <sinif> <ders> <cevap-adresi> <sorular.pdf> <soru sayisi> "konu 1; konu 2; ..." [--yildiz "not"]
   python scripts/yazili-pdf-ekle.py --ozet <donem> <sinif> <ders> <konu-ozeti.pdf> <pratik soru sayisi>   # set eklendikten sonra
   python scripts/yazili-pdf-ekle.py --yuz <donem> <sinif> <ders> <cevap-adresi> <100-soruda-sorular.pdf>        # set eklendikten sonra
+  python scripts/yazili-pdf-ekle.py --video <donem> <sinif> <ders> <youtube-baglantisi> "1=0:00; 5=3:20; 9=7:45"   # soru=baslangic; "sil" videoyu kaldirir
   python scripts/yazili-pdf-ekle.py --paylasim <donem>      # WhatsApp/Instagram paylasim gorselini uretir
 
 Ornek donem: 2026-2027-1-donem-2-yazili (once yazili-sorulari/veri.json icinde tanimli olmali)
 Sonra: npm run yazili:build && npm run seo:build && npm test
 """
-import io, json, shutil, sys
+import io, json, re, shutil, sys
 from pathlib import Path
 
 import pymupdf
@@ -50,7 +51,7 @@ def ekle(kimlik, sinif, ders, cevap, pdf, soru, konular, yildiz=None):
     if yildiz:
         kayit['not'] = yildiz
     eski = next((s for s in d['setler'] if (s['sinif'], s['ders']) == (int(sinif), ders)), {})
-    for alan in ('ozet', 'yuz'):
+    for alan in ('ozet', 'yuz', 'video'):
         if alan in eski:
             kayit[alan] = eski[alan]
     d['setler'] = [s for s in d['setler'] if (s['sinif'], s['ders']) != (int(sinif), ders)] + [kayit]
@@ -84,6 +85,36 @@ def yuz_ekle(kimlik, sinif, ders, cevap, pdf):
     kayit['yuz'] = {'dosya': temel, 'cevap': cevap}
     VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(f'{sinif}. sinif {ders}: 100 soruda eklendi')
+
+
+def video_ekle(kimlik, sinif, ders, baglanti, sureler):
+    veri = json.loads(VERI.read_text(encoding='utf-8'))
+    d = donem_bul(veri, kimlik)
+    kayit = next((s for s in d['setler'] if (s['sinif'], s['ders']) == (int(sinif), ders)), None)
+    if not kayit:
+        sys.exit(f'{sinif}. sinif {ders} seti yok; once sorulari ekleyin')
+    if sureler == 'sil':
+        kayit.pop('video', None)
+    else:
+        m = re.search(r'(?:youtu\.be/|[?&]v=|/(?:shorts|embed|live)/)([\w-]{11})(?![\w-])', baglanti)
+        if not m:
+            sys.exit('YouTube baglantisi anlasilamadi')
+        sure = {}
+        for parca in filter(None, (p.strip() for p in sureler.split(';'))):
+            x = re.fullmatch(r'(\d+)\s*=\s*((?:\d+:)?\d+:[0-5]\d)', parca)
+            if not x or x[1] in sure:
+                sys.exit(f'sure hatali: {parca} (ornek: 5=3:20)')
+            sn = 0
+            for b in x[2].split(':'):
+                sn = sn * 60 + int(b)
+            sure[x[1]] = sn
+        html = (KOK / 'cevap' / kayit['cevap'] / 'index.html').read_text(encoding='utf-8')
+        yok = [n for n in sure if f'id="s{n}"' not in html]
+        if yok or not sure:
+            sys.exit(f'cevap sayfasinda olmayan soru: {", ".join(yok)}')
+        kayit['video'] = {'youtube': m[1], 'sureler': sure}
+    VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    print(f'{sinif}. sinif {ders} video: {kayit.get("video", "yok")}')
 
 
 def paylasim(kimlik):
@@ -121,6 +152,8 @@ if __name__ == '__main__':
         paylasim(a[1])
     elif len(a) == 6 and a[0] == '--ozet':
         ozet_ekle(*a[1:])
+    elif len(a) == 6 and a[0] == '--video':
+        video_ekle(*a[1:])
     elif len(a) == 6 and a[0] == '--yuz':
         yuz_ekle(*a[1:])
     elif len(a) == 7 or (len(a) == 9 and a[7] == '--yildiz'):

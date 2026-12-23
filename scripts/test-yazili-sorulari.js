@@ -1,7 +1,7 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
-const { donemler, merkez, donemSayfasi, adres } = require('./build-yazili-sorulari.js');
+const { donemler, videolu, merkez, donemSayfasi, adres } = require('./build-yazili-sorulari.js');
 
 const ROOT = path.join(__dirname, '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8').replace(/\r\n/g, '\n');
@@ -20,10 +20,27 @@ for (const d of donemler) {
     cevaplar.add(s.cevap);
     if (s.ozet) assert.ok(s.ozet.sayfa > 0 && s.ozet.pratik > 0 && s.ozet.dosya === s.dosya.replace(/sorulari$/, 'konu-ozeti'), `${ad}: ozet bilgisi hatali`);
     if (s.yuz) assert.ok(read(`cevap/${s.yuz.cevap}/index.html`).includes(`<h1>${s.sinif}. Sınıf ${s.ders} 100 Soruda ${d.donem}. Dönem ${d.yazili}. Yazılı: Çözümler</h1>`), `${ad}: 100 soruda cevap sayfasi baska sete ait`);
+    if (s.video) {
+      assert.match(s.video.youtube, /^[\w-]{11}$/, `${ad}: YouTube kimligi hatali`);
+      const t = Object.values(s.video.sureler);
+      assert.ok(t.length && t.every((x) => Number.isInteger(x) && x >= 0) && new Set(t).size === t.length, `${ad}: video sureleri hatali`);
+    }
+    const cevapHtml = read(`cevap/${s.cevap}/index.html`);
+    assert.ok(cevapHtml === videolu(cevapHtml, s.video), `${ad}: video dugmeleri guncel degil: npm run yazili:build`);
     // Soru ve cevap ayni sinif, ders ve yaziliya ait olmali
     const h1 = read(`cevap/${s.cevap}/index.html`).match(/<h1>(.*?)<\/h1>/)[1];
     assert.strictEqual(h1, `${s.sinif}. Sınıf ${s.ders} ${d.donem}. Dönem ${d.yazili}. Yazılı: Cevap Anahtarı`, ad);
   }
+}
+
+// Video dugmeleri: konur, iki kez konmaz, kaldirilinca sayfa eski haline doner
+for (const e of ['figure', 'article']) {
+  const ham = `<head></head><body><header></header><${e} id="s1"></${e}><${e} id="s12"></${e}></body>`;
+  const v = videolu(ham, { youtube: 'aaaaaaaaaaa', sureler: { 1: 90, 12: 0 } });
+  assert.ok(v.includes('start=0&end=90&') && v.includes('start=90&autoplay'), 'video araligi hatali');
+  assert.strictEqual(videolu(v, { youtube: 'aaaaaaaaaaa', sureler: { 1: 90, 12: 0 } }), v);
+  assert.strictEqual(videolu(v), ham);
+  assert.throws(() => videolu(ham, { youtube: 'aaaaaaaaaaa', sureler: { 3: 0 } }));
 }
 
 let baglanti = 0;
