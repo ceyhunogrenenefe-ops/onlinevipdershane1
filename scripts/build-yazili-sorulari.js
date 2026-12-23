@@ -1,0 +1,234 @@
+/**
+ * Ücretsiz Yazılı Soruları bölümünü üretir: /yazili-sorulari ve /yazili-sorulari/<dönem>
+ *
+ * Yeni dönem ekleme:
+ *   1. yazili-sorulari/veri.json içine dönemi ekleyin (en yeni en üstte)
+ *   2. her set için: python scripts/yazili-pdf-ekle.py ...
+ *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
+ *   4. npm run yazili:build && npm run seo:build && npm test
+ *
+ * Menü ve alt bilgi programlar/yazili.html sayfasından alınır; orada değişince yeniden üretin.
+ */
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+
+const ROOT = path.join(__dirname, '..');
+const SITE = 'https://onlinevipdershane.com';
+const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const { donemler } = JSON.parse(read('yazili-sorulari/veri.json'));
+const SIRA = ['Türkçe', 'Edebiyat', 'Matematik', 'Fen Bilimleri', 'Fizik', 'Kimya', 'Biyoloji', 'Sosyal Bilgiler', 'Tarih', 'Coğrafya', 'İngilizce', 'Din Kültürü'];
+
+// ---------- ortak menü ve alt bilgi
+const kaynak = read('programlar/yazili.html');
+function parca(re, ad) {
+  const m = kaynak.match(re);
+  if (!m) throw new Error(`programlar/yazili.html: ${ad} bulunamadı`);
+  return m[0].replace(/(href|src)="\.\.\//g, '$1="/').replace(/href="([a-z0-9-]+\.html)/g, 'href="/programlar/$1');
+}
+const NAV = parca(/<nav style=[\s\S]*?<\/nav>\s*<script>[\s\S]*?<\/script>/, 'menü');
+const FOOTER = parca(/<footer[\s\S]*?<\/footer>/, 'alt bilgi');
+
+// ---------- yardımcılar
+const adi = (d) => `${d.donem}. Dönem ${d.yazili}. Yazılı`;
+const adres = (d) => `/yazili-sorulari/${d.id}`;
+const siniflar = (d) => [...new Set(d.setler.map((s) => s.sinif))].sort((a, b) => a - b);
+const setleri = (d, n) => d.setler.filter((s) => s.sinif === n).sort((a, b) => SIRA.indexOf(a.ders) - SIRA.indexOf(b.ders));
+const boyut = (p) => `${Math.round(fs.statSync(path.join(ROOT, p)).size / 1024)} KB`;
+const surum = (p) => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, p))).digest('hex').slice(0, 8);
+const liste = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} ve ${a[a.length - 1]}`);
+
+/** Cevap anahtarının güncel PDF'i: assets/cevap/<adres>/v<en yüksek>/ */
+function cevapPdf(slug) {
+  const kok = `assets/cevap/${slug}`;
+  const v = fs.readdirSync(path.join(ROOT, kok)).filter((x) => /^v\d+$/.test(x)).sort((a, b) => b.slice(1) - a.slice(1))[0];
+  const f = fs.readdirSync(path.join(ROOT, kok, v)).find((x) => x.endsWith('.pdf'));
+  if (!f) throw new Error(`${kok}/${v}: PDF yok`);
+  return `${kok}/${v}/${f}`;
+}
+
+const STIL = `
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:"Nunito",sans-serif;background:#fff;color:#1a1f36;font-size:16px;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.ys-in{max-width:1100px;margin:0 auto}
+.ys-hero{background:#f3f6fd;padding:36px 5% 40px}
+.ys-yol{font-size:14px;color:#565d70;margin-bottom:14px}.ys-yol a{color:#1a3fad}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-bottom:12px}
+.ys-hero p{max-width:640px;color:#434a5e;font-size:17px}
+.ys-sinif{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.ys-sinif a{background:#fff;border:1.5px solid #c9d5f3;color:#1a3fad;font-weight:700;padding:10px 20px;border-radius:10px}
+.ys-sinif a:hover{background:#1a3fad;border-color:#1a3fad;color:#fff}
+.ys-sec{padding:40px 5% 8px;scroll-margin-top:68px}
+.ys-sec h2{font-size:clamp(22px,2.8vw,30px);font-weight:800;margin-bottom:18px}
+.ys-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr));gap:18px}
+.ys-kart{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;border:1px solid #dfe4f0;border-radius:14px;padding:16px;align-items:start}
+.ys-kart>img{width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:top;border:1px solid #dfe4f0;border-radius:8px;background:#fff}
+.ys-kart h3{font-size:20px;font-weight:800;margin-bottom:2px}
+.ys-bilgi{font-size:14px;color:#565d70}.ys-not{font-size:14px;color:#1a3fad;font-weight:700}
+.ys-kart details{margin-top:8px;font-size:14px}.ys-kart summary{cursor:pointer;color:#1a3fad;font-weight:700;padding:4px 0}
+.ys-kart li{margin:3px 0 3px 18px;color:#434a5e}
+.ys-dugme{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ys-b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:10px;font-weight:700;font-size:15px;border:1.5px solid #1a3fad;color:#1a3fad;background:#fff}
+.ys-b:hover{background:#eef3ff}.ys-b.ana{background:#1a3fad;color:#fff}.ys-b.ana:hover{background:#15338c}
+.ys-ekran{display:inline-block;margin-top:8px;padding:4px 0;font-size:14px;color:#1a3fad;text-decoration:underline;text-underline-offset:3px}
+.ys-nasil{padding:44px 5% 8px}.ys-nasil h2{font-size:clamp(22px,2.8vw,28px);margin-bottom:12px}
+.ys-nasil p{max-width:720px;margin-bottom:10px;color:#434a5e}
+.ys-kamp{margin:44px 5% 56px}.ys-kamp>div{background:#0a1a4e;color:#fff;border-radius:18px;padding:30px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.ys-kamp h2{font-size:clamp(20px,2.6vw,26px);margin-bottom:6px}.ys-kamp p{color:#d3daf0;max-width:560px}
+.ys-kamp .ys-dugme{margin:0}.ys-kamp .ys-b{border-color:#fff}.ys-kamp .ys-b.ana{background:#d91f26;border-color:#d91f26}
+.ys-donem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:28px;align-items:center;border:1px solid #dfe4f0;border-radius:16px;padding:22px;margin-bottom:18px}
+.ys-donem img{width:100%;height:auto;border-radius:10px;display:block}
+.ys-donem h2{margin-bottom:6px}.ys-donem dl{margin:12px 0 4px;display:grid;gap:8px}
+.ys-donem dl a{color:#1a3fad;font-weight:700;text-decoration:underline;text-underline-offset:3px}.ys-donem dt{display:inline}.ys-donem dd{display:inline;color:#434a5e}
+a:focus-visible,summary:focus-visible{outline:3px solid #e8232a;outline-offset:2px}
+@media(max-width:760px){.ys-donem{grid-template-columns:1fr}.ys-donem img{order:-1}}
+@media(max-width:520px){.ys-sinif{gap:8px}.ys-sinif a{padding:10px 0;flex:1 1 70px;text-align:center;font-size:15px}.ys-kart{grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px}.ys-dugme .ys-b{flex:1 1 100%}.ys-kart .ys-dugme,.ys-kart details,.ys-kart .ys-ekran{grid-column:1/-1}.ys-metin{display:contents}.ys-kart .ys-dugme,.ys-kart details{margin-top:0}}
+`;
+
+function sayfa({ url, title, desc, image, ld, body }) {
+  const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c');
+  return `<!DOCTYPE html>
+<html lang="tr">
+<head>
+<!-- Bu sayfa scripts/build-yazili-sorulari.js ile üretilir; elle değiştirmeyin. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${SITE}${url}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="${SITE}${url}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:image" content="${SITE}/${image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/ovd-logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/icons.css">
+<link rel="stylesheet" href="/assets/nav-logo.css">
+<link rel="stylesheet" href="/assets/program-nav.css?v=20260922d">
+<link rel="stylesheet" href="/assets/free-trial.css?v=20261221b" id="ovd-ft-css">
+<style>${STIL}</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17235832134"></script>
+<script src="/assets/analytics-config.js"></script>
+<script src="/assets/gtag-init.js"></script>
+<script type="application/ld+json">${jsonld}</script>
+</head>
+<body>
+${NAV}
+<main>
+${body}
+<section class="ys-kamp"><div class="ys-in">
+  <div><h2>Yazılıya öğretmenle hazırlan</h2><p>Yazılıya Hazırlık Kampı’nda canlı dersler, etütler ve soru odası var. En fazla 10 kişilik sınıflarda, 5–11. sınıflar için.</p></div>
+  <div class="ys-dugme"><a class="ys-b ana" href="/programlar/yazili.html">Kampı incele</a><a class="ys-b" href="https://wa.me/905061877494?text=${encodeURIComponent('Merhaba, Yazılıya Hazırlık Kampı hakkında bilgi almak istiyorum.')}" target="_blank" rel="noopener">WhatsApp’tan sor</a></div>
+</div></section>
+</main>
+${FOOTER}
+<script src="/assets/program-nav.js?v=20260922d" defer></script>
+<script src="/assets/icons.js" defer></script>
+<script src="/assets/wa-float.js" defer></script>
+<script src="/assets/perf-analytics.js" defer></script>
+</body>
+</html>
+`;
+}
+
+const yol = (...a) => ({ '@type': 'BreadcrumbList', itemListElement: a.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) });
+
+function kart(d, s, ilk) {
+  const kok = `assets/yazili-sorulari/${d.id}/${s.dosya}`;
+  const cevap = cevapPdf(s.cevap);
+  const ad = `${s.sinif}. sınıf ${s.ders}`;
+  return `<article class="ys-kart">
+<img src="/${kok}.webp?v=${surum(`${kok}.webp`)}" width="480" height="679" alt="${esc(ad)} ${adi(d).toLowerCase()} sorularından bir sayfa"${ilk ? '' : ' loading="lazy"'}>
+<div class="ys-metin">
+<div><h3>${esc(s.ders)}</h3>
+<p class="ys-bilgi">${s.soru} açık uçlu soru · ${s.sayfa} sayfa · ${boyut(`${kok}.pdf`).replace(" ", "&nbsp;")}</p>${s.not ? `\n<p class="ys-not">${esc(s.not)}</p>` : ''}</div>
+<details><summary>Konular</summary><ul>${s.konular.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></details>
+<div class="ys-dugme"><a class="ys-b ana" href="/${kok}.pdf" download aria-label="${esc(ad)} sorularını indir">Soruları indir</a><a class="ys-b" href="/${cevap}" download aria-label="${esc(ad)} cevap anahtarını indir">Cevapları indir</a></div>
+<a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">Çözümlere ekrandan bak</a>
+</div>
+</article>`;
+}
+
+function donemSayfasi(d) {
+  const sn = siniflar(d);
+  const url = adres(d);
+  const dersler = [...new Set(d.setler.map((s) => s.ders))].sort((a, b) => SIRA.indexOf(a) - SIRA.indexOf(b));
+  return sayfa({
+    url,
+    title: `${adi(d)} Soruları ve Cevapları ${d.yil} (PDF) | Online VIP Dershane`,
+    desc: `${d.yil} ${adi(d).toLowerCase()} soruları: ${liste(sn.map((n) => `${n}.`))} sınıf ${liste(dersler)}. Açık uçlu sorular, adım adım cevap anahtarı, ücretsiz PDF.`,
+    image: `assets/yazili-sorulari/${d.id}/paylasim.jpg`,
+    ld: [
+      yol(['Ana Sayfa', '/'], ['Yazılı Soruları', '/yazili-sorulari'], [`${d.yil} ${adi(d)}`, url]),
+      { '@type': 'CollectionPage', name: `${d.yil} ${adi(d)} Soruları`, url: SITE + url, inLanguage: 'tr-TR', isAccessibleForFree: true, datePublished: d.yayin,
+        publisher: { '@type': 'EducationalOrganization', '@id': `${SITE}/#kurum`, name: 'Online VIP Dershane', url: `${SITE}/` },
+        hasPart: d.setler.map((s) => ({ '@type': 'LearningResource', name: `${s.sinif}. Sınıf ${s.ders} ${adi(d)} Soruları`, educationalLevel: `${s.sinif}. sınıf`, learningResourceType: 'Yazılıya hazırlık soruları', teaches: s.konular, inLanguage: 'tr-TR', isAccessibleForFree: true, url: `${SITE}/assets/yazili-sorulari/${d.id}/${s.dosya}.pdf` })) },
+    ],
+    body: `<header class="ys-hero"><div class="ys-in">
+<p class="ys-yol"><a href="/">Ana Sayfa</a> › <a href="/yazili-sorulari">Yazılı Soruları</a> › ${d.yil}</p>
+<h1>${d.yil} ${adi(d)} Soruları</h1>
+<p>Sınıfını seç, dersinin PDF’ini ücretsiz indir. Her setin adım adım puanlanmış cevap anahtarı var.${d.tarih ? ` Yazılılar ${esc(d.tarih)} tarihlerinde.` : ''}</p>
+<nav class="ys-sinif" aria-label="Sınıflar">${sn.map((n) => `<a href="#${n}-sinif">${n}. sınıf</a>`).join('')}</nav>
+</div></header>
+${sn.map((n, i) => `<section class="ys-sec" id="${n}-sinif"><div class="ys-in">
+<h2>${n}. sınıf ${adi(d).toLowerCase()} soruları</h2>
+<div class="ys-grid">
+${setleri(d, n).map((s) => kart(d, s, i === 0)).join('\n')}
+</div></div></section>`).join('\n')}
+<section class="ys-nasil"><div class="ys-in">
+<h2>Nasıl çalışmalısın?</h2>
+<p>Setlerin ilk sayfasında, hangi senaryoda ya da denemede hangi soruları çözeceğini gösteren bir tablo var. Okulunun hangi senaryoyu uygulayacağını öğretmenine sor, önce o soruları çöz.</p>
+<p>Soruları cevaplara bakmadan çöz. Sonra PDF’teki karekodu okut ya da cevap anahtarını indir; her adımın kaç puan ettiğini görürsün.</p>
+<p>Sorular Online VIP Dershane’nin hazırladığı özgün çalışma sorularıdır, okulunun yazılısındaki sorular değildir.</p>
+</div></section>`,
+  });
+}
+
+function merkez() {
+  const url = '/yazili-sorulari';
+  return sayfa({
+    url,
+    title: 'Yazılı Soruları ve Cevap Anahtarları (Ücretsiz PDF) | Online VIP Dershane',
+    desc: 'Ortaokul ve lise yazılı soruları, dönem dönem ve ders ders. Açık uçlu sorular ve adım adım cevap anahtarları ücretsiz PDF olarak indirilebilir.',
+    image: `assets/yazili-sorulari/${donemler[0].id}/paylasim.jpg`,
+    ld: [
+      yol(['Ana Sayfa', '/'], ['Yazılı Soruları', url]),
+      { '@type': 'CollectionPage', name: 'Yazılı Soruları', url: SITE + url, inLanguage: 'tr-TR', isAccessibleForFree: true, hasPart: donemler.map((d) => ({ '@type': 'CollectionPage', name: `${d.yil} ${adi(d)} Soruları`, url: SITE + adres(d) })) },
+    ],
+    body: `<header class="ys-hero"><div class="ys-in">
+<p class="ys-yol"><a href="/">Ana Sayfa</a> › Yazılı Soruları</p>
+<h1>Yazılı Soruları</h1>
+<p>Açık uçlu yazılı soruları ve cevap anahtarları. Hepsi ücretsiz, indirip yazdırabilirsin.</p>
+</div></header>
+<section class="ys-sec"><div class="ys-in">
+${donemler.map((d) => {
+    const g = `assets/yazili-sorulari/${d.id}/paylasim.jpg`;
+    return `<article class="ys-donem"><div>
+<h2><a href="${adres(d)}">${d.yil} ${adi(d)}</a></h2>
+<dl>${siniflar(d).map((n) => `<div><dt><a href="${adres(d)}#${n}-sinif">${n}. sınıf</a></dt> <dd>${esc(liste(setleri(d, n).map((s) => s.ders)))}</dd></div>`).join('')}</dl>
+<div class="ys-dugme"><a class="ys-b ana" href="${adres(d)}">Soruları gör</a></div>
+</div><img src="/${g}?v=${surum(g)}" width="1200" height="630" alt=""></article>`;
+  }).join('\n')}
+</div></section>`,
+  });
+}
+
+function yaz(p, s) {
+  fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, p), s, 'utf8');
+}
+if (require.main === module) {
+  yaz('yazili-sorulari/index.html', merkez());
+  for (const d of donemler) yaz(`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d));
+  console.log(`yazili sorulari: ${donemler.length} donem, ${donemler.reduce((t, d) => t + d.setler.length, 0)} set`);
+}
+module.exports = { donemler, cevapPdf, merkez, donemSayfasi, adres };
