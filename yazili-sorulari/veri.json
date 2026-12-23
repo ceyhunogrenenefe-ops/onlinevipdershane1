@@ -1,0 +1,378 @@
+{
+  "donemler": [
+    {
+      "id": "2026-2027-1-donem-2-yazili",
+      "yil": "2026-2027",
+      "donem": 1,
+      "yazili": 2,
+      "tarih": "4–15 Ocak 2027",
+      "yayin": "2026-12-23",
+      "setler": [
+        {
+          "sinif": 5,
+          "ders": "Fen Bilimleri",
+          "cevap": "fen-5-1d2y",
+          "dosya": "5-sinif-fen-bilimleri-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Ay'ın özellikleri, dönme ve dolanma hareketleri",
+            "Ay'ın evreleri",
+            "Güneş, Dünya ve Ay: hareketleri ve büyüklükleri",
+            "Kuvvet ve kuvvetin ölçülmesi",
+            "Kütle ve ağırlık",
+            "Sürtünme kuvveti",
+            "Bitki ve hayvan hücreleri",
+            "Hücre, doku, organ, sistem, organizma"
+          ],
+          "ozet": {
+            "dosya": "5-sinif-fen-bilimleri-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
+        },
+        {
+          "sinif": 9,
+          "ders": "Fizik",
+          "cevap": "fizik-9-1d2y",
+          "dosya": "9-sinif-fizik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 10,
+          "konular": [
+            "Fizik biliminin alt dalları",
+            "Fizikle ilgili kurumlar ve kariyer",
+            "Temel ve türetilmiş nicelikler",
+            "Skaler ve vektörel nicelikler",
+            "Aynı doğrultudaki vektörler",
+            "Vektörlerin toplanması ve bileşenleri",
+            "Doğadaki temel kuvvetler",
+            "Hareketin temel kavramları",
+            "Hareket türleri"
+          ],
+          "ozet": {
+            "dosya": "9-sinif-fizik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
+        },
+        {
+          "sinif": 9,
+          "ders": "Kimya",
+          "cevap": "kimya-9-1d2y",
+          "dosya": "9-sinif-kimya-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 15,
+          "konular": [
+            "Atom teorileri ve bilimsel bilginin değişebilirliği",
+            "Atom orbitallerinin bağıl enerjileri",
+            "Elektronların orbitallere yerleşimi",
+            "Elementlerin periyodik tablodaki yeri",
+            "İyon oluşumu",
+            "Periyodik özelliklerin değişimi",
+            "Metalik bağ",
+            "İyonik bağ",
+            "Kovalent bağ"
+          ],
+          "ozet": {
+            "dosya": "9-sinif-kimya-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
+        },
+        {
+          "sinif": 9,
+          "ders": "Biyoloji",
+          "cevap": "biyoloji-9-1d2y",
+          "dosya": "9-sinif-biyoloji-1-donem-2-yazili-sorulari",
+          "soru": 14,
+          "sayfa": 9,
+          "konular": [
+            "Biyolojideki dönüm noktalarının insan hayatına katkıları",
+            "Bilimsel araştırma süreçleri ve bilimin doğası",
+            "Canlıların özelliklerini gözlemleme",
+            "İnorganik moleküller: su ve mineraller"
+          ],
+          "ozet": {
+            "dosya": "9-sinif-biyoloji-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
+        },
+        {
+          "sinif": 9,
+          "ders": "Edebiyat",
+          "cevap": "edebiyat-9-1d2y",
+          "dosya": "9-sinif-edebiyat-1-donem-2-yazili-sorulari",
+          "soru": 13,
+          "sayfa": 12,
+          "konular": [
+            "“Sözün İnceliği” (1. tema): şiir ve denemede anlam oluşturma",
+            "“Sözün İnceliği” (1. tema): edebî yazıda kural uygulama",
+            "“Anlam Arayışı” (2. tema): hikâye ve anıda anlam oluşturma"
+          ],
+          "ozet": {
+            "dosya": "9-sinif-edebiyat-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
+        },
+        {
+          "sinif": 10,
+          "ders": "Matematik",
+          "cevap": "matematik-10-1d2y",
+          "dosya": "10-sinif-matematik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 13,
+          "konular": [
+            "Trigonometrik oranlar ve özdeşlikler",
+            "Üçgende yardımcı elemanlar",
+            "Üçgenin alanı",
+            "Sinüs ve kosinüs teoremleri",
+            "İki kategorik değişkenli veriler",
+            "Başkalarının verilerini inceleme",
+            "Asal çarpanlar ve bölenler",
+            "EBOB ve EKOK",
+            "Bölünebilme ve kalanlar",
+            "Fonksiyon olma şartları, nitel özellikler",
+            "Karesel fonksiyon ve nitel özellikleri"
+          ],
+          "ozet": {
+            "dosya": "10-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 5,
+            "pratik": 14
+          }
+        },
+        {
+          "sinif": 10,
+          "ders": "Fizik",
+          "cevap": "fizik-10-1d2y",
+          "dosya": "10-sinif-fizik-1-donem-2-yazili-sorulari",
+          "soru": 15,
+          "sayfa": 16,
+          "konular": [
+            "Sabit hızlı hareket",
+            "İvme ve hız değişimi",
+            "Sabit ivmeli hareketin grafikleri",
+            "Kuvvet-yer değiştirme grafiği ve iş",
+            "İş, enerji ve güç",
+            "Enerji biçimleri",
+            "Mekanik enerji",
+            "Enerji kaynakları"
+          ],
+          "ozet": {
+            "dosya": "10-sinif-fizik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
+        },
+        {
+          "sinif": 10,
+          "ders": "Kimya",
+          "cevap": "kimya-10-1d2y",
+          "dosya": "10-sinif-kimya-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 14,
+          "konular": [
+            "Kimyasal tepkime türleri",
+            "Mol kavramı",
+            "Kütle, mol ve tanecik sayısı ilişkisi",
+            "Tepkime denklemlerinin denkleştirilmesi",
+            "Kimyasal tepkimelerde hesaplamalar",
+            "Gazların özellikleri ve kinetik moleküler teori",
+            "Gaz yasaları",
+            "İdeal gaz denklemi"
+          ],
+          "ozet": {
+            "dosya": "10-sinif-kimya-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
+        },
+        {
+          "sinif": 10,
+          "ders": "Biyoloji",
+          "cevap": "biyoloji-10-1d2y",
+          "dosya": "10-sinif-biyoloji-1-donem-2-yazili-sorulari",
+          "soru": 14,
+          "sayfa": 10,
+          "konular": [
+            "Canlılık için enerji ve ATP",
+            "Fotosentez deneyleri",
+            "Sindirim çeşitleri ve canlılarda sindirim yapıları",
+            "İnsanda sindirim, emilim ve taşıma",
+            "Besinlerin solunuma katılma yolları",
+            "Fermantasyon deneyleri"
+          ],
+          "ozet": {
+            "dosya": "10-sinif-biyoloji-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
+        },
+        {
+          "sinif": 10,
+          "ders": "Edebiyat",
+          "cevap": "edebiyat-10-1d2y",
+          "dosya": "10-sinif-edebiyat-1-donem-2-yazili-sorulari",
+          "soru": 15,
+          "sayfa": 14,
+          "konular": [
+            "“Sözün Ezgisi” (1. tema): türkü ve masalda anlam oluşturma",
+            "“Sözün Ezgisi” (1. tema): koşuk ve koşmayı çözümleme",
+            "“Kelimelerin Ritmi” (2. tema): şiir ve söyleşide anlam oluşturma",
+            "“Kelimelerin Ritmi” (2. tema): gazel ve saf şiiri çözümleme",
+            "“Kelimelerin Ritmi” (2. tema): okuma sürecini değerlendirme",
+            "Öğretici metni edebî metne dönüştürme ve yazım kuralları"
+          ],
+          "ozet": {
+            "dosya": "10-sinif-edebiyat-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
+        },
+        {
+          "sinif": 11,
+          "ders": "Matematik",
+          "cevap": "matematik-11-1d2y",
+          "dosya": "11-sinif-matematik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 12,
+          "konular": [
+            "İki nicel değişkenli veriler",
+            "Başkalarının verilerini inceleme",
+            "Dörtgenlerin özellikleri",
+            "Özel dörtgenler arasındaki ilişkiler",
+            "İçbükey ve dışbükey çokgenler",
+            "Dışbükey çokgenlerin özellikleri",
+            "Çokgenlerle ilgili problemler",
+            "Trigonometrik fonksiyonlar"
+          ],
+          "ozet": {
+            "dosya": "11-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
+        },
+        {
+          "sinif": 11,
+          "ders": "Fizik",
+          "cevap": "fizik-11-1d2y",
+          "dosya": "11-sinif-fizik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 17,
+          "konular": [
+            "Serbest düşme ivmesi",
+            "Serbest düşmede kanıt kullanma",
+            "İki boyutta sabit ivmeli hareket",
+            "Newton’ın hareket yasaları",
+            "Serbest cisim diyagramı",
+            "Statik ve kinetik sürtünme",
+            "Sürtünme kuvvetinin modeli",
+            "Limit hız",
+            "Çembersel harekette yörünge ve hız",
+            "Çembersel hareketin değişkenleri",
+            "Elektriksel kuvvet",
+            "Elektriksel alan"
+          ],
+          "ozet": {
+            "dosya": "11-sinif-fizik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 5,
+            "pratik": 14
+          }
+        },
+        {
+          "sinif": 11,
+          "ders": "Kimya",
+          "cevap": "kimya-11-1d2y",
+          "dosya": "11-sinif-kimya-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 16,
+          "konular": [
+            "Maddelerin enerji kaynağı olma potansiyeli",
+            "Oluşum entalpilerinden tepkime entalpisi",
+            "Tepkimelerin gerçekleşme şartları",
+            "Tepkime hızının zamanla değişimi",
+            "Tepkime hızına etki eden faktörler",
+            "Hız denklemi",
+            "Tersinir tepkimeler",
+            "Denge süreci",
+            "Denge sabiti ifadesi"
+          ],
+          "ozet": {
+            "dosya": "11-sinif-kimya-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
+        },
+        {
+          "sinif": 11,
+          "ders": "Biyoloji",
+          "cevap": "biyoloji-11-1d2y",
+          "dosya": "11-sinif-biyoloji-1-donem-2-yazili-sorulari",
+          "soru": 15,
+          "sayfa": 12,
+          "konular": [
+            "Bitkisel hormonların etkileri",
+            "Bitkilerde tepki mekanizmaları",
+            "Yönelme hareketleri deneyi",
+            "Duyu reseptörleri ve duyu organları",
+            "Nöron, sinaps ve hayvanlarda sinir sistemi",
+            "İnsan sinir sisteminin yapısı",
+            "Refleksler",
+            "Kemik, eklem ve kasların birlikte çalışması"
+          ],
+          "ozet": {
+            "dosya": "11-sinif-biyoloji-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
+        },
+        {
+          "sinif": 11,
+          "ders": "Edebiyat",
+          "cevap": "edebiyat-11-1d2y",
+          "dosya": "11-sinif-edebiyat-1-donem-2-yazili-sorulari",
+          "soru": 15,
+          "sayfa": 14,
+          "konular": [
+            "“Bir Diyeceğim Var!” (1. tema): mektup, atışma ve oyunda anlam oluşturma",
+            "“Bir Diyeceğim Var!” (1. tema): Karagöz oyununu çözümleme",
+            "Dilekçe ve e-posta yazma, yazım kuralları",
+            "“Kültür Yolculuğu” (2. tema): hikâye, lehçe ve yazıtta anlam oluşturma",
+            "“Kültür Yolculuğu” (2. tema): yazıt, anı, hikâye ve fiil çatısını çözümleme",
+            "“Kültür Yolculuğu” (2. tema): okuma sürecini değerlendirme"
+          ],
+          "ozet": {
+            "dosya": "11-sinif-edebiyat-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 12
+          }
+        },
+        {
+          "sinif": 9,
+          "ders": "Matematik",
+          "cevap": "matematik-9-1d2y",
+          "dosya": "9-sinif-matematik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 13,
+          "konular": [
+            "Üslü ve köklü gösterimler",
+            "Gerçek sayı aralıkları ve küme işlemleri",
+            "Sayı kümeleri ve özellikleri",
+            "İşlem özellikleri ve özdeşlikler",
+            "Doğrusal fonksiyonlar",
+            "Mutlak değer fonksiyonu",
+            "Denklem ve eşitsizlik problemleri",
+            "Üçgende açı ve kenar özellikleri"
+          ],
+          "not": "6 Ocak’taki ülke geneli ortak sınava hazırlık",
+          "ozet": {
+            "dosya": "9-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 4,
+            "pratik": 14
+          }
+        }
+      ]
+    }
+  ]
+}
