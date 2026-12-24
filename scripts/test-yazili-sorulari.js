@@ -12,6 +12,13 @@ assert.strictEqual(new Set(donemler.map((d) => d.id)).size, donemler.length, 'te
 for (const d of donemler) {
   assert.strictEqual(d.id, `${d.yil}-${d.donem}-donem-${d.yazili}-yazili`, 'donem kimligi yil/donem/yazili ile uyusmuyor');
   sayfalar.push([`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d), adres(d)]);
+  if (d.meb) {
+    const m = d.meb.dersler;
+    assert.ok(m.length && m.every((x) => x.sinif && x.ders && x.sayfa > 0), `${d.id}: MEB bilgisi eksik`);
+    assert.ok(m.every((x) => /^https:\/\/[a-z0-9.-]+\.(eba|meb)\.gov\.tr\/.+\.pdf$/.test(x.pdf)), `${d.id}: MEB sorulari yalniz resmi adrese baglanir`);
+    assert.strictEqual(new Set(m.map((x) => x.pdf)).size, m.length, `${d.id}: MEB adresi iki kez kullanilmis`);
+    assert.strictEqual(new Set(m.map((x) => `${x.sinif} ${x.ders}`)).size, m.length, `${d.id}: MEB dersi iki kez yazilmis`);
+  }
   const cevaplar = new Set();
   for (const s of d.setler) {
     const ad = `${d.id} ${s.sinif} ${s.ders}`;

@@ -7,6 +7,7 @@
  *      konu özeti varsa: python scripts/yazili-pdf-ekle.py --ozet ...
  *      100 soruluk set varsa: python scripts/yazili-pdf-ekle.py --yuz ...
  *      video çözüm geldiyse: python scripts/yazili-pdf-ekle.py --video ...  (cevap sayfasındaki düğmeleri 4. adım koyar)
+ *      MEB örnek soruları: döneme "meb" alanı; dosya kopyalanmaz, resmî PDF adresine bağlantı verilir
  *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
  *   4. npm run yazili:build && npm run seo:build && npm test
  *
@@ -21,7 +22,7 @@ const SITE = 'https://onlinevipdershane.com';
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const { donemler } = JSON.parse(read('yazili-sorulari/veri.json'));
-const SIRA = ['Türkçe', 'Edebiyat', 'Matematik', 'Fen Bilimleri', 'Fizik', 'Kimya', 'Biyoloji', 'Sosyal Bilgiler', 'İnkılap Tarihi', 'Tarih', 'Coğrafya', 'İngilizce', 'Din Kültürü'];
+const SIRA = ['Türkçe', 'Edebiyat', 'Matematik', 'Fen Bilimleri', 'Fizik', 'Kimya', 'Biyoloji', 'Sosyal Bilgiler', 'İnkılap Tarihi', 'Tarih', 'Coğrafya', 'Felsefe', 'İngilizce', 'Din Kültürü'];
 
 // ---------- ortak menü ve alt bilgi
 const kaynak = read('programlar/yazili.html');
@@ -78,6 +79,11 @@ h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-bottom:12px}
 .ys-b:hover{background:#eef3ff}.ys-b.ana{background:#1a3fad;color:#fff}.ys-b.ana:hover{background:#15338c}
 .ys-ekran{display:inline-block;margin-top:8px;padding:4px 0;font-size:14px;color:#1a3fad;text-decoration:underline;text-underline-offset:3px}
 .ys-yuz{margin-top:8px;font-size:14px;color:#434a5e}.ys-yuz a{display:inline-block;padding:4px 0;color:#1a3fad;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.ys-meb p{max-width:720px;color:#434a5e;margin-bottom:18px}.ys-meb p a{color:#1a3fad;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.ys-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-bottom:18px}
+.ys-mg>div{border:1px solid #dfe4f0;border-radius:14px;padding:16px 18px}.ys-mg h3{font-size:20px;font-weight:800;margin-bottom:6px}.ys-mg ul{list-style:none}
+.ys-mg li+li{border-top:1px solid #e9edf6}.ys-mg li a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:46px;color:#1a3fad;font-weight:700}
+.ys-mg li a:hover{text-decoration:underline}.ys-mg li span{font-size:14px;font-weight:400;color:#565d70;white-space:nowrap}
 .ys-nasil{padding:44px 5% 8px}.ys-nasil h2{font-size:clamp(22px,2.8vw,28px);margin-bottom:12px}
 .ys-nasil p{max-width:720px;margin-bottom:10px;color:#434a5e}
 .ys-kamp{margin:44px 5% 56px}.ys-kamp>div{background:#0a1a4e;color:#fff;border-radius:18px;padding:30px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
@@ -164,6 +170,24 @@ function kart(d, s, ilk) {
 </article>`;
 }
 
+/** MEB'in kendi örnek soruları: PDF'ler MEB'in sunucusunda durur, buradan yalnız bağlantı verilir. */
+const mebSiniflar = (m) => [...new Set(m.dersler.map((x) => x.sinif))].sort((a, b) => a - b);
+function mebBolumu(d) {
+  if (!d.meb) return '';
+  const m = d.meb;
+  const g = m.girisli || [];
+  return `<section class="ys-sec ys-meb" id="meb-ornek-sorular"><div class="ys-in">
+<h2>MEB’in ${adi(d).toLowerCase()} örnek soruları</h2>
+<p>Millî Eğitim Bakanlığının ${d.yil} için yayımladığı örnek sorular. Derse dokun, PDF açılsın. Cevaplar ve puanlama dosyanın sonunda.</p>
+<div class="ys-mg">
+${mebSiniflar(m).map((n) => `<div><h3>${n}. sınıf</h3><ul>${m.dersler.filter((x) => x.sinif === n).sort((a, b) => SIRA.indexOf(a.ders) - SIRA.indexOf(b.ders)).map((x) => `<li><a href="${esc(x.pdf)}" target="_blank" rel="noopener" aria-label="MEB ${n}. sınıf ${esc(x.ders)} örnek soruları, PDF, yeni sekmede açılır">${esc(x.ders)} <span>PDF · ${x.sayfa} sayfa</span></a></li>`).join('')}</ul></div>`).join('\n')}
+</div>
+${g.length ? `<p>${liste(g.map((n) => `${n}.`))} sınıfların örnek soruları MEBİ’de. <a href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener">mebi.eba.gov.tr</a> adresine EBA ya da e-Devlet hesabınla gir, Yazılıya Hazırlanıyorum bölümünü aç.</p>
+` : ''}<p>Kaynak: <a href="${esc(m.kaynak)}" target="_blank" rel="noopener">MEB Ortaöğretim Genel Müdürlüğü, OGM Materyal</a>. Bu soruları Online VIP Dershane hazırlamadı, dosyalar MEB’in sitesinden açılır.</p>
+</div></section>
+`;
+}
+
 function donemSayfasi(d) {
   const sn = siniflar(d);
   const url = adres(d);
@@ -183,19 +207,19 @@ function donemSayfasi(d) {
 <p class="ys-yol"><a href="/">Ana Sayfa</a> › <a href="/yazili-sorulari">Yazılı Soruları</a> › ${d.yil}</p>
 <h1>${d.yil} ${adi(d)} Soruları</h1>
 <p>Sınıfını seç, dersinin ${d.setler.some((s) => s.ozet) ? 'konu özetini ve sorularını' : 'PDF’ini'} ücretsiz indir. Her setin adım adım puanlanmış cevap anahtarı var.${d.tarih ? ` Yazılılar ${esc(d.tarih)} tarihlerinde.` : ''}</p>
-<nav class="ys-sinif" aria-label="Sınıflar">${sn.map((n) => `<a href="#${n}-sinif">${n}. sınıf</a>`).join('')}</nav>
+<nav class="ys-sinif" aria-label="Sınıflar">${sn.map((n) => `<a href="#${n}-sinif">${n}. sınıf</a>`).join('')}${d.meb ? '<a href="#meb-ornek-sorular">MEB örnek soruları</a>' : ''}</nav>
 </div></header>
 ${sn.map((n, i) => `<section class="ys-sec" id="${n}-sinif"><div class="ys-in">
 <h2>${n}. sınıf ${adi(d).toLowerCase()} soruları</h2>
 <div class="ys-grid">
 ${setleri(d, n).map((s) => kart(d, s, i === 0)).join('\n')}
 </div></div></section>`).join('\n')}
-<section class="ys-nasil"><div class="ys-in">
+${mebBolumu(d)}<section class="ys-nasil"><div class="ys-in">
 <h2>Nasıl çalışmalısın?</h2>
 ${d.setler.some((s) => s.ozet) ? `<p>Önce konu özetini oku ve sonundaki pratik soruları çöz. Zorlandığın konuya özetten geri dön, sonra yazılı setine geç.</p>
 ` : ''}<p>Setlerin ilk sayfasında, hangi senaryoda hangi soruları çözeceğini gösteren bir tablo var. Okulunun hangi senaryoyu uygulayacağını öğretmenine sor, önce o soruları çöz.</p>
 <p>Soruları cevaplara bakmadan çöz. Sonra PDF’teki karekodu okut ya da cevap anahtarını indir; her adımın kaç puan ettiğini görürsün.</p>
-<p>Sorular Online VIP Dershane’nin hazırladığı özgün çalışma sorularıdır, okulunun yazılısındaki sorular değildir.</p>
+<p>${d.meb ? 'Setlerimizdeki sorular' : 'Sorular'} Online VIP Dershane’nin hazırladığı özgün çalışma sorularıdır, okulunun yazılısındaki sorular değildir.</p>
 </div></section>`,
   });
 }
@@ -221,7 +245,7 @@ ${donemler.map((d) => {
     const g = `assets/yazili-sorulari/${d.id}/paylasim.jpg`;
     return `<article class="ys-donem"><div>
 <h2><a href="${adres(d)}">${d.yil} ${adi(d)}</a></h2>
-<dl>${siniflar(d).map((n) => `<div><dt><a href="${adres(d)}#${n}-sinif">${n}. sınıf</a></dt> <dd>${esc(liste(setleri(d, n).map((s) => s.ders)))}</dd></div>`).join('')}</dl>
+<dl>${siniflar(d).map((n) => `<div><dt><a href="${adres(d)}#${n}-sinif">${n}. sınıf</a></dt> <dd>${esc(liste(setleri(d, n).map((s) => s.ders)))}</dd></div>`).join('')}${d.meb ? `<div><dt><a href="${adres(d)}#meb-ornek-sorular">MEB örnek soruları</a></dt> <dd>${liste(mebSiniflar(d.meb).map((n) => `${n}.`))} sınıf</dd></div>` : ''}</dl>
 <div class="ys-dugme"><a class="ys-b ana" href="${adres(d)}">Soruları gör</a></div>
 </div><img src="/${g}?v=${surum(g)}" width="1200" height="630" alt=""></article>`;
   }).join('\n')}
