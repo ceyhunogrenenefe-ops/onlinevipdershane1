@@ -29,6 +29,10 @@
             "dosya": "5-sinif-fen-bilimleri-1-donem-2-yazili-konu-ozeti",
             "sayfa": 4,
             "pratik": 12
+          },
+          "yuz": {
+            "dosya": "5-sinif-fen-bilimleri-1-donem-2-yazili-100-soruda",
+            "cevap": "fen-5-1d2y-100"
           }
         },
         {
@@ -453,6 +457,696 @@
             "dosya": "9-sinif-matematik-1-donem-2-yazili-konu-ozeti",
             "sayfa": 4,
             "pratik": 14
+          }
+        },
+        {
+          "sinif": 5,
+          "ders": "Türkçe",
+          "cevap": "tur-5-1d2y",
+          "dosya": "5-sinif-turkce-1-donem-2-yazili-sorulari",
+          "soru": 18,
+          "sayfa": 10,
+          "konular": [
+            "Sözcüğün anlamını tahmin etme",
+            "Metinde açıkça söylenenler",
+            "Görselle iletilen anlam",
+            "Metindekileri sınıflandırma",
+            "Hikâye unsurları",
+            "Anahtar kelimeler",
+            "Şiirin biçim özellikleri",
+            "Düşünceyi geliştirme yolları",
+            "Söz sanatları",
+            "Söz varlığı",
+            "Yaratıcı yazı",
+            "Yazıda sınıflandırma",
+            "Doğru ve etkili cümle",
+            "Bağlantı ifadeleri",
+            "Yazım ve noktalama"
+          ],
+          "ozet": {
+            "dosya": "5-sinif-turkce-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 12,
+            "pratik": 52
+          },
+          "yuz": {
+            "dosya": "5-sinif-turkce-1-donem-2-yazili-100-soruda",
+            "cevap": "tur-5-1d2y-100"
+          }
+        },
+        {
+          "sinif": 5,
+          "ders": "Matematik",
+          "cevap": "mat-5-1d2y",
+          "dosya": "5-sinif-matematik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Çokgenler: kesişen doğruların oluşturduğu şekiller",
+            "Çokgenlerin özellikleri ve köşegenler",
+            "Kesişen iki çember ve üçgenler",
+            "Çok basamaklı sayıları okuma ve yazma",
+            "Dört işlem problemleri",
+            "Dikdörtgenin çevre uzunluğu",
+            "Dikdörtgenin alanı"
+          ],
+          "ozet": {
+            "dosya": "5-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 12,
+            "pratik": 54
+          },
+          "yuz": {
+            "dosya": "5-sinif-matematik-1-donem-2-yazili-100-soruda",
+            "cevap": "mat-5-1d2y-100-2"
+          }
+        },
+        {
+          "sinif": 5,
+          "ders": "Sosyal Bilgiler",
+          "cevap": "sos-5-1d2y",
+          "dosya": "5-sinif-sosyal-bilgiler-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Gruplar ve roller",
+            "Kültürel özelliklere saygı",
+            "Yardımlaşma ve dayanışma",
+            "İlimizin göreceli konumu",
+            "Doğal ve beşerî çevredeki değişim",
+            "Afetlerin etkilerini azaltma",
+            "Komşu devletler",
+            "Ortak miras"
+          ],
+          "ozet": {
+            "dosya": "5-sinif-sosyal-bilgiler-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 32
+          },
+          "yuz": {
+            "dosya": "5-sinif-sosyal-bilgiler-1-donem-2-yazili-100-soruda",
+            "cevap": "sos-5-1d2y-100"
+          }
+        },
+        {
+          "sinif": 5,
+          "ders": "İngilizce",
+          "cevap": "ing-5-1d2y",
+          "dosya": "5-sinif-ingilizce-1-donem-2-yazili-sorulari",
+          "soru": 18,
+          "sayfa": 10,
+          "konular": [
+            "School Life: hızlı okuma",
+            "School Life: dikkatli okuma",
+            "School Life: sözcük bilgisi",
+            "School Life: dil bilgisi",
+            "School Life: yönlendirmeli yazma",
+            "School Life: bireysel yazma",
+            "Classroom Life: hızlı okuma",
+            "Classroom Life: dikkatli okuma",
+            "Classroom Life: sözcük bilgisi",
+            "Classroom Life: dil bilgisi",
+            "Classroom Life: yönlendirmeli yazma",
+            "Classroom Life: bireysel yazma",
+            "Personal Life: hızlı okuma",
+            "Personal Life: dikkatli okuma",
+            "Personal Life: sözcük bilgisi",
+            "Personal Life: dil bilgisi",
+            "Personal Life: yönlendirmeli yazma"
+          ],
+          "ozet": {
+            "dosya": "5-sinif-ingilizce-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "5-sinif-ingilizce-1-donem-2-yazili-100-soruda",
+            "cevap": "ing-5-1d2y-100"
+          }
+        },
+        {
+          "sinif": 5,
+          "ders": "Din Kültürü",
+          "cevap": "din-5-1d2y",
+          "dosya": "5-sinif-din-kulturu-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Evrendeki mükemmel düzen",
+            "Allah’ın varlığı ve birliği",
+            "Allah’ın güzel isimleri",
+            "İhlas suresi ve anlamı",
+            "Namaz ibadeti",
+            "Namazın kılınışı",
+            "Namazın insana kazandırdıkları",
+            "Tahiyyat duası ve anlamı",
+            "Kur’an’ın iç düzeni"
+          ],
+          "ozet": {
+            "dosya": "5-sinif-din-kulturu-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 12,
+            "pratik": 40
+          },
+          "yuz": {
+            "dosya": "5-sinif-din-kulturu-1-donem-2-yazili-100-soruda",
+            "cevap": "din-5-1d2y-100"
+          }
+        },
+        {
+          "sinif": 6,
+          "ders": "Türkçe",
+          "cevap": "tur-6-1d2y",
+          "dosya": "6-sinif-turkce-1-donem-2-yazili-sorulari",
+          "soru": 18,
+          "sayfa": 10,
+          "konular": [
+            "Sözcüğün anlamını tahmin etme",
+            "Metinde açıkça söylenenler",
+            "Görselle iletilen anlam",
+            "Derin anlam: basit çıkarım",
+            "Derin anlam: üst düzey çıkarım",
+            "Metin içi karşılaştırma",
+            "Metinler arası karşılaştırma",
+            "Metindekileri sınıflandırma",
+            "Anahtar kelimeler",
+            "Şiirin biçim özellikleri",
+            "Düşünceyi geliştirme yolları",
+            "Söz varlığı",
+            "Yaratıcı yazı",
+            "Yazıda karşılaştırma",
+            "Yazıda sınıflandırma",
+            "Yazılı yorum",
+            "Yazıda düşünceyi geliştirme",
+            "Yazım ve noktalama"
+          ],
+          "ozet": {
+            "dosya": "6-sinif-turkce-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 46
+          },
+          "yuz": {
+            "dosya": "6-sinif-turkce-1-donem-2-yazili-100-soruda",
+            "cevap": "tur-6-1d2y-100"
+          }
+        },
+        {
+          "sinif": 6,
+          "ders": "Matematik",
+          "cevap": "mat-6-1d2y",
+          "dosya": "6-sinif-matematik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Ondalık gösterimlerde basamak değeri",
+            "Kesir ve bölme ilişkisi: sonlu ve devirli gösterim",
+            "Kesir, ondalık ve yüzde problemleri",
+            "Uzunluk ölçme birimleri",
+            "Kategorik ve nicel (kesikli) veriyle çalışma",
+            "Deneysel olasılık"
+          ],
+          "ozet": {
+            "dosya": "6-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "6-sinif-matematik-1-donem-2-yazili-100-soruda",
+            "cevap": "mat-6-1d2y-100"
+          }
+        },
+        {
+          "sinif": 6,
+          "ders": "Fen Bilimleri",
+          "cevap": "fen-6-1d2y",
+          "dosya": "6-sinif-fen-bilimleri-1-donem-2-yazili-sorulari",
+          "soru": 18,
+          "sayfa": 10,
+          "konular": [
+            "Gezegenlerin sınıflandırılması",
+            "Güneş ve Ay tutulması",
+            "Bileşke kuvvet",
+            "Sürat ve hız",
+            "Eşeyli ve eşeysiz üreme",
+            "Bitkilerde üreme, büyüme ve gelişme",
+            "Tohumun çimlenmesi",
+            "Hayvanlarda üreme, büyüme ve gelişme",
+            "İnsanda üreme yapı ve organları",
+            "Sinir sistemi",
+            "İç salgı bezleri",
+            "Ergenlikte bedensel ve ruhsal değişimler",
+            "Düzgün ve dağınık yansıma",
+            "Gelme ve yansıma açısı",
+            "Ayna çeşitleri"
+          ],
+          "ozet": {
+            "dosya": "6-sinif-fen-bilimleri-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 38
+          },
+          "yuz": {
+            "dosya": "6-sinif-fen-bilimleri-1-donem-2-yazili-100-soruda",
+            "cevap": "fen-6-1d2y-100"
+          }
+        },
+        {
+          "sinif": 6,
+          "ders": "Sosyal Bilgiler",
+          "cevap": "sos-6-1d2y",
+          "dosya": "6-sinif-sosyal-bilgiler-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Zamanla değişen gruplar ve roller",
+            "Kültürel bağlar, millî değerler ve birlik",
+            "Toplumsal sorunlar ve çözümler",
+            "Ülkemizin, kıtaların ve okyanusların konumu",
+            "Doğal ve beşerî çevre ilişkisi",
+            "Türk dünyasıyla kültürel iş birlikleri",
+            "İlk Türk devletleri",
+            "İslam medeniyetinin katkıları"
+          ],
+          "ozet": {
+            "dosya": "6-sinif-sosyal-bilgiler-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 32
+          },
+          "yuz": {
+            "dosya": "6-sinif-sosyal-bilgiler-1-donem-2-yazili-100-soruda",
+            "cevap": "sos-6-1d2y-100"
+          }
+        },
+        {
+          "sinif": 6,
+          "ders": "İngilizce",
+          "cevap": "ing-6-1d2y",
+          "dosya": "6-sinif-ingilizce-1-donem-2-yazili-sorulari",
+          "soru": 18,
+          "sayfa": 10,
+          "konular": [
+            "School Life: hızlı okuma",
+            "School Life: dikkatli okuma",
+            "School Life: sözcük bilgisi",
+            "School Life: dil bilgisi",
+            "School Life: örneğe göre yazma",
+            "Classroom Life: hızlı okuma",
+            "Classroom Life: dikkatli okuma",
+            "Classroom Life: sözcük bilgisi",
+            "Classroom Life: dil bilgisi",
+            "Classroom Life: örneğe göre yazma",
+            "Classroom Life: bireysel yazma",
+            "Personal Life: hızlı okuma",
+            "Personal Life: dikkatli okuma",
+            "Personal Life: sözcük bilgisi",
+            "Personal Life: dil bilgisi",
+            "Personal Life: örneğe göre yazma",
+            "Personal Life: bireysel yazma"
+          ],
+          "ozet": {
+            "dosya": "6-sinif-ingilizce-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "6-sinif-ingilizce-1-donem-2-yazili-100-soruda",
+            "cevap": "ing-6-1d2y-100"
+          }
+        },
+        {
+          "sinif": 6,
+          "ders": "Din Kültürü",
+          "cevap": "din-6-1d2y",
+          "dosya": "6-sinif-din-kulturu-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Vahyin gönderiliş amacı",
+            "İlahi kitaplar",
+            "Felak suresi ve anlamı",
+            "Oruç ve Kur’an ayı Ramazan",
+            "Orucun insana kazandırdıkları",
+            "İftar duası ve anlamı",
+            "Doğru sözlü olmak",
+            "Merhametli olmak"
+          ],
+          "ozet": {
+            "dosya": "6-sinif-din-kulturu-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 46
+          },
+          "yuz": {
+            "dosya": "6-sinif-din-kulturu-1-donem-2-yazili-100-soruda",
+            "cevap": "din-6-1d2y-100"
+          }
+        },
+        {
+          "sinif": 7,
+          "ders": "Türkçe",
+          "cevap": "tur-7-1d2y",
+          "dosya": "7-sinif-turkce-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Söz varlığı",
+            "Metnin anlamı ve çıkarım",
+            "Metnin yapısı ve özetleme",
+            "Düşünceyi geliştirme ve ikna",
+            "Şiir ve söz sanatları",
+            "Karşılaştırma ve görsel okuma",
+            "Yazma",
+            "Yazım ve noktalama"
+          ],
+          "not": "Ülke geneli ortak sınava hazırlık",
+          "ozet": {
+            "dosya": "7-sinif-turkce-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "7-sinif-turkce-1-donem-2-yazili-100-soruda",
+            "cevap": "tur-7-1d2y-100"
+          }
+        },
+        {
+          "sinif": 7,
+          "ders": "Matematik",
+          "cevap": "mat-7-1d2y",
+          "dosya": "7-sinif-matematik-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Rasyonel sayılarla problemler",
+            "Eş küplerle yapılar ve görünümleri",
+            "Dikdörtgenler prizmasının yüzey alanı",
+            "Hacmi eş nesnelerle ölçme",
+            "Hacim bağıntısı",
+            "Hacim ve sıvı ölçme birimleri",
+            "Yüzey alanı ve hacim problemleri",
+            "Nicel ve kategorik veriyle araştırma",
+            "Veriye dayalı sonuçları eleştirme"
+          ],
+          "ozet": {
+            "dosya": "7-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "7-sinif-matematik-1-donem-2-yazili-100-soruda",
+            "cevap": "mat-7-1d2y-100"
+          }
+        },
+        {
+          "sinif": 7,
+          "ders": "Fen Bilimleri",
+          "cevap": "fen-7-1d2y",
+          "dosya": "7-sinif-fen-bilimleri-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Uzay araştırmalarının yol açabileceği problemler",
+            "Fiziksel anlamda iş",
+            "Kinetik ve potansiyel enerji",
+            "Enerji dönüşümü ve enerjinin korunumu",
+            "Sindirim sistemi",
+            "Dolaşım sistemi",
+            "Kan bağışı ve toplumsal dayanışma",
+            "Solunum sistemi"
+          ],
+          "ozet": {
+            "dosya": "7-sinif-fen-bilimleri-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "7-sinif-fen-bilimleri-1-donem-2-yazili-100-soruda",
+            "cevap": "fen-7-1d2y-100"
+          }
+        },
+        {
+          "sinif": 7,
+          "ders": "Sosyal Bilgiler",
+          "cevap": "sos-7-1d2y",
+          "dosya": "7-sinif-sosyal-bilgiler-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "İletişim ve etkileri",
+            "Özel gereksinim ve fırsat eşitliği",
+            "Millî meselelerde birlik ve beraberlik",
+            "Küreselleşme ve etkileri",
+            "Bölgesel ve küresel sorunlarda ülkemiz",
+            "Cihan devletine giden politikalar",
+            "Osmanlı’da yapılan yenilikler"
+          ],
+          "ozet": {
+            "dosya": "7-sinif-sosyal-bilgiler-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 10,
+            "pratik": 30
+          },
+          "yuz": {
+            "dosya": "7-sinif-sosyal-bilgiler-1-donem-2-yazili-100-soruda",
+            "cevap": "sos-7-1d2y-100"
+          }
+        },
+        {
+          "sinif": 7,
+          "ders": "İngilizce",
+          "cevap": "ing-7-1d2y",
+          "dosya": "7-sinif-ingilizce-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Appearance and Personality: okuma",
+            "Appearance and Personality: karşılaştırma yazma",
+            "Sports: okuma",
+            "Sports: sıklık zarflarıyla yazma",
+            "Biographies: ad ve tarih bulma",
+            "Biographies: geçmiş olayı yazma",
+            "Wild Animals: geçmişi ve bugünü okuma",
+            "Wild Animals: hayvan adlarını bulma",
+            "Wild Animals: yaban hayatını yazma",
+            "Television: alışkanlık ve tercih okuma",
+            "Television: geçmiş olay okuma"
+          ],
+          "ozet": {
+            "dosya": "7-sinif-ingilizce-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "7-sinif-ingilizce-1-donem-2-yazili-100-soruda",
+            "cevap": "ing-7-1d2y-100"
+          }
+        },
+        {
+          "sinif": 7,
+          "ders": "Din Kültürü",
+          "cevap": "din-7-1d2y",
+          "dosya": "7-sinif-din-kulturu-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Varlıklar âlemi, melekler",
+            "Dünya ve ahiret hayatı",
+            "Melek ve ahiret inancının etkileri",
+            "Nâs suresi ve anlamı",
+            "Hac ve umre",
+            "Kurban",
+            "Hac ve kurbanın kültüre yansıması",
+            "Kâfirun suresi ve anlamı",
+            "Din anlayışında yorum farkları"
+          ],
+          "ozet": {
+            "dosya": "7-sinif-din-kulturu-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "7-sinif-din-kulturu-1-donem-2-yazili-100-soruda",
+            "cevap": "din-7-1d2y-100"
+          }
+        },
+        {
+          "sinif": 8,
+          "ders": "Türkçe",
+          "cevap": "tur-8-1d2y",
+          "dosya": "8-sinif-turkce-1-donem-2-yazili-sorulari",
+          "soru": 18,
+          "sayfa": 10,
+          "konular": [
+            "Sözcüğün anlamını tahmin etme",
+            "Deyim ve atasözünün metne katkısı",
+            "Söz sanatları",
+            "Ana fikir ve ana duygu",
+            "Başlık belirleme",
+            "Hikâye unsurları",
+            "Çıkarım yapma",
+            "İşlem basamakları: okuma (6), yazma (4)",
+            "Cümlenin ögeleri",
+            "Cümle türleri",
+            "Fiilimsiler"
+          ],
+          "ozet": {
+            "dosya": "8-sinif-turkce-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "8-sinif-turkce-1-donem-2-yazili-100-soruda",
+            "cevap": "tur-8-1d2y-100"
+          }
+        },
+        {
+          "sinif": 8,
+          "ders": "Matematik",
+          "cevap": "mat-8-1d2y",
+          "dosya": "8-sinif-matematik-1-donem-2-yazili-sorulari",
+          "soru": 18,
+          "sayfa": 10,
+          "konular": [
+            "Karekökün hangi iki doğal sayı arasında olduğu",
+            "Kareköklü ifadelerde çarpma ve bölme",
+            "Kareköklü ifadelerde toplama ve çıkarma",
+            "Sonucu doğal sayı yapan çarpanlar",
+            "Ondalık ifadelerin karekökleri",
+            "Gerçek sayılar",
+            "Çizgi ve sütun grafiklerini yorumlama",
+            "Uygun grafik ve grafik dönüşümleri",
+            "Olası durumlar",
+            "Daha fazla, eşit, daha az olasılık",
+            "Eşit şanslı çıktılar",
+            "Basit bir olayın olasılığı",
+            "Basit cebirsel ifadeler"
+          ],
+          "ozet": {
+            "dosya": "8-sinif-matematik-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "8-sinif-matematik-1-donem-2-yazili-100-soruda",
+            "cevap": "mat-8-1d2y-100"
+          }
+        },
+        {
+          "sinif": 8,
+          "ders": "Fen Bilimleri",
+          "cevap": "fen-8-1d2y",
+          "dosya": "8-sinif-fen-bilimleri-1-donem-2-yazili-sorulari",
+          "soru": 18,
+          "sayfa": 10,
+          "konular": [
+            "Mevsimlerin oluşumu",
+            "DNA’nın kendini eşlemesi",
+            "Tek karakter çaprazlaması",
+            "Mutasyon",
+            "Modifikasyon",
+            "Mutasyon ile modifikasyonun farkları",
+            "Adaptasyon (çevreye uyum)",
+            "Katı basıncı",
+            "Sıvı ve gaz basıncı",
+            "Basıncın günlük yaşamdaki uygulamaları",
+            "Periyodik sistemde grup ve periyot",
+            "Elementlerin sınıflandırılması",
+            "Fiziksel ve kimyasal değişim",
+            "Asit ve bazların genel özellikleri",
+            "Günlük yaşamda asit ve bazlar"
+          ],
+          "ozet": {
+            "dosya": "8-sinif-fen-bilimleri-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "8-sinif-fen-bilimleri-1-donem-2-yazili-100-soruda",
+            "cevap": "fen-8-1d2y-100"
+          }
+        },
+        {
+          "sinif": 8,
+          "ders": "İnkılap Tarihi",
+          "cevap": "ink-8-1d2y",
+          "dosya": "8-sinif-inkilap-tarihi-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "I. Dünya Savaşı’nda Osmanlı Devleti",
+            "Mondros ve ilk tepkiler",
+            "Kuvâ-yı Millîye ve cemiyetler",
+            "Millî Mücadele’ye hazırlık",
+            "Misakımillî ve Meclisin açılışı",
+            "Meclise karşı ayaklanmalar",
+            "Sevr Antlaşması’na tepkiler",
+            "Doğu ve Güney cepheleri",
+            "Batı Cephesi"
+          ],
+          "ozet": {
+            "dosya": "8-sinif-inkilap-tarihi-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 32
+          },
+          "yuz": {
+            "dosya": "8-sinif-inkilap-tarihi-1-donem-2-yazili-100-soruda",
+            "cevap": "ink-8-1d2y-100"
+          }
+        },
+        {
+          "sinif": 8,
+          "ders": "İngilizce",
+          "cevap": "ing-8-1d2y",
+          "dosya": "8-sinif-ingilizce-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Friendship: arkadaşlık metni okuma",
+            "Friendship: davet okuma",
+            "Friendship: özür mektubu yazma",
+            "Teen Life: okuma",
+            "Teen Life: paragraf yazma",
+            "In the Kitchen: tarif okuma",
+            "In the Kitchen: sözcük anlamı tahmini",
+            "In the Kitchen: tarif yazma",
+            "On the Phone: okuma",
+            "On the Phone: konuşma yazma",
+            "The Internet: ana fikir bulma",
+            "The Internet: ayrıntı bulma"
+          ],
+          "ozet": {
+            "dosya": "8-sinif-ingilizce-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "8-sinif-ingilizce-1-donem-2-yazili-100-soruda",
+            "cevap": "ing-8-1d2y-100"
+          }
+        },
+        {
+          "sinif": 8,
+          "ders": "Din Kültürü",
+          "cevap": "din-8-1d2y",
+          "dosya": "8-sinif-din-kulturu-1-donem-2-yazili-sorulari",
+          "soru": 16,
+          "sayfa": 9,
+          "konular": [
+            "Kader ve kaza inancı",
+            "İnsanın iradesi ve kader",
+            "Kaderle ilgili kavramlar",
+            "Yanlış kader anlayışları",
+            "Hz. Musa",
+            "Ayetelkürsi ve anlamı",
+            "Paylaşma ve yardımlaşma",
+            "Zekât ve sadaka",
+            "Zekât ve sadakanın faydaları",
+            "Hz. Şuayb",
+            "Maûn suresi ve anlamı",
+            "Din, birey ve toplum"
+          ],
+          "ozet": {
+            "dosya": "8-sinif-din-kulturu-1-donem-2-yazili-konu-ozeti",
+            "sayfa": 11,
+            "pratik": 48
+          },
+          "yuz": {
+            "dosya": "8-sinif-din-kulturu-1-donem-2-yazili-100-soruda",
+            "cevap": "din-8-1d2y-100"
           }
         }
       ],
