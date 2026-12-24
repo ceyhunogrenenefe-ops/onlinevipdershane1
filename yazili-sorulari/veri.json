@@ -455,7 +455,173 @@
             "pratik": 14
           }
         }
-      ]
+      ],
+      "meb": {
+        "kaynak": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum",
+        "girisli": [
+          5,
+          6,
+          7
+        ],
+        "dersler": [
+          {
+            "sinif": 9,
+            "ders": "Biyoloji",
+            "sayfa": 15,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/f6f20f2a-7209-4f96-ae3b-ad1228002ad5/pdf.pdf"
+          },
+          {
+            "sinif": 9,
+            "ders": "Coğrafya",
+            "sayfa": 8,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/72d8d4cb-4b2e-4c5d-a78b-d479b3fbc574/pdf.pdf"
+          },
+          {
+            "sinif": 9,
+            "ders": "Fizik",
+            "sayfa": 12,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/0a6a1f18-9630-4766-894e-533074f7b040/pdf.pdf"
+          },
+          {
+            "sinif": 9,
+            "ders": "İngilizce",
+            "sayfa": 14,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/e4f2a73f-829f-4d44-8841-422819bb8c8e/pdf.pdf"
+          },
+          {
+            "sinif": 9,
+            "ders": "Kimya",
+            "sayfa": 14,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/d0513c4d-59c7-4493-a978-64694429279e/pdf.pdf"
+          },
+          {
+            "sinif": 9,
+            "ders": "Matematik",
+            "sayfa": 17,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/d05a15ab-74d5-468b-b246-e01de933ddb8/pdf.pdf"
+          },
+          {
+            "sinif": 9,
+            "ders": "Tarih",
+            "sayfa": 10,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/f816649c-f306-4b7f-83d8-ee2ff5b78bab/pdf.pdf"
+          },
+          {
+            "sinif": 9,
+            "ders": "Edebiyat",
+            "sayfa": 7,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/9ee1fc02-bd6d-4bc2-9331-4467e3266fcb/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "Biyoloji",
+            "sayfa": 14,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/30ce8e8e-cb21-41fa-9cfa-5f85cdd4021c/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "Coğrafya",
+            "sayfa": 12,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/04ac4374-fc07-4855-bb05-e88d0b77160c/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "Felsefe",
+            "sayfa": 11,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/5bc1a853-11aa-422f-bac0-2f64be440dd0/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "Fizik",
+            "sayfa": 15,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/4c985452-e3e5-4d09-850f-bdecea315742/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "İngilizce",
+            "sayfa": 15,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/ce9a6ad5-e7da-4bbe-92b6-900993019cca/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "Kimya",
+            "sayfa": 14,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/57cb6bb2-701b-4357-8842-70f5361d5611/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "Matematik",
+            "sayfa": 16,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/82d94624-840e-49b0-bbdb-9101a18e60e3/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "Tarih",
+            "sayfa": 10,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/ff8f938e-010a-47d7-8397-57ad939cc99e/pdf.pdf"
+          },
+          {
+            "sinif": 10,
+            "ders": "Edebiyat",
+            "sayfa": 9,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/68e6d7ca-a681-44e6-8aac-dc3b6a6c49eb/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "Biyoloji",
+            "sayfa": 14,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/3604013b-b92d-4c6f-b1b7-c460a3529ae2/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "Coğrafya",
+            "sayfa": 9,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/5663ecfb-904e-456d-a336-60785d481e2c/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "Felsefe",
+            "sayfa": 11,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/855068f6-a6c2-41aa-b389-d09facd603bb/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "Fizik",
+            "sayfa": 13,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/322709cd-1917-4293-818e-f51a1805c557/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "İngilizce",
+            "sayfa": 9,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/71d3a7bc-0703-4e92-93eb-bc437709e4a0/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "Kimya",
+            "sayfa": 11,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/02a3d0ee-c5ae-4b7a-b74a-b9716af9d74a/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "Matematik",
+            "sayfa": 18,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/f5db5bae-3e58-4cc6-ac06-53dc0b7ba933/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "Tarih",
+            "sayfa": 10,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/778f97e6-cbf5-4ad8-bcb5-713f4645829d/pdf.pdf"
+          },
+          {
+            "sinif": 11,
+            "ders": "Edebiyat",
+            "sayfa": 10,
+            "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/18b077e5-0f9a-4e16-9e90-80af6344cd30/pdf.pdf"
+          }
+        ]
+      }
     }
   ]
 }
