@@ -165,7 +165,7 @@ function kart(d, s, ilk) {
 <details><summary>Konular</summary><ul>${s.konular.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></details>
 <div class="ys-dugme">${ozet ? `<a class="ys-b" href="/${ozet}" download aria-label="${esc(ad)} konu özetini indir">Konu özeti</a>` : ''}<a class="ys-b ana" href="/${kok}.pdf" download aria-label="${esc(ad)} sorularını indir">Sorular</a><a class="ys-b" href="/${cevap}" download aria-label="${esc(ad)} cevap anahtarını indir">Cevaplar</a></div>
 <a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">${s.video ? 'Çözümlere ve videolara bak' : 'Çözümlere ekrandan bak'}</a>${s.yuz ? `
-<p class="ys-yuz">100 Soruda ${esc(s.ders)}: <a href="/assets/yazili-sorulari/${d.id}/${s.yuz.dosya}.pdf" download aria-label="${esc(ad)} 100 soruluk seti indir">Sorular</a> · <a href="/cevap/${s.yuz.cevap}" aria-label="${esc(ad)} 100 soruluk setin çözümleri">Çözümler</a></p>` : ''}
+<p class="ys-yuz">100 soruluk çalışma: <a href="/assets/yazili-sorulari/${d.id}/${s.yuz.dosya}.pdf" download aria-label="${esc(ad)} 100 soruluk seti indir">Sorular</a> · <a href="/cevap/${s.yuz.cevap}" aria-label="${esc(ad)} 100 soruluk setin çözümleri">Çözümler</a></p>` : ''}
 </div>
 </article>`;
 }
