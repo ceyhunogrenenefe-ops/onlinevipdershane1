@@ -1,0 +1,254 @@
+{
+ "cevap": "tur-6-1d2y-100",
+ "konular": [
+  {
+   "bas": 1,
+   "ad": "Söz varlığı",
+   "hatirla": "<strong>Hatırla:</strong> Bilmediğin sözcüğün anlamını <strong>önceki ve sonraki cümlelerdeki ipuçlarından</strong> tahmin et.<br><strong>Örnek:</strong> “Hava ayazdı, nefesimiz donuyordu.” → ayaz: <strong>kuru, keskin soğuk</strong><br><strong>Dikkat:</strong> Tahminini sözcüğün yerine koy ve cümleyi yeniden oku. Anlam bozuluyorsa tahminin yanlıştır."
+  },
+  {
+   "bas": 13,
+   "ad": "Metnin anlamı",
+   "hatirla": "<strong>Hatırla: Yüzey anlam</strong> metinde açıkça yazar. <strong>Derin anlam</strong> sezdirilir; ipucunu bulup sonuç çıkarırsın.<br><strong>Örnek:</strong> “Saatine üçüncü kez baktı.” → Yazmıyor ama anlaşılıyor: <strong>sabırsız, birini bekliyor</strong>.<br><strong>Dikkat:</strong> Çıkarımını mutlaka metindeki bir söz ya da davranışla destekle."
+  },
+  {
+   "bas": 34,
+   "ad": "Görselle iletilen anlam",
+   "hatirla": "<strong>Hatırla:</strong> Önce <strong>ne görüyorum?</strong>, sonra <strong>bununla ne anlatılıyor?</strong> diye sor.<br><strong>Örnek:</strong> Kökleri kitap olan bir ağaç → <strong>Bilgi, büyümenin kaynağıdır.</strong><br><strong>Dikkat:</strong> Grafikte eksenlerin neyi gösterdiğini, krokide yön okunu önce incele."
+  },
+  {
+   "bas": 42,
+   "ad": "Karşılaştırma ve sınıflandırma",
+   "hatirla": "<strong>Hatırla: Karşılaştırma:</strong> aynı yönden benzerlik ve fark. <strong>Sınıflandırma:</strong> tek bir ölçüte göre gruplama ve adlandırma.<br><strong>Örnek:</strong> Kedi ile balık: <strong>İkisi de</strong> hayvandır. Kedi karada, balık <strong>ise</strong> suda yaşar.<br><strong>Dikkat:</strong> Bir sınıflandırmada tek ölçüt kullan; ölçütü değiştirirsen gruplar da değişir."
+  },
+  {
+   "bas": 57,
+   "ad": "Bilgilendirici metin",
+   "hatirla": "<strong>Hatırla:</strong> Düşünceyi geliştirme yolları: <strong>tanımlama, örneklendirme, karşılaştırma, benzetme, sayısal verilerden yararlanma, tanık gösterme.</strong><br><strong>Örnek:</strong> “Nüfusun yüzde 60’ı kentte yaşıyor.” → <strong>sayısal verilerden yararlanma</strong><br><strong>Dikkat:</strong> Anahtar kelime, çıkarılınca konunun eksik kaldığı kelimedir. Verilen örnekler anahtar kelime değildir."
+  },
+  {
+   "bas": 65,
+   "ad": "Şiirin biçim özellikleri",
+   "hatirla": "<strong>Hatırla:</strong> Şiirin her satırı <strong>dize</strong> (mısra), dört dizelik bölümü <strong>dörtlüktür</strong>. Dizelerdeki hece sayısı eşitse şiir <strong>hece ölçüsüyle</strong> yazılmıştır.<br><strong>Örnek:</strong> “Gel gidelim uzaklara” → Gel / gi-de-lim / u-zak-la-ra: <strong>8 hece</strong><br><strong>Dikkat:</strong> Bir dizede kaç ünlü varsa o kadar hece vardır."
+  },
+  {
+   "bas": 75,
+   "ad": "Yazma",
+   "hatirla": "<strong>Hatırla: Planla, yaz, denetle.</strong> Önce ne isteniyor (hikâye, karşılaştırma, yorum…) onu belirle.<br><strong>Örnek:</strong> Yorum yazarken: <strong>görüşüm + nedeni + örneği</strong><br><strong>Dikkat:</strong> İstenen cümle sayısını say. Bitirince yazım ve noktalamayı denetle."
+  },
+  {
+   "bas": 93,
+   "ad": "Yazım ve noktalama",
+   "hatirla": "<strong>Hatırla:</strong> Bağlaç olan <strong>de, ki</strong> ve soru eki <strong>mi</strong> ayrı yazılır. Ek olan <strong>-de, -ki</strong> bitişik yazılır.<br><strong>Örnek:</strong> “Ben <strong>de</strong> geldim.” (bağlaç) – “Defter ben<strong>de</strong> kaldı.” (ek)<br><strong>Dikkat:</strong> “De”yi cümleden çıkar: Cümle bozulmuyorsa bağlaçtır, ayrı yazılır."
+  }
+ ],
+ "metinler": [
+  {
+   "ilk": 1,
+   "son": 3,
+   "html": "<div class=\"ok\"><b class=\"kb\">Mavi Kuşlu Kilim</b><p>Babaannem köyün en <strong>mahir</strong> dokumacısıydı. Parmakları ipliklerin arasında öyle hızlı ve düzgün gezinirdi ki komşular kilimini ona dokutmak için sıraya girerdi. Her kilimin köşesine küçük, mavi bir kuş işlerdi. Bu kuş onun <strong>emaresiydi</strong>; gören herkes kilimin kimin elinden çıktığını hemen anlardı. Bir gün tezgâhı bana bıraktı. İlk sırayı eğri dokudum, ipi koparıp söylendim. Babaannem güldü: “İpin de <strong>nazını çekeceksin</strong>, kızım.”</p></div>"
+  },
+  {
+   "ilk": 6,
+   "son": 8,
+   "html": "<div class=\"ok\"><b class=\"kb\">Dağdaki Bekçi</b><p>Gözlem evinin bekçisi Nuri Bey, kışın üç ay boyunca dağda yalnız yaşıyordu. Kasabayla tek <strong>irtibatı</strong> küçük bir telsizdi; telsiz susunca kimseyle konuşamıyordu. Güz biterken <strong>erzağını</strong> depoya taşır, unu, bulguru, kuru meyveyi raflara dizerdi. İlk kar düşünce yol kapanır, aşağıdan hiçbir şey gelmezdi. Bir gece fırtına çatıyı uçurdu. Nuri Bey <strong>pes etmedi</strong>, sabaha kadar tahta çaktı. Gün doğduğunda elleri su toplamıştı, ama çatı yerindeydi.</p></div>"
+  },
+  {
+   "ilk": 13,
+   "son": 16,
+   "html": "<div class=\"ok\"><b class=\"kb\">Vadiyi Aşan Islık</b><p>Giresun’un Kuşköy köyünde insanlar vadinin bir yanından öbür yanına ıslıkla haber verir. Evler dik yamaçlara dağılmıştır; ıslık, insan sesinden daha uzağa ulaşır. Köylüler parmaklarını, dillerini ve dudaklarını kullanarak Türkçe sözleri ıslığa çevirir. Cep telefonu yaygınlaşınca ıslık dilini bilenler azaldı. Bu dil 2017’de UNESCO’nun acil koruma gerektiren kültürel miras listesine alındı. Köyde bu dil için şenlik düzenlenir, çocuklar burada büyüklerinden yeni ıslıklar öğrenir.</p></div>"
+  },
+  {
+   "ilk": 17,
+   "son": 22,
+   "html": "<div class=\"ok\"><b class=\"kb\">Koro Defteri</b><p>Koronun provası başlıyordu. Defne, öndeki sandalyenin boş olduğunu gördü. Orası Arda’nın yeriydi. Arda bir haftadır öğle yemeğini tek başına yiyor, teneffüste pencerenin önünden ayrılmıyordu. Defne provadan sonra onu kütüphanede buldu. Masasında başka bir şehrin haritası duruyordu. “Taşınıyoruz.” dedi Arda. “Konsere çıksam ne olacak, nasıl olsa gideceğim.” Defne koro defterinin son sayfasını açtı. Sayfada yirmi üç imza ve boş bırakılmış bir satır vardı.</p></div>"
+  },
+  {
+   "ilk": 23,
+   "son": 26,
+   "html": "<div class=\"ok\"><b class=\"kb\">Buzun İçindeki Ambar</b><p>Norveç’in Svalbard Takımadaları’nda, bir dağın içine kazılmış büyük bir tohum deposu vardır. 2008’de açılan depoda birçok ülkeden gelen tohumlar eksi 18 derecede saklanır. Tohumu gönderen ülke, onun sahibi olarak kalır. Savaş, sel ya da hastalık bir bölgedeki ekinleri yok ederse o bölgenin tohumları buradan geri alınabilir. Elektrik kesilse bile dağın içi uzun süre donmuş kalır. Bu depo için en güzel haber, kapısının telaşla açılmamasıdır.</p></div>"
+  },
+  {
+   "ilk": 27,
+   "son": 30,
+   "html": "<div class=\"ok\"><b class=\"kb\">Haberci</b><p>1920 kışında bir gece kasabanın telgraf hattı sustu. Telgrafçı Rıfat Efendi, Ankara’ya gidecek haberi kâğıda yazıp ceketinin astarına dikti. Kar diz boyuydu. On iki kilometre ötedeki istasyona doğru yürümeye başladı. Yolda bir değirmenci onu içeri çağırdı: “Sabahı bekle.” Rıfat Efendi çayını ayakta içti. “Haber bekleyen uyumaz.” dedi ve karanlığa karıştı. Gün ağarırken istasyonun telgrafı tıkırdamaya başladı.</p></div>"
+  },
+  {
+   "ilk": 31,
+   "son": 33,
+   "html": "<div class=\"ok\"><b class=\"kb\">Merdivendeki Mumlar</b><p>Üçüncü kata yeni bir aile taşındı. Türkçe bilmiyorlardı. İlk hafta kimse kapılarını çalmadı; asansörde herkes telefonuna baktı. Bir akşam elektrik kesildi. Ailenin kızı Lina, yanan mumlarla merdivene çıktı. Kat kat inip her kapının önüne bir mum bıraktı. On dakika sonra bütün kapılar açıktı. O gece merdivenlerde çay içildi, çok az söz söylendi. Ertesi sabah üçüncü katın kapısında bir tabak börek duruyordu. Yanındaki kâğıtta yalnızca bir mum resmi vardı.</p></div>"
+  },
+  {
+   "ilk": 34,
+   "son": 35,
+   "html": "<div class=\"ok\"><b class=\"kb\">Afiş</b><img src=\"{S}/tur-6-1d2y-100-m34.svg\" alt=\"İki uçurumun arasında köprü olmuş açık kitap; iki yanda birbirine uzanan iki kişi\" width=\"244\" height=\"116\" loading=\"lazy\"></div>"
+  },
+  {
+   "ilk": 36,
+   "son": 37,
+   "html": "<div class=\"ok\"><b class=\"kb\">6-B sınıfında bir anket: “Uzaktaki büyüklerinle en çok nasıl görüşüyorsun?”</b><img src=\"{S}/tur-6-1d2y-100-m36.svg\" alt=\"Sütun grafiği: yüz yüze 9, telefon 12, görüntülü 6, mektup 3 öğrenci\" width=\"244\" height=\"132\" loading=\"lazy\"><p>Dikey eksen: öğrenci sayısı. Her öğrenci bir cevap vermiştir.</p></div>"
+  },
+  {
+   "ilk": 38,
+   "son": 39,
+   "html": "<div class=\"ok\"><b class=\"kb\">Karikatür</b><img src=\"{S}/tur-6-1d2y-100-m38.svg\" alt=\"Aynı bankta yan yana oturan iki kişi telefonla yazışıyor: “Neredesin?” “Parktayım!”\" width=\"244\" height=\"120\" loading=\"lazy\"></div>"
+  },
+  {
+   "ilk": 42,
+   "son": 44,
+   "html": "<div class=\"ok\"><b class=\"kb\">Sıcağın ve Soğuğun Ustaları</b><p>Deve ile imparator penguen çok farklı iki dünyada yaşar. Devenin yurdu gündüzleri kavrulan çöldür, penguenin yurdu dondurucu Antarktika. İkisi de yaşadığı yere uyum sağlamıştır. Deve hörgücünde yağ depolar, günlerce yemeden yürüyebilir. Penguenin de derisinin altında kalın bir yağ tabakası vardır; erkek penguen kuluçkadayken haftalarca bir şey yemez. Deve, kum fırtınasında burun deliklerini kapatır. Penguenler ise kar fırtınasında birbirine sokulup ısınır.</p></div>"
+  },
+  {
+   "ilk": 45,
+   "son": 46,
+   "html": "<div class=\"ok\"><b class=\"kb\">Dedemin Sandığı</b><p>Tavan arasındaki sandığı dedemle açtık. En üstte sararmış bir gazete ile iki mektup vardı. Altından bir kaval, bir def ve küçük bir bağlama çıktı. En dipte topaç, misketler ve tahta bir at duruyordu. Dedem bağlamayı eline alınca gözleri parladı: “Bunun her teli bir yaz akşamı.”</p></div>"
+  },
+  {
+   "ilk": 48,
+   "son": 49,
+   "html": "<div class=\"ok\"><b class=\"kb\">Kale Gezisi</b><p>Sınıf, kale gezisine çıkıyordu. Mert çantasını bir gün önceden hazırlamış, içine su, şapka ve harita koymuştu. Kaan ise sabah eline geçeni çantaya doldurmuştu. Kalede Mert bütün tabelaları okudu, defterine notlar aldı. Kaan burçlara çıktı, uzun uzun ovayı seyretti, gördüklerinin resmini çizdi. Öğleyin Mert suyunu Kaan’la, Kaan ekmeğini Mert’le paylaştı. Dönüşte ikisi de aynı şeyi söyledi: “Bir daha gelelim.”</p></div>"
+  },
+  {
+   "ilk": 50,
+   "son": 51,
+   "html": "<div class=\"ok\"><b class=\"kb\">Altı Araçlı Yolculuk</b><p>Selin yolculuğuna bisikletle başladı. Kıyıda bir yelkenliye bindi, küçük adaya sandalla çıktı. Başkentte tramvayla dolaştı. Son gün şehri sıcak hava balonundan seyretti, evine uçakla döndü.</p></div>"
+  },
+  {
+   "ilk": 52,
+   "son": 53,
+   "html": "<div class=\"ok\"><b class=\"kb\">Aynı Gece, İki Yazı</b><p><strong>Metin 1:</strong> Erzurum’da dün gece başlayan kar, sabaha kadar 40 santimetreye ulaştı. Birçok köy yolu kapandı, okullar bir gün tatil edildi. Ekipler yolları açmak için çalışıyor.<br><strong>Metin 2:</strong> Sevgili günlük, sabah pencereyi açtım, dünya bembeyaz bir deftere dönmüş! Okul yokmuş. Sokağa koştuk, kocaman bir kardan adam yaptık. Burnum kızardı ama bugün yılın en güzel günüydü.</p></div>"
+  },
+  {
+   "ilk": 54,
+   "son": 55,
+   "html": "<div class=\"ok\"><b class=\"kb\">Kâğıt mı, Ekran mı?</b><p><strong>Metin 1:</strong> Kâğıt kitabın sayfasını çevirmeyi seviyorum. Kokusu beni mutlu ediyor. Üstelik pili bitmez, güneşte de rahatça okunur. Okuma alışkanlığı kazanmak isteyen, işe kâğıt kitapla başlamalı.<br><strong>Metin 2:</strong> Küçücük bir cihaza yüzlerce kitap sığıyor. Yazıyı büyütebildiği için gözü iyi görmeyenler de okuyabiliyor. Bence ekrandan okumak çok eğlenceli. Herkes okusun istiyorsak e-kitabı yaygınlaştırmalıyız.</p></div>"
+  },
+  {
+   "ilk": 57,
+   "son": 60,
+   "html": "<div class=\"ok\"><b class=\"kb\">Denizin Kalabalık Şehri</b><p>Mercan resifleri, denizin altındaki kalabalık şehirler gibidir. Mercan, küçük deniz hayvanlarının bir araya gelerek oluşturduğu topluluktur. Resifler deniz tabanının yüzde birinden azını kaplar; buna karşın deniz canlılarının yaklaşık dörtte biri burada barınır. Palyaço balığı, denizatı ve deniz yıldızı resiflerde yaşayan canlılardandır. Deniz suyu çok ısınınca mercanlar rengini kaybeder. Beyazlaşan mercan iyileşemezse resifteki yaşam da söner.</p></div>"
+  },
+  {
+   "ilk": 61,
+   "son": 63,
+   "html": "<div class=\"ok\"><b class=\"kb\">Dilimiz Bir Ağaç</b><p>(I) Dil, insanların duygu ve düşüncelerini birbirine aktarmasını sağlayan anlaşma aracıdır. (II) Yaşayan bir ağaç gibi yeni sürgünler verir, eski yapraklarını döker. (III) Atatürk, dilimize sahip çıkmanın önemini şöyle anlatır: “Ülkesini, yüksek istiklalini korumasını bilen Türk milleti, dilini de yabancı diller boyunduruğundan kurtarmalıdır.” (IV) Bunun için “link” yerine “bağlantı”, “selfie” yerine “özçekim” diyebiliriz.</p></div>"
+  },
+  {
+   "ilk": 65,
+   "son": 67,
+   "html": "<div class=\"ok\"><b class=\"kb\">Rüzgârın Postası</b><p>Rüzgâr çaldı kapımı,  Baktım sarı satıra,<br>Elinde kuru yaprak.  Üstünde ince damar.<br>Dedi: “Güz mektubu bu,  Her çizgi bir yol gibi<br>Oku, sonra bana bak.”  Uzanır köye kadar.</p></div>"
+  },
+  {
+   "ilk": 68,
+   "son": 70,
+   "html": "<div class=\"ok\"><b class=\"kb\">Kâğıt Gemi</b><p>Bir gemi yaptım kâğıttan, Suya bıraktım usulca,<br>Yelkeni bulut beyazı.  Dalga aldı, gezdirdi hep.<br>Götürür beni uzağa,  Sınır sormadı denizler,<br>Güvertesinde bir yazı.  Selam götürmek tek sebep.</p></div>"
+  },
+  {
+   "ilk": 72,
+   "son": 74,
+   "html": "<div class=\"ok\"><b class=\"kb\">Göğün Yeri</b><p>Bir sabah uyandı bozkırda rüzgâr,<br>Dağ taş dinledi bu gür, yeni sesi.<br>Yollar birleşti, sustu eski korku;<br>Yüksel ey al bayrak, gök senin yerin.<br>Nineler heybede umut taşıdı,<br>Çocuklar karanlığa mum yaktılar.<br>Bu toprak bir daha boyun eğmedi;<br>Yüksel ey al bayrak, gök senin yerin.</p></div>"
+  }
+ ],
+ "sorular": [
+  "<p>“Mahir” sözcüğünün anlamını metindeki ipuçlarından tahmin ediniz.</p>",
+  "<p>“Emare” sözcüğü metinde hangi anlamda kullanılmıştır? Bunu hangi sözlerden anladınız?</p>",
+  "<p>Babaanne, “İpin de nazını çekeceksin.” sözüyle torununa ne öğütlüyor?</p>",
+  "<p>“Yaz” sözcüğünü iki cümlede, birbirinden tamamen farklı iki anlamda kullanınız.</p>",
+  "<p>Altı çizili sözcüklerin eş anlamlılarını sırasıyla yazınız.</p><div class=\"ok\"><p>Gezginler <u>çetin</u> bir yolculuktan sonra bizim köyde <u>konakladı</u>. Dedem o geceyi hâlâ <u>anımsıyor</u>.</p></div>",
+  "<p>Nuri Bey’in kasabayla tek “irtibatı” telsizdir.</p><ol><li>“İrtibat” sözcüğünün anlamını tahmin ediniz. <small>(3 puan)</small></li><li>Bu tahmini destekleyen bir ipucunu metinden yazınız. <small>(3 puan)</small></li><li>Sözcüğü anlamına uygun bir cümlede kullanınız. <small>(4 puan)</small></li></ol>",
+  "<p>Bir öğrenci, “Erzak, kışın yakılan odun demektir.” diyor.</p><ol><li>Öğrencinin yanıldığını gösteren kanıtı metinden yazınız. <small>(4 puan)</small></li><li>“Erzak” sözcüğünün doğru anlamını yazınız. <small>(3 puan)</small></li><li>Nuri Bey’in erzağına siz iki şey ekleyiniz. <small>(3 puan)</small></li></ol>",
+  "<p>Metindeki “pes etmedi” sözünün yerine aynı anlamı veren iki sözcük yazınız. Nuri Bey’in hangi davranışı pes etmediğini gösterir?</p>",
+  "<p>Kalıp sözler belirli durumlarda söylenir.</p><table><tr><th>Durum</th><th>Kalıp söz</th></tr><tr><td>Komşunuz yeni evine taşındı.</td><td></td></tr><tr><td>Bahçıvan bahçede çalışıyor.</td><td></td></tr><tr><td>Arkadaşınız ayağını burktu.</td><td></td></tr></table><ol><li>Tablodaki her duruma uygun bir kalıp söz yazınız. <small>(6 puan)</small></li><li>Bu sözlerden birini iki kişinin kısa konuşması içinde kullanınız. <small>(4 puan)</small></li></ol>",
+  "<p>Emre iki yıldır güzel gitar çalıyordu. Yaz boyunca gitarını eline almadı. Okul açılınca en kolay şarkıda bile parmakları dolaştı. Öğretmeni ona, “<strong>İşleyen demir ışıldar</strong>, Emre.” dedi.</p><ol><li>Bu atasözünün anlamını yazınız. <small>(3 puan)</small></li><li>Öğretmen bu atasözünü neden söylemiştir? <small>(4 puan)</small></li><li>Bu atasözünün kullanılabileceği başka bir durum yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Parçayı okuyunuz.</p><div class=\"ok\"><p>Şampiyon güreşçi ödül törenine eski ceketiyle geldi. Kendisini öven konuşmayı yarıda kesti, “Bu madalyada hocalarımın payı benimkinden büyük.” dedi. Salondakiler onun <strong>mütevazı</strong> hâline hayran kaldı.</p></div><ol><li>“Mütevazı” sözcüğünün anlamını tahmin ediniz. <small>(3 puan)</small></li><li>Bu anlama ulaştıran iki davranışı yazınız. <small>(4 puan)</small></li><li>Mütevazı olmayan bir sporcunun söyleyebileceği bir cümle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>“Kök salmak” sözü iki cümlede farklı anlamlarda kullanılmıştır.</p><div class=\"ok\"><p><strong>1. cümle:</strong> Fidan, yamacın taşlı toprağına kök saldı.<br><strong>2. cümle:</strong> Göçmen aile bu kasabada kök saldı.</p></div><ol><li>Sözün her cümledeki anlamını yazınız. <small>(4 puan)</small></li><li>İki anlam arasındaki benzerliği açıklayınız. <small>(3 puan)</small></li><li>Sözü ikinci anlamıyla başka bir cümlede kullanınız. <small>(3 puan)</small></li></ol>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Köylüler haberleşmek için neden ıslığı seçmiştir? <small>(4 puan)</small></li><li>Sözleri ıslığa çevirirken nelerden yararlanırlar? <small>(3 puan)</small></li><li>Islık dili hangi yıl miras listesine alınmıştır? <small>(3 puan)</small></li></ol>",
+  "<p>Islık dilini bilenlerin azalmasına ne yol açmıştır?</p>",
+  "<p>Çocuklar yeni ıslıkları nerede ve kimden öğrenmektedir?</p>",
+  "<p>Islık dilinin “acil koruma gerektiren” bir listeye alınması bu dilin durumu hakkında ne düşündürüyor?</p>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Arda konsere çıkmayı neden gereksiz buluyor? <small>(4 puan)</small></li><li>Defne, Arda’yı nerede buluyor? <small>(3 puan)</small></li><li>Arda’nın masasında ne vardır? <small>(3 puan)</small></li></ol>",
+  "<p>Bütün koro üyeleri birer imza atacaksa koroda Arda ile birlikte kaç öğrenci vardır? Nasıl anladınız?</p>",
+  "<p>Arda’nın son bir haftadaki davranışlarında görülen iki değişikliği yazınız.</p>",
+  "<p>Defterin son sayfasında boş bir satır vardır.</p><ol><li>Bu satır kimin için bırakılmıştır? <small>(3 puan)</small></li><li>Defne defteri Arda’ya neden göstermiştir? <small>(4 puan)</small></li><li>Arda “Nasıl olsa gideceğim.” derken ne hissediyor? <small>(3 puan)</small></li></ol>",
+  "<p>Metnin bütününden yararlanınız.</p><ol><li>Defne’nin bir kişilik özelliğini yazınız, bir davranışıyla kanıtlayınız. <small>(4 puan)</small></li><li>Haritanın masada durması Arda’nın aklının nerede olduğunu gösterir? <small>(2 puan)</small></li><li>Metnin ana fikrini bir cümleyle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Sizce Arda bundan sonra ne yapmıştır? Tahmininizi metindeki bir ipucuyla destekleyiniz.</p>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Tohumlar nerede ve kaç derecede saklanır? <small>(4 puan)</small></li><li>Tohumların geri alınmasını gerektirebilecek üç durumu yazınız. <small>(3 puan)</small></li><li>Depo ne zaman açılmıştır? <small>(3 puan)</small></li></ol>",
+  "<p>Deponun sıcak bir ülkede değil de Svalbard’da kurulması hangi yararı sağlar? Metindeki bir cümleyle destekleyiniz.</p>",
+  "<p>Metnin son cümlesini yeniden okuyunuz.</p><ol><li>Kapının telaşla açılması ne anlama gelir? <small>(4 puan)</small></li><li>Yazar bunun olmamasını neden “en güzel haber” sayıyor? <small>(3 puan)</small></li><li>Metnin ana fikrini bir cümleyle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Elif, “Bir ülke tohumlarını bu depoya gönderince onları kaybetmiş olur.” diyor. Metinden yararlanarak Elif’in hatasını düzeltiniz.</p>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Rıfat Efendi neden yürümek zorunda kalmıştır? <small>(4 puan)</small></li><li>Haberi nerede taşımıştır? <small>(2 puan)</small></li><li>Yolculuğu güçleştiren iki şeyi yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Doğrudan söylenmeyen anlamları bulunuz.</p><ol><li>Rıfat Efendi çayını neden ayakta içmiştir? <small>(3 puan)</small></li><li>Haberi neden astarın içine dikmiş olabilir? <small>(4 puan)</small></li><li>Değirmenci nasıl bir insandır? Davranışıyla gösteriniz. <small>(3 puan)</small></li></ol>",
+  "<p>Metnin son cümlesinden hangi sonuç çıkar?</p>",
+  "<p>Rıfat Efendi’nin sözünü ve yaptıklarını birlikte düşününüz.</p><ol><li>“Haber bekleyen uyumaz.” sözüyle ne anlatmak istiyor? <small>(3 puan)</small></li><li>Rıfat Efendi’nin iki kişilik özelliğini kanıtlarıyla yazınız. <small>(4 puan)</small></li><li>Bu metin okura hangi duyguyu yaşatmak istiyor? Neden? <small>(3 puan)</small></li></ol>",
+  "<p>Metnin bütününü düşününüz.</p><ol><li>Komşular ilk hafta neden uzak durmuş olabilir? <small>(3 puan)</small></li><li>Kâğıda yazı değil de mum resmi çizilmesinin iki nedenini açıklayınız. <small>(4 puan)</small></li><li>Metnin ana fikrini yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Yazar, “O gece merdivenlerde çay içildi, çok az söz söylendi.” diyor. Sizce “çok az söz söylendi” ayrıntısını neden eklemiştir?</p>",
+  "<p>Komşuların tutumu metin boyunca değişir.</p><ol><li>Komşuların ilk haftaki ve o geceki davranışını birer örnekle yazınız. <small>(4 puan)</small></li><li>Bu değişimi başlatan davranış nedir? <small>(3 puan)</small></li><li>Elektrik kesildiğinde Lina evde kalsaydı ne olurdu? Metne dayanarak açıklayınız. <small>(3 puan)</small></li></ol>",
+  "<p>Afişte gördüğünüz üç şeyi yazınız.</p>",
+  "<p>Kitap bu afişte ne görevi görüyor? Afişin iletisini bir cümleyle yazınız.</p>",
+  "<p>Bu grafik, 36 ve 37. sorular içindir. En çok kullanılan görüşme yolu hangisidir? Bu yolu kaç öğrenci seçmiştir?</p>",
+  "<p>Grafiği yorumlayınız.</p><ol><li>Ankete kaç öğrenci katılmıştır? <small>(3 puan)</small></li><li>Telefonu seçenler, görüntülü görüşmeyi seçenlerden kaç kişi fazladır? <small>(3 puan)</small></li><li>Mektubu seçenlerin az olmasının olası bir nedenini yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Balonlar, kişilerin telefonla gönderdiği iletileri göstermektedir.</p><ol><li>Karikatürde şaşırtıcı olan durum nedir? <small>(4 puan)</small></li><li>Çizer neyi eleştiriyor? <small>(4 puan)</small></li><li>Karikatüre uygun bir başlık yazınız. <small>(2 puan)</small></li></ol>",
+  "<p>Çizer bu iki kişiyi ayrı evlerde gösterseydi karikatür aynı iletiyi verir miydi? Neden?</p>",
+  "<p>Kroki, bir mahallenin sokaklarını göstermektedir.</p><img src=\"{S}/tur-6-1d2y-100-40.svg\" alt=\"Kroki: üstte park ve fırın, Lale Sokağı; ortada okul ve kütüphane, Çınar Caddesi; sağ altta müze. Gül ve Defne sokakları dikey; kuzey yukarıda\" width=\"244\" height=\"146\" loading=\"lazy\"><ol><li>Okuldan çıkan birine müzeye giden yolu, sokak adlarını ve yönleri kullanarak tarif ediniz. <small>(5 puan)</small></li><li>Müzeden çıkan Ece, Defne Sokağı’ndan kuzeye yürüyüp Lale Sokağı’nda batıya dönüyor. Gül Sokağı’nı geçince sağında neresi kalır? <small>(3 puan)</small></li><li>Krokideki yön oku silinseydi hangi bilgi eksik kalırdı? <small>(2 puan)</small></li></ol>",
+  "<p>Görseli inceleyiniz.</p><img src=\"{S}/tur-6-1d2y-100-41.svg\" alt=\"Terazide el yazısı mektup hediye paketlerinden ağır basıyor\" width=\"244\" height=\"126\" loading=\"lazy\"><ol><li>Terazinin hangi kefesi daha ağır basıyor? Bunu nereden anladınız? <small>(3 puan)</small></li><li>Gerçekte bir mektup bu paketlerden hafiftir. Çizer teraziyi neden böyle göstermiştir? <small>(4 puan)</small></li><li>Görselin iletisini bir cümleyle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Deve ile penguenin yaşadıkları yerler arasındaki en önemli fark nedir?</p>",
+  "<p>İki hayvanın ortak iki özelliğini metinden bulup yazınız.</p>",
+  "<p>İki hayvanın fırtınadan korunma yollarını karşılaştırınız.</p><ol><li>Deve fırtınada ne yapar? <small>(3 puan)</small></li><li>Penguenler fırtınada ne yapar? <small>(3 puan)</small></li><li>Hangisinin yolu dayanışma gerektirir? Neden? <small>(4 puan)</small></li></ol>",
+  "<p>Sandıktan çıkanları düşününüz.</p><ol><li>Sandıktan çıkanları ne işe yaradıklarını düşünerek üç grupta toplayınız. <small>(6 puan)</small></li><li>Gruplarınızı adlandırınız. <small>(3 puan)</small></li><li>Hangi eşya dedeye eski günlerini hatırlatıyor? <small>(1 puan)</small></li></ol>",
+  "<p>Sandıktan bir akordeon ile bir günlük çıksaydı bunları hangi eşyaların yanına koyardınız? Nedenini yazınız.</p>",
+  "<p>Gezi yazısından alınan cümleleri “kanıtlanabilir bilgi” ve “kişisel görüş” olarak iki gruba ayırınız. Harfleri yazmanız yeterlidir.</p><div class=\"ok\"><p><strong>K:</strong> Kalenin üç kapısı vardır.<br><strong>L:</strong> Bu kale, gördüğüm en büyüleyici yer.<br><strong>M:</strong> Kale bir tepenin üzerindedir.<br><strong>N:</strong> Akşamüstü burada oturmak çok huzur verici.</p></div>",
+  "<p>Mert ile Kaan’ı karşılaştırınız.</p><ol><li>Geziye hazırlanma biçimleri arasındaki fark nedir? <small>(4 puan)</small></li><li>İki arkadaşın ortak iki yönünü yazınız. <small>(4 puan)</small></li><li>Hangisi daha planlıdır? Bir kanıt gösteriniz. <small>(2 puan)</small></li></ol>",
+  "<p>Mert ile Kaan’ın kaleyi tanıma yolları nasıl farklıdır? Cevabınızda “ise” ya da “oysa” kullanınız.</p>",
+  "<p>Metinde altı taşıt geçmektedir.</p><ol><li>Taşıtları gittikleri yere göre üç gruba ayırınız, grupları adlandırınız. <small>(6 puan)</small></li><li>Sandalın yanına metinde olmayan bir taşıt ekleyiniz. <small>(2 puan)</small></li><li>Yaptığınız sınıflandırmanın ölçütünü yazınız. <small>(2 puan)</small></li></ol>",
+  "<p>Bir öğrenci aynı taşıtları şöyle gruplamıştır: “Bisiklet, yelkenli, sandal, balon” ve “tramvay, uçak”. Bu öğrenci hangi ölçütü kullanmıştır?</p>",
+  "<p>İki metni karşılaştırınız.</p><ol><li>İki metnin ortak konusu nedir? <small>(3 puan)</small></li><li>Anlatım bakımından bir fark yazınız. <small>(4 puan)</small></li><li>Her metnin yazılış amacını birer cümleyle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Karın yağması hangi metinde sorun, hangi metinde sevinç kaynağıdır? Her biri için metinden bir söz yazınız.</p>",
+  "<p>İki yazarın görüşünü karşılaştırınız.</p><ol><li>Her yazar neyi savunuyor? <small>(4 puan)</small></li><li>Yazarların birleştiği nokta nedir? <small>(3 puan)</small></li><li>İki yazarın da kabul edebileceği bir öneri yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Yazarlar düşüncelerini gerekçelerle destekliyor.</p><ol><li>İki metindeki gerekçelerden kanıtlanabilir olan üçünü yazınız. <small>(6 puan)</small></li><li>Yalnızca kişisel duygu bildiren iki gerekçeyi yazınız. <small>(2 puan)</small></li><li>Bir okuru ikna etmede hangi tür gerekçe daha güçlüdür? Neden? <small>(2 puan)</small></li></ol>",
+  "<p>Derya’nın ilk ve son günlerini karşılaştırınız.</p><div class=\"ok\"><p>Derya köydeki ilk gününde sessizliğe dayanamadı, kulaklığını hiç çıkarmadı. Sabah horoz uykusunu bölünce kızdı. Yedinci gün horozdan önce uyandı, dereye inip suyu dinledi. Kulaklığı çekmecede unutulmuştu. Şehre dönerken arabanın camını açtı: “Biraz daha duyayım.”</p></div><ol><li>Derya köye karşı ilk gün ve son gün ne hissediyor? <small>(4 puan)</small></li><li>Bu değişimi gösteren iki davranışı yazınız. <small>(4 puan)</small></li><li>Sizce değişimin nedeni nedir? <small>(2 puan)</small></li></ol>",
+  "<p>Metnin üç anahtar kelimesini yazınız.</p>",
+  "<p>“Palyaço balığı” bu metnin anahtar kelimesi olabilir mi? Neden?</p>",
+  "<p>Metnin ilk cümlesinde düşünceyi geliştirme yollarından hangisi kullanılmıştır? Bunu hangi sözcükten anladınız?</p>",
+  "<p>Metinde düşünceyi geliştirme yollarını arayınız.</p><ol><li>Tanımlama yapılan cümleyi bulup hangi soruya cevap verdiğini yazınız. <small>(3 puan)</small></li><li>Sayısal verilerden yararlanılan cümle hangi düşünceyi güçlendiriyor? <small>(4 puan)</small></li><li>Örneklendirme yapılan cümledeki örnekleri yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Numaralı cümlelerde kullanılan düşünceyi geliştirme yollarını yazınız.</p><ol><li>I ve II numaralı cümleler <small>(4 puan)</small></li><li>III numaralı cümle ve bunu nereden anladığınız <small>(4 puan)</small></li><li>IV numaralı cümle <small>(2 puan)</small></li></ol>",
+  "<p>Metnin anahtar kelimelerini düşününüz.</p><ol><li>Metinde geçen üç anahtar kelime yazınız. <small>(3 puan)</small></li><li>Metinde geçmeyen ama içeriği yansıtan bir anahtar kelime öneriniz, nedenini açıklayınız. <small>(4 puan)</small></li><li>Bu kelimelerden ikisini kullanarak metnin konusunu bir cümleyle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>III numaralı cümle metinden çıkarılsaydı yazarın düşüncesi hangi yönden zayıflardı? Açıklayınız.</p>",
+  "<p>Bir öğrenci aşağıdaki metnin anahtar kelimeleri olarak “kervansaray, duvar, ticaret, hayvan” sözcüklerini seçmiştir.</p><div class=\"ok\"><p>Kervansaraylar, ticaret yolları üzerine kurulan konaklama yapılarıydı. Tüccarlar burada geceler, hayvanlarını dinlendirirdi. Kalın duvarlar yolcuları ve mallarını korurdu. Yollar güvenli olunca ticaret de canlanırdı.</p></div><ol><li>Bu seçimde metnin konusunu yansıtmayan iki sözcüğü yazınız. <small>(2 puan)</small></li><li>Bunların yerine iki uygun anahtar kelime öneriniz. <small>(4 puan)</small></li><li>Değişikliğin nedenini açıklayınız. <small>(4 puan)</small></li></ol>",
+  "<p>Rüzgârın söylediği sözler hangi dörtlüğün kaçıncı dizelerindedir?</p>",
+  "<p>Şiirin ilk dizesini hecelerine ayırınız. Bu dizede kaç hece vardır?</p>",
+  "<p>İkinci dörtlükteki dört dizenin hece sayılarını yazınız. Şiir kaçlı hece ölçüsüyle yazılmıştır?</p>",
+  "<p>Bu şiirle aynı düzende yazılan başka bir şiir beş dörtlükten oluşuyor. O şiirde kaç dize vardır?</p>",
+  "<p>Şiirin son dizesini hecelerine ayırarak hece sayısını bulunuz.</p>",
+  "<p>Şiirin üçüncü dizesi yerine “Beni uzaklara götürür” yazıldığını düşününüz.</p><ol><li>Şiir kaçlı hece ölçüsüyle yazılmıştır? <small>(3 puan)</small></li><li>Yeni dize kaç hecelidir? Hecelerine ayırarak gösteriniz. <small>(4 puan)</small></li><li>Bu değişiklik şiirin söyleyişini nasıl etkiler? <small>(3 puan)</small></li></ol>",
+  "<p>Aşağıdaki dörtlük 7’li hece ölçüsüyle yazılmıştır.</p><div class=\"ok\"><p>Akşam indi bahçeye,<br>Kuşlar döndü ………………….. .<br>Ay yükseldi yavaşça,<br>Işık düştü ………………….. .</p></div><ol><li>Boşluklara kaçar heceli sözler gelmelidir? İşlemle gösteriniz. <small>(4 puan)</small></li><li>Boşluklara anlama ve ölçüye uygun sözler yazınız. <small>(4 puan)</small></li><li>Yazdığınız bir dizeyi hecelerine ayırınız. <small>(2 puan)</small></li></ol>",
+  "<p>Şiirin biçimini inceleyiniz.</p><ol><li>İki dörtlükte de tekrarlanan dizeyi yazınız. <small>(3 puan)</small></li><li>Bu tekrar şiire ne katmıştır? <small>(4 puan)</small></li><li>Tekrarlanan dize kaç hecelidir? <small>(3 puan)</small></li></ol>",
+  "<p>Ela, şiirin ilk dizesini şöyle ayırmış ve “10 hece” demiştir:<br><strong>Bir / sa / bah / u / yan / dı / boz / kır / da / rüzgâr</strong></p><ol><li>Ela’nın yanlış ayırdığı sözcük hangisidir? <small>(3 puan)</small></li><li>Dizenin doğru hece sayısını yazınız. <small>(3 puan)</small></li><li>Hece sayısını denetlemek için dizede hangi harfler sayılabilir? Neden? <small>(4 puan)</small></li></ol>",
+  "<p>Şiire üçüncü bir dörtlük eklenecektir. Bu dörtlük de ötekilerle aynı dizeyle bitecektir.</p><ol><li>Bu dörtlüğün ilk iki dizesini, şiirin konusuna ve ölçüsüne uygun olarak yazınız. <small>(6 puan)</small></li><li>Yazdığınız dizeleri hecelerine ayırıp hece sayısını gösteriniz. <small>(4 puan)</small></li></ol>",
+  "<p>“Kapıyı açtığımda karşımda …” cümlesini hiç beklenmeyen bir varlıkla tamamlayınız. Ardından iki cümle daha ekleyiniz.</p>",
+  "<p>Bisiklet ile otobüsü karşılaştıran iki cümle yazınız. Birinde “ikisi de”, ötekinde “ise” kullanınız.</p>",
+  "<p>Etkinlikleri iki gruba ayırınız ve sınıflandırmanızı anlatan iki cümle yazınız.</p><p class=\"kz\"><span>satranç</span><span>yüzme</span><span>yapboz</span><span>koşu</span><span>bulmaca</span><span>basketbol</span></p>",
+  "<p>“Dostluk” kavramıyla ilgili iki cümle yazınız. Birinci cümle tanımlama, ikinci cümle örneklendirme olsun.</p>",
+  "<p>“Kasabanın çocukları, kullanılmayan bir otobüsü gezici kitaplığa dönüştürdü.” Bu haber hakkındaki düşüncenizi, nedenini belirterek iki cümleyle yazınız.</p>",
+  "<p>“Yağmur” ve “kalabalık cadde” için birer benzetme cümlesi yazınız.</p>",
+  "<p>Bir sabah şehirdeki bütün renkler kaybolmuş, her şey griye dönmüştür. Yalnızca sizin kırmızı atkınız rengini korumuştur.</p><ol><li>Hikâyenizde renklerin kaybolma nedenini ve size yardım edecek kişiyi ya da varlığı yazınız. <small>(3 puan)</small></li><li>En az altı cümlelik hikâyenizi yazınız. <small>(7 puan)</small></li></ol>",
+  "<p>Tabloda kütüphane ile genel ağın bazı özellikleri verilmiştir.</p><table><tr><th>Kütüphane</th><th>Genel ağ</th></tr><tr><td>Bilgi verir.</td><td>Bilgi verir.</td></tr><tr><td>Kaynakları uzmanlar seçer.</td><td>Herkes yazı ekleyebilir.</td></tr><tr><td>Belirli saatlerde açıktır.</td><td>Her saat ulaşılabilir.</td></tr></table><ol><li>Tablodan bir benzerlik ve bir fark seçip yazınız. <small>(3 puan)</small></li><li>Bunlardan yararlanarak iki kaynağı karşılaştıran, en az dört cümlelik bir paragraf yazınız. <small>(7 puan)</small></li></ol>",
+  "<p>Okulda duyulan altı ses:</p><p class=\"kz\"><span>zil sesi</span><span>kuş ötüşü</span><span>kahkaha</span><span>kapı gıcırtısı</span><span>rüzgâr uğultusu</span><span>şarkı söyleyen koro</span></p><ol><li>Sesleri kaynağına göre üç gruba ayırınız, grupları adlandırınız. <small>(6 puan)</small></li><li>Sınıflandırmanızı en az üç cümlelik bir paragrafla anlatınız. <small>(4 puan)</small></li></ol>",
+  "<p>“Bir lisan, bir insan; iki lisan, iki insan.”</p><ol><li>Bu atasözünün anlamını yazınız. <small>(3 puan)</small></li><li>Bu düşünceye katılıp katılmadığınızı, bir gerekçe ve bir örnekle en az dört cümlede açıklayınız. <small>(7 puan)</small></li></ol>",
+  "<p>Bir sınıfta 30 öğrenciden 18’i her gün, 9’u haftada birkaç gün kitap okuyor; 3’ü hiç okumuyor. Bu bilgilerden yararlanarak okuma alışkanlığı üzerine üç cümle yazınız.</p><ol><li>Sayısal verilerden yararlanan bir cümle <small>(3 puan)</small></li><li>Karşılaştırma içeren bir cümle <small>(4 puan)</small></li><li>Örneklendirme içeren bir cümle <small>(3 puan)</small></li></ol>",
+  "<p>Okulun kayıp eşya dolabında aylardır bekleyen bir şemsiyesiniz. O günkü günlüğünüzü en az dört cümleyle yazınız.</p>",
+  "<p>Aynı sokağın yaz ve kış hâlini karşılaştıran üç cümle yazınız. Bir cümlede değişmeyen, ikisinde değişen bir özellik bulunsun.</p>",
+  "<p>Mahalledeki yüz yıllık çınar kesilecek, yerine bir market yapılacaktır.</p><ol><li>Bu durumu market sahibinin bakış açısından bir iki cümleyle yorumlayınız. <small>(3 puan)</small></li><li>Aynı durumu, çınarın altında oynayan bir çocuğun bakış açısından yorumlayınız. <small>(3 puan)</small></li><li>Kendi görüşünüzü bir gerekçe ve bir öneriyle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>“Kitap okumanın yararları” konulu bir paragraf yazacaksınız.</p><ol><li>En az beş cümlelik paragrafınızı yazınız. Tanımlama, benzetme, karşılaştırma ve örneklendirmeden en az üçünü kullanınız. <small>(7 puan)</small></li><li>Hangi cümlede hangi yolu kullandığınızı belirtiniz. <small>(3 puan)</small></li></ol>",
+  "<p>Bu hikâyeyi siz sürdüreceksiniz.</p><div class=\"ok\"><p>Müzenin gece bekçisi her gece aynı saatte salonları dolaşırdı. O gece bir tablonun önünde durdu. Çerçeve yerindeydi, ama tablodaki balıkçı yoktu.</p></div><ol><li>Olayı geliştiren en az dört cümle yazınız. <small>(5 puan)</small></li><li>Hikâyeyi okurun beklemediği bir sonla bitiriniz. <small>(5 puan)</small></li></ol>",
+  "<p>Eskiden günlerce beklenen <strong>mektup</strong> ile bugün saniyeler içinde ulaşan <strong>anlık iletiyi</strong> karşılaştıracaksınız.</p><ol><li>Karşılaştırmada kullanacağınız iki ölçüt belirleyiniz. <small>(2 puan)</small></li><li>Bu ölçütlere göre en az beş cümlelik bir karşılaştırma paragrafı yazınız. En az bir benzerliğe de yer veriniz. <small>(8 puan)</small></li></ol>",
+  "<p>Bir kar tanesinin gökten yere inişini, kar tanesinin ağzından anlatan bir dörtlük yazınız.</p><ol><li>Dörtlüğünüzü yazınız. <small>(8 puan)</small></li><li>Dörtlüğünüze içeriğine uygun bir başlık koyunuz. <small>(2 puan)</small></li></ol>",
+  "<p>Cümledeki büyük harf yanlışlarını düzelterek cümleyi yeniden yazınız.</p><div class=\"ok\"><p>geçen yaz Van gölü’nü ve ishak paşa Sarayı’nı gezdik.</p></div>",
+  "<p>Üç cümlede ayrı yazılması gereken bir söz bitişik yazılmıştır. Yalnızca bu bölümleri düzelterek yazınız.</p><div class=\"ok\"><p><strong>K:</strong> Bu akşam sende bize gel.<br><strong>L:</strong> Öyle yoruldumki hemen uyudum.<br><strong>M:</strong> Yarın gelecekmisin?</p></div>",
+  "<p>Kutucuklara gelmesi gereken noktalama işaretlerini sırasıyla yazınız.</p><div class=\"ok\"><p>Sabah pazardan şunları aldık ☐ domates, biber, soğan.<br>Eyvah ☐ Otobüsü kaçırdık.<br>Kapıyı açtı ☐ içeri baktı, sessizce çıktı.</p></div>",
+  "<p>Kısa çizgi, aşağıdaki iki örnekte hangi anlamı vermek için kullanılmıştır?</p><div class=\"ok\"><p>Ankara-Konya treni<br>Müze 09.00-17.00 saatlerinde açıktır.</p></div>",
+  "<p>“Sepete elma, armut, üzüm ____ çantaya defter, kalem, silgi koydum.”</p><ol><li>Boşluğa hangi noktalama işareti gelmelidir? <small>(3 puan)</small></li><li>Neden virgül yeterli değildir? <small>(3 puan)</small></li><li>Bu işareti aynı görevde kullandığınız bir cümle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Aşağıdaki parçada yazım ve noktalama yanlışları vardır.</p><div class=\"ok\"><p>29 ekim sabahı elif pencereye koştu annesine seslendi “Bayrağı asalımmı” annesi de gülümsedi.</p></div><ol><li>Sekiz yanlışı düzelterek parçayı yeniden yazınız. <small>(8 puan)</small></li><li>“annesi de” sözündeki “de” neden ayrı yazılmıştır? <small>(2 puan)</small></li></ol>",
+  "<p>Üç cümlede “ki” ve “de” yanlış yazılmıştır.</p><div class=\"ok\"><p><strong>K:</strong> Masada ki kitap seninki mi?<br><strong>L:</strong> Bir baktımki kar yağıyor.<br><strong>M:</strong> Oda bizimle sinemaya gelecek.</p></div><ol><li>Yanlış yazılan sözleri düzelterek yazınız. <small>(6 puan)</small></li><li>M cümlesindeki sözün yanlış yazılması anlamı nasıl değiştiriyor? <small>(2 puan)</small></li><li>“Seninki” sözündeki “-ki” neden bitişik yazılır? <small>(2 puan)</small></li></ol>",
+  "<p>Aynı sözcükler, iki farklı cümle:</p><div class=\"ok\"><p><strong>1. cümle:</strong> Genç kaptana el salladı.<br><strong>2. cümle:</strong> Genç, kaptana el salladı.</p></div><ol><li>Her cümlede “genç” olan kimdir? Açıklayınız. <small>(6 puan)</small></li><li>Virgülün anlamı böyle değiştirdiği bir cümle çifti de siz yazınız. <small>(4 puan)</small></li></ol>"
+ ]
+}

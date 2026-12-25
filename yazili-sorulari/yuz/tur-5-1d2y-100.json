@@ -1,0 +1,244 @@
+{
+ "cevap": "tur-5-1d2y-100",
+ "konular": [
+  {
+   "bas": 1,
+   "ad": "Sözcüğün anlamı ve söz varlığı",
+   "hatirla": "<strong>Hatırla:</strong> Bilmediğin sözcüğün ipucunu aynı cümlede ve komşu cümlelerde ara. Tahminini sözcüğün yerine koyup dene.<br><strong>Örnek:</strong> “Mağara <strong>loştu</strong>, duvarları zor seçtik.” Loş: <strong>az aydınlık</strong>.<br><strong>Dikkat:</strong> Deyimler sözcük sözcük açıklanmaz; bir bütün olarak anlam taşır."
+  },
+  {
+   "bas": 13,
+   "ad": "Metin ve anahtar kelimeler",
+   "hatirla": "<strong>Hatırla:</strong> Kim, ne, nerede, ne zaman, nasıl, neden sorularının cevabı metinde <strong>açıkça</strong> yazar. <strong>Anahtar kelime</strong>, metnin konusunu taşıyan sözcüktür.<br><strong>Örnek:</strong> “Pencereyi kapattı, çünkü üşümüştü.” Neden kapattı? <strong>Üşüdüğü için.</strong><br><strong>Dikkat:</strong> Bildiğini değil, metinde yazanı cevapla."
+  },
+  {
+   "bas": 26,
+   "ad": "Görsel okuma ve sınıflandırma",
+   "hatirla": "<strong>Hatırla:</strong> Görselde önce <strong>gördüğünü</strong>, sonra <strong>anlatılanı</strong> bul. Sınıflandırırken <strong>tek ölçüt</strong> seç ve her gruba ad ver.<br><strong>Örnek:</strong> Papatya, lale, gül: <strong>çiçekler</strong>. Ispanak, pırasa: <strong>sebzeler</strong>.<br><strong>Dikkat:</strong> Grup adı, gruptaki her şeyi kapsamalıdır."
+  },
+  {
+   "bas": 39,
+   "ad": "Hikâye unsurları ve hikâye yazma",
+   "hatirla": "<strong>Hatırla:</strong> Hikâyenin unsurları: <strong>kişiler, yer, zaman, olay</strong>. Hikâye yazarken kişinin çözeceği bir <strong>sorun</strong> bul, hikâyeyi çözümle bitir.<br><strong>Örnek:</strong> “Gece yarısı bekçi Rıza köprüde bir ışık gördü.” Kişi: <strong>bekçi Rıza</strong>, yer: <strong>köprü</strong>, zaman: <strong>gece yarısı</strong>.<br><strong>Dikkat:</strong> Zaman saatle verilmeyebilir. “Kar yağıyordu” sözü de ipucudur."
+  },
+  {
+   "bas": 59,
+   "ad": "Şiirin biçimi ve söz sanatları",
+   "hatirla": "<strong>Hatırla: Mısra</strong> şiirin bir satırı, <strong>dörtlük</strong> dört mısralık bölümdür. Söz sanatları: <strong>benzetme, kişileştirme, konuşturma</strong>.<br><strong>Örnek:</strong> Göl ayna gibiydi: <strong>benzetme</strong>. Göl küstü: <strong>kişileştirme</strong>. Göl, “Gel!” dedi: <strong>konuşturma</strong>.<br><strong>Dikkat:</strong> Konuşturma için varlığın sözü verilmelidir."
+  },
+  {
+   "bas": 78,
+   "ad": "Düşünceyi geliştirme yolları",
+   "hatirla": "<strong>Hatırla: Tanımlama:</strong> nedir? <strong>Örneklendirme:</strong> örneğin. <strong>Karşılaştırma:</strong> daha, ise. <strong>Benzetme:</strong> gibi, benzer.<br><strong>Örnek:</strong> Pul, zarfa yapıştırılan küçük kâğıttır: <strong>tanımlama</strong>. Mektup e-postadan yavaştır: <strong>karşılaştırma</strong>.<br><strong>Dikkat:</strong> Karşılaştırmada iki varlık ölçülür; benzetmede biri ötekine benzetilir."
+  },
+  {
+   "bas": 88,
+   "ad": "Doğru cümle, bağlantı, yazım",
+   "hatirla": "<strong>Hatırla:</strong> Çıkarınca anlam eksilmiyorsa sözcük <strong>gereksizdir</strong>. Bağlantı ifadeleri: <strong>ayrıca</strong> (ekleme), <strong>örneğin</strong> (örnek), <strong>önce, sonra</strong> (zaman), <strong>neyse ki</strong> (duygu).<br><strong>Örnek:</strong> Rize + de → <strong>Rize’de</strong>. kalemlik → <strong>ka-lem-lik</strong><br><strong>Dikkat:</strong> Soru bildiren cümlenin sonuna nokta değil, soru işareti konur."
+  }
+ ],
+ "metinler": [
+  {
+   "ilk": 1,
+   "son": 3,
+   "html": "<div class=\"ok\"><b class=\"kb\">Yaylada İlk Gün</b><p>Haziranın ilk sabahıydı, ninemle erkenden yola çıktık. Eşyalarımızı eşeğimiz Boncuk taşıyordu. Yaylanın yolu dik ve <strong>sarptı</strong>; kayaların arasından güçlükle yürüdük. Tepeye varınca ninem <strong>azık</strong> torbasını açtı. İçinden peynir, ekmek ve domates çıktı. Karnımızı doyurunca yorgunluğumuz geçti. Uzakta koyunlar otluyor, çan sesleri tatlı tatlı yayılıyordu. O akşam serin havada erkenden uyuduk.</p></div>"
+  },
+  {
+   "ilk": 4,
+   "son": 7,
+   "html": "<div class=\"ok\"><b class=\"kb\">Bakırcı Salih Usta</b><p>Çarşının en eski dükkânında Salih Usta çalışır. Raflarında tepsiler, ibrikler, sahanlar dizilidir. Çekicin sesi bütün sokağa yayılır. Usta geçen hafta kararmış bir tencereyi kalayladı, tencere ışıl ışıl oldu. Çırağı Emre ilk günlerde çok <strong>acemiydi</strong>. Çekici ters tutuyor, bakırı eğriltiyordu. Ustası ona kızmadı, her hareketi sabırla gösterdi. Artık Emre’nin <strong>eli işe yatkın</strong>. Geçen gün ilk cezvesini tek başına yaptı.</p></div>"
+  },
+  {
+   "ilk": 11,
+   "son": 12,
+   "html": "<div class=\"ok\"><b class=\"kb\">Uzun Kış</b><p>Kış bastırınca köyün yolu kapandı. Muhtar Hanım depoları dolaşıp erzakı saydı. “Un çok ama odun <strong>kıt</strong>.” dedi. O günden sonra sobalara odun <strong>idareli</strong> atıldı; her akşam birkaç parça odun ertesi güne ayrıldı. Gençler kapılara yığılan karı kürüdü, çocuklar yaşlıların ekmeğini taşıdı. Kar yirmi gün kalkmadı. Yol açıldığında depoda hâlâ odun vardı.</p></div>"
+  },
+  {
+   "ilk": 13,
+   "son": 15,
+   "html": "<div class=\"ok\"><b class=\"kb\">Mahallenin Fırını</b><p>Mahallemizin fırını her sabah saat beşte yanar. Sokağı o saatte taze ekmek kokusu sarar. Fırıncı Halil Bey hamuru yoğurur, kabarması için bir saat bekletir. Ekmekler saat yedide tezgâha dizilir. Pazar günleri fırının önünde uzun bir sıra olur, çünkü yalnızca o gün simit çıkar. Halil Bey her müşterisini adıyla selamlar. Akşam satılmayan ekmekleri atmaz. Onları kurutup öğütür, galeta unu yapar.</p></div>"
+  },
+  {
+   "ilk": 16,
+   "son": 19,
+   "html": "<div class=\"ok\"><b class=\"kb\">Dikenli Komşu</b><p>Kirpi, sırtı dikenlerle kaplı küçük bir memelidir. Burnu sivri, bacakları kısadır. Gözleri iyi görmez; yiyeceğini koklayarak bulur. Tehlikeyi sezince kaçmaz; top gibi kıvrılır ve dikenlerini dikleştirir. Geceleri dolaşır; böcek, solucan ve salyangoz yer. Bu yüzden bahçelerdeki zararlı böcekler azalır. Havalar soğuyunca kirpi kuru yapraklardan yuva yapar ve kış uykusuna yatar. Baharda uyanıp yeniden dolaşmaya başlar.</p></div>"
+  },
+  {
+   "ilk": 20,
+   "son": 22,
+   "html": "<div class=\"ok\"><b class=\"kb\">Okul Tiyatro Şenliği</b><p><strong>Oyun:</strong> Kayıp Şapka (5-B sınıfı)<br><strong>Tarih:</strong> 14 Ocak Perşembe, saat 13.30<br><strong>Yer:</strong> Çok amaçlı salon<br>Giriş ücretsizdir. Yer ayırtmak isteyenler 12 Ocak Salı gününe kadar sınıf başkanına adını yazdırmalıdır. Oyundan sonra oyuncularla söyleşi yapılacaktır.</p></div>"
+  },
+  {
+   "ilk": 23,
+   "son": 25,
+   "html": "<div class=\"ok\"><b class=\"kb\">Denizin Memelileri</b><p>Balinalar denizde yaşar ama balık değildir. En büyükleri mavi balinadır; boyu otuz metreye yaklaşabilir. Balıklar solungaçlarıyla sudaki oksijeni kullanır. Balinalar ise akciğerleriyle soluk alır, bu nedenle belirli aralıklarla su yüzüne çıkar. Başlarının üstündeki delikten soluklarını hızla dışarı verirler. Uzaktan fıskiye gibi görünen şey, bu soluktur. Balinalar yavrularını sütle besler. Yavru, doğduktan sonra ilk soluğunu almak için yüzeye çıkar.</p></div>"
+  },
+  {
+   "ilk": 28,
+   "son": 30,
+   "html": "<div class=\"ok\"><b class=\"kb\">Müzede Bir Sabah</b><p>Müzenin ilk salonunda bakır ibrikler, toprak küpler ve cam şişeler sergileniyordu. Yan salonda yün kilimler, ipek halılar ve pamuk örtüler vardı. Rehber, eşyaların hangi evlerden geldiğini anlattı. Beğendiğim birkaçının resmini defterime çizdim. Öğretmenimiz sonra bize yarım saat serbest zaman verdi. Bahçede ise eski bir at arabası, bir kayık, bir fayton ve bir yelkenli bizi bekliyordu.</p></div>"
+  },
+  {
+   "ilk": 31,
+   "son": 31,
+   "html": "<div class=\"ok\"><b class=\"kb\">Kamp Çantası</b><p>Selin hafta sonu ailesiyle göl kıyısına gidecekti. Akşamdan kamp çantasını topladı. Önce feneri ve pusulayı ön göze koydu. Ardından kuru kayısı, ceviz ve bisküviyi paketledi. Yağmurluğu, yün çorabı ve bereyi en alta yerleştirdi. Son anda haritayı da çantaya ekledi.</p></div>"
+  },
+  {
+   "ilk": 35,
+   "son": 35,
+   "html": "<div class=\"ok\"><b class=\"kb\">Maçtan Sonra</b><p>Final maçı uzatmalara kalmıştı. Son dakikada gelen gol her şeyi değiştirdi. Son düdük çalınca Arda havalara sıçradı. Kaleci Kerem ise başını öne eğip soyunma odasına yürüdü. Zeynep koşup antrenörüne sarıldı. Tribündeki Can dudağını büktü, atkısını çantasına tıktı.</p></div>"
+  },
+  {
+   "ilk": 39,
+   "son": 42,
+   "html": "<div class=\"ok\"><b class=\"kb\">Sisli Liman</b><p>Güneş yeni doğuyordu. Balıkçı Nermin, oğlu Baran’la limana indi. Deniz sisten görünmüyordu. Balığa çıkmak için havanın açılmasını beklediler. Birden ince bir havlama duydular. İpi kopmuş bir sandalda ıslak bir köpek titriyordu. Baran uzun bir kancayla sandalı kıyıya çekti. Nermin köpeği hırkasına sardı. Köpek önce korktu, sonra kuyruğunu salladı. Sis dağılınca köpeğin sahibi koşarak geldi.</p></div>"
+  },
+  {
+   "ilk": 45,
+   "son": 48,
+   "html": "<div class=\"ok\"><b class=\"kb\">Son Bilet</b><p>Cuma akşamı Ömer ile ablası Derya sinemanın önündeydi. Gişede tek bilet kalmıştı. Ömer bu filmi aylardır bekliyordu. Derya ise filmin kitabını okumuş, çok sevmişti. O sırada arkalarındaki yaşlı adam, “Torunuma bir bilet sözü vermiştim.” diye mırıldandı. Elindeki parayı yeniden saydı. İki kardeş göz göze geldi. Ömer gülümseyip sıradan çıktı, Derya da onu izledi. Eve yürürken filmin sonunu kendileri uydurdular.</p></div>"
+  },
+  {
+   "ilk": 49,
+   "son": 51,
+   "html": "<div class=\"ok\"><b class=\"kb\">Üç Düdük</b><p>Yazın son günüydü. Asya, köyün ardındaki vadide kardeşi Toprak’ı arıyordu. Vadi, büyük kayalar ve sık çalılarla doluydu. Toprak sabah keçilerle gitmiş, dönmemişti. Hava kararmak üzereydi. Asya bağırdı; yalnızca kendi sesi yankılandı. Sonra düdüğünü çıkarıp üç kez çaldı. Az sonra karşı yamaçtan üç düdük sesi geldi. Toprak ayağını burkmuş, bir kayanın dibinde bekliyordu. Asya onu görünce derin bir nefes aldı.</p></div>"
+  },
+  {
+   "ilk": 55,
+   "son": 57,
+   "html": "<div class=\"ok\"><b class=\"kb\">Bahçedeki Kutu</b><p>Nisan yağmuru toprağı yumuşatmıştı. Deniz ile Ada, okul bahçesine fidan dikmek için çukur kazıyordu. Kürek sert bir şeye çarptı: paslı bir kutu! Üstünü temizleyip merakla açtılar. İçinde solmuş bir fotoğraf ve bir mektup vardı. Mektupta “Bunu bulan, sınıfça diktiğimiz çınarı sulasın.” yazıyordu. Tarih elli yıl önceydi. İki arkadaş başını kaldırıp bahçedeki koca çınara baktı. Sonra kendi mektuplarını yazıp kutuya koydular.</p></div>"
+  },
+  {
+   "ilk": 59,
+   "son": 62,
+   "html": "<div class=\"ok\"><b class=\"kb\">Gece Treni</b><p>Rayların üstünde akşam,<br>Pencerem küçük bir perde.<br>Dağlar el sallayıp geçti,<br>Köyler kaldı gerilerde.<br>Ay, camın kenarına kondu,<br>“Yolculuk nereye?” dedi.<br>Ben daha cevap vermeden<br>Tünel ışıkları gizledi.<br>Sabah gözümü açınca<br>Deniz geldi yanıma.<br>Mavi bir çarşaf gibi<br>Serilmişti kumsala.</p></div>"
+  },
+  {
+   "ilk": 67,
+   "son": 69,
+   "html": "<div class=\"ok\"><b class=\"kb\">Yağmurun İşi</b><p>Yağmur indi dama, saça,<br>Bir davulcu gibi çaldı.<br>Islanan yaşlı sokak<br>Derin uykulara daldı.<br>Sordum buluta: “Neden geldin?”<br>“Toprak çağırdı.” dedi.<br>Bahçedeki küçük fidan<br>Sevinip yağmuru dinledi.</p></div>"
+  },
+  {
+   "ilk": 72,
+   "son": 72,
+   "html": "<div class=\"ok\"><b class=\"kb\">Ormanda</b><p><strong>Metin 1:</strong> Sabah ormana girdik. Kuş sesleri her yanı sarmıştı. Bir sincap daldan dala atlıyordu.<br><strong>Metin 2:</strong><br>Kuşlar karşıladı bizi<br>Girince yeşil ormana.<br>Bir sincap saklambaç oynar,<br>Atlar bir daldan dala.</p></div>"
+  },
+  {
+   "ilk": 74,
+   "son": 75,
+   "html": "<div class=\"ok\"><b class=\"kb\">Limanda Akşam</b><p>Balıkçılar ağlarını toplayıp evlerine yürüdü. Kıyıda yalnızca birkaç kedi kaldı. Akşam, limanın üstüne kalın bir battaniye gibi örtüldü. Yorgun tekneler iskeleye yaslanıp uyukladı. Dalga kıyıya sokuldu, “Bugün çok koştum.” diye fısıldadı. Martılar gökyüzüne serpilmiş beyaz kâğıtlar gibiydi. Az sonra deniz fenerinin ışığı yandı. Gece boyunca liman sessiz kaldı.</p></div>"
+  },
+  {
+   "ilk": 78,
+   "son": 80,
+   "html": "<div class=\"ok\"><b class=\"kb\">Köprüler</b><p>(I) Köprü, iki yakayı birbirine bağlayan yapıdır. (II) Taş köprüler genellikle asma köprülerden daha kısadır. (III) Mimar Sinan’ın yaptığı Büyükçekmece Köprüsü, taş köprülere örnektir. (IV) Işıkları yanan bir asma köprü, uzaktan parlak bir gerdanlığı andırır. Bir köprü yıkılınca insanlar uzun yollar dolaşmak zorunda kalır. Bu yüzden köprüler düzenli olarak bakımdan geçirilir. Yüzlerce yıllık bazı köprüler bugün de kullanılmaktadır.</p></div>"
+  },
+  {
+   "ilk": 82,
+   "son": 84,
+   "html": "<div class=\"ok\"><b class=\"kb\">Çölde Yaşam</b><p>Çöl, çok az yağış alan kurak yerdir. Gündüzleri kum, kızgın bir tava gibidir. Bazı çöllere yıllarca yağmur düşmez. Kum fırtınaları yolları bir anda kapatabilir. Geceleri hava hızla soğur; çölde gece ile gündüz arasındaki sıcaklık farkı ormandakinden daha büyüktür. Bazı canlılar bu zor koşullara uyum sağlamıştır. Örneğin kaktüs gövdesinde su depolar, çöl tilkisi gündüzü serin yuvasında geçirir.</p></div>"
+  }
+ ],
+ "sorular": [
+  "<p>“Azık” sözcüğünün anlamını metinden yararlanarak yazınız.</p>",
+  "<p>“Sarp” sözcüğünün anlamını sezdiren iki ipucunu metinden bularak yazınız.</p>",
+  "<p>Metindeki ikilemeyi yazınız. Bu ikilemeyi yeni bir cümlede kullanınız.</p>",
+  "<p>Metnin ilk cümlesindeki “eski” sözcüğünün zıt anlamlısını yazınız ve bir cümlede kullanınız.</p>",
+  "<p>Metinde “siyahlaşmış” anlamına gelen sözcüğü bulunuz. “Siyah” sözcüğünün eş anlamlısını da yazınız.</p>",
+  "<p>“Acemi” sözcüğünü inceleyiniz.</p><ol><li>Sözcüğün anlamını tahmin ediniz. <small>(3 puan)</small></li><li>Tahmininizi destekleyen iki ipucunu metinden yazınız. <small>(4 puan)</small></li><li>Sözcüğü bir cümlede kullanınız. <small>(3 puan)</small></li></ol>",
+  "<p>“Eli işe yatkın olmak” sözünü inceleyiniz.</p><ol><li>Bu sözün metindeki anlamını yazınız. <small>(4 puan)</small></li><li>Emre’nin değiştiğini gösteren olayı metinden bulunuz. <small>(4 puan)</small></li><li>Çevrenizden eli işe yatkın birini bir cümleyle tanıtınız. <small>(2 puan)</small></li></ol>",
+  "<p>Aşağıdaki cümleleri inceleyiniz.</p><div class=\"ok\"><ol class=\"nk\"><li>Dedem bahçede <strong>çay</strong> içiyor.</li><li>Çocuklar <strong>çayın</strong> kıyısında taş topladı.</li></ol></div><ol><li>“Çay” sözcüğünün iki cümledeki anlamını yazınız. <small>(4 puan)</small></li><li>Yazılışı aynı, anlamı farklı sözcüklere ne ad verilir? <small>(2 puan)</small></li><li>“Dal” sözcüğünü iki farklı anlamda iki cümlede kullanınız. <small>(4 puan)</small></li></ol>",
+  "<p>“Bayram” sözcüğünün size çağrıştırdığı dört sözcük yazınız. Bunlardan ikisini aynı cümlede kullanınız.</p>",
+  "<p>Koyu yazılmış deyimleri inceleyiniz.</p><div class=\"ok\"><ol class=\"nk\"><li>Misafirlerin yolda olduğunu duyunca annemin <strong>etekleri tutuştu</strong>.</li><li>Hepimiz <strong>kolları sıvadık</strong>, evi topladık.</li><li>Hazırlık <strong>göz açıp kapayıncaya kadar</strong> bitti.</li></ol></div><ol><li>Deyimlerin anlamlarını yazınız. <small>(6 puan)</small></li><li>“Kolları sıvamak” deyimini başka bir cümlede kullanınız. <small>(4 puan)</small></li></ol>",
+  "<p>“Kıt” ve “idareli” sözcüklerini inceleyiniz.</p><ol><li>“Kıt” sözcüğünün metinde zıt anlamlısı olarak kullanılan sözcüğü bulunuz. “Kıt” ne demektir? <small>(4 puan)</small></li><li>“İdareli” sözcüğünün anlamını, metindeki bir ipucuyla açıklayınız. <small>(4 puan)</small></li><li>“Kıt” sözcüğünü bir cümlede kullanınız. <small>(2 puan)</small></li></ol>",
+  "<p>“Damlaya damlaya göl olur.” atasözünü “Uzun Kış” metniyle birlikte düşününüz.</p><ol><li>Atasözünün anlamını yazınız. <small>(4 puan)</small></li><li>Köylülerin hangi davranışı bu atasözüne uygundur? Nedenini açıklayınız. <small>(4 puan)</small></li><li>Atasözündeki ikilemeyi yazınız. <small>(2 puan)</small></li></ol>",
+  "<p>Fırın saat kaçta yanar? Ekmekler saat kaçta tezgâha dizilir?</p>",
+  "<p>Pazar günleri fırının önünde neden uzun bir sıra olur?</p>",
+  "<p>Halil Bey satılmayan ekmekleri nasıl değerlendirir?</p>",
+  "<p>Kirpi tehlikeyi sezince ne yapar?</p>",
+  "<p>Kirpi kış uykusuna yatmadan önce ne hazırlar? Bunu neyle yapar?</p>",
+  "<p>“Dikenli Komşu” metninin anahtar kelimelerini belirleyiniz.</p><ol><li>Metnin üç anahtar kelimesini yazınız. <small>(3 puan)</small></li><li>“Salyangoz” neden anahtar kelime değildir? <small>(3 puan)</small></li><li>Anahtar kelimelerinizden ikisini kullanarak metnin konusunu bir cümleyle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Kirpinin beslenmesi bahçelere nasıl yarar sağlar? Metindeki sebep ve sonucu ayrı ayrı yazınız.</p>",
+  "<p>Duyuruya göre soruları cevaplayınız.</p><ol><li>Oyun nerede ve ne zaman oynanacaktır? <small>(4 puan)</small></li><li>Yer ayırtmak isteyenler ne yapmalıdır? <small>(3 puan)</small></li><li>Oyun bitince ne yapılacaktır? <small>(3 puan)</small></li></ol>",
+  "<p>Ece, 13 Ocak’ta yer ayırtmak istiyor. Yer ayırtabilir mi? Cevabınızı duyurudaki bilgiyle açıklayınız.</p>",
+  "<p>Duyuruyu görmeyen bir arkadaşınıza iki cümlelik ileti yazınız. İletide oyunun adı, günü, saati ve yeri bulunsun.</p>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Balinalar neden su yüzüne çıkar? <small>(3 puan)</small></li><li>Uzaktan görülen “fıskiye” aslında nedir? <small>(3 puan)</small></li><li>Balinanın balık olmadığını gösteren iki bilgi yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Bir öğrenci bu metnin anahtar kelimelerini şöyle yazmıştır:</p><p class=\"kz\"><span>balina</span><span>akciğer</span><span>uzak</span><span>soluk</span></p><ol><li>Hangi sözcük anahtar kelime değildir? Nedenini açıklayınız. <small>(5 puan)</small></li><li>Onun yerine yazılabilecek bir anahtar kelime bulunuz. <small>(2 puan)</small></li><li>Anahtar kelimelerden birini kullanarak metne yeni bir başlık yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Cevabı bu metinde açıkça yazan iki soru hazırlayınız, cevaplarını da yazınız. Sorulardan biri “neden” ya da “nasıl” sözcüğünü içersin.</p>",
+  "<p>Grafik, bir haftada okul kütüphanesine gelen öğrenci sayısını göstermektedir. Kütüphane en kalabalık ve en tenha hangi günlerdedir?</p><img src=\"{S}/tur-5-1d2y-100-26.svg\" alt=\"Sütun grafiği: pazartesi 20, salı 30, çarşamba 10, perşembe 25, cuma 40\" width=\"240\" height=\"116\" loading=\"lazy\">",
+  "<p>Bu simge hangi kuralı bildirir? Simgenin asılabileceği bir yer yazınız.</p><img src=\"{S}/tur-5-1d2y-100-27.svg\" alt=\"Üzerine kırmızı çizgi çekilmiş cep telefonu\" width=\"71\" height=\"71\" loading=\"lazy\">",
+  "<p>İlk salondaki eşyalar kullanım amaçlarına göre hangi ortak ad altında toplanabilir?</p>",
+  "<p>Yan salondaki eşyaların ortak özelliği nedir?</p>",
+  "<p>Bahçedeki taşıtları kullanıldıkları yere göre iki gruba ayırınız.</p>",
+  "<p>Çantadakileri sınıflandırınız.</p><ol><li>Dokuz eşya ve yiyeceği ortak özelliklerine göre üç gruba ayırınız. <small>(6 puan)</small></li><li>Her gruba uygun bir ad veriniz. <small>(3 puan)</small></li><li>Eldiven hangi gruba girer? <small>(1 puan)</small></li></ol>",
+  "<p>Dün yaptığınız işleri sınıflandırarak anlatınız.</p><ol><li>Dün yaptığınız altı işi kısaca yazınız. <small>(3 puan)</small></li><li>Bir ölçüt seçerek işleri iki gruba ayırınız. <small>(3 puan)</small></li><li>Bu iki grubu en az üç cümlelik bir paragrafta anlatınız. <small>(4 puan)</small></li></ol>",
+  "<p>Görseldeki teraziyi inceleyiniz.</p><img src=\"{S}/tur-5-1d2y-100-33.svg\" alt=\"Terazinin ağır kefesinde telefon, hafif kefesinde kitaplar ve top\" width=\"240\" height=\"126\" loading=\"lazy\"><ol><li>Terazinin iki kefesinde neler vardır? Hangi kefe ağır basmaktadır? <small>(4 puan)</small></li><li>Görselle anlatılmak istenen nedir? <small>(4 puan)</small></li><li>Terazinin dengelenmesi için ne önerirsiniz? <small>(2 puan)</small></li></ol>",
+  "<p>Tabloda bir öğrencinin uyku süresi verilmiştir.</p><table><tr><th>Gün</th><th>Uyku</th><th>Sabahki durumu</th></tr><tr><td>Pazartesi</td><td>9 saat</td><td>dinç</td></tr><tr><td>Salı</td><td>6 saat</td><td>yorgun</td></tr><tr><td>Çarşamba</td><td>10 saat</td><td>dinç</td></tr><tr><td>Perşembe</td><td>5 saat</td><td>yorgun</td></tr></table><ol><li>Öğrenci hangi sabahlar yorgundur? <small>(2 puan)</small></li><li>Yorgun olduğu günlerin ortak özelliği nedir? <small>(4 puan)</small></li><li>Tablonun verdiği iletiyi bir cümleyle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Metindeki kişileri duygularına göre sınıflandırınız.</p><ol><li>Kişileri iki gruba ayırınız. <small>(4 puan)</small></li><li>Gruplara birer ad veriniz. <small>(2 puan)</small></li><li>Her gruptan bir kişinin duygusunu metindeki davranışıyla kanıtlayınız. <small>(4 puan)</small></li></ol>",
+  "<p>Can, meyveleri şöyle gruplandırmıştır:</p><table><tr><th>Sarı meyveler</th><th>Yaz meyveleri</th></tr><tr><td>muz, limon</td><td>kiraz, vişne</td></tr></table><ol><li>Can sınıflandırma yaparken hangi hatayı yapmıştır? <small>(4 puan)</small></li><li>Yazın yetişen sarı kayısı hangi gruba girer? Bu durum neyi gösterir? <small>(2 puan)</small></li><li>Dört meyveyi tek bir ölçüt kullanarak yeniden gruplandırınız. Ölçütünüzü yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Kutulardaki oyunları sınıflandırarak bir paragraf yazacaksınız.</p><p class=\"kz\"><span>saklambaç</span><span>satranç</span><span>futbol</span><span>dama</span><span>seksek</span><span>mangala</span></p><ol><li>Ölçütünüzü ve gruplarınızı yazınız. <small>(4 puan)</small></li><li>Bu sınıflandırmayı anlatan en az dört cümlelik bir paragraf yazınız. İlk cümlede ölçütünüzü belirtiniz. <small>(6 puan)</small></li></ol>",
+  "<p>Karikatürü inceleyiniz.</p><img src=\"{S}/tur-5-1d2y-100-38.svg\" alt=\"Gri binaların arasında, “MÜZE” yazısının altında cam içinde tek bir ağaç\" width=\"240\" height=\"122\" loading=\"lazy\"><ol><li>Ağaç nerededir? Çevresinde neler vardır? <small>(2 puan)</small></li><li>Çizer, ağacı neden bir müzede göstermiş olabilir? <small>(4 puan)</small></li><li>Karikatüre bir başlık yazınız ve başlığı neden seçtiğinizi açıklayınız. <small>(4 puan)</small></li></ol>",
+  "<p>Hikâyedeki kişileri yazınız.</p>",
+  "<p>Hikâyenin geçtiği yeri ve zamanı yazınız.</p>",
+  "<p>Köpek neden zor durumdadır?</p>",
+  "<p>Olayları oluş sırasına göre yazınız.</p><p class=\"kz\"><span>sandalın kıyıya çekilmesi</span><span>havlamanın duyulması</span><span>sahibin gelmesi</span></p>",
+  "<p>Bir hikâye şöyle başlıyor:<br><em>Okulun bacasına bir leylek yuva yapmıştı. O sabah yuvadan tuhaf bir ses geldi.</em><br>Hikâyeye merak uyandıran bir cümle ekleyiniz.</p>",
+  "<p>Kartlardaki unsurları kullanarak bir hikâyenin ilk iki cümlesini yazınız.</p><p class=\"kz\"><span>Kişi: genç bir aşçı</span><span>Yer: tren</span><span>Zaman: karlı bir gece</span></p>",
+  "<p>Hikâye nerede başlıyor, nerede bitiyor?</p>",
+  "<p>Kişiler neden bir seçim yapmak zorunda kalıyor?</p>",
+  "<p>Hikâyedeki kişileri ve olayı inceleyiniz.</p><ol><li>Ömer, Derya ve yaşlı adam bileti neden istemektedir? Ayrı ayrı yazınız. <small>(6 puan)</small></li><li>Sorun nasıl çözülmüştür? <small>(4 puan)</small></li></ol>",
+  "<p>Gişede yüzlerce bilet olsaydı hikâye nasıl değişirdi? İki cümleyle açıklayınız.</p>",
+  "<p>Hikâyenin yerini ve zamanını inceleyiniz.</p><ol><li>Zamanı bildiren iki ifadeyi metinden yazınız. <small>(4 puan)</small></li><li>Olay küçük bir parkta geçseydi ne değişirdi? <small>(3 puan)</small></li><li>Kardeşlerin düdük konusunda önceden anlaştığını hangi ayrıntı gösterir? <small>(3 puan)</small></li></ol>",
+  "<p>Olay zincirindeki boşlukları tamamlayınız.</p><div class=\"ok\"><ol class=\"nk\"><li>Toprak keçilerle vadiye gider.</li><li>……………………………………………</li><li>Asya düdüğünü üç kez çalar.</li><li>……………………………………………</li></ol></div>",
+  "<p>Hikâyeyi Toprak’ın ağzından, en çok üç cümleyle yeniden anlatınız.</p>",
+  "<p>Bir öğle vakti şehirdeki bütün gölgeler sahiplerini bırakıp gitmiştir. Bu olayı hikâyeleştiriniz.</p><ol><li>Gölgeler neden gitmiş olabilir? Bir cümleyle yazınız. <small>(3 puan)</small></li><li>En az altı cümlelik bir hikâye yazınız ve başlık koyunuz. <small>(7 puan)</small></li></ol>",
+  "<p>Hikâye haritasında iki yer boş bırakılmıştır.</p><table><tr><th>Unsur</th><th>Hikâyede</th></tr><tr><td>Kişiler</td><td>Terzi Meliha, kedisi Pamuk</td></tr><tr><td>Yer</td><td></td></tr><tr><td>Zaman</td><td>Bayramdan bir gün önce</td></tr><tr><td>Sorun</td><td>Kumaş makası kayboluyor.</td></tr><tr><td>Çözüm</td><td></td></tr></table><ol><li>Yeri ve çözümü siz belirleyip yazınız. <small>(4 puan)</small></li><li>Hikâyenin son bölümünü en az üç cümleyle yazınız. <small>(6 puan)</small></li></ol>",
+  "<p>Cümleler aynı hikâyeden alınmıştır.</p><div class=\"ok\"><ol class=\"nk\"><li>Gün batarken kervan durdu.</li><li>Hanın avlusunda develer yan yana çökmüştü.</li><li>Kervancı Yakup, su tulumunun delindiğini gördü.</li></ol></div><ol><li>Birinci cümlede zaman, ikinci cümlede yer bildiren sözü; üçüncü cümlede sorunu yazınız. <small>(6 puan)</small></li><li>Hikâyeyi sürdüren, sorunu çözmeye yönelik bir cümle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Hikâyeyi inceleyiniz.</p><ol><li>Hikâyede merak uyandıran olay nedir? <small>(3 puan)</small></li><li>Mektubu kimler yazmış olabilir? Metinden kanıt gösteriniz. <small>(4 puan)</small></li><li>Elli yıl öncesini bugüne bağlayan iki varlık yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>“Bahçedeki Kutu” hikâyesinin unsurlarını değiştiriniz.</p><ol><li>Olay bahçede değil, deniz kıyısında geçseydi kutu nasıl bulunurdu? Bir cümle yazınız. <small>(4 puan)</small></li><li>Bu durumda mektupta ne yazabilirdi? <small>(3 puan)</small></li><li>Zaman nisan değil ocak olsaydı ilk cümle nasıl olurdu? <small>(3 puan)</small></li></ol>",
+  "<p>Deniz ile Ada’nın kutuya koyduğu mektubu siz yazınız.</p><ol><li>Gelecekteki öğrencilerden ne isteyeceksiniz? Bir cümleyle yazınız. <small>(3 puan)</small></li><li>Mektubu en az beş cümleyle yazınız. Seslenişle başlayınız, imzayla bitiriniz. <small>(7 puan)</small></li></ol>",
+  "<p>Yazacağınız hikâyenin son cümlesi şu olacaktır:<br><strong>“Kapı, bu kez içeriden çalındı.”</strong></p><ol><li>Hikâyenizin kişisini, yerini ve zamanını belirleyiniz. <small>(3 puan)</small></li><li>En az altı cümlelik hikâyenizi yazınız. Verilen cümleyle bitiriniz. <small>(7 puan)</small></li></ol>",
+  "<p>Şiir kaç dörtlükten oluşmaktadır? Şiirde toplam kaç mısra vardır?</p>",
+  "<p>Şiirin ikinci dörtlüğünün ilk mısrasını yazınız.</p>",
+  "<p>“Dağlar el sallayıp geçti” mısrasındaki söz sanatının adını ve nedenini yazınız.</p>",
+  "<p>Şiirde hangi varlık konuşturulmuştur? Ne söylemiştir?</p>",
+  "<p>“Kedinin gözleri karanlıkta iki fener gibi parladı.” cümlesinde ne, neye benzetilmiştir? Benzetme hangi özelliğe dayanır?</p>",
+  "<p>“Soba, üşüyen misafirleri sevinçle karşıladı.” cümlesinde sobaya hangi insan özellikleri verilmiştir?</p>",
+  "<p>Rüzgârı konuşturduğunuz bir cümle yazınız.</p>",
+  "<p>Bir dörtlük yanlışlıkla düzyazı gibi yazılmıştır. Virgüllerden yararlanarak dörtlüğü mısralara ayırınız.</p><div class=\"ok\"><p>Kuşlar döndü yuvasına, akşam indi ovaya, uzakta bir ışık yandı, koştuk sıcak odaya.</p></div>",
+  "<p>Şiirdeki söz sanatlarını inceleyiniz.</p><ol><li>Benzetme bulunan mısrayı yazınız. Ne, neye benzetilmiştir? <small>(4 puan)</small></li><li>Sokağa hangi insan özelliği verilmiştir? <small>(3 puan)</small></li><li>Hangi varlık konuşturulmuştur? <small>(3 puan)</small></li></ol>",
+  "<p>Şiirin biçimini inceleyiniz.</p><ol><li>Şiire iki dörtlük daha eklenseydi toplam mısra sayısı kaç olurdu? <small>(3 puan)</small></li><li>Birinci dörtlüğü düzyazı olarak bir ya da iki cümleyle yazınız. <small>(4 puan)</small></li><li>Yazdığınız metin biçim bakımından şiirden nasıl ayrılır? <small>(3 puan)</small></li></ol>",
+  "<p>“Bahçedeki küçük fidan / Sevinip yağmuru dinledi” mısralarında hangi söz sanatı vardır? Bu söz sanatı anlatıma ne katmıştır?</p>",
+  "<p>Üç cümle de semaveri anlatmaktadır.</p><div class=\"ok\"><ol class=\"nk\"><li>Semaver, köşesinde keyifle türkü mırıldanıyordu.</li><li>Semaver, “Çayınız hazır!” diye seslendi.</li><li>Semaver, küçük bir lokomotif gibi buhar çıkarıyordu.</li></ol></div><ol><li>Cümlelerdeki söz sanatlarını sırasıyla yazınız. <small>(6 puan)</small></li><li>Bisikleti anlatan iki cümle yazınız. Birinde kişileştirme, birinde benzetme kullanınız. <small>(4 puan)</small></li></ol>",
+  "<p>Cümleleri istenen söz sanatını kullanarak yeniden yazınız.</p><table><tr><th>Cümle</th><th>Kullanılacak söz sanatı</th></tr><tr><td>Güneş battı.</td><td>Kişileştirme</td></tr><tr><td>Kar yağıyordu.</td><td>Benzetme</td></tr></table>",
+  "<p>İki metni karşılaştırınız.</p><ol><li>Hangi metin şiirdir? Bunu gösteren iki biçim özelliği yazınız. <small>(4 puan)</small></li><li>İki metnin ortak konusu nedir? <small>(2 puan)</small></li><li>Metin 2’den kişileştirme bulunan bir mısra yazınız, nedenini açıklayınız. <small>(4 puan)</small></li></ol>",
+  "<p>Dörtlüğün son iki mısrası eksiktir.</p><p class=\"or\"><em>Kapandı köyün yolları,</em></p><p class=\"or\"><em>Kar diz boyu oldu bugün.</em></p><p class=\"or\"><em>…………………………………..</em></p><p class=\"or\"><em>…………………………………..</em></p><ol><li>Dörtlüğü iki mısra ekleyerek tamamlayınız. Eklediğiniz mısraların birinde benzetme kullanınız. <small>(6 puan)</small></li><li>Neyi neye benzettiğinizi yazınız. <small>(2 puan)</small></li><li>Dörtlüğe bir başlık koyunuz. <small>(2 puan)</small></li></ol>",
+  "<p>Metindeki söz sanatlarını inceleyiniz.</p><ol><li>Metindeki iki benzetmede neyin neye benzetildiğini yazınız. <small>(4 puan)</small></li><li>Teknelerin anlatıldığı cümledeki söz sanatını yazınız. Kanıt gösteriniz. <small>(3 puan)</small></li><li>Dalganın anlatıldığı cümlede konuşturma olduğunu nereden anlıyorsunuz? <small>(3 puan)</small></li></ol>",
+  "<p>Bir öğrenci, akşamın gelişini anlatan bölümü şöyle değiştirmiştir:<br><em>Akşam oldu. Tekneler iskelede duruyordu. Kıyıya dalga vuruyordu. Gökte martılar vardı.</em></p><ol><li>Bu değişiklikle metnin anlatımı nasıl olmuştur? Nedenini açıklayınız. <small>(5 puan)</small></li><li>Öğrencinin son cümlesini kendi benzetmenizle yeniden yazınız. <small>(5 puan)</small></li></ol>",
+  "<p>Bir öğrenci defterine şunları yazmıştır:</p><div class=\"ok\"><ol class=\"nk\"><li>“Rüzgâr kapıyı çarptı.” Kişileştirme vardır.</li><li>“Yastık, bulut kadar yumuşaktı.” Kişileştirme vardır.</li></ol></div><ol><li>Birinci not doğru mudur? Nedenini açıklayınız. <small>(4 puan)</small></li><li>“Rüzgâr” sözcüğüyle kişileştirme bulunan bir cümle yazınız. <small>(3 puan)</small></li><li>İkinci cümledeki söz sanatının doğru adını ve nedenini yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Gökkuşağını anlatan bir şiir yazınız.</p><ol><li>Dört mısralık bir dörtlük yazınız. En az bir söz sanatı kullanınız. <small>(6 puan)</small></li><li>Kullandığınız söz sanatının adını ve hangi mısrada olduğunu yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>I numaralı cümle hangi soruya cevap vermektedir? Bu cümlede hangi düşünceyi geliştirme yolu kullanılmıştır?</p>",
+  "<p>II numaralı cümlede neler, hangi yönden karşılaştırılmıştır?</p>",
+  "<p>IV numaralı cümlede köprü neye benzetilmiştir? Benzetmeyi gösteren sözcüğü yazınız.</p>",
+  "<p>“Sütten birçok yiyecek yapılır.” cümlesinden sonra gelebilecek, örneklendirme içeren bir cümle yazınız.</p>",
+  "<p>Metindeki düşünceyi geliştirme yollarını inceleyiniz.</p><ol><li>Tanımlama ve benzetme bulunan cümleleri yazınız. <small>(4 puan)</small></li><li>Hangi düşünce örneklendirilmiştir? Örnekler nelerdir? <small>(4 puan)</small></li><li>Sıcaklık farkı bakımından hangi iki yer karşılaştırılmıştır? <small>(2 puan)</small></li></ol>",
+  "<p>Metnin son cümlesi çıkarılsaydı anlatımda ne eksik kalırdı?</p>",
+  "<p>Çöl ile kutup bölgesini karşılaştıran bir cümle yazınız. Cümlenizde “ise” ya da “daha” sözcüğünü kullanınız.</p>",
+  "<p>Tablodaki bilgileri kullanınız.</p><table><tr><th>Özellik</th><th>Defter</th><th>Tablet</th></tr><tr><td>Şarj ister mi?</td><td>Hayır</td><td>Evet</td></tr><tr><td>Fiyatı</td><td>Ucuz</td><td>Pahalı</td></tr><tr><td>Yazıyı düzeltmek</td><td>Zor</td><td>Kolay</td></tr></table><ol><li>Defter ile tableti karşılaştıran iki cümle yazınız. <small>(4 puan)</small></li><li>Defteri tanımlayan bir cümle yazınız. <small>(3 puan)</small></li><li>Tableti anlatan, benzetme içeren bir cümle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Bir öğrenci baykuşla ilgili üç cümle yazmış ve düşünceyi geliştirme yollarını belirtmiştir.</p><table><tr><th>Cümle</th><th>Öğrencinin cevabı</th></tr><tr><td>1. Baykuş çok güzel bir kuştur.</td><td>Tanımlama</td></tr><tr><td>2. Baykuşun tüyleri kadife gibidir.</td><td>Karşılaştırma</td></tr><tr><td>3. Baykuş, güvercinden daha sessiz uçar.</td><td>Benzetme</td></tr></table><ol><li>Üç cevap da yanlıştır. Her birinin neden yanlış olduğunu açıklayınız. <small>(6 puan)</small></li><li>Baykuşu gerçekten tanımlayan bir cümle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>“Dostluk” konusunda kısa bir metin hazırlayınız.</p><ol><li>Dostluğu tanımlayan bir cümle yazınız. <small>(3 puan)</small></li><li>Dostluğu bir varlığa benzeten bir cümle yazınız. <small>(3 puan)</small></li><li>Dostların neler yaptığını iki örnekle anlatan bir ya da iki cümle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>“Gözlükçümüzden” sözcüğünü hecelerine ayırınız.</p>",
+  "<p>Cümleyi yazım ve noktalama kurallarına göre yeniden yazınız:<br><em>teyzem yarın izmirden gelecek</em></p>",
+  "<p>Boşlukları kutulardaki sözcüklerle tamamlayınız.</p><p class=\"kz\"><span>sonra</span><span>üstelik</span></p><div class=\"ok\"><ol class=\"nk\"><li>Çorbayı karıştırdı, ……………… ocağın altını kapattı.</li><li>Çanta hafifti, ……………… ucuzdu.</li></ol></div>",
+  "<p>“Merdivenden aşağıya indik.” cümlesindeki gereksiz sözcüğü bulunuz ve cümleyi düzeltiniz.</p>",
+  "<p>Ayraçların içine uygun noktalama işaretlerini yazınız.<br>Yaşasın (  ) Kar yağıyor (  )<br>Eldivenlerimi gördün mü (  )</p>",
+  "<p>Metinde virgül ve tırnak işareti unutulmuştur:<br><em>Babam pazardan elma armut ve nar almıştı. Kardeşim Narı ben ayıklarım. dedi.</em></p><ol><li>Birinci cümleyi virgülü yerine koyarak yazınız. <small>(3 puan)</small></li><li>İkinci cümleyi noktalama işaretlerini tamamlayarak yazınız. <small>(4 puan)</small></li><li>Kardeşin sözünü bir hikâyedeki konuşma gibi uzun çizgiyle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Metindeki boşlukları kutulardaki ifadelerle tamamlayınız.</p><p class=\"kz\"><span>neyse ki</span><span>örneğin</span><span>bu sırada</span><span>ayrıca</span></p><div class=\"ok\"><p>Bilim merkezinde birçok deney yaptık, …………… limondan pil ürettik. Biz çalışıyorduk; …………… salonun ışıkları söndü. …………… görevli hemen geldi, arızayı giderdi. Çıkarken hepimize rozet verdi, …………… bizi yeni sergiye davet etti.</p></div><ol><li>Boşluklara gelecek ifadeleri sırasıyla yazınız. <small>(4 puan)</small></li><li>Üçüncü boşluğa “ne yazık ki” yazılabilir miydi? Neden? <small>(3 puan)</small></li><li>“Bu sırada” ifadesini kullanarak bir cümle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Cümlelerin birinde anlamca çelişen, ikisinde gereksiz sözcük vardır.</p><div class=\"ok\"><ol class=\"nk\"><li>Yüzmeye sık sık nadiren giderim.</li><li>Bütün öğrencilerin hepsi bahçedeydi.</li><li>İki kardeş karşılıklı bakıştı.</li></ol></div><ol><li>Cümleleri düzelterek yeniden yazınız. <small>(6 puan)</small></li><li>Hangi cümlede sözcükler çelişmektedir? Nedenini açıklayınız. <small>(4 puan)</small></li></ol>",
+  "<p>Cümledeki sayıları yazıyla yazınız:<br><em>Kütüphanemizde 245 roman, 38 dergi ve 1006 hikâye kitabı var.</em></p>",
+  "<p>Bir öğrenci satır sonuna sığmayan sözcükleri şöyle bölmüştür:</p><table><tr><th>1</th><th>2</th><th>3</th></tr><tr><td>ö-ğretmen</td><td>kapl-umbağa</td><td>defter-den</td></tr></table><ol><li>Yanlış bölünen iki sözcüğü hecelerine ayırınız. Satır sonunda nasıl bölünebileceklerini gösteriniz. <small>(6 puan)</small></li><li>“Arabamız” sözcüğü satır sonunda neden “a-rabamız” biçiminde bölünmez? <small>(4 puan)</small></li></ol>",
+  "<p>Notları kullanarak limonata tarifi yazınız.</p><p class=\"kz\"><span>limonları sık</span><span>su ve şeker ekle</span><span>buz at</span></p><ol><li>Tarifi en az üç cümleyle yazınız. “Önce” ve “sonra” sözcüklerini kullanınız. <small>(6 puan)</small></li><li>“Ayrıca” sözcüğüyle başlayan bir öneri cümlesi ekleyiniz. <small>(4 puan)</small></li></ol>",
+  "<p>Bir öğrencinin gezi yazısını düzeltiniz:<br><em>geçen yaz vana gittik. Gölde yüzdük, örneğin kaleyi gezdik. Sen hiç o kaleyi gördün mü.</em></p><ol><li>Dört yazım ve noktalama yanlışını düzeltiniz. <small>(4 puan)</small></li><li>“Örneğin” sözcüğü neden yanlış kullanılmıştır? Yerine ne yazılmalıdır? <small>(3 puan)</small></li><li>Yazıya “ne yazık ki” ile başlayan bir cümle ekleyiniz. <small>(3 puan)</small></li></ol>",
+  "<p>“Beni Şaşırtan Bir Gün” başlıklı bir paragraf yazınız.</p><ol><li>En az altı cümle yazınız. En az iki bağlantı ifadesi ve tırnak içinde bir konuşma kullanınız. <small>(7 puan)</small></li><li>Kullandığınız iki bağlantı ifadesini ve kattıkları anlamı yazınız. <small>(3 puan)</small></li></ol>"
+ ]
+}

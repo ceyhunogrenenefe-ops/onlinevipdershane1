@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="71" height="71" viewBox="0 0 71 71">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-395.09056,161.81964)" d="M395.09056 90.81964H466.09056V161.81964H395.09056Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,-395.09056,161.81964)" d="M0 0H595.2756V841.8898H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,-395.09056,161.81964)" d="M506.59056 833.8898H555.5906V784.8898H506.59056Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+</g>
+<path transform="matrix(1,0,0,1,-97.45276,-606.0701)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#c9d5ea" d="M0 0 .00000000000004487657 732.89"/>
+<path transform="matrix(1,0,0,1,24.5,13.5)" d="M0 2.2C0 .98497357 .98497357 0 2.2 0H19.8C21.015027 0 22 .98497357 22 2.2V39.8C22 41.015027 21.015027 42 19.8 42H2.2C.98497357 42 0 41.015027 0 39.8Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,1,24.5,13.5)" stroke-width="1.6" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#22304f" d="M2.2 0H19.8C21.015027 0 22 .98497357 22 2.2V39.8C22 41.015027 21.015027 42 19.8 42H2.2C.98497357 42 0 41.015027 0 39.8V2.2C0 .98497357 .98497357 0 2.2 0"/>
+<path transform="matrix(1,0,0,1,28.5,19.5)" d="M0 0H14V25H0Z" fill="#bfddf5"/>
+<path transform="matrix(1,0,0,1,33.5,48.5)" d="M0 2C0 .896432 .896432 0 2 0 3.103568 0 4 .896432 4 2 4 3.103568 3.103568 4 2 4 .896432 4 0 3.103568 0 2" fill="#22304f"/>
+<path transform="matrix(1,0,0,1,33.5,48.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#22304f" d="M0 2C0 .896432 .896432 0 2 0 3.103568 0 4 .896432 4 2 4 3.103568 3.103568 4 2 4 .896432 4 0 3.103568 0 2"/>
+<path transform="matrix(1,0,0,1,3.5,3.5)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#e8322f" d="M0 32C0 14.342912 14.342912 0 32 0 49.65709 0 64 14.342912 64 32 64 49.65709 49.65709 64 32 64 14.342912 64 0 49.65709 0 32"/>
+<path transform="matrix(1,0,0,1,13,13)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#e8322f" d="M0 0 45 45"/>
+</g>
+</g>
+</svg>

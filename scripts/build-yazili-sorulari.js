@@ -14,6 +14,8 @@
  *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
  *      Ders sayfası (konu tablosu, çözümlü sorular): yazili-sorulari/icerik/<cevap adresi>.json dosyasını ve
  *      assets/yazili-sorulari/<dönem>/soru/ içindeki şekilleri ekleyin; sayfa kendiliğinden oluşur.
+ *      100 soruluk setin ekrandan çözülen soruları: yazili-sorulari/yuz/<cevap adresi>.json dosyasını ve
+ *      assets/yazili-sorulari/<dönem>/soru100/ içindeki şekilleri ekleyin; soruları çözüm sayfasına bu betik koyar.
  *   4. npm run yazili:build && npm run seo:build && npm test
  *
  * Menü ve alt bilgi programlar/yazili.html sayfasından alınır; orada değişince yeniden üretin.
@@ -185,7 +187,7 @@ function kart(d, s, ilk) {
 ${icerik(s) ? `<a class="ys-ekran" href="${dersAdres(d, s)}" aria-label="${esc(ad)} senaryoları ve çözümlü sorular">Senaryolar ve çözümlü sorular</a>` : ''}<details><summary>Konular</summary><ul>${s.konular.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></details>
 <div class="ys-dugme">${ozet ? `<a class="ys-b" href="/${ozet}" download aria-label="${esc(ad)} konu özetini indir">Konu özeti</a>` : ''}<a class="ys-b ana" href="/${kok}.pdf" download aria-label="${esc(ad)} sorularını indir">Sorular</a><a class="ys-b" href="/${cevap}" download aria-label="${esc(ad)} cevap anahtarını indir">Cevaplar</a></div>
 <a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">${s.video ? 'Çözümlere ve videolara bak' : 'Çözümlere ekrandan bak'}</a>${s.yuz ? `
-<p class="ys-yuz">100 soruluk çalışma: <a href="/assets/yazili-sorulari/${d.id}/${s.yuz.dosya}.pdf" download aria-label="${esc(ad)} 100 soruluk seti indir">Sorular</a> · <a href="/cevap/${s.yuz.cevap}" aria-label="${esc(ad)} 100 soruluk setin çözümleri">Çözümler</a></p>` : ''}
+<p class="ys-yuz">100 soruluk çalışma: <a href="/assets/yazili-sorulari/${d.id}/${s.yuz.dosya}.pdf" download aria-label="${esc(ad)} 100 soruluk seti indir">PDF</a> · <a href="/cevap/${s.yuz.cevap}" aria-label="${esc(ad)} 100 soru ve çözümü">Sorular ve çözümler</a></p>` : ''}
 </div>
 </article>`;
 }
@@ -313,6 +315,93 @@ function videolu(html, video) {
   koy('</head>', `${V_STIL}</head>`);
   koy('</header>', `${V(`<p class="vl">Video çözümü olan sorular: ${sirali.map(([n]) => n).sort((a, b) => a - b).map((n) => `<a href="#s${n}">${n}</a>`).join(' ')}</p>`)}</header>`);
   koy('</body>', `${V_KOD}</body>`);
+  return h;
+}
+
+// ---------- 100 soruda: çözüm sayfasına soruların kendisi
+const Y = (s) => `<!--yuz-->${s}<!--/yuz-->`;
+const Y_STIL = Y(`<style>
+header p.yol{font-size:.85rem;margin:8px 0 0;color:#5B6677}header p.yol a{color:#1F478F;display:inline-block;padding:4px 0}.pdf{margin:0 8px 8px 0}
+#hepsi{display:block;border:2px solid #1F478F;background:#fff;color:#1F478F;font:inherit;font-weight:700;border-radius:8px;min-height:46px;padding:8px 18px;cursor:pointer}#hepsi[hidden]{display:none}
+.q p{margin:0 0 8px}.q ol,.q ul{margin:0 0 8px}.q small{color:#5B6677;font-size:.85rem;white-space:nowrap}.q ul{padding-left:22px}
+summary{cursor:pointer;color:#1F478F;font-weight:700;padding:9px 0}summary:focus-visible{outline:3px solid #E8322F;outline-offset:2px}details[open]>summary{border-top:1px solid #C9D5EA;margin-bottom:4px}
+.ok,.nt{border-radius:8px;padding:12px 14px;margin:0 0 10px;background:#EEF3FB}.nt{background:#FFF6DC}main>.nt{font-size:.95rem;margin-bottom:12px}.ok>:last-child,.nt>:last-child{margin-bottom:0}.kb{display:block;color:#1F478F;margin-bottom:4px}
+.mt{background:#fff;border:1px solid #C9D5EA;border-left:4px solid #1F478F;border-radius:10px;padding:14px 16px;margin:0 0 12px}.mt>:last-child{margin-bottom:0}.mt>.mb{margin:0 0 8px;font-weight:700;color:#1F478F}.mt p{margin:0 0 8px}.gm a{display:inline-block;padding:6px 0;color:#1F478F;font-size:.9rem;font-weight:600}
+.tb{overflow-x:auto;margin:0 0 10px}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px solid #C9D5EA;padding:7px 9px;text-align:left;height:36px}th{background:#1F478F;color:#fff}
+.q img,.mt img{display:block;max-width:100%;height:auto;margin:0 auto 10px}.or{text-align:center}.ky{color:#5B6677;font-size:.85rem}ol.nk{list-style:decimal}
+.kz span{display:inline-block;background:#EEF3FB;border:1px solid #C9D5EA;border-radius:8px;padding:3px 10px;margin:0 4px 6px 0}
+math{font-family:"Noto Sans Math","Cambria Math","STIX Two Math",math;font-size:1.05em;math-style:normal}
+.dv{border-top:1.5px solid;line-height:1;display:inline-block}.q p,.q li,.mt p,details li,details p{overflow-wrap:anywhere}@media(max-width:520px){table{font-size:.88rem}th,td{padding:6px}}
+.dg ul{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}.dg a{display:inline-flex;align-items:center;min-height:44px;background:#fff;border:1px solid #C9D5EA;border-radius:8px;padding:8px 14px;color:#1F478F;font-weight:600;text-decoration:none}
+</style>`);
+// Karekodla (#s12) gelen kâğıttaki soruyu çözmüştür: bütün çözümler açık başlar. Sayfa içinde "Git" yalnız o soruyu açar.
+const Y_KOD = Y(`<script>(function(){var D=[].slice.call(document.querySelectorAll("article details")),b=document.getElementById("hepsi"),acik=false;function hep(v){acik=v;D.forEach(function(d){d.open=v});b.textContent=v?"Bütün çözümleri kapat":"Bütün çözümleri aç"}function git(ilk){var m=/^#([sk]\\d+)$/.exec(location.hash),a=m&&document.getElementById(m[1]);if(!a)return;var d=a.querySelector("details");if(ilk)hep(true);else if(d)d.open=true;a.scrollIntoView({behavior:"instant"})}b.hidden=false;b.onclick=function(){hep(!acik)};addEventListener("hashchange",function(){git(false)});git(true);var el=false;["wheel","touchstart","keydown"].forEach(function(t){addEventListener(t,function(){el=true},{passive:true,once:true})});addEventListener("load",function(){if(!el)git(true)})})()</script>`);
+const yuzVeri = (s) => { const p = s.yuz && `yazili-sorulari/yuz/${s.yuz.cevap}.json`; return p && fs.existsSync(path.join(ROOT, p)) ? JSON.parse(read(p)) : null; };
+const yuzleri = (d) => d.setler.filter((s) => yuzVeri(s));
+
+/** 100 soruluk setin çözüm sayfasına soruları koyar ve sayfayı aramaya açar; veri yoksa sayfaya dokunmaz. */
+function yuzlu(html, d, s, c = yuzVeri(s)) {
+  if (!c) return html;
+  let h = html.replace(/<!--yuz-->[\s\S]*?<!--\/yuz-->/g, '').replace(/<meta name="robots"[^>]*>\n?/, '');
+  const koy = (aranan, yeni) => {
+    if (h.split(aranan).length !== 2) throw new Error(`cevap/${s.yuz.cevap}: "${aranan}" bir kez geçmeli`);
+    h = h.replace(aranan, () => yeni);
+  };
+  const kok = `assets/yazili-sorulari/${d.id}`;
+  const SD = `${s.sinif}. Sınıf ${s.ders}`;
+  const sd = `${s.sinif}. sınıf ${kucuk(s.ders)}`;
+  const url = `/cevap/${s.yuz.cevap}`;
+  const govde = (x) => x.replace(/\{S\}\/([^"]+)" alt="([^"]*)" width="(\d+)" height="(\d+)"/g, (_, f, alt, w, b) => `/${kok}/soru100/${f}?v=${surum(`${kok}/soru100/${f}`)}" alt="${alt}" width="${Math.round(w * 1.6)}" height="${Math.round(b * 1.6)}"`)
+    .replace(/<table>/g, '<div class="tb"><table>').replace(/<\/table>/g, '</table></div>');
+  const title = `${SD} ${adi(d)} 100 Soru ve Çözümü ${d.yil}`;
+  let konu = '';
+  const bas = `${SD} ${adi(d).toLowerCase()} için 100 açık uçlu soru ve puanlı çözümü. `;
+  for (const k of c.konular) { const y = konu ? `${konu}, ${k.ad}` : k.ad; if ((bas + y).length > 138) break; konu = y; }
+  const desc = `${bas}${konu ? `Konular: ${konu}${konu.split(', ').length < c.konular.length ? '…' : '.'} ` : ''}Ücretsiz.`;
+  const grup = (m) => (m.ilk === m.son ? `${m.ilk}. soru` : `${m.ilk}${m.son - m.ilk > 1 ? '–' : ' ve '}${m.son}. sorular`);
+  h = h.replace(/<title>.*?<\/title>/, () => `<title>${esc(title)}</title>`)
+    .replace(/<h1>(.*?): (?:Sorular ve )?Çözümler<\/h1>/, (_, a) => `<h1>${a}: Sorular ve Çözümler</h1>`)
+    .replace(/(<a class="pdf"[^>]*>)(?:PDF olarak aç|Çözümler \(PDF\))</, (_, a) => `${a}Çözümler (PDF)<`);
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    yol(['Ana Sayfa', '/'], ['Yazılı Soruları', '/yazili-sorulari'], [`${d.yil} ${adi(d)}`, adres(d)], ...(icerik(s) ? [[SD, dersAdres(d, s)]] : []), ['100 Soruda', url]),
+    { '@type': 'LearningResource', '@id': `${SITE}${url}#set`, name: `${SD} 100 Soruda ${adi(d)}: Sorular ve Çözümler`, url: SITE + url, inLanguage: 'tr-TR', isAccessibleForFree: true,
+      learningResourceType: 'Yazılıya hazırlık soruları', educationalLevel: `${s.sinif}. sınıf`, about: s.ders, teaches: c.konular.map((k) => duz(k.ad)),
+      publisher: { '@type': 'EducationalOrganization', '@id': `${SITE}/#kurum`, name: 'Online VIP Dershane', url: `${SITE}/` },
+      associatedMedia: [[`${kok}/${s.yuz.dosya}.pdf`, 'Sorular'], [cevapPdf(s.yuz.cevap), 'Çözümler']].map(([p, ad]) => ({ '@type': 'MediaObject', name: `${SD} 100 Soruda ${ad}`, contentUrl: `${SITE}/${p}`, encodingFormat: 'application/pdf' })) },
+  ] };
+  const veri = JSON.stringify(c);
+  koy('</head>', `${Y_STIL}${Y(`${veri.includes('<math') ? mathFont(veri) : ''}<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${SITE}${url}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="${SITE}${url}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:image" content="${SITE}/${kok}/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/ovd-logo.png">
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+`)}</head>`);
+  koy('<h1>', `${Y(`<p class="yol"><a href="/yazili-sorulari">Yazılı Soruları</a> › <a href="${adres(d)}">${adi(d)}</a>${icerik(s) ? ` › <a href="${dersAdres(d, s)}">${esc(sd)}</a>` : ''} › 100 Soruda</p>`)}<h1>`);
+  koy('</h1>', `</h1>${Y(`<p>${esc(sd)} ${d.donem}. dönem ${d.yazili}. yazılısı için ${c.konular.length} konuda 100 soru. Her sorunun altında puanlı çözümü var.</p>`)}`);
+  koy('<a class="pdf"', `${Y(`<a class="pdf" href="/${kok}/${s.yuz.dosya}.pdf" aria-label="${esc(sd)} 100 soruluk setin sorularını PDF olarak aç">Sorular (PDF)</a>`)}<a class="pdf"`);
+  koy('</header>', `${Y('<button type="button" id="hepsi" hidden>Bütün çözümleri aç</button>')}</header>`);
+  c.sorular.forEach((q, i) => {
+    const n = i + 1;
+    const m = c.metinler.find((x) => x.ilk <= n && n <= x.son);
+    const k = c.konular.find((x) => x.bas === n);
+    const re = new RegExp(`<article id="s${n}">(<h3>.*?</h3>)([\\s\\S]*?)</article>`);
+    const e = h.match(re);
+    if (!e) throw new Error(`cevap/${s.yuz.cevap}: ${n}. çözüm yok`);
+    const once = `${k && k.hatirla ? `<div class="nt">${govde(k.hatirla)}</div>` : ''}${m && m.ilk === n ? `<section class="mt" id="m${n}"><p class="mb">${grup(m)} için</p>${govde(m.html)}</section>` : ''}`;
+    const don = m && m.ilk !== n ? `<p class="gm"><a href="#m${m.ilk}">↑ ${grup(m)} için verilen bölüm</a></p>` : '';
+    h = h.replace(re, () => `${once ? Y(once) : ''}<article id="s${n}">${e[1]}${Y(`<div class="q">${govde(q)}${don}</div><details><summary>Çözümü göster</summary>`)}${e[2]}${Y('</details>')}</article>`);
+  });
+  const diger = yuzleri(d).filter((x) => x !== s && (x.sinif === s.sinif || x.ders === s.ders));
+  koy('</main>', `${Y(`<section class="dg"><h2>Diğer yazılı çalışmaları</h2><ul>${icerik(s) ? `<li><a href="${dersAdres(d, s)}">${esc(sd)} konuları ve senaryoları</a></li>` : ''}${diger.map((x) => `<li><a href="/cevap/${x.yuz.cevap}">${x.sinif}. sınıf ${esc(kucuk(x.ders))}, 100 soru</a></li>`).join('')}<li><a href="${adres(d)}">Bütün sınıflar ve dersler</a></li></ul></section>`)}</main>`);
+  koy('</body>', `${Y_KOD}</body>`);
   return h;
 }
 
@@ -456,7 +545,8 @@ ${c.hatirla.replace('<ul>', '<ul class="yd-liste">')}${s.ozet ? `
 <h2>Çözümlü örnek sorular</h2>
 <p>Setimizden ${c.sorular.length} soru. Önce kendin çöz, sonra çözümü açıp puanını hesapla.</p>
 ${c.sorular.map((q, i) => soruKarti(d, s, c, q, i + 1)).join('\n')}
-<p>Setteki ${s.soru} sorunun tamamı: <a href="/${kok}/${s.dosya}.pdf" download>soruları indir</a>, <a href="/cevap/${s.cevap}">çözümlere ekrandan bak</a>.</p>
+<p>Setteki ${s.soru} sorunun tamamı: <a href="/${kok}/${s.dosya}.pdf" download>soruları indir</a>, <a href="/cevap/${s.cevap}">çözümlere ekrandan bak</a>.</p>${yuzVeri(s) ? `
+<p>Daha çok soru çözmek istersen: <a href="/cevap/${s.yuz.cevap}">${esc(sd)} 100 soru ve çözümü</a>.</p>` : ''}
 </div></section>
 ${video ? `<section class="yd-sec" id="video"><div class="yd">
 <h2>Video çözümler</h2>
@@ -494,6 +584,14 @@ if (require.main === module) {
     const yeni = videolu(eski, s.video);
     if (yeni !== eski) yaz(p, yeni);
   }
+  for (const d of donemler) {
+    for (const s of yuzleri(d)) {
+      const p = `cevap/${s.yuz.cevap}/index.html`;
+      const eski = read(p);
+      const yeni = yuzlu(eski, d, s);
+      if (yeni !== eski) yaz(p, yeni);
+    }
+  }
   console.log(`yazili sorulari: ${donemler.length} donem, ${donemler.reduce((t, d) => t + d.setler.length, 0)} set`);
 }
-module.exports = { videolu, donemler, cevapPdf, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik };
+module.exports = { videolu, yuzlu, yuzVeri, yuzleri, donemler, cevapPdf, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik };
