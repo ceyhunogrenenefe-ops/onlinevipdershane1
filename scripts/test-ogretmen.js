@@ -18,7 +18,9 @@ const get = (query) => new Promise((r) => { const res = { h: {}, setHeader(k, v)
   assert.ok(k.s === 200 && k.b.includes('Dicle Üniversitesi'), 'panelde olmayan kadro öğretmeni açılmalı');
   assert.ok((await get({ slug: 'eda-akturk' })).b.includes('Eda Aktürk — Psikoterapist |'));
   assert.ok((await get({ slug: 'kaan-inaltekin' })).b.includes('İnaltekin — Öğretmen |'));
-  assert.strictEqual((await get({ slug: 'yok' })).s, 404);
+  for (const p of [a, k]) assert.ok(!/bulunamadı|yükleniyor/i.test(p.b), 'profilde hata veya bekleme metni kalmamalı');
+  const yok = await get({ slug: 'yok' });
+  assert.ok(yok.s === 404 && yok.b.includes('Öğretmen bulunamadı') && yok.b.includes('noindex,follow'));
   const m = await get({ sitemap: '1' });
   assert.ok(m.b.includes('/ornek-kisi<') && !m.b.includes('/kisa<'));
   up = { ok: false, status: 500, json: async () => ({}) };

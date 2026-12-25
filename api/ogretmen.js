@@ -150,10 +150,11 @@ function page(t, others, all) {
     .replace(/<meta name="description"[^>]*>/, () => `<meta name="description" content="${esc(desc)}">`)
     .replace(/<meta name="robots"[^>]*>/, `<meta name="robots" content="${t.bio.length >= MIN_BIO ? 'index' : 'noindex'},follow">`)
     .replace('</head>', () => head)
-    .replace('<p id="teacherStatus" class="', '<p id="teacherStatus" class="hidden ')
+    // Yükleniyor ve "bulunamadı" metinleri profili olan sayfada hiç yer almaz; botlar gerçek metin sanabilir.
+    .replace(/<p id="teacherStatus"[\s\S]*?<\/p>\s*/, '')
+    .replace(/<div id="teacherMissing"[\s\S]*?<\/div>\s*/, '')
     .replace('<div id="teacherDetail"', () => `<div id="teacherSsr">${block(t)}</div>\n  <div id="teacherDetail"`)
-    .replace('</main>', () => `${othersHtml(t, others)}${allHtml(t, all)}</main>`)
-    .replace(/<h1 class="([^"]*)">Öğretmen bulunamadı<\/h1>/, '<h2 class="$1">Öğretmen bulunamadı</h2>');
+    .replace('</main>', () => `${othersHtml(t, others)}${allHtml(t, all)}</main>`);
 }
 
 function send(res, code, type, body) {
