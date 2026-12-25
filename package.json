@@ -2,11 +2,12 @@
   "name": "onlinevipdershane1",
   "private": true,
   "scripts": {
-    "test": "node scripts/test-assessment.js && node scripts/test-academic-pricing.js && node scripts/test-deneme-kulubu.js && node scripts/test-yazili-kampi.js && node scripts/test-paragraf-kampi.js && node scripts/test-ozel-ders-paket.js && node scripts/test-ara-tatil-kamplari.js && node scripts/test-lgskasim.js && node scripts/test-whatsapp-olcum.js && node scripts/test-blog.js && node scripts/test-ogretmen.js && node scripts/test-yazili-sorulari.js && node scripts/test-sayfa-metni.js && node scripts/test-paylasim.js && node scripts/test-olcum-yukleme.js",
+    "test": "node scripts/test-assessment.js && node scripts/test-academic-pricing.js && node scripts/test-deneme-kulubu.js && node scripts/test-yazili-kampi.js && node scripts/test-paragraf-kampi.js && node scripts/test-ozel-ders-paket.js && node scripts/test-ara-tatil-kamplari.js && node scripts/test-lgskasim.js && node scripts/test-whatsapp-olcum.js && node scripts/test-blog.js && node scripts/test-ogretmen.js && node scripts/test-yazili-sorulari.js && node scripts/test-sayfa-metni.js && node scripts/test-paylasim.js && node scripts/test-olcum-yukleme.js && node scripts/test-tasarim.js && node scripts/test-basliklar.js && node scripts/test-gorseller.js",
     "campaigns:refresh": "node scripts/fetch-bank-campaigns.js",
     "seo:build": "node scripts/build-seo.js",
     "deneme:build": "node scripts/build-deneme-kulubu-pages.js",
     "paket:build": "node scripts/build-premium-paketler.js",
+    "tasarim:build": "node scripts/build-tasarim.js",
     "yazili:build": "node scripts/build-yazili-sorulari.js"
   },
   "dependencies": {

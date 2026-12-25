@@ -116,6 +116,20 @@ function setMeta(html, attr, key, value) {
   return re.test(html) ? html.replace(re, tag) : html.replace('</head>', `${tag}\n</head>`);
 }
 
+/** Arama sonucunda görünen kısa başlık ve açıklamalar. Sayfadaki asıl başlık değişmez; listede olmayan yazı kendi başlığını kullanır. */
+const ARAMA = {
+  'ara-tatil-bulteni-2026': ['Ara Tatil Bülteni 2026: Ortaokul ve Lise (Ücretsiz PDF)', 'Ara tatil için iki ücretsiz bülten: ortaokul ve lise. Kitap ve film önerileri, evde yapılacak deneyler, LGS ve YKS öğrencisi için tatil planı.'],
+  'yazililara-son-bir-hafta': ['Yazılılara Son Bir Hafta: Gün Gün Çalışma Planı', 'Yazılılara bir hafta kala ne yapmalı? Eksik listesinden provaya gün gün çalışma planı ve kaçınılması gereken hatalar.'],
+  'oyss-ortak-yazili-sinav-sistemi': ['OYSS Nedir? Ortak Yazılı Sınav Sisteminde Ne Değişiyor?', 'MEB Ortak Yazılı Sınav Sistemi (OYSS) nedir, kimleri kapsar? Soru havuzu, e-Okul’a soru soru puan girişi ve veliler için anlamı.'],
+  'yazililara-nasil-calisilir': ['Yazılılara Nasıl Çalışılır? Senaryo Soruları ve OBP', 'Senaryo temelli ve açık uçlu yazılılara nasıl çalışılır? Ortak yazılıların yapısı ve notların OBP üzerinden üniversite puanına etkisi.'],
+  '10-11-maarif-tyt': ['10. Sınıftan 11. Sınıfa Geçerken Maarif Model ve TYT', '11. sınıfa geçmeden önce TYT durumunu değerlendir: net, konu hakimiyeti ve hata tipi üzerinden adım adım kontrol.'],
+  '9-sinifa-baslarken': ['9. Sınıfa Başlarken Neler Yapmalısın? Hazırlık Rehberi', 'Ortaokuldan liseye geçişte çalışma düzeni, ders sistemi ve TYT altyapısı için adım adım 9. sınıf yol haritası.'],
+  'lgs-hazirlik': ['LGS’de Yüksek Net İçin 5 Altın Kural', 'LGS’de neti artırmanın 5 temel yolu: haftalık tekrar sistemi, deneme analizi ve soru çözüm teknikleri.'],
+  'online-egitim': ['Online Eğitim ile Klasik Dershane Arasındaki 7 Fark', 'Evden ders olur mu? En fazla 10 kişilik gruplar, birebir koçluk ve ders tekrarı açısından online dershane ile klasik dershanenin farkları.'],
+  maarif: ['Maarif Modeli Nedir? LGS’ye Nasıl Hazırlanmalı?', 'Maarif Modeli LGS’yi nasıl etkiliyor? Müfredat değişiklikleri, yeni soru biçimi ve buna göre LGS hazırlık stratejisi.'],
+  'yks-son-ay': ['YKS’ye 1 Ay Kala Ne Yapmalı? Gün Gün Plan', 'YKS’ye 30 gün kala hafta hafta çalışma planı, kaçınılması gereken hatalar ve sınava zihinsel hazırlık.'],
+};
+
 module.exports = async function handler(req, res) {
   const id = String(req.query?.slug || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 80);
   let html;
@@ -144,9 +158,10 @@ module.exports = async function handler(req, res) {
   const desc = post.excerpt.length > 200 ? post.excerpt.slice(0, 197).replace(/\s+\S*$/, '') + '…' : post.excerpt;
 
   let out = absolutize(postPage(html, post, url, image, desc));
-  out = out.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(post.title)} — Online VIP Dershane</title>`);
+  const [kisaBaslik, kisaAciklama] = ARAMA[id] || [post.title, desc];
+  out = out.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(kisaBaslik)}</title>`);
   out = out.replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${url}">`);
-  out = setMeta(out, 'name', 'description', desc);
+  out = setMeta(out, 'name', 'description', kisaAciklama);
   out = setMeta(out, 'property', 'og:title', post.title);
   out = setMeta(out, 'property', 'og:description', desc);
   out = setMeta(out, 'property', 'og:url', url);

@@ -119,7 +119,9 @@ function allHtml(t, all) {
 function page(t, others, all) {
   const url = `${SITE}/ozel-ders/ogretmen/${t.slug}`;
   const what = t.job || (t.branch ? `${t.branch} Öğretmeni` : 'Öğretmen');
-  const title = `${t.name} — ${what} | Online VIP Dershane`;
+  // Uzun ad ve branşta kurum adı düşer; arama sonucunda öğretmenin branşı kesilmesin
+  const ad = `${t.name} — ${what}`;
+  const title = ad.length > 42 ? ad : `${ad} | Online VIP Dershane`;
   const desc = clip(t.bio || `${t.name}, ${what}. Online VIP Dershane’de canlı ders veriyor.`, 155);
   const img = t.photo ? abs(t.photo) : `${SITE}/assets/img/paylasim/index.jpg?v=20261225`;
   const ld = {

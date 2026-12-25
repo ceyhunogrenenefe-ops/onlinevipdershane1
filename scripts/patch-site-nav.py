@@ -2,7 +2,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LOGO_SNIPPET = '<img src="{prefix}assets/img/ovd-logo.png" alt="Online VIP Dershane" width="280" height="68" decoding="async">'
+LOGO_SNIPPET = '<img src="{prefix}assets/img/ovd-logo-200.webp" alt="Online VIP Dershane" width="280" height="68" decoding="async">'
 NAV_LOGO_CSS = '<link rel="stylesheet" href="{prefix}assets/nav-logo.css">'
 WELCOME_CSS = '<link rel="stylesheet" href="{prefix}assets/welcome-modal.css">'
 
@@ -53,13 +53,13 @@ def fix_nav_logo(html: str, prefix: str) -> str:
 def fix_inline_logos(html: str, prefix: str) -> str:
     html = re.sub(
         r'<img([^>]*class="logo-img"[^>]*)\ssrc="data:image/[^"]+"([^>]*)>',
-        lambda m: f'<img{m.group(1)} src="{prefix}assets/img/ovd-logo.png"{m.group(2)}>',
+        lambda m: f'<img{m.group(1)} src="{prefix}assets/img/ovd-logo-200.webp"{m.group(2)}>',
         html,
         flags=re.I,
     )
     html = re.sub(
         r'src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAM[^"]+"',
-        f'src="{prefix}assets/img/ovd-logo.png"',
+        f'src="{prefix}assets/img/ovd-logo-200.webp"',
         html,
     )
     return html

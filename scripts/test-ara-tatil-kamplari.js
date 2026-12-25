@@ -27,7 +27,7 @@ assert.ok(html.indexOf('905061877494') !== -1, 'WhatsApp numarasi 0506 olmali');
 assert.ok(html.indexOf('wa.me/90') === html.indexOf('wa.me/905061877494'), 'baska WhatsApp numarasi var');
 ['yks-sifreleri-paragraf.jpg', 'yks-sifreleri-matematik.jpg', 'ara-tatil-7-paragraf.jpg', 'ara-tatil-8-paragraf.jpg', 'ara-tatil-8-matematik.jpg', 'ara-tatil-lise-matematik.jpg'].forEach(function (img) {
   assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'img', 'programlar', img)), img + ' yok');
-  assert.ok(index.indexOf(img) !== -1, img + ' ana sayfada yok');
+  assert.ok(index.indexOf(img.replace('.jpg', '-720.webp')) !== -1, img + ' ana sayfada yok');
 });
 assert.ok(index.indexOf('17-21 Kasım') === -1, 'ana sayfada eski Kasim kampi kalmis');
 

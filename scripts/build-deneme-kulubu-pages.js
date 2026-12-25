@@ -40,7 +40,7 @@ function page(pkg) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>${esc(pkg.title)} — Canlı Gözetimli Denemeler | Online VIP Dershane</title>
+<title>${esc(pkg.short)} Deneme Kulübü 2026–2027 | Online VIP Dershane</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -81,7 +81,7 @@ footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
 
 <nav class="dk-nav">
   <div class="dk-nav-in">
-    <a href="/"><img src="../assets/img/ovd-logo.png" alt="Online VIP Dershane"></a>
+    <a href="/"><img src="../assets/img/ovd-logo-200.webp" alt="Online VIP Dershane"></a>
     <div class="dk-nav-mid">
       <a href="/">Ana Sayfa</a>
       <a href="/deneme-kulubu" class="on">Deneme Kulübü</a>

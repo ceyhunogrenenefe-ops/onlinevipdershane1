@@ -31,6 +31,10 @@ function get(slug) {
     assert.ok(r.body.includes('<div class="full-article open"'), `${id}: metin açık`);
     assert.ok(r.body.includes(`rel="canonical" href="https://onlinevipdershane.com/blog/${id}"`), id);
     JSON.parse(r.body.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const baslik = r.body.match(/<title>([^<]*)<\/title>/)[1];
+    const aciklama = r.body.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.ok(baslik.length <= 65, `${id}: başlık ${baslik.length} karakter; api/blog-post.js içindeki ARAMA listesine kısa başlık ekleyin`);
+    assert.ok(aciklama.length >= 80 && aciklama.length <= 165, `${id}: açıklama ${aciklama.length} karakter; ARAMA listesine kısa açıklama ekleyin`);
     assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets/img/blog/og', `${id}.jpg`)), `${id}: görsel`);
     assert.ok(list.body.includes(`href="/blog/${id}"`), `${id}: listede bağlantı`);
   }
