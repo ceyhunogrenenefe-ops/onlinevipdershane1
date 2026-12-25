@@ -57,10 +57,17 @@
     return '/ozel-ders/ogretmen/' + encodeURIComponent(slug);
   }
 
+  /** Supabase'teki ağır fotoğrafı 640 px'e küçülterek ister; asıl dosya değişmez. */
+  function kucukFoto(url) {
+    var u = String(url || '').trim();
+    if (!/supabase\.co\/storage\/v1\/object\/public\//i.test(u)) return u;
+    return u.split('?')[0].replace('/storage/v1/object/public/', '/storage/v1/render/image/public/') + '?width=640&quality=75&resize=contain';
+  }
+
   function cardHtml(t) {
     var name = titleCaseTr(t.name) || 'Öğretmen';
     var role = titleCaseTr(t.title || t.branch || '');
-    var photo = String(t.photo_url || '').trim() || '/assets/img/ovd-logo.png';
+    var photo = kucukFoto(t.photo_url) || '/assets/img/ovd-logo.png';
     var videoUrl = primaryVideoUrl(t);
     var canHover = isPlayableVideoUrl(videoUrl);
     return (
@@ -79,7 +86,7 @@
       escapeHtml(photo) +
       '" alt="' +
       escapeHtml(name) +
-      '" class="teacher-photo" width="640" height="800" decoding="async">' +
+      '" class="teacher-photo" width="640" height="800" decoding="async" onerror="if(/\\/render\\/image\\//.test(this.src)){this.src=this.src.split(\'?\')[0].replace(\'/render/image/\',\'/object/\')}else{this.onerror=null;this.src=\'/assets/img/ovd-logo.png\'}">' +
       (canHover
         ? '<div class="teacher-video-layer" aria-hidden="true"></div>' +
           '<span class="teacher-video-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Tanıtım</span>' +

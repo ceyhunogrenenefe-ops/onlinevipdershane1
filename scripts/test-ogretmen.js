@@ -38,6 +38,28 @@ const get = (query) => new Promise((r) => { const res = { h: {}, setHeader(k, v)
     const j = JSON.stringify(await ham(q));
     assert.ok(j.includes('"city":"Ankara"') && !/Saklı|Gizli|Çankaya/.test(j), 'açık adres dışarı çıkmamalı');
   }
+  // Ağır fotoğraf küçültülerek istenir; açılmayan dış fotoğraf boş gelir, geçici hata fotoğrafı gizletmez.
+  const DEPO = 'https://x.supabase.co/storage/v1/object/public/f/a b.jpg';
+  const foto = { depo: DEPO, izinsiz: 'https://dis.test/izinsiz.jpg', html: 'https://dis.test/html', iyi: 'https://dis.test/iyi.jpg', yavas: 'https://dis.test/yavas.jpg' };
+  const kayit = Object.entries(foto).map(([slug, photo_url]) => ({ ...T, slug, photo_url }));
+  const cevap = (status, tur) => ({ ok: status < 400, status, headers: { get: () => tur } });
+  let disIstek = 0;
+  global.fetch = async (u) => {
+    if (u.startsWith('https://panel.test')) return { ok: true, status: 200, json: async () => ({ teachers: kayit.map((x) => ({ ...x })) }) };
+    disIstek += 1;
+    if (u === foto.yavas) throw new Error('zaman aşımı');
+    return u === foto.izinsiz ? cevap(403, 'image/jpeg') : u === foto.html ? cevap(200, 'text/html') : cevap(200, 'image/jpeg');
+  };
+  const gelen = Object.fromEntries((await ham({})).teachers.map((x) => [x.slug, x.photo_url]));
+  assert.deepStrictEqual(gelen, { ...foto, izinsiz: '', html: '' });
+  await ham({});
+  assert.strictEqual(disIstek, 5, 'sonuç saklanmalı; yalnız geçici hata yeniden denenir');
+  const dp = (await get({ slug: 'depo' })).b;
+  assert.ok(dp.includes('/render/image/public/f/a b.jpg?width=640') && !dp.includes('/object/public/') && dp.includes('content="summary"'));
+  const ip = (await get({ slug: 'izinsiz' })).b;
+  assert.ok(ip.includes('paylasim/index.jpg') && !ip.includes('dis.test/izinsiz') && ip.includes('summary_large_image'));
+  global.fetch = async () => up;
+
   up = { ok: false, status: 500, json: async () => ({}) };
   assert.strictEqual((await get({ slug: 'ornek-kisi' })).s, 503);
   console.log('test-ogretmen: OK');
