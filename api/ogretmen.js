@@ -103,7 +103,19 @@ function othersHtml(t, others) {
 </nav>`;
 }
 
-function page(t, others) {
+/** Her profil bütün öğretmenlere bağlanır; branşında tek olan öğretmen de bağlantısız kalmaz. */
+function allHtml(t, all) {
+  const rows = all.filter((o) => o.slug !== t.slug && o.bio.length >= MIN_BIO)
+    .sort((a, b) => a.name.localeCompare(b.name, 'tr'));
+  if (!rows.length) return '';
+  const is = (o) => o.branch || o.title.replace(/^Diğer.*/, '');
+  return `<details class="mt-8 border-t border-slate-200 pt-6">
+<summary class="cursor-pointer font-bold text-navy">Bütün öğretmenler (${rows.length + 1})</summary>
+<ul class="mt-4 grid gap-x-6 gap-y-3 sm:grid-cols-2">${rows.map((o) => `<li><a class="font-semibold text-navy" href="/ozel-ders/ogretmen/${esc(o.slug)}">${esc(o.name)}</a>${is(o) ? ` · ${esc(is(o))}` : ''}</li>`).join('')}</ul>
+</details>`;
+}
+
+function page(t, others, all) {
   const url = `${SITE}/ozel-ders/ogretmen/${t.slug}`;
   const what = t.job || (t.branch ? `${t.branch} Öğretmeni` : 'Öğretmen');
   const title = `${t.name} — ${what} | Online VIP Dershane`;
@@ -140,7 +152,7 @@ function page(t, others) {
     .replace('</head>', () => head)
     .replace('<p id="teacherStatus" class="', '<p id="teacherStatus" class="hidden ')
     .replace('<div id="teacherDetail"', () => `<div id="teacherSsr">${block(t)}</div>\n  <div id="teacherDetail"`)
-    .replace('</main>', () => `${othersHtml(t, others)}</main>`)
+    .replace('</main>', () => `${othersHtml(t, others)}${allHtml(t, all)}</main>`)
     .replace(/<h1 class="([^"]*)">Öğretmen bulunamadı<\/h1>/, '<h2 class="$1">Öğretmen bulunamadı</h2>');
 }
 
@@ -180,5 +192,5 @@ module.exports = async function handler(req, res) {
       file('ozel-ders-ogretmen.html').replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex,follow">'));
   }
   const others = t.branch ? all.filter((x) => x.slug !== t.slug && x.branch === t.branch).slice(0, 8) : [];
-  return send(res, 200, 'text/html; charset=utf-8', page(t, others));
+  return send(res, 200, 'text/html; charset=utf-8', page(t, others, all));
 };
