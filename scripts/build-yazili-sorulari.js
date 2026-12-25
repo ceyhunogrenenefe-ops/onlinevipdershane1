@@ -8,7 +8,8 @@
  *      100 soruluk set varsa: python scripts/yazili-pdf-ekle.py --yuz ...
  *      video çözüm geldiyse: python scripts/yazili-pdf-ekle.py --video ...  (cevap sayfasındaki düğmeleri 4. adım koyar)
  *      MEB örnek soruları: döneme "meb" alanı; dosya kopyalanmaz, resmî PDF adresine bağlantı verilir
- *        (önceki yılın kitapçıkları meb.arsiv içine, yalnız programı değişmeyen sınıflar için)
+ *        (önceki yılın kitapçıkları meb.arsiv içine, yalnız programı değişmeyen sınıflar için;
+ *        MEB'in dönem çalışma kitapları meb.kitaplar içine)
  *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
  *   4. npm run yazili:build && npm run seo:build && npm test
  *
@@ -178,28 +179,32 @@ function kart(d, s, ilk) {
  * arsiv: MEB'in önceki yıl kitapçıkları; yalnız öğretim programı değişmemiş sınıflar eklenir.
  */
 const mebArsiv = (m) => (m.arsiv ? m.arsiv.dersler : []);
-const mebSiniflar = (m) => [...new Set([...m.dersler.map((x) => x.sinif), ...(m.girisli || []), ...mebArsiv(m).map((x) => x.sinif)])].sort((a, b) => a - b);
-const mebListe = (dersler, n) => `<ul>${dersler.filter((x) => x.sinif === n).sort((a, b) => SIRA.indexOf(a.ders) - SIRA.indexOf(b.ders)).map((x) => `<li><a href="${esc(x.pdf)}" target="_blank" rel="noopener" aria-label="MEB ${n}. sınıf ${esc(x.ders)} örnek soruları, PDF, yeni sekmede açılır">${esc(x.ders)} <span>PDF · ${x.sayfa} sayfa</span></a></li>`).join('')}</ul>`;
+const mebKitap = (m) => (m.kitaplar ? m.kitaplar.dersler : []);
+const mebSiniflar = (m) => [...new Set([...m.dersler.map((x) => x.sinif), ...(m.girisli || []), ...mebArsiv(m).map((x) => x.sinif), ...mebKitap(m).map((x) => x.sinif)])].sort((a, b) => a - b);
+const mebListe = (dersler, n, tur = 'örnek soruları') => `<ul>${dersler.filter((x) => x.sinif === n).sort((a, b) => SIRA.indexOf(a.ders) - SIRA.indexOf(b.ders)).map((x) => `<li><a href="${esc(x.pdf)}" target="_blank" rel="noopener" aria-label="MEB ${n}. sınıf ${esc(x.ders)} ${esc(tur)}, PDF, yeni sekmede açılır">${esc(x.ders)} <span>PDF · ${x.sayfa} sayfa</span></a></li>`).join('')}</ul>`;
 function mebKarti(d, n) {
   const m = d.meb;
   const p = [`<h3>${n}. sınıf</h3>`];
   if (m.dersler.some((x) => x.sinif === n)) p.push(`<p class="ys-bilgi">${d.yil} · cevaplar ve puanlama dosyanın sonunda</p>`, mebListe(m.dersler, n));
-  if ((m.girisli || []).includes(n)) p.push(`<p class="ys-bilgi">${d.yil} soruları MEBİ’de. EBA ya da e-Devlet hesabınla gir, Deneme/Tarama’dan Yazılıya Hazırlanıyorum bölümünü aç.</p>`, `<a class="ys-b" href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener" aria-label="${n}. sınıf örnek soruları için MEBİ’yi aç, yeni sekmede açılır">MEBİ’de aç</a>`);
+  if (mebKitap(m).some((x) => x.sinif === n)) p.push(`<p class="ys-bilgi">${d.yil} · ${esc(m.kitaplar.ad)}</p>`, mebListe(mebKitap(m), n, m.kitaplar.ad));
+  if ((m.girisli || []).includes(n)) p.push(`<p class="ys-bilgi">${adi(d)} örnek soruları <a href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener" aria-label="${n}. sınıf ${adi(d).toLowerCase()} örnek soruları için MEBİ’yi aç, yeni sekmede açılır">MEBİ’de</a>, giriş ister.</p>`);
   if (mebArsiv(m).some((x) => x.sinif === n)) p.push(`<p class="ys-bilgi">${m.arsiv.yil} kitapçıkları · <a href="${esc(m.arsiv.cozum[n])}" target="_blank" rel="noopener" aria-label="MEB ${n}. sınıf çözüm videoları, yeni sekmede açılır">çözüm videoları</a></p>`, mebListe(mebArsiv(m), n));
   return `<div>${p.join('')}</div>`;
 }
 function mebBolumu(d) {
   if (!d.meb) return '';
   const m = d.meb;
+  const kitap = [...new Set(mebKitap(m).map((x) => x.sinif))];
   const eski = [...new Set(mebArsiv(m).map((x) => x.sinif))];
   return `<section class="ys-sec ys-meb" id="meb-ornek-sorular"><div class="ys-in">
 <h2>MEB’in ${adi(d).toLowerCase()} örnek soruları</h2>
-<p>Millî Eğitim Bakanlığının yayımladığı örnek sorular. Derse dokun, PDF açılsın.</p>
-${eski.length ? `<p>${liste(eski.map((n) => `${n}.`))} sınıf PDF’leri ${m.arsiv.yil} yılına ait. Soru tarzını görmek için çöz, konuları öğretmeninin verdiği senaryodan kontrol et.</p>
+<p>Millî Eğitim Bakanlığının yayımladığı sorular. Derse dokun, PDF açılsın.</p>
+${kitap.length ? `<p>${liste(kitap.map((n) => `${n}.`))} sınıf dosyaları MEB’in bütün dönemi kapsayan çalışma kitaplarıdır. Yazılının konularını kitabın içinden seç.</p>
+` : ''}${eski.length ? `<p>${liste(eski.map((n) => `${n}.`))} sınıf PDF’leri ${m.arsiv.yil} yılına ait. Soru tarzını görmek için çöz, konuları öğretmeninin verdiği senaryodan kontrol et.</p>
 ` : ''}<div class="ys-mg">
 ${mebSiniflar(m).map((n) => mebKarti(d, n)).join('\n')}
 </div>
-<p>Kaynak: <a href="${esc(m.kaynak)}" target="_blank" rel="noopener">MEB Ortaöğretim Genel Müdürlüğü, OGM Materyal</a>${m.arsiv ? ` ve <a href="${esc(m.arsiv.kaynak)}" target="_blank" rel="noopener">MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü</a>` : ''}. Bu soruları Online VIP Dershane hazırlamadı, dosyalar MEB’in sitesinden açılır.</p>
+<p>Kaynak: <a href="${esc(m.kaynak)}" target="_blank" rel="noopener">MEB Ortaöğretim Genel Müdürlüğü, OGM Materyal</a>${m.kitaplar || m.arsiv ? ` ve MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (${[...Object.entries(m.kitaplar ? m.kitaplar.kaynak : {}).map(([n, u]) => [`${n}. sınıf`, u]), ...(m.arsiv ? [[m.arsiv.yil, m.arsiv.kaynak]] : [])].map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(', ')})` : ''}. Bu soruları Online VIP Dershane hazırlamadı, dosyalar MEB’in sitesinden açılır.</p>
 </div></section>
 `;
 }
