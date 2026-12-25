@@ -1,0 +1,373 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "F.8.1.1.1",
+   "Mevsimlerin oluşumu",
+   [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "F.8.2.1.3",
+   "DNA’nın kendini eşlemesi",
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "F.8.2.2.2",
+   "Tek karakter çaprazlaması",
+   [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "F.8.2.3.1",
+   "Mutasyon",
+   [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "F.8.2.3.2",
+   "Modifikasyon",
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "F.8.2.3.3",
+   "Mutasyon ile modifikasyonun farkları",
+   [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "F.8.2.4.1",
+   "Adaptasyon (çevreye uyum)",
+   [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "F.8.3.1.1",
+   "Katı basıncı",
+   [
+    1,
+    1,
+    1,
+    0,
+    2,
+    1
+   ]
+  ],
+  [
+   "F.8.3.1.2",
+   "Sıvı ve gaz basıncı",
+   [
+    0,
+    1,
+    2,
+    1,
+    1,
+    2
+   ]
+  ],
+  [
+   "F.8.3.1.3",
+   "Basıncın günlük yaşamdaki uygulamaları",
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "F.8.4.1.1",
+   "Periyodik sistemde grup ve periyot",
+   [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "F.8.4.1.2",
+   "Elementlerin sınıflandırılması",
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "F.8.4.2.1",
+   "Fiziksel ve kimyasal değişim",
+   [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "F.8.4.4.1",
+   "Asit ve bazların genel özellikleri",
+   [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "F.8.4.4.2",
+   "Günlük yaşamda asit ve bazlar",
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   3,
+   5,
+   7,
+   9,
+   13,
+   15,
+   16,
+   18
+  ],
+  [
+   1,
+   5,
+   8,
+   9,
+   11,
+   14,
+   16,
+   17
+  ],
+  [
+   2,
+   3,
+   7,
+   8,
+   10,
+   11,
+   12,
+   15,
+   18
+  ],
+  [
+   1,
+   6,
+   8,
+   12,
+   13,
+   14,
+   16
+  ],
+  [
+   4,
+   5,
+   7,
+   9,
+   10,
+   12,
+   14,
+   17
+  ],
+  [
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   15,
+   17
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Mevsimler</strong>, eksen eğikliği ve Dünya’nın Güneş çevresinde dolanmasıyla oluşur.</li><li><strong>Çaprazlama:</strong> Her ata yavruya iki geninden birini verir. Çekinik özellik, iki gen de çekinikse görülür.</li><li><strong>Mutasyon mu, modifikasyon mu?</strong> Önce genin yapısının mı, işleyişinin mi değiştiğine bak.</li><li><strong>Basınç:</strong> Katılarda ağırlığa ve temas yüzeyine, sıvılarda derinliğe ve yoğunluğa bağlıdır.</li><li><strong>Periyodik sistem:</strong> Düşey sütun grup, yatay sıra periyottur.</li><li><strong>Değişim:</strong> Yeni madde oluşuyorsa kimyasaldır.</li><li><strong>Asit ve baz:</strong> İyonlara ve turnusol kâğıdının rengine birlikte bak.</li><li><strong>Deney sorusunda</strong> farklı olan tek değişkeni bul; grafikten bir sayıyı kanıt göster.</li></ul>",
+ "sorular": [
+  {
+   "no": 3,
+   "ad": "Üç çaprazlama, üç sonuç",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Her çaprazlamadaki ata bezelyelerin genotiplerini yazınız.",
+    "3. çaprazlamadan 240 tohum elde edilirse yaklaşık kaçının buruşuk olması beklenir?",
+    "2. çaprazlamada iki ata da düzgün tohumludur. Buruşuk tohumlar nasıl oluşmuştur?"
+   ],
+   "cevap": [
+    "1: DD × dd <small>(2 puan)</small>. 2: Dd × Dd <small>(2 puan)</small>. 3: Dd × dd <small>(2 puan)</small>.",
+    "240 ÷ 2 = 120 tohum <small>(2 puan)</small>.",
+    "İki ata da melezdir (Dd) ve buruşuk genini (d) taşır <small>(1 puan)</small>. İkisinden de d geni alan tohum dd olur ve buruşuk görünür <small>(1 puan)</small>."
+   ],
+   "hata": "1. çaprazlamadaki düzgün tohumlu atayı melez yazmak. Melez olsaydı yavruların yarısı buruşuk olurdu.",
+   "metin": "Bezelyelerde düzgün tohum geni (D), buruşuk tohum genine (d) baskındır. Bir araştırmacı üç çaprazlama yapıyor. Grafikte, oluşan tohumların yüzdeleri verilmiştir.",
+   "sekil": "<img data-svg=\"fen-8-1d2y-s3.svg\" width=\"473\" height=\"131\" alt=\"Sütun grafiği: 1. çaprazlama (düzgün × buruşuk) yüzde 100 düzgün; 2. çaprazlama (düzgün × düzgün) yüzde 75 düzgün, 25 buruşuk; 3. çaprazlama (düzgün × buruşuk) yüzde 50 düzgün, 50 buruşuk\">"
+  },
+  {
+   "no": 7,
+   "ad": "Karar şeması",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "K ve L kutularına gelecek kavramları yazınız.",
+    "Dört olayı K ya da L grubuna ayırınız.",
+    "2. olaydaki yüzücünün çocuğu gelişmiş omuz kaslarıyla doğar mı? 4. olayla karşılaştırarak açıklayınız."
+   ],
+   "cevap": [
+    "K: mutasyon, L: modifikasyon <small>(her biri 1 puan)</small>.",
+    "K: 1 ve 4; L: 2 ve 3 <small>(her biri 1 puan)</small>.",
+    "Doğmaz <small>(1 puan)</small>. Yüzücüdeki değişim çevrenin etkisiyle vücut hücrelerinde olmuş, genlerin yapısı değişmemiştir <small>(2 puan)</small>. 4. olayda ise üreme hücresindeki gen değiştiği için özellik yavruya geçmiştir <small>(1 puan)</small>."
+   ],
+   "hata": "Bütün modifikasyonların zararlı ya da kalıcı olduğunu sanmak. Modifikasyon çevreyle ilgilidir ve yavruya geçmez.",
+   "metin": "Bir öğrenci, canlılardaki değişimleri ayırmak için bir karar şeması hazırlıyor ve dört olayı bu şemayla inceliyor.",
+   "tablo": "<table><tr><th></th><th>Olay</th></tr><tr><td>1</td><td>Orak hücreli anemide, alyuvarla ilgili gende bir baz değişmiştir.</td></tr><tr><td>2</td><td>Tek yumurta ikizlerinden yüzücü olanın omuz kasları daha gelişmiştir.</td></tr><tr><td>3</td><td>16 °C’de büyüyen sirke sineklerinin kanatları düz, 25 °C’de büyüyen kardeşlerininki kıvrıktır.</td></tr><tr><td>4</td><td>Bir koyunun üreme hücresindeki gen değişmiş, yavrusu kısa bacaklı doğmuştur.</td></tr></table>",
+   "sekil": "<img data-svg=\"fen-8-1d2y-s7.svg\" width=\"193\" height=\"125\" alt=\"Karar şeması: “Genin yapısı değişmiş mi?” sorusuna evet denince K, hayır denince L kutusuna gidiliyor\">"
+  },
+  {
+   "no": 9,
+   "ad": "Kumdaki sehpa",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Sehpanın ağırlığı K ve L durumlarında aynıdır. Buna rağmen batma miktarı neden farklıdır?",
+    "Ağırlığın basınca etkisini görmek için hangi iki durum karşılaştırılmalıdır? Neden?",
+    "Sehpanın M durumunda daha az batması için, kitap kaldırılmadan ne yapılabilir? Nedenini yazınız."
+   ],
+   "cevap": [
+    "L’de kuma değen yüzey daha büyüktür <small>(2 puan)</small>. Ağırlık aynı kalırken yüzey artınca basınç azalır, sehpa daha az batar <small>(2 puan)</small>.",
+    "K ve M <small>(1 puan)</small>. İkisinde de kuma yalnızca ayaklar değer, yüzey aynıdır; farklı olan ağırlıktır <small>(2 puan)</small>.",
+    "Örnek: Ayakların altına geniş tahta parçaları konur <small>(2 puan)</small>. Temas yüzeyi artar, basınç azalır <small>(1 puan)</small>. Sehpayı ters çevirip kitabı üzerine koymak da kabul edilir."
+   ],
+   "hata": "L ile M’yi karşılaştırıp ağırlığın etkisini anlatmak. Bu iki durumda temas yüzeyi de farklıdır.",
+   "metin": "Bir sehpa kuma üç farklı biçimde konuyor ve kuma ne kadar battığı ölçülüyor.",
+   "sekil": "<img data-svg=\"fen-8-1d2y-s9.svg\" width=\"453\" height=\"143\" alt=\"Kumdaki sehpa: K ayakları üzerinde, 6 cm batmış; L ters çevrilmiş, 1 cm batmış; M ayakları üzerinde ve üstünde kitap var, 9 cm batmış\">"
+  },
+  {
+   "no": 14,
+   "ad": "Harflerin adresi",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "K, L, M ve N’nin atom numaralarını yazınız.",
+    "Hangi iki elementin kimyasal özellikleri benzerdir? Nedenini yazınız.",
+    "Atom numarası 19 olan element hangi grup ve periyottadır? Nasıl buldunuz?"
+   ],
+   "cevap": [
+    "K: 11, L: 6, M: 14, N: 10 <small>(her biri 1 puan)</small>.",
+    "L ve M <small>(1 puan)</small>. Aynı gruptadırlar (4A); aynı gruptaki elementlerin kimyasal özellikleri genellikle benzerdir <small>(2 puan)</small>.",
+    "4. periyot, 1A grubu <small>(2 puan)</small>. 3. periyot 18 numaralı elementle biter; 19 numaralı element yeni periyodun ilk elementidir <small>(1 puan)</small>."
+   ],
+   "hata": "1. periyotta 8 element saymak. 1. periyotta 2, 2. ve 3. periyotlarda 8’er element vardır.",
+   "metin": "Periyodik sistemin ilk üç periyodu çizilmiş, dört elementin yeri harflerle gösterilmiştir. Elementler <strong>atom numaralarına göre</strong> soldan sağa sıralanır. İlk elementin atom numarası 1’dir.",
+   "sekil": "<img data-svg=\"fen-8-1d2y-s14.svg\" width=\"343\" height=\"99\" alt=\"Periyodik sistemin ilk üç periyodu: K 3. periyot 1A, L 2. periyot 4A, M 3. periyot 4A, N 2. periyot 8A\">"
+  },
+  {
+   "no": 17,
+   "ad": "Sudaki iyonlar",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "K, L ve M’yi asit, baz ya da nötr olarak sınıflandırınız. Grafikten nasıl anladınız?",
+    "Mavi turnusol kâğıdı üç çözeltiye de batırılıyor. Her birinde ne gözlenir?",
+    "Hangi çözelti ele kayganlık hissi verir? Bunu dokunarak denemek neden doğru değildir?"
+   ],
+   "cevap": [
+    "K: asit, L: nötr, M: baz <small>(3 puan)</small>. Asitte H⁺, bazda OH⁻ iyonu daha çoktur; nötr çözeltide eşittir <small>(1 puan)</small>.",
+    "K’de kırmızıya döner; L ve M’de renk değişmez <small>(her biri 1 puan)</small>.",
+    "M; bazlar ele kayganlık hissi verir <small>(1 puan)</small>. Asit ve bazlar deriyi tahriş edip yakabilir; tanımadığımız maddelere dokunulmaz <small>(2 puan)</small>."
+   ],
+   "hata": "Mavi turnusolün M’de renk değiştirdiğini sanmak. Bazlar kırmızı turnusolü maviye çevirir.",
+   "metin": "Üç sulu çözeltinin eşit hacimlerindeki H⁺ ve OH⁻ iyonları sayılarak karşılaştırılıyor. (Sayılar temsilîdir.)",
+   "sekil": "<img data-svg=\"fen-8-1d2y-s17.svg\" width=\"423\" height=\"123\" alt=\"Sütun grafiği: K’de 9 H⁺ ve 1 OH⁻, L’de 5 H⁺ ve 5 OH⁻, M’de 2 H⁺ ve 8 OH⁻ iyonu\">"
+  }
+ ],
+ "hatalar": [
+  "Basıncı yukarıdan değil, borunun tabanından ölçülen yüksekliğe göre sıralamak. Derinlik su yüzeyinden ölçülür.",
+  "Silisyumu metal yazmak. Silisyum yarı metaldir; bor da yarı metaldir.",
+  "Mumun erimesini de kimyasal saymak. Eriyen mum hâlâ mumdur; donunca yeniden katı mum olur.",
+  "Tuz ruhunu temizlik maddesi olduğu için baz saymak. Tuz ruhu hidroklorik asit içerir; çamaşır suyuyla karıştırılırsa zehirli gaz çıkar."
+ ]
+}

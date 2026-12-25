@@ -1,0 +1,434 @@
+{
+ "yayin": "2026-12-25",
+ "giris": "Sütunlar MEB’in 7 senaryosunu, sayılar o senaryoda konudan gelecek soru sayısını gösterir. Bir satırda iki konu varsa ayraç içindeki sayı, konunun hangi senaryoda olduğunu söyler. Okulunun senaryosunda çizgi olan konudan soru gelmez.",
+ "kapsam": [
+  [
+   "T.8.3.5",
+   "Sözcüğün anlamını tahmin etme",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.8.3.6",
+   "Deyim ve atasözünün metne katkısı",
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.8.3.7",
+   "Söz sanatları",
+   [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.8.3.14, 15",
+   "Soruları cevaplama; soru sorma (2)",
+   [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.8.3.16, 18",
+   "Konu (1, 4); yardımcı fikir (2)",
+   [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.8.3.17",
+   "Ana fikir ve ana duygu",
+   [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.8.3.19",
+   "Başlık belirleme",
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.8.3.20",
+   "Hikâye unsurları",
+   [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.8.3.24, 22",
+   "Gerçek–kurgu (3, 5); çözüm üretme (4, 6)",
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.8.3.25",
+   "Çıkarım yapma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.8.3.26, 11",
+   "Metin türü (5, 6, 7); anlatım biçimi (4)",
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.8.3.35, T.8.4.6",
+   "İşlem basamakları: okuma (6), yazma (4)",
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.8.4.1, 9",
+   "Şiir (2); anlatım biçimiyle yazma (3, 7)",
+   [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.8.4.3, 12",
+   "Hikâye (3); kısa metin (7)",
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.8.4.4, 2",
+   "Yazma stratejisi (1, 5); bilgi metni (6)",
+   [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.8.4.18",
+   "Cümlenin ögeleri",
+   [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.8.4.19",
+   "Cümle türleri",
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.8.3.9",
+   "Fiilimsiler",
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   15,
+   16
+  ],
+  [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   13,
+   16
+  ],
+  [
+   1,
+   3,
+   4,
+   6,
+   8,
+   9,
+   13,
+   14
+  ],
+  [
+   1,
+   2,
+   5,
+   9,
+   10,
+   11,
+   12,
+   16,
+   17,
+   18
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   11,
+   15,
+   16
+  ],
+  [
+   1,
+   4,
+   9,
+   10,
+   11,
+   12,
+   15,
+   17
+  ],
+  [
+   3,
+   4,
+   10,
+   11,
+   13,
+   14,
+   17
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Ana fikir</strong> yargıdır; <strong>konu</strong> yargı değildir; <strong>ana duygu</strong> tek sözcükle söylenebilir.</li><li><strong>Söz sanatları:</strong> benzetme, kişileştirme, konuşturma, karşıtlık, abartma.</li><li><strong>Ögeleri bulurken</strong> önce yüklemi, sonra özneyi bul; tamlamaları bölme.</li><li><strong>Fiilimsi</strong> fiilden türer, kip ve kişi eki almaz: isim-fiil, sıfat-fiil, zarf-fiil.</li><li><strong>Cümle türleri</strong> dört ölçüte göre adlandırılır: yüklemin türü, yüklemin yeri, anlam, yapı.</li><li><strong>Çıkarım yaparken</strong> cevabının yanına metinden bir kanıt yaz.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Pastanenin en zor müşterisi",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "“Müşkülpesent” sözcüğünün anlamını metinden yararlanarak yazınız.",
+    "“Yeltenmek” sözcüğünün anlamını yazınız. Bu anlama ulaşmanızı sağlayan ipucunu metinden gösteriniz.",
+    "“Yeltenmek” sözcüğünü kendi kurduğunuz bir cümlede kullanınız."
+   ],
+   "cevap": [
+    "Zor beğenen, kolay kolay memnun olmayan <small>(3 puan)</small>.",
+    "Yapamayacağı bir işi yapmaya kalkışmak <small>(2 puan)</small>. İpucu: Çırak daha hamur açmayı bilmiyor, pasta da tezgâha yayılıyor <small>(2 puan)</small>.",
+    "Örnek: “Yüzme bilmeden karşı kıyıya geçmeye yeltendi.” Anlama uygunluk <small>(2 puan)</small>, düzgün cümle <small>(1 puan)</small>."
+   ],
+   "hata": "“Yeltenmek” için yalnızca “yapmak” demek. Sözcük, kişinin gücünü aşan bir işe kalkıştığını da anlatır.",
+   "metin": "<figure class=\"okuma\"><p>Nermin Usta’nın pastanesine her cumartesi Kenan Bey gelirdi. Kremayı koyu, hamuru yumuşak, tabağı küçük bulurdu. Kasadaki çırak fısıldadı: “Ne kadar <strong>müşkülpesent</strong> bir adam!” Aynı çırak, daha hamur açmayı öğrenmeden üç katlı bir düğün pastası yapmaya <strong>yeltendi</strong>. Pasta tezgâha yayılınca Kenan Bey ilk kez gülümsedi: “İşte bunu beğendim, en azından cesur!”</p></figure>"
+  },
+  {
+   "no": 3,
+   "ad": "Uykusuz gece",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "I ve II numaralı dizelerdeki söz sanatlarını, nedenleriyle yazınız.",
+    "III ve IV numaralı dizelerdeki söz sanatlarını, nedenleriyle yazınız.",
+    "Kavağı konuşturduğunuz (intak yaptığınız) bir cümle yazınız."
+   ],
+   "cevap": [
+    "I: Kişileştirme <small>(1 puan)</small>; saç taramak insana özgüdür, rüzgâra ve kavağa verilmiştir <small>(1 puan)</small>. II: Benzetme <small>(1 puan)</small>; pencere, açık bir deftere benzetilmiştir <small>(1 puan)</small>.",
+    "III: Abartma <small>(1 puan)</small>; bir gecelik bekleyiş bin yıl gibi gösterilmiştir <small>(1 puan)</small>. IV: Karşıtlık <small>(1 puan)</small>; “uzak” ile “yakın” bir arada kullanılmıştır <small>(1 puan)</small>.",
+    "Örnek: “Kavak, ‘Yavaş ol rüzgâr, saçlarım dökülüyor!’ dedi.” <small>(2 puan)</small>"
+   ],
+   "hata": "c şıkkına “Kavak üzgündü.” yazmak. Bu yalnızca kişileştirmedir; konuşturmada varlığın ağzından söz söylenir.",
+   "metin": "<figure class=\"okuma\"><p><strong>I.</strong> Rüzgâr saçını tarıyor yaşlı kavağın,<br><strong>II.</strong> Pencerem bir defter gibi açık geceye.<br><strong>III.</strong> Bin yıldır bekliyorum sabahı,<br><strong>IV.</strong> Uzaklar yakın olur düşlerimde.</p></figure>"
+  },
+  {
+   "no": 6,
+   "ad": "Zirveye yüz metre kala",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "1. metnin ana fikrini bir cümleyle yazınız.",
+    "2. metnin ana duygusunu yazınız. Bu duyguyu sezdiren iki sözü gösteriniz.",
+    "1. metinde ana fikri en iyi yansıtan sözü bulup yazınız."
+   ],
+   "cevap": [
+    "Örnek: “Doğru zamanda geri dönebilmek, hedefe ulaşmak kadar değerlidir.” <small>(4 puan)</small> “Can güvenliği başarıdan önce gelir.” cevabı da tam puan alır.",
+    "Yaşama sevinci, mutluluk <small>(2 puan)</small>. “Islık çalarım”, “gök masmavi”, “yeter bana”, “bayram yeri” sözlerinden ikisi <small>(her biri 1 puan)</small>.",
+    "“Yarın da burada; yeter ki biz de olalım.” <small>(2 puan)</small> “Dağ bir yere gitmiyor.” cümlesi de kabul edilir."
+   ],
+   "hata": "Ana duygu yerine “Küçük şeylerle yetinmeliyiz.” gibi bir yargı yazmak. Ana duygu tek sözcükle söylenebilir: sevinç, özlem, korku.",
+   "metin": "<figure class=\"okuma\"><p><strong>1. metin:</strong> Zirveye yüz metre kala hava karardı. Rehber Asuman, “Dönüyoruz.” dedi. Gençlerden biri isyan etti: “Üç gündür bunun için yürüyoruz!” Asuman ipi toplarken gülümsedi: “Dağ bir yere gitmiyor. Yarın da burada; yeter ki biz de olalım.” Gece kampta fırtınanın sesini sessizce dinlediler.</p><p><strong>2. metin:</strong> Islık çalarım sabah sabah, / Ekmek sıcak, gök masmavi.<br>Yeter bana bu küçük dünya, / İçimde bir bayram yeri.</p></figure>"
+  },
+  {
+   "no": 16,
+   "ad": "Kazı alanından cümleler",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "I numaralı cümleyi ögelerine ayırınız.",
+    "II numaralı cümleyi ögelerine ayırınız.",
+    "III numaralı cümlenin nesnesini yazınız. Nesne belirtili midir, belirtisiz midir?"
+   ],
+   "cevap": [
+    "Genç arkeolog: özne; küçük testiyi: belirtili nesne; yavaşça: zarf tamlayıcısı (zarf tümleci); temizledi: yüklem <small>(her biri 1 puan)</small>.",
+    "Dün akşam: zarf tamlayıcısı (zarf tümleci); kazı evine: yer tamlayıcısı (dolaylı tümleç); bir misafir: özne; geldi: yüklem <small>(her biri 1 puan)</small>.",
+    "“Eski bir harita” <small>(1 puan)</small>. Belirtme durumu ekini (-ı, -i, -u, -ü) almadığı için belirtisiz nesnedir <small>(1 puan)</small>."
+   ],
+   "hata": "Tamlamaları bölmek. “Kazı evine”, “genç arkeolog”, “dün akşam” sözleri tek bir öge oluşturur.",
+   "metin": "<figure class=\"okuma\"><p><strong>I.</strong> Genç arkeolog küçük testiyi yavaşça temizledi.<br><strong>II.</strong> Dün akşam kazı evine bir misafir geldi.<br><strong>III.</strong> Depoda eski bir harita bulduk.</p></figure>"
+  },
+  {
+   "no": 17,
+   "ad": "Son otobüs",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "I ve III numaralı cümleler, yapısına göre nasıl cümlelerdir? Nedenini yazınız.",
+    "II ve IV numaralı cümleler, yükleminin türüne göre nasıl cümlelerdir? Hangisi devrik cümledir?",
+    "“Sokak sessizleşti.” cümlesini olumsuz soru cümlesine çeviriniz."
+   ],
+   "cevap": [
+    "I: sıralı cümle; iki yargı virgülle ayrılmıştır <small>(2 puan)</small>. III: bağlı cümle; iki yargı “ama” bağlacıyla bağlanmıştır <small>(2 puan)</small>.",
+    "İkisi de isim cümlesidir; yüklemleri “güzeldi” ve “benim değil” sözleridir <small>(3 puan)</small>. II devriktir, yüklemi sonda değildir <small>(1 puan)</small>.",
+    "“Sokak sessizleşmedi mi?” <small>(2 puan)</small> Yalnızca olumsuz ya da yalnızca soru yapılmışsa 1 puan."
+   ],
+   "hata": "Sonunda “-di” gördüğü “güzeldi” sözcüğünü fiil saymak. “Güzel” bir isim soylu sözcüktür, ek fiil alarak yüklem olmuştur.",
+   "metin": "<figure class=\"okuma\"><p><strong>I.</strong> Son otobüs kalktı, sokak sessizleşti.<br><strong>II.</strong> Ne güzeldi o yaz akşamları!<br><strong>III.</strong> Kapıyı çaldım ama kimse açmadı.<br><strong>IV.</strong> Bu eldivenler benim değil.</p></figure>"
+  }
+ ],
+ "hatalar": [
+  "Konu yerine “Arada bir hiçbir şey yapmamalıyız.” gibi bir yargı yazmak. Konu, hakkında konuşulan şeydir; yargı, ana fikirdir.",
+  "“Gemiler yasaklansın.” gibi uygulanamayacak bir çözüm yazmak. Çözüm, sorunu azaltmalı ve gerçekleştirilebilir olmalıdır.",
+  "Bilgilendirici metne “Tuzu çok severim.” gibi kişisel cümleler katmak. Bu metin türünde bilgi, açık ve nesnel bir dille verilir.",
+  "“Gördüm, istedim” gibi çekimli fiilleri fiilimsi saymak. Bunlar kip ve kişi eki almıştır; fiilimsi tek başına yargı bildirmez."
+ ]
+}
