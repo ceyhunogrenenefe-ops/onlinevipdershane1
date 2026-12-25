@@ -1,0 +1,327 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "KİM.10.1.3",
+   "Kimyasal tepkime türleri",
+   [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "KİM.10.1.4",
+   "Mol kavramı",
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "KİM.10.1.5",
+   "Kütle, mol ve tanecik sayısı ilişkisi",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "KİM.10.1.6",
+   "Tepkime denklemlerinin denkleştirilmesi",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.10.1.7",
+   "Kimyasal tepkimelerde hesaplamalar",
+   [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "KİM.10.1.8",
+   "Gazların özellikleri ve kinetik moleküler teori",
+   [
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "KİM.10.1.9",
+   "Gaz yasaları",
+   [
+    0,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "KİM.10.1.10",
+   "İdeal gaz denklemi",
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   4,
+   6,
+   7,
+   9,
+   10
+  ],
+  [
+   1,
+   5,
+   7,
+   8,
+   10,
+   11,
+   12
+  ],
+  [
+   4,
+   6,
+   8,
+   9,
+   13,
+   14
+  ],
+  [
+   2,
+   5,
+   7,
+   11,
+   12,
+   15
+  ],
+  [
+   1,
+   4,
+   6,
+   8,
+   10,
+   13,
+   16
+  ],
+  [
+   3,
+   5,
+   6,
+   9,
+   11,
+   14,
+   15
+  ],
+  [
+   4,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   16
+  ],
+  [
+   3,
+   5,
+   6,
+   7,
+   10,
+   11,
+   12,
+   14,
+   15
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Tepkime türleri:</strong> Çökelmede suda çözünmeyen katı oluşur. Asit-baz tepkimesinde H⁺ ile OH⁻ suyu oluşturur. Yanma, oksijenle tepkimedir. Yer değiştirmede elektron alışverişi olur.</li><li><strong>Mol:</strong> 1 mol madde 6,02·10²³ tanecik içerir. Mol sayısı, kütlenin mol kütlesine bölünmesiyle bulunur.</li><li><strong>Denkleştirme:</strong> Yalnız katsayılar değiştirilir, formüldeki alt simgelere dokunulmaz. Atom sayısı ve toplam kütle korunur, molekül sayısı değişebilir.</li><li><strong>Hesaplama yolu:</strong> Önce mole çevir, sonra katsayı oranını kullan, en son istenen birime geç.</li><li><strong>Sınırlayıcı bileşen</strong> önce tükenen maddedir. Yüzde verim = gerçek verim / teorik verim × 100.</li><li><strong>Kinetik moleküler teori:</strong> Gaz tanecikleri sürekli ve gelişigüzel hareket eder, öz hacimleri ve aralarındaki çekim ihmal edilir, çarpışmaları esnektir. Ortalama kinetik enerji yalnız mutlak sıcaklığa bağlıdır.</li><li><strong>Gaz yasaları:</strong> P ile V ters orantılı (Boyle); V ile T, P ile T, V ile n doğru orantılıdır. Sıcaklık her zaman kelvin alınır: K = °C + 273.</li><li><strong>İdeal gaz denklemi:</strong> P·V = n·R·T, R = 0,082 L·atm/(mol·K).</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Atomları tartan teraziler",
+   "kod": "KİM.10.1.4",
+   "puan": [
+    4,
+    3,
+    2,
+    1
+   ],
+   "sik": [
+    "X ve Y atomlarının bağıl atom kütlelerini bulunuz.",
+    "12 g ¹²C ile 24 g X’in içerdiği atom sayılarını karşılaştırınız. Bu sonuçtan yararlanarak 1 molü tanımlayınız.",
+    "96 g Y kaç moldür ve kaç atom içerir?",
+    "Kimyacıların madde miktarını tek tek atom sayarak değil mol ile belirtmesinin nedenini yazınız."
+   ],
+   "cevap": [
+    "X = 2 × 12 = <strong>24</strong>. 4X = 3Y → Y = 4 × 24 / 3 = <strong>32</strong>. <small>(her biri 2 puan)</small>",
+    "X atomu ¹²C atomundan 2 kat ağır, alınan kütle de 2 kat fazladır. Atom sayıları <strong>eşittir</strong>: 6,02·10²³. <small>(1,5 puan)</small> 1 mol, 6,02·10²³ (12 g ¹²C’deki atom sayısı kadar) tanecik içeren madde miktarıdır. <small>(1,5 puan)</small>",
+    "n = 96 / 32 = <strong>3 mol</strong>. N = 3 × 6,02·10²³ = <strong>1,806·10²⁴</strong> atom. <small>(her biri 1 puan)</small>",
+    "Atomlar tek tek sayılamayacak kadar küçük ve çok sayıdadır. Mol, tartılan kütleden tanecik sayısına geçmeyi sağlar."
+   ],
+   "hata": "Eşit kütlelerde eşit sayıda atom olduğunu düşünmek. Eşit mol sayılarında tanecik sayıları eşittir.",
+   "metin": "Şekildeki teraziler dengededir. Birinci terazide ¹²C atomları ile bir X atomu, ikinci terazide X atomları ile Y atomları karşılaştırılmıştır. Bir ¹²C atomunun kütlesi 12 akb’dir. (Avogadro sayısı: 6,02·10²³)",
+   "sekil": "<img data-svg=\"kimya-10-1d2y-s2.svg\" width=\"495\" height=\"113\" alt=\"Dengedeki iki terazi: iki ¹²C atomu bir X atomuna, dört X atomu üç Y atomuna denk\">"
+  },
+  {
+   "no": 5,
+   "ad": "Eksik katsayılar",
+   "kod": "KİM.10.1.6",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Denklemleri en küçük tam sayılı katsayılarla denkleştiriniz.",
+    "Denkleştirdiğiniz I. denklemde her atomun iki taraftaki sayısını yazarak denkliği gösteriniz.",
+    "Bir öğrenci H₂ + O₂ → H₂O denklemini H₂ + O₂ → H₂O₂ yazarak denkleştirdiğini söylüyor. Bu yöntem neden yanlıştır?"
+   ],
+   "cevap": [
+    "I: <strong>2</strong>C₄H₁₀ + <strong>13</strong>O₂ → <strong>8</strong>CO₂ + <strong>10</strong>H₂O. II: <strong>2</strong>KClO₃ → <strong>2</strong>KCl + <strong>3</strong>O₂.<br>III: <strong>4</strong>NH₃ + <strong>5</strong>O₂ → <strong>4</strong>NO + <strong>6</strong>H₂O. <small>(her denklem 2 puan)</small>",
+    "C: 8 = 8. H: 20 = 20. O: 26 = 16 + 10. <small>(C ve H 1, O 1 puan)</small>",
+    "Alt simge değişince madde de değişir; H₂O₂ su değil hidrojen peroksittir. Denkleştirmede yalnız <strong>katsayılar</strong> değiştirilir: 2H₂ + O₂ → 2H₂O. <small>(her biri 1 puan)</small>"
+   ],
+   "hata": "I. denklemi 13/2 katsayısıyla bırakmak. En küçük <strong>tam sayı</strong> istendiğinde tüm katsayılar 2 ile çarpılır.",
+   "metin": "Çakmak gazının yanması, laboratuvarda oksijen eldesi ve nitrik asit üretiminin ilk basamağına ait <strong>denkleştirilmemiş</strong> denklemler verilmiştir.",
+   "tablo": "<table><tr><th></th><th>Denkleştirilmemiş denklem</th></tr><tr><td>I</td><td>C₄H₁₀(g) + O₂(g) → CO₂(g) + H₂O(g)</td></tr><tr><td>II</td><td>KClO₃(k) → KCl(k) + O₂(g)</td></tr><tr><td>III</td><td>NH₃(g) + O₂(g) → NO(g) + H₂O(g)</td></tr></table>"
+  },
+  {
+   "no": 8,
+   "ad": "Demir çelik fabrikasında verim",
+   "kod": "KİM.10.1.7",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "Sınırlayıcı bileşeni bulunuz.",
+    "Teorik olarak kaç gram demir elde edilmesi gerekir?",
+    "Denemenin yüzde verimini hesaplayınız.",
+    "Tepkime tam verimle gerçekleşseydi hangi maddeden kaç gram artardı?"
+   ],
+   "cevap": [
+    "Fe₂O₃: 240 / 160 = 1,5 mol. CO: 84 / 28 = 3 mol. <small>(1 puan)</small> 1,5 mol Fe₂O₃ için 4,5 mol CO gerekir, 3 mol vardır. Sınırlayıcı bileşen <strong>CO</strong>’dur. <small>(2 puan)</small>",
+    "3 mol CO’dan 2 mol Fe oluşur: 2 × 56 = <strong>112 g</strong>. <small>(mol 2, kütle 1 puan)</small>",
+    "% verim = 84 / 112 × 100 = <strong>%75</strong>.",
+    "3 mol CO, 1 mol Fe₂O₃ harcar. Artan: 1,5 − 1 = 0,5 mol = 0,5 × 160 = <strong>80 g Fe₂O₃</strong>. <small>(her adım 1 puan)</small>"
+   ],
+   "hata": "Kütlesi ya da mol sayısı küçük olanı sınırlayıcı sanmak. Mol sayıları katsayılara göre karşılaştırılmalıdır.",
+   "metin": "Yüksek fırında demir(III) oksit, karbon monoksitle tepkimeye girerek demire dönüşür:<br><strong>Fe₂O₃(k) + 3CO(g) → 2Fe(s) + 3CO₂(g)</strong><br>Bir denemede 240 g Fe₂O₃ ile 84 g CO kullanılmış ve 84 g demir elde edilmiştir. (Mol kütleleri, g/mol; Fe₂O₃: 160, CO: 28, Fe: 56)"
+  },
+  {
+   "no": 12,
+   "ad": "Dalış çanındaki hava",
+   "kod": "KİM.10.1.9",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "İlk üç ölçüm için P·V değerini hesaplayınız. 30 m derinlikteki hacmi bulunuz.",
+    "Hacim-basınç grafiğini yukarıdaki düzleme çiziniz.",
+    "Basınç ile hacim arasındaki ilişkiyi veren bir hipotez yazınız. Bağımsız, bağımlı ve <strong>iki</strong> kontrol değişkenini belirtiniz."
+   ],
+   "cevap": [
+    "1 × 12 = 2 × 6 = 3 × 4 = <strong>12 L·atm</strong>, çarpım sabittir. <small>(1,5 puan)</small> V = 12 / 4 = <strong>3 L</strong>. <small>(1,5 puan)</small>",
+    "Noktalar düzgün bir eğriyle birleştirilir (yukarıdaki grafik). <small>(noktalar 2, eğri 1 puan)</small>",
+    "Hipotez: “Sıcaklık ve gaz miktarı sabitken basınç artarsa hacim aynı oranda azalır.” <small>(1 puan)</small> Bağımsız: basınç (derinlik), bağımlı: hacim, kontrol: sıcaklık ve gaz miktarı. <small>(3 puan)</small>"
+   ],
+   "hata": "Noktaları düz bir çizgiyle birleştirmek. Ters orantının grafiği eksenlere yaklaşan bir eğridir.",
+   "metin": "Alt tarafı açık bir dalış çanı, içindeki havayla birlikte sıcaklığı sabit bir göle indiriliyor. Su, derinlik arttıkça çanın içinde yükseliyor ve hava sıkışıyor. Havanın miktarı değişmiyor.",
+   "sekil": "<img data-svg=\"kimya-10-1d2y-s12.svg\" width=\"517\" height=\"231\" alt=\"Göle indirilen dalış çanı: 0, 10, 20 ve 30 m derinlikte içindeki hava giderek sıkışıyor; yanda boş hacim-basınç ekseni\">",
+   "tablo": "<table><tr><td><strong>Derinlik (m)</strong></td><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><td><strong>Basınç (atm)</strong></td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td><strong>Hacim (L)</strong></td><td>12</td><td>6</td><td>4</td><td>?</td></tr></table>",
+   "csekil": "<img data-svg=\"kimya-10-1d2y-s12c.svg\" width=\"283\" height=\"215\" alt=\"Çözüm grafiği: basınç 1, 2, 3, 4 atm iken hacim 12, 6, 4, 3 L; eğri azalıyor\">"
+  },
+  {
+   "no": 15,
+   "ad": "Dört pistondan bir denkleme",
+   "kod": "KİM.10.1.10",
+   "puan": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "sik": [
+    "1-2, 1-3 ve 1-4 deneylerini karşılaştırarak basıncın hacim, mol sayısı ve sıcaklıkla ilişkisini yazınız.",
+    "Bu ilişkileri birleştirerek P, V, n ve T arasındaki bağıntıyı yazınız.",
+    "Bağıntıdaki sabitin değerini 1. ve 4. deneylerden ayrı ayrı hesaplayınız ve birimini yazınız.",
+    "0,5 mol gaz 127 °C’de 8,2 L hacim kaplıyorsa basıncı kaç atm’dir?"
+   ],
+   "cevap": [
+    "1-2: hacim yarıya inince basınç 2 kat, <strong>ters orantılı</strong>. 1-3: mol 2 kat, basınç 2 kat, <strong>doğru orantılı</strong>. 1-4: T 2 kat, basınç 2 kat, <strong>doğru orantılı</strong>. <small>(her biri 1 puan)</small>",
+    "P ∝ n·T / V → <strong>P·V = n·R·T</strong> (R sabit).",
+    "1: (1 × 24,6) / (1 × 300) = <strong>0,082</strong>. 4: (2 × 24,6) / (1 × 600) = <strong>0,082</strong>. <small>(her biri 1 puan)</small> Birim: <strong>L·atm/(mol·K)</strong>. <small>(1 puan)</small>",
+    "T = 400 K. P = 0,5 × 0,082 × 400 / 8,2 = <strong>2 atm</strong>. <small>(kelvin 1, sonuç 1 puan)</small>"
+   ],
+   "hata": "2. ve 3. deneyi karşılaştırmak. İkisinde iki değişken birden farklıdır, etki ayırt edilemez.",
+   "metin": "Pistonlu kaplarda aynı ideal gazla dört deney yapılmış, ölçümler şekilde verilmiştir.",
+   "sekil": "<img data-svg=\"kimya-10-1d2y-s15.svg\" width=\"552\" height=\"143\" alt=\"Dört pistonlu kap: 1) 1 mol, 300 K, 24,6 L, 1 atm; 2) 1 mol, 300 K, 12,3 L, 2 atm; 3) 2 mol, 300 K, 24,6 L, 2 atm; 4) 1 mol, 600 K, 24,6 L, 2 atm\">"
+  }
+ ],
+ "hatalar": [
+  "Molekül sayısı ile atom sayısını karıştırmak. Atom sayısı için bir moleküldeki atom sayısıyla çarpılmalıdır.",
+  "Kapta kalan her taneciği ürün saymak. Denkleme yalnız tepkimeye giren ve oluşan tanecikler yazılır.",
+  "Taneciklerin yarısının solda “kaldığını”, hareketin durduğunu düşünmek. Tanecikler iki balon arasında gidip gelmeyi sürdürür.",
+  "Balonun büyümesini “ısınan tanecikler büyür” diye açıklamak. Taneciklerin boyutu değişmez, hızları ve aralarındaki uzaklık artar.",
+  "Oranı celsius değerleriyle kurmak. Gaz yasalarında sıcaklık her zaman kelvin cinsinden kullanılır.",
+  "Gram değerini doğrudan n yerine yazmak. Denklemdeki n mol sayısıdır, önce kütle mole çevrilir."
+ ]
+}

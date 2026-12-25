@@ -1,0 +1,208 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "BİY.9.1.1",
+   "Biyolojideki dönüm noktalarının insan hayatına katkıları",
+   [
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "BİY.9.1.2",
+   "Bilimsel araştırma süreçleri ve bilimin doğası",
+   [
+    1,
+    2,
+    1,
+    1
+   ]
+  ],
+  [
+   "BİY.9.1.4",
+   "Canlıların özelliklerini gözlemleme",
+   [
+    1,
+    3,
+    2,
+    3
+   ]
+  ],
+  [
+   "BİY.9.1.5",
+   "İnorganik moleküller: su ve mineraller",
+   [
+    3,
+    2,
+    3,
+    2
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   3,
+   6,
+   10,
+   12,
+   14
+  ],
+  [
+   4,
+   5,
+   7,
+   8,
+   9,
+   11,
+   13
+  ],
+  [
+   2,
+   4,
+   6,
+   8,
+   11,
+   13,
+   14
+  ],
+  [
+   1,
+   5,
+   6,
+   7,
+   9,
+   10,
+   12
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Bağımsız değişken</strong> araştırmacının değiştirdiği, <strong>bağımlı değişken</strong> ölçtüğü niceliktir. <strong>Kontrol değişkenleri</strong> bütün gruplarda aynı tutulur.</li><li><strong>Gözlem</strong> duyularla ya da araçlarla elde edilen veridir; <strong>çıkarım</strong> gözlemlerin yorumlanmasıdır.</li><li><strong>Bilimsel bilgi</strong> kanıta dayanır, yeni kanıtlarla değişebilir; araştırmacının bakış açısı ve hayal gücü yorumu etkiler.</li><li><strong>Prokaryot</strong> hücrede zarla çevrili çekirdek yoktur, <strong>ökaryot</strong> hücrede vardır. <strong>Ototrof</strong> besinini üretir, <strong>heterotrof</strong> hazır alır.</li><li><strong>Adaptasyon</strong> türün ortamına uyumunu artıran kalıtsal özelliktir; <strong>varyasyon</strong> aynı türün bireyleri arasındaki farktır.</li><li><strong>Homeostazi</strong> iç dengenin korunmasıdır. <strong>Anabolizma</strong> yapım, <strong>katabolizma</strong> yıkım tepkimeleridir.</li><li><strong>Kohezyon</strong> suyun suya, <strong>adezyon</strong> suyun başka yüzeye tutunmasıdır. Su, ısı tutma kapasitesi yüksek ve polar bir moleküldür.</li><li><strong>Su ve mineraller</strong> sindirilmez ve enerji vermez; yapıya katılır, yaşamsal olayları düzenler.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Kuğu boyunlu balon",
+   "kod": "BİY.9.1.1",
+   "puan": [
+    4,
+    2,
+    4
+   ],
+   "sik": [
+    "2 numaralı balondaki et suyu, balonun ağzı açık olduğu hâlde bozulmamış; 3 numaralı balondaki ise bozulmuştur. Bu farkın nedenini açıklayınız.",
+    "Deneyin sonucu, “Mikroorganizmalar et suyunda kendiliğinden oluşur.” düşüncesini nasıl çürütür?",
+    "Bu çalışmanın günümüzde insan hayatına sağladığı <strong>iki</strong> katkıyı yazınız."
+   ],
+   "cevap": [
+    "Kaynatma, et suyundaki mikroorganizmaları öldürmüştür. Kıvrık boyun havayı geçirir ama tozları ve onlara tutunmuş mikroorganizmaları tutar; bu yüzden 2. balon berrak kalır. Boyun kırılınca mikroorganizmalar et suyuna ulaşıp çoğalır. <small>(berrak balon 2, bulanık balon 2 puan)</small>",
+    "Kendiliğinden oluşsalardı 2. balondaki et suyunda da görülürlerdi. Yalnız dışarıdan mikroorganizma ulaşabilen balon bozulmuştur.",
+    "Örnekler: Süt ve meyve suyunun pastörize edilerek daha güvenli saklanması; ameliyat aletlerinin sterilize edilmesi; el yıkama gibi temizlik kurallarının yaygınlaşması; konserve yapımı. <small>(her katkı 2 puan)</small>"
+   ],
+   "hata": "2. balonun havasız kaldığı için bozulmadığını düşünmek. Balonun ağzı açıktır; hava girer, mikroorganizmalar boyunda tutulur.",
+   "metin": "Pasteur’ün yaşadığı 19. yüzyılda birçok kişi, mikroorganizmaların et suyunda kendiliğinden oluştuğunu düşünüyordu. Louis Pasteur bu düşünceyi, ağzı havaya açık ancak boynu kuğu boynu gibi kıvrık balonlarla sınadı.",
+   "sekil": "<img data-svg=\"biyoloji-9-1d2y-s2.svg\" width=\"513\" height=\"140\" alt=\"Pasteur’ün kuğu boyunlu balon deneyi: 1. balonda et suyu kaynatılıyor, aylar sonra 2. balondaki et suyu berrak, boynu kırılan 3. balondaki et suyu bulanık\">"
+  },
+  {
+   "no": 4,
+   "ad": "Ülser hakkındaki görüş değişiyor",
+   "kod": "BİY.9.1.2",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Metinden <strong>bir</strong> gözlem ve bu gözlemden ulaşılan <strong>bir</strong> çıkarım yazınız.",
+    "Ülserin nedeniyle ilgili görüşün değişmesi, bilimsel bilginin hangi özelliğini gösterir? Değişimi sağlayan etkeni de belirtiniz.",
+    "Sonuçların farklı ülkelerdeki ekiplerce tekrarlanması neden önemlidir? Hekimlerin başlangıçtaki kuşkusuyla ilişkilendirerek açıklayınız."
+   ],
+   "cevap": [
+    "Gözlem: Mide dokusu örneklerinde kıvrık biçimli bakteriler görülmesi. Çıkarım: Bu bakterinin ülsere yol açtığı sonucu. <small>(her biri 2 puan)</small>",
+    "Bilimsel bilgi <strong>değişebilir</strong>, kesin ve mutlak değildir. Değişimi sağlayan, yeni gözlemler ve deneylerle elde edilen <strong>kanıtlardır</strong>. <small>(özellik 2, etken 1 puan)</small>",
+    "Tekrarlanan sonuçlar bulgunun bir hataya ya da rastlantıya dayanma olasılığını azaltır, güvenilirliğini artırır. Bilimde kuşku duymak doğaldır; hekimler ancak yeterli ve bağımsız kanıt birikince görüşlerini değiştirmiştir. <small>(güvenilirlik 2, kuşku 1 puan)</small>"
+   ],
+   "hata": "“Bakteri ülsere yol açar.” cümlesini gözlem sanmak. Mikroskopta görülen bakteridir; ülserle bağı kanıtlardan çıkarılmıştır.",
+   "metin": "<figure class=\"okuma\"><figcaption>Midede yaşayan bakteri</figcaption>Uzun yıllar boyunca mide ülserinin başlıca nedeninin stres ve fazla mide asidi olduğu düşünüldü. 1980’li yılların başında Robin Warren, mide dokusu örneklerinde kıvrık biçimli bakteriler gördü. Barry Marshall ile yaptığı çalışmalarda bu bakterinin ülsere yol açtığı sonucuna ulaştılar. Birçok hekim, asitli midede bakteri yaşayamayacağını düşünerek bu sonuca kuşkuyla yaklaştı. Zamanla farklı ülkelerdeki ekipler benzer sonuçlar elde etti. Bakteriyi yok eden antibiyotik tedavisi ülser hastalarında kullanılmaya başlandı. İki araştırmacı 2005 yılında Nobel Ödülü aldı.</figure>"
+  },
+  {
+   "no": 5,
+   "ad": "Kardaki izler ne anlatıyor?",
+   "kod": "BİY.9.1.2",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Her cümlenin gözlem mi çıkarım mı olduğunu tabloya yazınız.",
+    "Öğrenciler aynı izlere baktığı hâlde 2 ve 4 numaralı cümlelerde farklı sonuçlara ulaşmıştır. Bu durum bilimin doğasıyla nasıl açıklanır?",
+    "2 ve 4 numaralı cümlelerden hangisinin daha güçlü olduğuna karar vermek için aranabilecek <strong>bir</strong> kanıt yazınız ve bu kanıtın hangi cümleyi destekleyeceğini belirtiniz."
+   ],
+   "cevap": [
+    "1: gözlem, 2: çıkarım, 3: gözlem, 4: çıkarım. <small>(her biri 1 puan)</small>",
+    "Bilimsel bilgi üretiminde gözlemler yorumlanır. Araştırmacıların ön bilgisi, bakış açısı ve hayal gücü farklı olduğundan aynı veriden farklı çıkarımlar yapılabilir (bilimde öznellik ve yaratıcılık).",
+    "Örnek: II. bölgede kan, tüy ya da boğuşma izi bulunması 2. cümleyi; karda kanat çırpma izi bulunması ve hiçbir kalıntı olmaması 4. cümleyi destekler. Benzer yanıtlar kabul edilir. <small>(kanıt 1,5, ilişki 1,5 puan)</small>"
+   ],
+   "hata": "Akla yatkın görünen bir açıklamayı gözlem saymak. Yakalama ya da uçma anını kimse görmemiştir.",
+   "metin": "Doğa yürüyüşüne çıkan öğrenciler karda şekildeki izleri görüyor ve defterlerine dört cümle yazıyor. İzler soldan sağa doğru ilerlemektedir.",
+   "sekil": "<img data-svg=\"biyoloji-9-1d2y-s5.svg\" width=\"590\" height=\"163\" alt=\"Karda üç bölgeye ayrılmış izler: I. bölgede küçük kuş izleri ve büyük pati izleri, II. bölgede karışık izler, III. bölgede yalnız pati izleri\">",
+   "tablo": "<table><tr><th></th><th>Öğrencilerin cümleleri</th><th>Gözlem / Çıkarım</th></tr><tr><td>1</td><td>I. bölgede iki farklı biçimde iz vardır.</td><td></td></tr><tr><td>2</td><td>Büyük hayvan küçük hayvanı II. bölgede yakalamıştır.</td><td></td></tr><tr><td>3</td><td>III. bölgede yalnız büyük izler devam etmektedir.</td><td></td></tr><tr><td>4</td><td>Küçük hayvan II. bölgeden uçarak uzaklaşmıştır.</td><td></td></tr></table>"
+  },
+  {
+   "no": 9,
+   "ad": "Kahvaltıdan sonra kan şekeri",
+   "kod": "BİY.9.1.4",
+   "puan": [
+    2,
+    3,
+    5
+   ],
+   "sik": [
+    "Kan şekeri en yüksek değerine ne zaman ulaşmış ve kahvaltı öncesine göre kaç mg/dL artmıştır?",
+    "Kan şekerinin 120. dakikada başlangıç değerine dönmesi canlıların hangi ortak özelliğiyle ilgilidir? Açıklayınız.",
+    "Karaciğerde şu iki olay gerçekleşebilir: <strong>I.</strong> Çok sayıda glikozun birleşerek glikojen oluşturması, <strong>II.</strong> Glikojenin glikozlara ayrılması. Her olayın anabolizma mı katabolizma mı olduğunu yazınız. 30 ile 120. dakikalar arasında hangisinin daha hızlı gerçekleşmesi beklenir? Grafikle gerekçelendiriniz."
+   ],
+   "cevap": [
+    "<strong>30. dakikada</strong> 140 mg/dL olmuştur. Artış 140 − 90 = <strong>50 mg/dL</strong>. <small>(her biri 1 puan)</small>",
+    "<strong>Homeostazi</strong>. Vücut, besinle gelen değişikliğe karşı iç dengesini korur ve kan şekerini belirli sınırlar içinde tutar. <small>(ad 1, açıklama 2 puan)</small>",
+    "I: anabolizma (yapım), II: katabolizma (yıkım). Bu aralıkta kan şekeri 140’tan 90 mg/dL’ye düşmektedir. Kandaki fazla glikoz glikojen olarak depolandığı için <strong>I. olay</strong> daha hızlıdır. <small>(sınıflama 2, seçim 1, gerekçe 2 puan)</small>"
+   ],
+   "hata": "Homeostaziyi “değerin hiç değişmemesi” olarak tanımlamak. Değer dar sınırlar içinde değişir ve yeniden dengeye getirilir.",
+   "metin": "Sağlıklı bir gönüllünün kan şekeri, kahvaltıdan önce ve sonra belirli aralıklarla ölçülmüş ve temsilî değerlerle aşağıdaki grafik çizilmiştir.",
+   "sekil": "<img data-svg=\"biyoloji-9-1d2y-s9.svg\" width=\"373\" height=\"172\" alt=\"Kan şekeri-zaman grafiği: kahvaltıda 90 mg/dL, 30. dakikada 140, 60. dakikada 120, 90. dakikada 105, 120. dakikadan sonra yeniden 90 mg/dL\">"
+  },
+  {
+   "no": 12,
+   "ad": "İnce borularda yükselen su",
+   "kod": "BİY.9.1.5",
+   "puan": [
+    3,
+    2,
+    5
+   ],
+   "sik": [
+    "Boruların iç çapı ile suyun yükselme miktarı arasındaki ilişkiyi verilerle açıklayınız.",
+    "Suyun cama tutunmasını ve su moleküllerinin birbirine tutunmasını sağlayan özelliklerin adlarını yazınız.",
+    "Bitkilerin odun boruları çok ince borulardır. Bu iki özelliğin ve yapraklardaki terlemenin, suyun kökten yapraklara taşınmasındaki etkisini açıklayınız."
+   ],
+   "cevap": [
+    "Çap küçüldükçe su daha çok yükselir. Çap 3, 2 ve 1 mm iken yükselme sırasıyla 10, 15 ve 30 mm’dir. <small>(ilişki 1,5, veri 1,5 puan)</small>",
+    "Suyun cama tutunması <strong>adezyon</strong>, su moleküllerinin birbirine tutunması <strong>kohezyondur</strong>. <small>(her biri 1 puan)</small>",
+    "Adezyon suyun odun borusunun çeperine tutunmasını, kohezyon su sütununun kopmadan kalmasını sağlar. Terlemeyle yapraktan su çıktıkça bu sütun yukarı doğru çekilir ve kökten yeni su alınır. <small>(adezyon 1,5, kohezyon 1,5, terleme 2 puan)</small>"
+   ],
+   "hata": "Adezyon ile kohezyonu karıştırmak. Kohezyon aynı tür, adezyon farklı tür moleküller arasındaki çekimdir.",
+   "metin": "Bir öğrenci grubu, iç çapları farklı üç cam boruyu aynı kaptaki suya daldırıyor. Suyun borularda yükseldiği düzeyler şekilde gösterilmiştir. (Boru çapları şekilde büyütülerek çizilmiştir.)",
+   "sekil": "<img data-svg=\"biyoloji-9-1d2y-s12.svg\" width=\"454\" height=\"192\" alt=\"Aynı kaptaki suya daldırılmış üç cam boru: iç çapı 1 mm olanda su 30 mm, 2 mm olanda 15 mm, 3 mm olanda 10 mm yükselmiş\">"
+  }
+ ],
+ "hatalar": [
+  "Bakteri tedavisi ile aşıyı karıştırmak. Penisilin hastalık etkeni bakteriyi durdurur, aşı ise hastalanmadan önce bağışıklık kazandırır.",
+  "Bakterilerin çekirdeğinin küçük olduğu için görülmediğini sanmak. Prokaryot hücrede zarla çevrili çekirdek yoktur.",
+  "Büyüme ile gelişmeyi aynı şey sanmak. Büyüme ölçülebilen artıştır; gelişme yapı ve işlevlerin olgunlaşmasıdır.",
+  "Hidrojen bağının, su molekülünün içindeki O ile H arasında olduğunu düşünmek. Hidrojen bağı komşu moleküller arasındadır.",
+  "Buzun daha soğuk olduğu için hafif olduğunu yazmak. Belirleyici olan sıcaklık değil, donarken hacmin artıp yoğunluğun azalmasıdır.",
+  "Klorofilin yapısındaki minerali demir sanmak. Klorofilde magnezyum, hemoglobinde demir bulunur."
+ ]
+}

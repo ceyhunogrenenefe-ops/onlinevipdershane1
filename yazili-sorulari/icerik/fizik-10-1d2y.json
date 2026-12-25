@@ -1,0 +1,284 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "FİZ.10.1.1",
+   "Sabit hızlı hareket",
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "FİZ.10.1.2",
+   "İvme ve hız değişimi",
+   [
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "FİZ.10.1.3",
+   "Sabit ivmeli hareketin grafikleri",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "FİZ.10.2.1",
+   "Kuvvet-yer değiştirme grafiği ve iş",
+   [
+    1,
+    1,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "FİZ.10.2.2",
+   "İş, enerji ve güç",
+   [
+    1,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "FİZ.10.2.3",
+   "Enerji biçimleri",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FİZ.10.2.4",
+   "Mekanik enerji",
+   [
+    1,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "FİZ.10.2.5",
+   "Enerji kaynakları",
+   [
+    1,
+    1,
+    0,
+    1,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   4,
+   5,
+   9,
+   11,
+   13,
+   15
+  ],
+  [
+   1,
+   6,
+   8,
+   10,
+   12,
+   14,
+   15
+  ],
+  [
+   3,
+   4,
+   5,
+   7,
+   9,
+   10,
+   11
+  ],
+  [
+   6,
+   7,
+   8,
+   9,
+   12,
+   13,
+   15
+  ],
+  [
+   1,
+   2,
+   5,
+   6,
+   8,
+   10,
+   11,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Sabit hız:</strong> Eşit sürelerde eşit yer değiştirme olur. <math><mi>x</mi></math>-<math><mi>t</mi></math> grafiğinin eğimi hızı, <math><mi>v</mi></math>-<math><mi>t</mi></math> grafiğinin alanı yer değiştirmeyi verir.</li><li><strong>İvme:</strong> <math><mi>a</mi><mo>=</mo><mfrac><mrow><mi mathvariant=\"normal\">Δ</mi><mi>v</mi></mrow><mrow><mi mathvariant=\"normal\">Δ</mi><mi>t</mi></mrow></mfrac></math>, birimi m/s². İvme hızla aynı yönlüyse cisim hızlanır, zıt yönlüyse yavaşlar.</li><li><strong>İş:</strong> Kuvvet yer değiştirmeye paralelse <math><mi>W</mi><mo>=</mo><mi>F</mi><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mi mathvariant=\"normal\">Δ</mi><mi>x</mi></math>. <math><mi>F</mi></math>-<math><mi>x</mi></math> grafiğinde yatay eksenin üstündeki alan pozitif, altındaki alan negatif iştir.</li><li><strong>İş ve enerji:</strong> Net iş, kinetik enerjideki değişime eşittir. <math><msub><mi>E</mi><mi>k</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></math>, birimi joule (J).</li><li><strong>Güç:</strong> Birim zamanda yapılan iştir. <math><mi>P</mi><mo>=</mo><mfrac><mi>W</mi><mi>t</mi></mfrac></math>, birimi watt (W).</li><li><strong>Mekanik enerji:</strong> <math><msub><mi>E</mi><mi>m</mi></msub><mo>=</mo><msub><mi>E</mi><mi>k</mi></msub><mo>+</mo><msub><mi>E</mi><mi>p</mi></msub></math> ve <math><msub><mi>E</mi><mi>p</mi></msub><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi></math>. Sürtünme yoksa toplam değişmez.</li><li><strong>Enerji biçimleri:</strong> Ses yayılmak için maddesel ortama ihtiyaç duyar, ışık boşlukta da yayılır.</li><li><strong>Enerji kaynakları:</strong> Güneş, rüzgâr, hidroelektrik, jeotermal ve biyokütle yenilenebilen; kömür, petrol, doğal gaz ve nükleer yenilenemeyen kaynaklardır.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Taşıma bandındaki iki kutu",
+   "kod": "FİZ.10.1.1",
+   "puan": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "sik": [
+    "Kutuların konumlarını grafikten okuyarak tabloyu doldurunuz.",
+    "Her kutunun 2 saniyelik ardışık aralıklardaki yer değiştirmelerini karşılaştırınız. Bu verilerden sabit hızlı hareket için ulaştığınız genellemeyi yazınız.",
+    "Kutuların hızlarını hesaplayınız ve hız-zaman grafiklerini sağdaki eksene çiziniz.",
+    "Bantlar aynı şekilde çalışmayı sürdürürse <math><mi>t</mi><mo>=</mo><mn>12</mn></math> s anında kutular arasındaki uzaklık kaç metre olur?"
+   ],
+   "cevap": [
+    "K: 0, 3, 6, 9, 12. L: 6, 7, 8, 9, 10. <small>(her kutu 1 puan)</small>",
+    "K her 2 s’de 3 m, L her 2 s’de 1 m yer değiştirir. Genelleme: Sabit hızla hareket eden cisim <strong>eşit zaman aralıklarında eşit yer değiştirme</strong> yapar. <small>(karşılaştırma 1, genelleme 2 puan)</small>",
+    "<math><msub><mi>v</mi><mi>K</mi></msub><mo>=</mo><mfrac><mn>12</mn><mn>8</mn></mfrac></math> = <strong>1,5 m/s</strong>, <math><msub><mi>v</mi><mi>L</mi></msub><mo>=</mo><mfrac><mrow><mn>10</mn><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>6</mn></mrow><mn>8</mn></mfrac></math> = <strong>0,5 m/s</strong>. Hızlar değişmediği için grafikler zaman eksenine paralel iki doğrudur. <small>(her hız 1, çizim 1 puan)</small>",
+    "K: 1,5 × 12 = 18 m. L: 6 + 0,5 × 12 = 12 m. Uzaklık = 18 − 12 = <strong>6 m</strong>. <small>(konumlar 1, sonuç 1 puan)</small>"
+   ],
+   "hata": "L’nin hızını 10 / 8 = 1,25 m/s bulmak. L, harekete 6 m konumundan başladığı için konum değil yer değiştirme (4 m) süreye bölünür.",
+   "metin": "Bir kargo merkezinde K ve L kutuları, birbirine paralel iki bant üzerinde aynı yönde taşınıyor. Kutuların konumları 8 s boyunca sensörle ölçülüyor ve soldaki konum-zaman grafiği çiziliyor.",
+   "sekil": "<img data-svg=\"fizik-10-1d2y-s1.svg\" width=\"563\" height=\"178\" alt=\"K ve L kutularının konum-zaman grafiği: K 0’dan 12 m’ye, L 6’dan 10 m’ye 8 saniyede gidiyor; sağda boş hız-zaman ekseni\">",
+   "tablo": "<table><tr><th><math><mi>t</mi></math> (s)</th><th>0</th><th>2</th><th>4</th><th>6</th><th>8</th></tr><tr><td>K’nin konumu (m)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>L’nin konumu (m)</td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+   "csekil": "<img data-svg=\"fizik-10-1d2y-s1c.svg\" width=\"563\" height=\"178\" alt=\"Çözüm grafiği: K’nin hızı 1,5 m/s, L’nin hızı 0,5 m/s, ikisi de zaman eksenine paralel\">"
+  },
+  {
+   "no": 3,
+   "ad": "Fren testindeki iki bisiklet",
+   "kod": "FİZ.10.1.2",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "Her bisikletin birer saniyelik ardışık aralıklardaki hız değişimlerini yazınız.",
+    "Hangi bisikletin ivmesi sabittir? Gerekçenizi yazarak sabit ivmeli hareket için bir genelleme yapınız.",
+    "A bisikleti aynı ivmeyle yavaşlamayı sürdürürse kaçıncı saniyede durur?",
+    "İki bisikletin (0-4) s aralığındaki ortalama ivmelerini karşılaştırınız. Ortalama ivmenin eşit olması hareketlerin aynı olduğunu gösterir mi?"
+   ],
+   "cevap": [
+    "A: −2, −2, −2, −2 m/s. B: −1, −2, −2, −3 m/s. <small>(her bisiklet 1,5 puan)</small>",
+    "<strong>A bisikletinin</strong> ivmesi sabittir, çünkü hızı her saniyede 2 m/s azalmıştır. Genelleme: Sabit ivmeli harekette <strong>eşit zaman aralıklarındaki hız değişimleri eşittir</strong>. <small>(seçim 1, gerekçe 1, genelleme 1 puan)</small>",
+    "Hız her saniyede 2 m/s azalır: 12 / 2 = <strong>6. saniyede</strong> durur. <small>(işlem 1, sonuç 1 puan)</small>",
+    "İkisi de (4 − 12) / 4 = <strong>−2 m/s²</strong>. Göstermez; B’nin ara anlardaki hızları ve ivmesi A’dan farklıdır. <small>(ortalama ivme 1, yorum 1 puan)</small>"
+   ],
+   "hata": "Yalnız ilk ve son hıza bakıp B’nin de sabit ivmeyle yavaşladığını söylemek.",
+   "metin": "Doğrusal bir pistte iki elektrikli bisikletin fren sistemi deneniyor. Hızlar birer saniye arayla kaydediliyor. (Hareket yönü pozitiftir.)",
+   "tablo": "<table><tr><th><math><mi>t</mi></math> (s)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>A bisikletinin hızı (m/s)</td><td>12</td><td>10</td><td>8</td><td>6</td><td>4</td></tr><tr><td>B bisikletinin hızı (m/s)</td><td>12</td><td>11</td><td>9</td><td>7</td><td>4</td></tr></table>"
+  },
+  {
+   "no": 6,
+   "ad": "Okçunun iki yayı",
+   "kod": "FİZ.10.2.1",
+   "puan": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "sik": [
+    "Okçunun klasik yayı 0,6 m germek için yaptığı işi bulunuz.",
+    "Bu işi (0-0,3) m ve (0,3-0,6) m aralıkları için ayrı ayrı hesaplayınız. Yer değiştirmeler eşitken işlerin farklı olmasının nedenini yazınız.",
+    "Makaralı yayda kuvvet (0-0,2) m aralığında sıfırdan 150 N’a düzgün artıyor, 0,6 m’ye kadar 150 N’da sabit kalıyor. Bu yayın grafiğini aynı eksene çizerek yapılan işi bulunuz.",
+    "Okçu açısından makaralı yayın üstünlüğünü, bulduğunuz işleri ve en büyük kuvvetleri karşılaştırarak açıklayınız."
+   ],
+   "cevap": [
+    "Üçgenin alanı: 0,6 × 200 / 2 = <strong>60 J</strong>. <small>(alan ifadesi 1, sonuç 1 puan)</small>",
+    "0,3 m’de kuvvet 100 N’dur. (0-0,3) m: 0,3 × 100 / 2 = <strong>15 J</strong>. (0,3-0,6) m: (100 + 200) / 2 × 0,3 = <strong>45 J</strong>. İkinci aralıkta uygulanan kuvvet daha büyüktür. <small>(her iş 1, neden 1 puan)</small>",
+    "0,2 × 150 / 2 + 0,4 × 150 = 15 + 60 = <strong>75 J</strong>. <small>(çizim 1, iş 2 puan)</small>",
+    "Makaralı yayda en büyük kuvvet daha küçüktür (150 N &lt; 200 N) ama yapılan iş, dolayısıyla yayda depolanan enerji daha büyüktür (75 J > 60 J). <small>(her karşılaştırma 1 puan)</small>"
+   ],
+   "hata": "Kuvvet değiştiği hâlde işi 200 × 0,6 = 120 J bulmak. Değişken kuvvette iş, grafiğin altındaki alandan hesaplanır.",
+   "metin": "Okçu, klasik yayın kirişini 0,6 m geriye çekerken uyguladığı kuvvet grafikteki gibi düzgün artıyor.",
+   "sekil": "<img data-svg=\"fizik-10-1d2y-s6.svg\" width=\"487\" height=\"179\" alt=\"Yayını geren okçu ve klasik yayın kuvvet-yer değiştirme grafiği: 0,6 m’de 200 N\">",
+   "csekil": "<img data-svg=\"fizik-10-1d2y-s6c.svg\" width=\"487\" height=\"179\" alt=\"Çözüm grafiği: makaralı yayda kuvvet 0,2 m’de 150 N’a çıkıyor, 0,6 m’ye kadar sabit kalıyor\">"
+  },
+  {
+   "no": 10,
+   "ad": "Hız iki katına çıkarsa",
+   "kod": "FİZ.10.2.2",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "Otomobilin her denemede frene basıldığı andaki kinetik enerjisini hesaplayınız.",
+    "Hız 2 ve 3 katına çıktığında kinetik enerji ve durma mesafesi kaç katına çıkıyor? Bu verilerden ulaştığınız genellemeyi yazınız.",
+    "Fren kuvvetinin büyüklüğünü iş ve enerji ilişkisinden yararlanarak bulunuz.",
+    "Otomobil 40 m/s hızla giderken frene basılsaydı kaç metrede dururdu?"
+   ],
+   "cevap": [
+    "<math><msub><mi>E</mi><mi>k</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></math>: <strong>50 000 J</strong>, <strong>200 000 J</strong>, <strong>450 000 J</strong>. <small>(her biri 1 puan)</small>",
+    "İkisi de <strong>4</strong> ve <strong>9</strong> katına çıkar. Genelleme: Kinetik enerji ve durma mesafesi <strong>hızın karesiyle doğru orantılıdır</strong>. <small>(katlar 2, genelleme 1 puan)</small>",
+    "Fren kuvvetinin yaptığı iş kinetik enerjiyi sıfırlar: <math><mi>F</mi><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>8</mn><mo>=</mo><mn>50</mn><mn>000</mn></math>, <math><mi>F</mi></math> = <strong>6250 N</strong>. <small>(ilişki 1, sonuç 1 puan)</small>",
+    "Hız 10 m/s’nin 4 katıdır, mesafe 16 katına çıkar: 16 × 8 = <strong>128 m</strong>. <small>(ilişki 1, sonuç 1 puan)</small>"
+   ],
+   "hata": "Hız iki katına çıkınca durma mesafesinin de iki katına çıkacağını düşünmek.",
+   "metin": "Kütlesi 1000 kg olan otomobil, aynı düz yolda üç farklı hızdayken frene basılarak durduruluyor. Her denemede otomobile aynı büyüklükte sabit bir fren kuvveti etki ediyor. Şekilde frene basıldıktan sonra alınan yollar verilmiştir. (Diğer etkiler önemsizdir.)",
+   "sekil": "<img data-svg=\"fizik-10-1d2y-s10.svg\" width=\"526\" height=\"147\" alt=\"Frenden sonra alınan yollar: 10 m/s hızda 8 m, 20 m/s hızda 32 m, 30 m/s hızda 72 m\">"
+  },
+  {
+   "no": 13,
+   "ad": "Yukarı atılan topun enerjisi",
+   "kod": "FİZ.10.2.4",
+   "puan": [
+    2,
+    4,
+    2,
+    2
+   ],
+   "sik": [
+    "I ve II doğrularından hangisi kinetik, hangisi potansiyel enerjiye aittir? Gerekçesini yazınız.",
+    "Topun kütlesini ve atılış hızını bulunuz.",
+    "Mekanik enerjinin yüksekliğe bağlı grafiğini aynı eksene çiziniz ve grafiğin biçimini yorumlayınız.",
+    "Top aynı hızla hava direncinin önemli olduğu bir ortamda atılıyor ve en fazla 4 m yükseliyor. Çıkış sırasında kaç joule mekanik enerji başka biçimlere dönüşmüştür?"
+   ],
+   "cevap": [
+    "<strong>I kinetik, II potansiyel</strong> enerjidir. Top yükseldikçe yavaşlar, kinetik enerjisi azalır; yerden yüksekliği arttıkça potansiyel enerjisi artar. <small>(eşleştirme 1, gerekçe 1 puan)</small>",
+    "Tepe noktasında <math><mi>m</mi><mi>g</mi><mi>h</mi><mo>=</mo><mn>20</mn></math>: <math><mi>m</mi><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>10</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>5</mn><mo>=</mo><mn>20</mn></math>, <math><mi>m</mi></math> = <strong>0,4 kg</strong>. Yerde <math><mfrac><mn>1</mn><mn>2</mn></mfrac><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>0</mn><mtext>,</mtext><mn>4</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mn>20</mn></math>: <math><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mn>100</mn></math>, <math><mi>v</mi></math> = <strong>10 m/s</strong>. <small>(her biri 2 puan)</small>",
+    "Her yükseklikte <math><msub><mi>E</mi><mi>k</mi></msub><mo>+</mo><msub><mi>E</mi><mi>p</mi></msub></math> = 20 J’dir; grafik yükseklik eksenine paralel bir doğrudur. <strong>Mekanik enerji korunur.</strong> <small>(çizim 1, yorum 1 puan)</small>",
+    "4 m’de <math><msub><mi>E</mi><mi>p</mi></msub></math> = 0,4 × 10 × 4 = 16 J, <math><msub><mi>E</mi><mi>k</mi></msub></math> = 0. Dönüşen enerji = 20 − 16 = <strong>4 J</strong>. <small>(potansiyel enerji 1, sonuç 1 puan)</small>"
+   ],
+   "hata": "Top tepe noktasında durduğu için mekanik enerjisinin sıfır olduğunu düşünmek. Bu noktada enerjinin tamamı potansiyel enerjidir.",
+   "metin": "Yer seviyesinden düşey yukarı atılan bir topun kinetik ve yer çekimi potansiyel enerjilerinin yerden yüksekliğe bağlı grafikleri şekildeki gibidir. (Hava direnci önemsizdir, potansiyel enerji yere göre alınmıştır, <math><mi>g</mi></math> = 10 m/s².)",
+   "sekil": "<img data-svg=\"fizik-10-1d2y-s13.svg\" width=\"460\" height=\"186\" alt=\"Yukarı atılan topun enerji-yükseklik grafiği: I doğrusu 20 J’den 0’a iniyor, II doğrusu 0’dan 20 J’ye çıkıyor, en büyük yükseklik 5 m\">",
+   "csekil": "<img data-svg=\"fizik-10-1d2y-s13c.svg\" width=\"460\" height=\"186\" alt=\"Çözüm grafiği: mekanik enerji her yükseklikte 20 J, yatay doğru\">"
+  }
+ ],
+ "hatalar": [
+  "Kuvvetin büyük olmasını tek başına daha çok iş yapıldığının kanıtı saymak.",
+  "Yalnız süreye bakarak güç karşılaştırmak. Bu kural ancak yapılan işler eşitse geçerlidir.",
+  "Jeneratörün ve motorun aynı dönüşümü yaptığını düşünmek. İkisinde enerjinin ilk ve son biçimi yer değiştirir.",
+  "Yay en çok sıkıştığında araba durduğu için enerjinin yok olduğunu söylemek. Enerji yayda esneklik potansiyel enerjisi olarak depolanır."
+ ]
+}

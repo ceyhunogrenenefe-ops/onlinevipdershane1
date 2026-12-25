@@ -1,0 +1,312 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "MAT.11.1.1",
+   "İki nicel değişkenli veriler",
+   [
+    1,
+    0,
+    2,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.11.1.2",
+   "Başkalarının verilerini inceleme",
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "MAT.11.2.1",
+   "Dörtgenlerin özellikleri",
+   [
+    1,
+    2,
+    1,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.11.2.2",
+   "Özel dörtgenler arasındaki ilişkiler",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "MAT.11.2.3",
+   "İçbükey ve dışbükey çokgenler",
+   [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "MAT.11.2.4",
+   "Dışbükey çokgenlerin özellikleri",
+   [
+    2,
+    3,
+    3,
+    1,
+    2,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.11.2.5",
+   "Çokgenlerle ilgili problemler",
+   [
+    1,
+    2,
+    2,
+    3,
+    2,
+    3,
+    1
+   ]
+  ],
+  [
+   "MAT.11.3.1",
+   "Trigonometrik fonksiyonlar",
+   [
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   4,
+   6,
+   8,
+   9,
+   10,
+   12,
+   15,
+   16
+  ],
+  [
+   4,
+   5,
+   7,
+   9,
+   10,
+   11,
+   13,
+   14,
+   16
+  ],
+  [
+   1,
+   2,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   3,
+   4,
+   7,
+   11,
+   12,
+   13,
+   14
+  ],
+  [
+   2,
+   6,
+   8,
+   10,
+   11,
+   13,
+   14
+  ],
+  [
+   2,
+   5,
+   9,
+   12,
+   13,
+   14,
+   15
+  ],
+  [
+   1,
+   5,
+   7,
+   10,
+   14,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>BSO:</strong> <math><mfrac><mrow><mrow><mo>(</mo><mtext>1. + 3. bölge</mtext><mo>)</mo></mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mrow><mo>(</mo><mtext>2. + 4. bölge</mtext><mo>)</mo></mrow></mrow><mtext>nokta sayısı</mtext></mfrac></math>. İşareti yönü, mutlak değeri gücü gösterir. İlişki, neden-sonuç demek değildir.</li><li><strong>Köşegenler:</strong> Birbirini ortalıyorsa paralelkenar; ayrıca eşitse dikdörtgen, ayrıca dikse eşkenar dörtgen, ikisi birdense kare.</li><li><strong>Yamuk alanı:</strong> <math><mfrac><mrow><mi>a</mi><mo lspace=\"0em\" rspace=\"0em\">+</mo><mi>c</mi></mrow><mn>2</mn></mfrac><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mi>h</mi></math>. Köşegenleri dik olan dörtgenin alanı: <math><mfrac><mrow><mi>e</mi><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><mi>f</mi></mrow><mn>2</mn></mfrac></math></li><li><strong><math><mi>n</mi></math> kenarlı dışbükey çokgen:</strong> iç açılar toplamı <math><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><mo>)</mo></mrow><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>180</mn><mi>°</mi></math>, dış açılar toplamı <math><mn>360</mn><mi>°</mi></math>, köşegen sayısı <math><mfrac><mrow><mi>n</mi><mrow><mo>(</mo><mrow><mi>n</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow><mn>2</mn></mfrac></math></li><li><strong>Trigonometrik:</strong> <math><mi>k</mi><mo form=\"prefix\" lspace=\"0.166em\" rspace=\"0em\">sin</mo><mrow><mo>(</mo><mrow><mi>m</mi><mi>x</mi><mo>+</mo><mi>r</mi></mrow><mo>)</mo></mrow><mo>+</mo><mi>s</mi></math> fonksiyonunun periyodu <math><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mrow><mo stretchy=\"false\">|</mo><mi>m</mi><mo stretchy=\"false\">|</mo></mrow></mfrac></math>, görüntü kümesi <math><mrow><mo>[</mo><mrow><mi>s</mi><mo>−</mo><mrow><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">|</mo></mrow><mo>,</mo><mi>s</mi><mo>+</mo><mrow><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">|</mo></mrow></mrow><mo>]</mo></mrow></math>’dır.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Kafenin stok kararı",
+   "kod": "MAT.11.1.1",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Katsayıları diyagramlarla eşleştiriniz; her ilişkinin yönünü ve gücünü yazınız.",
+    "I. diyagram için BSO’yu hesaplayınız.",
+    "İşletmeci yarının stokunu belirlerken hangi değişkeni kullanmalıdır? Yarın havanın soğuyacağı bilgisi stok kararını nasıl etkiler?"
+   ],
+   "cevap": [
+    "I: <strong>−0,97</strong>, negatif yönlü ve güçlü. II: <strong>0,17</strong>, pozitif yönlü ve zayıf. <small>(eşleştirme 2, yorumlar 2 puan)</small>",
+    "Birinciden dördüncüye bölgelerde sırasıyla 1, 5, 0, 4 nokta vardır. BSO <math><mo form=\"infix\" lspace=\"0em\">=</mo><mfrac><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo lspace=\"0em\" rspace=\"0em\">+</mo><mn>0</mn></mrow><mo>)</mo></mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo lspace=\"0em\" rspace=\"0em\">+</mo><mn>4</mn></mrow><mo>)</mo></mrow></mrow><mn>10</mn></mfrac><mo>=</mo><mtext class=\"k\">−0,8</mtext></math> <small>(sayılar 2, BSO 1 puan)</small>",
+    "<strong>Sıcaklığı</strong> kullanmalıdır, çünkü satışla ilişkisi çok daha güçlüdür. İlişki negatif olduğundan soğuk günde satışın artması beklenir, <strong>stok artırılmalıdır</strong>. <small>(değişken ve gerekçe 2, karar 1 puan)</small>"
+   ],
+   "hata": "<math><mtext>0,17</mtext><mo>></mo><mtext>−0,97</mtext></math> olduğu için II’deki ilişkiyi daha güçlü sanmak. Güç, mutlak değerle karşılaştırılır.",
+   "metin": "Bir kafe işletmecisi, sıcak içecek stokunu planlamak için 10 günün verilerini iki serpme diyagramında gösteriyor. Kesikli çizgiler ortalama eksenleridir. Yazılım, iki diyagram için korelasyon katsayılarını karışık sırada <strong>0,17</strong> ve <strong>−0,97</strong> olarak veriyor. BSO’nun veya korelasyon katsayısının mutlak değeri 0,30’dan küçükse <strong>zayıf</strong>; 0,30 ile 0,70 arasındaysa (0,30 dâhil) <strong>orta</strong>; 0,70 veya daha büyük ve 1’den küçükse <strong>güçlü</strong> ilişki vardır.",
+   "sekil": "<img data-svg=\"matematik-11-1d2y-s2.svg\" width=\"600\" height=\"204\" alt=\"İki serpme diyagramı: I. sıcaklık-satılan bardak, noktalar sağa doğru alçalıyor; II. müzik sesi-satılan bardak, noktalar dağınık\">"
+  },
+  {
+   "no": 4,
+   "ad": "Orta noktaları birleştirince",
+   "kod": "MAT.11.2.1",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "ABC üçgeninde benzerlikten yararlanarak <math><mrow><mo>[</mo><mrow><mi>K</mi><mi>L</mi></mrow><mo>]</mo></mrow><mo>∥</mo><mrow><mo>[</mo><mrow><mi>A</mi><mi>C</mi></mrow><mo>]</mo></mrow></math> ve <math><mo stretchy=\"false\">|</mo><mi>K</mi><mi>L</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">|</mo><mrow><mi>A</mi><mi>C</mi></mrow><mo stretchy=\"false\">|</mo></mrow><mn>2</mn></mfrac></math> olduğunu gösteriniz.",
+    "KLMN dörtgeninin kenar uzunluklarını ve çevresini bulunuz.",
+    "KLMN’nin türünü gerekçesiyle belirleyiniz ve alanının ABCD’nin alanına oranını bulunuz."
+   ],
+   "cevap": [
+    "<math><mfrac><mrow><mo stretchy=\"false\">|</mo><mrow><mi>B</mi><mi>K</mi></mrow><mo stretchy=\"false\">|</mo></mrow><mrow><mo stretchy=\"false\">|</mo><mrow><mi>B</mi><mi>A</mi></mrow><mo stretchy=\"false\">|</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">|</mo><mrow><mi>B</mi><mi>L</mi></mrow><mo stretchy=\"false\">|</mo></mrow><mrow><mo stretchy=\"false\">|</mo><mrow><mi>B</mi><mi>C</mi></mrow><mo stretchy=\"false\">|</mo></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math> ve B açısı ortaktır; KBL ve ABC üçgenleri benzerdir (KAK). Benzerlik oranı 1/2 olduğundan <math><mo stretchy=\"false\">|</mo><mi>K</mi><mi>L</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">|</mo><mrow><mi>A</mi><mi>C</mi></mrow><mo stretchy=\"false\">|</mo></mrow><mn>2</mn></mfrac></math>; BKL ve BAC yöndeş açıları eşit olduğundan <math><mrow><mo>[</mo><mrow><mi>K</mi><mi>L</mi></mrow><mo>]</mo></mrow><mo>∥</mo><mrow><mo>[</mo><mrow><mi>A</mi><mi>C</mi></mrow><mo>]</mo></mrow></math>. <small>(benzerlik 2, uzunluk 1, paralellik 1 puan)</small>",
+    "|KL| = |NM| = <strong>12 m</strong>, |LM| = |KN| = <strong>9 m</strong>. Çevre <math><mn>2</mn><mrow><mo>(</mo><mrow><mn>12</mn><mo>+</mo><mn>9</mn></mrow><mo>)</mo></mrow><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>42 m</strong>. <small>(kenarlar 2, çevre 1 puan)</small>",
+    "Karşılıklı kenarlar köşegenlere paraleldir; köşegenler dik olduğundan komşu kenarlar diktir: <strong>dikdörtgen</strong>. Alanlar: <math><mn>12</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>9</mn><mo>=</mo><mn>108</mn></math> ve <math><mfrac><mrow><mn>24</mn><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><mn>18</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>216</mn></math>. Oran <strong>1/2</strong>. <small>(tür 1, alanlar 1, oran 1 puan)</small>"
+   ],
+   "hata": "KLMN’nin kenarlarını ABCD’nin kenarlarının yarısı sanmak. KLMN’nin kenarları <strong>köşegenlerin</strong> yarısıdır.",
+   "metin": "Bir peyzaj planında ABCD dörtgeninin kenarlarının orta noktaları K, L, M, N birleştiriliyor. Köşegenler birbirine diktir; |AC| = 24 m, |BD| = 18 m.",
+   "sekil": "<img data-svg=\"matematik-11-1d2y-s4.svg\" width=\"275\" height=\"214\" alt=\"ABCD dörtgeni, dik kesişen köşegenleri ve kenar orta noktalarını birleştiren KLMN dörtgeni\">"
+  },
+  {
+   "no": 8,
+   "ad": "Sergi salonu planları",
+   "kod": "MAT.11.2.3",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Planları içbükey ve dışbükey olarak sınıflandırınız; kullandığınız ölçütü yazınız.",
+    "İçbükey planların her birinde 180°’den büyük kaç iç açı vardır? Bu planlardan birine, tamamı veya bir bölümü dışarıda kalan bir köşegen çiziniz.",
+    "“Dışbükey salonda kamera nereye konursa konsun her noktayı görür.” cümlesini gerekçelendiriniz. İçbükey salonda neden aynı şey söylenemez?"
+   ],
+   "cevap": [
+    "Dışbükey: <strong>K, M</strong>. İçbükey: <strong>L, N</strong>. Ölçüt: Bütün iç açılar 180°’den küçükse dışbükey, en az biri 180°’den büyükse içbükeydir. (İç bölgedeki her iki noktayı birleştiren doğru parçası ölçütü de kabul edilir.) <small>(sınıflama 2, ölçüt 2 puan)</small>",
+    "L’de <strong>1</strong>, N’de <strong>4</strong> tane. Örnek köşegen: N’de yıldızın komşu iki ucunu veya L’de iki kolun dış uçlarını birleştiren köşegen. <small>(her sayı 1, çizim 1 puan)</small>",
+    "Dışbükey bölgede iki noktayı birleştiren doğru parçası hep içeride kalır; kamera ile her nokta arası açıktır. İçbükeyde bu parça dışarı taşabilir: L’nin bir kolunun ucundaki kamera, diğer kolun ucunu göremez. <small>(dışbükey 2, içbükey 1 puan)</small>"
+   ],
+   "hata": "Kenar sayısı fazla olan çokgeni içbükey sanmak. Sınıflamayı kenar sayısı değil, iç açılar belirler.",
+   "metin": "Bir müze için dört salon planı çizilmiştir. Duvarlar çokgenlerin kenarlarıdır.",
+   "sekil": "<img data-svg=\"matematik-11-1d2y-s8.svg\" width=\"582\" height=\"134\" alt=\"Dört salon planı: K beşgen, L harfi biçiminde altıgen, M altıgen, N dört köşeli yıldız\">"
+  },
+  {
+   "no": 10,
+   "ad": "Kazıdan çıkan tabak parçası",
+   "kod": "MAT.11.2.4",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "Tabağın kaç kenarlı olduğunu bulunuz.",
+    "İç açılarının ölçüleri toplamını ve bir köşesinden çizilen köşegen sayısını bulunuz.",
+    "Tabağın kaç simetri ekseni vardır? Bu eksenlerin nereden geçtiğini yazınız.",
+    "Tabak, merkezi çevresinde en az kaç derece döndürülürse kendisiyle çakışır?"
+   ],
+   "cevap": [
+    "Dış açı <math><mn>180</mn><mi>°</mi><mo>−</mo><mn>162</mn><mi>°</mi><mo>=</mo><mn>18</mn><mi>°</mi></math>, <math><mn>360</mn><mo>÷</mo><mn>18</mn><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>20 kenar</strong>. <small>(dış açı 1, sonuç 2 puan)</small>",
+    "<math><mn>20</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>162</mn><mi>°</mi><mo>=</mo><mn>18</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>180</mn><mi>°</mi><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>3240°</strong>. Bir köşeden <math><mn>20</mn><mo>−</mo><mn>3</mn><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>17</strong> köşegen. <small>(toplam 2, köşegen 1 puan)</small>",
+    "<strong>20</strong>. 10’u karşılıklı köşelerden, 10’u karşılıklı kenarların orta noktalarından geçer. <small>(sayı 1, konum 1 puan)</small>",
+    "<math><mn>360</mn><mi>°</mi><mo>÷</mo><mn>20</mn><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>18°</strong>."
+   ],
+   "hata": "360’ı iç açıya bölmek. Toplamı 360° olan açılar dış açılardır.",
+   "metin": "Arkeologlar, kenarı <strong>düzgün çokgen</strong> biçiminde olan bir tabağın parçasını buluyor. Parçada ardışık iki kenar arasındaki iç açı 162° ölçülüyor.",
+   "sekil": "<img data-svg=\"matematik-11-1d2y-s10.svg\" width=\"242\" height=\"75\" alt=\"Kırık tabak parçası; ardışık iki kenar arasındaki açı 162°\">"
+  },
+  {
+   "no": 15,
+   "ad": "Dalgalardaki şamandıra",
+   "kod": "MAT.11.3.1",
+   "puan": [
+    3,
+    2,
+    2,
+    3
+   ],
+   "sik": [
+    "<math><mi>f</mi></math>’nin periyodunu, en büyük ve en küçük değerini yazınız.",
+    "<math><mi>k</mi></math> ve <math><mi>m</mi></math> değerlerini bulunuz.",
+    "İlk 8 saniyede şamandıranın yükseldiği zaman aralıklarını yazınız.",
+    "Hareket hep böyle sürerse 50. saniyedeki konumu bulunuz. <math><mi>f</mi></math>, bütün gerçek sayılarda tanımlansaydı tek mi, çift mi olurdu?"
+   ],
+   "cevap": [
+    "Periyot <strong>8 s</strong>, en büyük değer <strong>2 m</strong>, en küçük değer <strong>−2 m</strong>. <small>(her biri 1 puan)</small>",
+    "<math><mi>k</mi><mo>=</mo><mn class=\"k\">2</mn></math>; <math><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mi>m</mi></mfrac><mo>=</mo><mn>8</mn></math>, <math><mi>m</mi><mo>=</mo><mfrac><mi class=\"k\">π</mi><mn class=\"k\">4</mn></mfrac></math>. <small>(her biri 1 puan)</small>",
+    "<math><mrow><mo>[</mo><mrow><mn class=\"k\">0</mn><mo>,</mo><mn class=\"k\">2</mn></mrow><mo>]</mo></mrow></math> ve <math><mrow><mo>[</mo><mrow><mn class=\"k\">6</mn><mo>,</mo><mn class=\"k\">8</mn></mrow><mo>]</mo></mrow></math>. <small>(her biri 1 puan)</small>",
+    "<math><mn>50</mn><mo>=</mo><mn>6</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>8</mn><mo>+</mo><mn>2</mn></math>, <math><mi>f</mi><mrow><mo>(</mo><mn>50</mn><mo>)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>2 m</strong> (en üst konum). <math><mi>f</mi><mrow><mo>(</mo><mrow><mo>−</mo><mi>t</mi></mrow><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mo form=\"prefix\" lspace=\"0.166em\" rspace=\"0em\">sin</mo><mrow><mo>(</mo><mrow><mo>−</mo><mfrac><mi>π</mi><mn>4</mn></mfrac><mi>t</mi></mrow><mo>)</mo></mrow><mo>=</mo><mo form=\"prefix\">−</mo><mi>f</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math> olduğundan <strong>tek</strong> fonksiyondur. <small>(konum 2, teklik 1 puan)</small>"
+   ],
+   "hata": "Periyodu iki komşu sıfır arasındaki 4 saniye sanmak. Grafik 8 saniyede bir aynı yönde tekrar eder.",
+   "metin": "Bir şamandıranın durgun su seviyesine göre konumu, <math><mi>k</mi><mo>></mo><mn>0</mn></math> ve <math><mi>m</mi><mo>></mo><mn>0</mn></math> olmak üzere <math><mi>f</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mi>k</mi><mo form=\"prefix\" lspace=\"0.166em\" rspace=\"0em\">sin</mo><mrow><mo>(</mo><mrow><mi>m</mi><mi>t</mi></mrow><mo>)</mo></mrow></math> fonksiyonuyla modelleniyor. İlk 16 saniyenin grafiği verilmiştir.",
+   "sekil": "<img data-svg=\"matematik-11-1d2y-s15.svg\" width=\"505\" height=\"213\" alt=\"Şamandıranın 16 saniyelik sinüs biçimli konum-zaman grafiği; en büyük 2 m, en küçük −2 m\">"
+  }
+ ],
+ "hatalar": [
+  "Katsayı güçlü olduğu için neden-sonuç ilişkisinin kanıtlandığını düşünmek.",
+  "Okları ters okumak: Her kare bir dikdörtgendir, ama her dikdörtgen bir kare değildir.",
+  "Dört kenarın eşit olmasını kare için yeterli saymak. Köşegenlerin eşitliği veya bir dik açı da gösterilmelidir.",
+  "Köşe kesilince kenar sayısının azalacağını düşünmek. Kesim çizgisi yeni bir kenar olur.",
+  "Dört kenarın eşit olduğunu gösterip dik açıyı kanıtlamadan “kare” demek; bu yalnız eşkenar dörtgeni gösterir.",
+  "2 katsayısının grafiği yatayda 2 kat genişlettiğini düşünmek. Periyot yarıya iner, grafik sıkışır."
+ ]
+}

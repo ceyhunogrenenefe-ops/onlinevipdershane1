@@ -1,7 +1,7 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
-const { donemler, videolu, merkez, donemSayfasi, adres } = require('./build-yazili-sorulari.js');
+const { donemler, videolu, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik } = require('./build-yazili-sorulari.js');
 
 const ROOT = path.join(__dirname, '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8').replace(/\r\n/g, '\n');
@@ -12,6 +12,26 @@ assert.strictEqual(new Set(donemler.map((d) => d.id)).size, donemler.length, 'te
 for (const d of donemler) {
   assert.strictEqual(d.id, `${d.yil}-${d.donem}-donem-${d.yazili}-yazili`, 'donem kimligi yil/donem/yazili ile uyusmuyor');
   sayfalar.push([`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d), adres(d)]);
+  for (const s of dersler(d)) {
+    const ad = `${d.id} ${s.cevap}`;
+    const c = icerik(s);
+    const url = dersAdres(d, s);
+    assert.match(url, /^\/yazili-sorulari\/[a-z0-9-]+\/[a-z0-9-]+$/, `${ad}: adres hatali`);
+    sayfalar.push([`${url.slice(1)}/index.html`, dersSayfasi(d, s), url]);
+    // Tablo ile senaryo soru listesi birbirini tutmali
+    assert.ok(c.kapsam.every((k) => k[2].length === c.plan.length), `${ad}: senaryo sayisi`);
+    c.plan.forEach((p, i) => {
+      assert.strictEqual(c.kapsam.reduce((t, k) => t + k[2][i], 0), p.length, `${ad}: ${i + 1}. senaryo toplami`);
+      assert.ok(new Set(p).size === p.length && p.every((n) => n >= 1 && n <= s.soru), `${ad}: ${i + 1}. senaryo sorulari`);
+    });
+    assert.ok(c.sorular.length >= 3 && c.hatalar.length >= 3 && c.hatirla.startsWith('<ul>'), `${ad}: icerik eksik`);
+    for (const q of c.sorular) {
+      assert.ok(q.sik.length === q.cevap.length && q.sik.length === q.puan.length, `${ad} ${q.no}: sik ve cevap sayisi`);
+      assert.strictEqual(q.puan.reduce((a, b) => a + b, 0), 10, `${ad} ${q.no}: puan toplami`);
+    }
+    const metin = JSON.stringify(c);
+    assert.ok(!/alt=\\"\\"/.test(metin), `${ad}: sekil aciklamasi bos`);
+  }
   if (d.meb) {
     const a = d.meb.arsiv ? d.meb.arsiv.dersler : [];
     const k = d.meb.kitaplar ? d.meb.kitaplar.dersler : [];
@@ -59,6 +79,8 @@ for (const [dosya, beklenen, url] of sayfalar) {
   const html = read(dosya);
   assert.strictEqual(html, beklenen.replace(/\r\n/g, '\n'), `${dosya} guncel degil: npm run yazili:build`);
   assert.ok(sitemap.includes(`<loc>https://onlinevipdershane.com${url}</loc>`), `${url} site haritasinda yok: npm run seo:build`);
+  for (const [, j] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(j);
+  assert.strictEqual((html.match(/<h1[ >]/g) || []).length, 1, `${dosya}: tek h1 olmali`);
   for (const [, u] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
     if (u === '/' || u === '/blog' || u.startsWith('//')) continue;
     const p = path.join(ROOT, u);

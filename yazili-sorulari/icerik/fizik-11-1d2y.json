@@ -1,0 +1,330 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "FİZ.11.1.1",
+   "Serbest düşme ivmesi",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "FİZ.11.1.2",
+   "Serbest düşmede kanıt kullanma",
+   [
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "FİZ.11.1.3",
+   "İki boyutta sabit ivmeli hareket",
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "FİZ.11.1.4",
+   "Newton’ın hareket yasaları",
+   [
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "FİZ.11.1.5",
+   "Serbest cisim diyagramı",
+   [
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "FİZ.11.1.6",
+   "Statik ve kinetik sürtünme",
+   [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "FİZ.11.1.7",
+   "Sürtünme kuvvetinin modeli",
+   [
+    1,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FİZ.11.1.8",
+   "Limit hız",
+   [
+    1,
+    1,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "FİZ.11.1.9",
+   "Çembersel harekette yörünge ve hız",
+   [
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "FİZ.11.1.10",
+   "Çembersel hareketin değişkenleri",
+   [
+    1,
+    2,
+    2,
+    1,
+    2
+   ]
+  ],
+  [
+   "FİZ.11.2.1",
+   "Elektriksel kuvvet",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FİZ.11.2.2",
+   "Elektriksel alan",
+   [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   5,
+   7,
+   8,
+   10,
+   11,
+   12,
+   14,
+   16
+  ],
+  [
+   3,
+   7,
+   10,
+   11,
+   12,
+   13,
+   15,
+   16
+  ],
+  [
+   2,
+   6,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  [
+   1,
+   6,
+   8,
+   10,
+   13,
+   15
+  ],
+  [
+   4,
+   5,
+   9,
+   11,
+   12,
+   13,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Serbest düşme:</strong> Hava direnci yoksa ivme kütleye bağlı değildir. <math><mi>v</mi><mo>=</mo><mi>g</mi><mi>t</mi></math>, <math><mi>h</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>g</mi><msup><mi>t</mi><mn>2</mn></msup></math></li><li><strong>İki boyutta hareket:</strong> Yatayda hız sabit, düşeyde ivme <math><mi>g</mi></math>’dir. İki hareketin süresi ortaktır.</li><li><strong>Newton’ın yasaları:</strong> Net kuvvet sıfırsa hız değişmez. <math><msub><mi>F</mi><mtext>net</mtext></msub><mo>=</mo><mi>m</mi><mi>a</mi></math>. Etki ve tepki eşit büyüklükte, zıt yönlüdür.</li><li><strong>Sürtünme:</strong> Statik sürtünme, en büyük değerine kadar uygulanan kuvvete eşittir. Kayan cisimde <math><msub><mi>f</mi><mi>k</mi></msub><mo>=</mo><msub><mi>μ</mi><mi>k</mi></msub><mi>N</mi></math> olur.</li><li><strong>Limit hız:</strong> Hava direnç kuvveti ağırlığa eşitlendiğinde hız sabitlenir.</li><li><strong>Çembersel hareket:</strong> <math><mi>v</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mi>r</mi></mrow><mi>T</mi></mfrac><mo>=</mo><mi>ω</mi><mi>r</mi></math>, <math><msub><mi>a</mi><mi>m</mi></msub><mo>=</mo><mfrac><msup><mi>v</mi><mn>2</mn></msup><mi>r</mi></mfrac></math>, <math><msub><mi>F</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><mi>r</mi></mfrac></math>. Hız yörüngeye teğettir.</li><li><strong>Coulomb yasası:</strong> <math><mi>F</mi><mo>=</mo><mi>k</mi><mfrac><mrow><msub><mi>q</mi><mn>1</mn></msub><msub><mi>q</mi><mn>2</mn></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></math>. <strong>Elektriksel alan:</strong> <math><mi>E</mi><mo>=</mo><mfrac><mi>F</mi><msub><mi>q</mi><mn>0</mn></msub></mfrac><mo>=</mo><mi>k</mi><mfrac><mi>Q</mi><msup><mi>d</mi><mn>2</mn></msup></mfrac></math>, birimi N/C.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "İki gezegende düşen toplar",
+   "kod": "FİZ.11.1.1",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "Topların Dünya’daki ve X gezegenindeki ivmelerini grafikten bulunuz.",
+    "Verilerden yararlanarak serbest düşme ivmesinin neye bağlı olduğu ve neye bağlı olmadığı konusunda bir genelleme yazınız.",
+    "Topların X gezegeninde ilk 2 saniyede düştüğü mesafeyi hesaplayınız.",
+    "X gezegeninde 6 kg kütleli bir top bırakılırsa 3 saniye sonra hızı kaç m/s olur? (Top henüz yere ulaşmamıştır.)"
+   ],
+   "cevap": [
+    "Grafiğin eğimi ivmedir. Dünya: 20 / 2 = <strong>10 m/s²</strong>. X: 8 / 2 = <strong>4 m/s²</strong>. <small>(her biri 2 puan)</small>",
+    "Serbest düşme ivmesi cismin <strong>kütlesine bağlı değildir</strong>, cismin <strong>bulunduğu gezegene (çekim ivmesine) bağlıdır</strong>. <small>(her yargı 1 puan)</small>",
+    "Grafiğin altındaki alan: 2 × 8 / 2 = <strong>8 m</strong>. (<math><mi>h</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>4</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>2</mn><mn>2</mn></msup></math> de kabul edilir.) <small>(yöntem 1, sonuç 1 puan)</small>",
+    "İvme kütleden bağımsız olduğundan yine 4 m/s²’dir. <math><mi>v</mi></math> = 4 × 3 = <strong>12 m/s</strong>. <small>(ivme 1, sonuç 1 puan)</small>"
+   ],
+   "hata": "Kütlesi büyük olan topun daha büyük ivmeyle düştüğünü düşünmek. Ağırlık artar ama kütle de aynı oranda arttığı için ivme değişmez.",
+   "metin": "Havası boşaltılmış bir odada 1 kg ve 3 kg kütleli toplar aynı yükseklikten, durgun hâlden bırakılıyor. <strong>İki topun hız-zaman grafiği üst üste çıkıyor.</strong> Deney, atmosferi olmayan X gezegeni için simülasyonla yinelendiğinde yine iki topun grafiği çakışıyor.",
+   "sekil": "<img data-svg=\"fizik-11-1d2y-s1.svg\" width=\"446\" height=\"186\" alt=\"Havası boşaltılmış odada düşen 1 kg ve 3 kg toplar; hız-zaman grafiğinde 2. saniyede Dünya 20 m/s, X gezegeni 8 m/s\">"
+  },
+  {
+   "no": 4,
+   "ad": "İtfaiye hortumundan çıkan su",
+   "kod": "FİZ.11.1.3",
+   "puan": [
+    2,
+    3,
+    2,
+    3
+   ],
+   "sik": [
+    "Suyun ilk hızının yatay ve düşey bileşenlerini bulunuz.",
+    "Bir su damlasının havada kalma süresini, T noktasının yüksekliğini ve O-P uzaklığını hesaplayınız.",
+    "Damlanın T noktasındaki hız ve ivme vektörlerini şekil üzerinde çiziniz, büyüklüklerini yazınız.",
+    "Su aynı süratle yatayla 37° açı yaparak fışkırtılsaydı yatay menzil ve en büyük yükseklik ne olurdu? İki atışı karşılaştırınız."
+   ],
+   "cevap": [
+    "<math><msub><mi>v</mi><mi>x</mi></msub></math> = 25 × 0,6 = <strong>15 m/s</strong>, <math><msub><mi>v</mi><mi>y</mi></msub></math> = 25 × 0,8 = <strong>20 m/s</strong>. <small>(her biri 1 puan)</small>",
+    "Çıkış süresi 20 / 10 = 2 s, havada kalma süresi <strong>4 s</strong>. Yükseklik: 20² / (2 × 10) = <strong>20 m</strong>. Uzaklık: 15 × 4 = <strong>60 m</strong>. <small>(her biri 1 puan)</small>",
+    "Hız yatay ve sağa doğru, <strong>15 m/s</strong>. İvme düşey ve aşağı doğru, <strong>10 m/s²</strong>. <small>(her vektör 1 puan)</small>",
+    "<math><msub><mi>v</mi><mi>x</mi></msub></math> = 20 m/s, <math><msub><mi>v</mi><mi>y</mi></msub></math> = 15 m/s; süre 3 s. Menzil 20 × 3 = <strong>60 m</strong>, yükseklik 15² / 20 = <strong>11,25 m</strong>. Menziller eşittir, açısı büyük olan atışta su daha yükseğe çıkar. <small>(her biri 1 puan)</small>"
+   ],
+   "hata": "Tepe noktasında hızın ve ivmenin sıfır olduğunu yazmak. Yalnız hızın düşey bileşeni sıfırdır; ivme hareket boyunca <math><mi>g</mi></math>’dir.",
+   "metin": "Bir eğitim tatbikatında su, yer düzeyindeki O noktasından yatayla 53° açı yaparak 25 m/s süratle fışkırtılıyor ve P noktasında yere düşüyor. T, yörüngenin tepe noktasıdır. (Hava direnci önemsizdir, <math><mi>g</mi></math> = 10 m/s², sin 53° = cos 37° = 0,8, cos 53° = sin 37° = 0,6.)",
+   "sekil": "<img data-svg=\"fizik-11-1d2y-s4.svg\" width=\"484\" height=\"164\" alt=\"Yatayla 53° açıyla 25 m/s süratle fışkırtılan suyun O, T, P noktalarından geçen yörüngesi\">",
+   "csekil": "<img data-svg=\"fizik-11-1d2y-s4c.svg\" width=\"484\" height=\"164\" alt=\"Çözüm şekli: T noktasında hız 15 m/s yatay, ivme 10 m/s² aşağı; 37° ile atışta aynı P noktasına düşen daha alçak yörünge\">"
+  },
+  {
+   "no": 8,
+   "ad": "Dolabın altına ne koymalı?",
+   "kod": "FİZ.11.1.7",
+   "puan": [
+    2,
+    4,
+    2,
+    2
+   ],
+   "sik": [
+    "Keçe ve lastik için kinetik sürtünme katsayılarını hesaplayınız.",
+    "Verilere dayanarak sürtünme kuvvetinin nelere bağlı olduğunu ve neye bağlı olmadığını belirtip matematiksel modelini yazınız.",
+    "Kütlesi 40 kg olan dolap keçe altlıkla sabit hızla kaydırılırken uygulanması gereken yatay kuvveti bulunuz.",
+    "Kaymakta olan keçe altlıklı dolaba hareket yönünde 120 N yatay kuvvet uygulanırsa dolabın ivmesi kaç m/s² olur?"
+   ],
+   "cevap": [
+    "<math><msub><mi>μ</mi><mi>k</mi></msub><mo>=</mo><mfrac><msub><mi>f</mi><mi>k</mi></msub><mi>N</mi></mfrac></math>. Keçe: 10 / 50 = <strong>0,2</strong>. Lastik: 25 / 50 = <strong>0,5</strong>. <small>(her biri 1 puan)</small>",
+    "Normal kuvvetle doğru orantılıdır, temas eden yüzeylerin cinsine bağlıdır, temas yüzeyinin <strong>alanına bağlı değildir</strong>. Model: <math><msub><mi>f</mi><mi>k</mi></msub><mo>=</mo><msub><mi>μ</mi><mi>k</mi></msub><mi>N</mi></math>. <small>(her yargı 1, model 1 puan)</small>",
+    "<math><mi>N</mi></math> = 400 N, <math><msub><mi>f</mi><mi>k</mi></msub></math> = 0,2 × 400 = 80 N. Sabit hızda net kuvvet sıfır olduğundan <math><mi>F</mi></math> = <strong>80 N</strong>. <small>(sürtünme 1, sonuç 1 puan)</small>",
+    "<math><mi>a</mi><mo>=</mo><mfrac><mrow><mn>120</mn><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>80</mn></mrow><mn>40</mn></mfrac></math> = <strong>1 m/s²</strong>. <small>(net kuvvet 1, sonuç 1 puan)</small>"
+   ],
+   "hata": "Geniş altlığın daha büyük sürtünme oluşturduğunu düşünmek. Aynı yüzeylerde ve aynı normal kuvvette taban alanı sonucu değiştirmez.",
+   "metin": "Bir mobilya atölyesinde keçe ve lastik altlıklar aynı yatay zeminde sabit hızla çekilerek deneniyor. Her altlık için kinetik sürtünme kuvvetinin normal kuvvete bağlı grafiği verilmiştir. <strong>Keçenin taban alanı iki katına çıkarılıp 30 N’luk normal kuvvetle ölçüm yinelendiğinde sürtünme kuvveti yine 6 N bulunuyor.</strong> (<math><mi>g</mi></math> = 10 m/s²)",
+   "sekil": "<img data-svg=\"fizik-11-1d2y-s8.svg\" width=\"623\" height=\"189\" alt=\"Altlıkla çekilen dolap ve kinetik sürtünme kuvveti-normal kuvvet grafiği: 50 N’da lastik 25 N, keçe 10 N\">"
+  },
+  {
+   "no": 13,
+   "ad": "Model arabayla viraj deneyi",
+   "kod": "FİZ.11.1.10",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "Merkezcil kuvvetin süratle ve yarıçapla nasıl değiştiğini verilerden örnek vererek yazınız.",
+    "Bu ilişkileri birleştirerek merkezcil kuvvetin matematiksel modelini yazınız ve bir ölçümle doğrulayınız.",
+    "Arabanın virajı dönmesini sağlayan merkezcil kuvvet hangi kuvvettir? Bu kuvvetin yönünü belirtiniz.",
+    "Lastikler ile pist arasındaki statik sürtünme katsayısı 0,8 ise araba 2 m yarıçaplı virajı kaymadan en fazla kaç m/s süratle dönebilir?"
+   ],
+   "cevap": [
+    "Yarıçap sabitken sürat 2 katına çıkınca kuvvet 4 katına (1 N → 4 N) çıkar: kuvvet <strong>süratin karesiyle doğru orantılıdır</strong>. Sürat sabitken yarıçap 2 katına çıkınca kuvvet yarıya (8 N → 4 N) iner: kuvvet <strong>yarıçapla ters orantılıdır</strong>. <small>(her ilişki 1, her örnek 1 puan)</small>",
+    "<math><msub><mi>F</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><mi>r</mi></mfrac></math>. Örnek: <math><mi>v</mi></math> = 3 m/s, <math><mi>r</mi></math> = 2 m için 2 × 9 / 2 = 9 N, ölçümle aynıdır. <small>(model 1, doğrulama 1 puan)</small>",
+    "Lastikler ile pist arasındaki <strong>statik sürtünme kuvveti</strong>; virajın <strong>merkezine (O’ya) doğrudur</strong>. <small>(her biri 1 puan)</small>",
+    "<math><msub><mi>μ</mi><mi>s</mi></msub><mi>m</mi><mi>g</mi><mo>=</mo><mfrac><mrow><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><mi>r</mi></mfrac></math>, <math><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msub><mi>μ</mi><mi>s</mi></msub><mi>g</mi><mi>r</mi></math> = 0,8 × 10 × 2 = 16, <math><mi>v</mi></math> = <strong>4 m/s</strong>. <small>(eşitlik 1, sonuç 1 puan)</small>"
+   ],
+   "hata": "Merkezcil kuvveti sürtünmeye ek, ayrı bir kuvvet gibi düşünmek. Merkezcil kuvvet, cisme etki eden kuvvetlerin merkeze doğru olan bileşkesidir.",
+   "metin": "2 kg kütleli model araba, yatay pistteki virajı sabit süratle dönüyor. Yarıçap <strong>2 m</strong> iken arabaya etki eden merkezcil kuvvetin sürate bağlı ölçümleri grafikte verilmiştir. Sürat <strong>2 m/s</strong>’de sabit tutulup yarıçap değiştirildiğinde ise tablodaki değerler elde ediliyor. (<math><mi>g</mi></math> = 10 m/s²)",
+   "sekil": "<img data-svg=\"fizik-11-1d2y-s13.svg\" width=\"429\" height=\"182\" alt=\"Virajı dönen model araba ve merkezcil kuvvet-sürat grafiği: 1 m/s’de 1 N, 2 m/s’de 4 N, 3 m/s’de 9 N\">",
+   "tablo": "<table><tr><th>Yarıçap (m)</th><th>1</th><th>2</th><th>4</th></tr><tr><td>Merkezcil kuvvet (N)</td><td>8</td><td>4</td><td>2</td></tr></table>"
+  },
+  {
+   "no": 15,
+   "ad": "İki yük arasında denge",
+   "kod": "FİZ.11.2.1",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "K ve L yüklerinin M’ye uyguladığı kuvvetlerin büyüklüklerini hesaplayınız, yönlerini şekilde gösteriniz.",
+    "M’ye etki eden net kuvveti bulunuz ve sonucu yorumlayınız.",
+    "M’nin yükü −2 µC olsaydı kuvvetlerin yönü ve net kuvvet nasıl değişirdi?",
+    "+2 µC yüklü M, <math><mi>x</mi></math> = 0,5 m konumuna getirilirse net kuvvetin büyüklüğü ve yönü ne olur?"
+   ],
+   "cevap": [
+    "<math><msub><mi>F</mi><mi>K</mi></msub><mo>=</mo><mn>9</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>10</mn><mn>9</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mfrac><mrow><mn>9</mn><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><mn>2</mn><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></mrow><msup><mrow><mo>(</mo><mrow><mn>0</mn><mtext>,</mtext><mn>6</mn></mrow><mo>)</mo></mrow><mn>2</mn></msup></mfrac></math> = <strong>0,45 N</strong>, sağa (+<math><mi>x</mi></math>). <math><msub><mi>F</mi><mi>L</mi></msub><mo>=</mo><mn>9</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>10</mn><mn>9</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mfrac><mrow><mn>4</mn><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><mn>2</mn><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></mrow><msup><mrow><mo>(</mo><mrow><mn>0</mn><mtext>,</mtext><mn>4</mn></mrow><mo>)</mo></mrow><mn>2</mn></msup></mfrac></math> = <strong>0,45 N</strong>, sola (−<math><mi>x</mi></math>). <small>(her büyüklük 1, her yön 1 puan)</small>",
+    "0,45 − 0,45 = <strong>0</strong>. M dengededir: K’nin yükü daha büyüktür ama M’ye daha uzaktır, bu iki etki birbirini dengeler. <small>(sonuç 1, yorum 1 puan)</small>",
+    "İki kuvvet de çekme olur ve yönleri <strong>tersine döner</strong> (K’ye ve L’ye doğru). Büyüklükler değişmediği için net kuvvet yine <strong>sıfırdır</strong>. <small>(yön 1, net kuvvet 1 puan)</small>",
+    "<math><msub><mi>F</mi><mi>K</mi></msub></math> = 0,648 N (sağa), <math><msub><mi>F</mi><mi>L</mi></msub></math> = 0,288 N (sola). Net kuvvet = 0,648 − 0,288 = <strong>0,36 N, sağa</strong>. <small>(büyüklük 1, yön 1 puan)</small>"
+   ],
+   "hata": "L ile M arasındaki uzaklığı 1 m veya 0,6 m almak. Uzaklık 1 − 0,6 = 0,4 m’dir.",
+   "metin": "<math><mi>x</mi></math> ekseni üzerindeki K ve L noktasal yükleri sabitlenmiştir. M yükü, aralarındaki 0,6 m konumunda tutuluyor. Ortam havadır. (<math><mi>k</mi></math> = 9·10⁹ N·m²/C², 1 µC = 10⁻⁶ C)",
+   "sekil": "<img data-svg=\"fizik-11-1d2y-s15.svg\" width=\"457\" height=\"59\" alt=\"x ekseninde yükler: 0’da K +9 µC, 0,6 m’de M +2 µC, 1 m’de L +4 µC\">",
+   "csekil": "<img data-svg=\"fizik-11-1d2y-s15c.svg\" width=\"457\" height=\"59\" alt=\"Çözüm şekli: M’ye sağa ve sola 0,45 N büyüklüğünde iki kuvvet etki ediyor\">"
+  }
+ ],
+ "hatalar": [
+  "Yatay hızı büyük olan bilyenin havada daha uzun kalacağını düşünmek. Süreyi düşey yükseklik belirler.",
+  "Grafiğin eğimini doğrudan kütle saymak. İvme-kuvvet grafiğinin eğimi 1/<math><mi>m</mi></math>’dir; eğimi büyük olan arabanın kütlesi küçüktür.",
+  "Duran koliye etki eden sürtünmeyi her zaman 40 N almak. Statik sürtünme, en büyük değerine ulaşana kadar uygulanan kuvvete eşittir.",
+  "Limit hıza ulaşan koniye kuvvet etki etmediğini söylemek. Ağırlık ve direnç kuvveti sürer, yalnız bileşkeleri sıfırdır.",
+  "Merkezcil ivmeyi yarıçapla ters orantılı sanmak. Aynı kanatta sürat sabit değildir; <math><msub><mi>a</mi><mi>m</mi></msub><mo>=</mo><msup><mi>ω</mi><mn>2</mn></msup><mi>r</mi></math> kullanılmalıdır.",
+  "Test yükü büyüdüğünde elektriksel alanın da büyüdüğünü düşünmek. Kuvvet büyür, alan değişmez."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "BİY.10.1.1",
+   "Canlılık için enerji ve ATP",
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "BİY.10.1.3",
+   "Fotosentez deneyleri",
+   [
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "BİY.10.1.5",
+   "Sindirim çeşitleri ve canlılarda sindirim yapıları",
+   [
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "BİY.10.1.6",
+   "İnsanda sindirim, emilim ve taşıma",
+   [
+    2,
+    1,
+    2
+   ]
+  ],
+  [
+   "BİY.10.1.8",
+   "Besinlerin solunuma katılma yolları",
+   [
+    2,
+    1,
+    1
+   ]
+  ],
+  [
+   "BİY.10.1.9",
+   "Fermantasyon deneyleri",
+   [
+    0,
+    1,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   4,
+   7,
+   9,
+   10,
+   12
+  ],
+  [
+   1,
+   5,
+   6,
+   8,
+   11,
+   13
+  ],
+  [
+   3,
+   4,
+   6,
+   8,
+   9,
+   12,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>ATP:</strong> adenin, riboz ve üç fosfattan oluşur. <strong>Fosforilasyon</strong> ile üretilirken enerji depolanır, <strong>defosforilasyon</strong> ile enerji açığa çıkar.</li><li><strong>Fotosentez:</strong> karbondioksit ve su kullanılır; ışık enerjisiyle besin üretilir. Bitkilerde oksijen açığa çıkar.</li><li><strong>Hücre içi sindirim</strong> koful içinde lizozom enzimleriyle, <strong>hücre dışı sindirim</strong> hücre dışına salgılanan enzimlerle gerçekleşir.</li><li><strong>Mekanik sindirim</strong> yüzeyi artırır, <strong>kimyasal sindirim</strong> enzimlerle yapı taşlarını oluşturur. Safra enzim içermez, yağları küçük damlalara ayırır.</li><li><strong>Villus:</strong> glikoz ve amino asitler kan kılcalına, yağların sindirim ürünleri lenf kılcalına geçer.</li><li><strong>Solunuma katılma:</strong> gliserol glikolizin ara basamaklarından, yağ asidi asetil-CoA’dan; amino asitler karbon sayısına göre piruvat, asetil-CoA ya da Krebs döngüsünden katılır.</li><li><strong>Etil alkol fermantasyonunda</strong> CO₂ çıkar, <strong>laktik asit fermantasyonunda</strong> gaz çıkmaz. İkisinde de bir glikozdan net 2 ATP elde edilir.</li><li><strong>Deney:</strong> yalnız bağımsız değişken değiştirilir, diğer koşullar sabit tutulur, kontrol grubuyla karşılaştırma yapılır.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Su bitkisinden çıkan kabarcıklar",
+   "kod": "BİY.10.1.3",
+   "puan": [
+    3,
+    2,
+    2,
+    3
+   ],
+   "sik": [
+    "Deneyin bağımsız değişkenini, bağımlı değişkenini ve <strong>bir</strong> kontrol değişkenini yazınız.",
+    "Tüpte toplanan gazın ne olduğunu ve bunu doğrulamak için yapılabilecek bir testi yazınız.",
+    "0–2 g arasındaki verilerden fotosentez hakkında çıkarılabilecek sonucu yazınız.",
+    "Miktar 2 g’dan 3 g’a çıkarıldığında kabarcık sayısının neredeyse değişmemesinin olası nedenini yazınız."
+   ],
+   "cevap": [
+    "Bağımsız: NaHCO₃ (CO₂) miktarı. Bağımlı: bir dakikadaki kabarcık sayısı. Kontrol: ışık şiddeti, lambanın uzaklığı, sıcaklık, bitkinin boyu ya da su miktarı. <small>(her biri 1 puan)</small>",
+    "<strong>Oksijen</strong> (O₂). Tüpe köz hâlindeki kibrit yaklaştırılır, kibrit yeniden alevlenir. <small>(her biri 1 puan)</small>",
+    "Fotosentezde karbondioksit kullanılır. CO₂ kaynağı 0’dan 2 g’a çıkınca kabarcık sayısı 3’ten 27’ye yükselmiş, fotosentez hızlanmıştır.",
+    "Artık CO₂ yeterlidir; fotosentez hızını <strong>başka bir etken</strong> (ışık şiddeti, sıcaklık, klorofil ya da enzim miktarı) sınırlamaktadır. <small>(CO₂ yeterli 1, diğer etken 2 puan)</small>"
+   ],
+   "hata": "Çıkan gazın karbondioksit olduğunu yazmak. CO₂ fotosentezde kullanılır, oksijen üretilir.",
+   "metin": "Bir öğrenci grubu, kaynatılıp soğutulmuş suya farklı miktarlarda sodyum bikarbonat (NaHCO₃) ekleyerek düzeneği dört kez kuruyor. NaHCO₃ suda CO₂ kaynağıdır. Bitkinin bir dakikada çıkardığı kabarcıkları sayıyorlar.",
+   "sekil": "<img data-svg=\"biyoloji-10-1d2y-s2.svg\" width=\"392\" height=\"164\" alt=\"Fotosentez deneyi: lambayla aydınlatılan, NaHCO₃ eklenmiş suda cam huninin altında su bitkisi (Elodea) ve ters tüpte toplanan gaz\">",
+   "tablo": "<table><tr><td><strong>NaHCO₃ miktarı (g)</strong></td><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><td><strong>Kabarcık sayısı (1 dk)</strong></td><td>3</td><td>15</td><td>27</td><td>28</td></tr></table>"
+  },
+  {
+   "no": 5,
+   "ad": "Kese mi, boru mu?",
+   "kod": "BİY.10.1.5",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "K ve L canlılarının sindirim yapılarını <strong>açıklık sayısı</strong> ve <strong>besinin izlediği yol</strong> bakımından karşılaştırınız.",
+    "1, 2, 3 ve 5 numaralı yapıların adlarını yazınız.",
+    "L’deki yapının K’dekine göre bir üstünlüğünü yazınız.",
+    "3 numaralı yapıda gerçekleşen sindirim mekanik mi, kimyasal mıdır? Sağladığı yararı belirtiniz."
+   ],
+   "cevap": [
+    "K’de tek açıklık vardır; besin aynı açıklıktan girer, atıklar aynı açıklıktan çıkar. L’de ağız ve anüs olmak üzere iki açıklık vardır; besin tek yönde ilerler. <small>(açıklık 2, yol 2 puan)</small>",
+    "1: ağız, 2: kursak, 3: taşlık, 5: anüs. <small>(her biri 0,5 puan)</small>",
+    "Besin tek yönde ilerlediği için kanalın bölümleri farklı işlerde özelleşebilir; önceki besinin atıkları yeni besinle karışmaz, beslenme sürekli olabilir. (Biri yeterlidir.)",
+    "<strong>Mekanik</strong> sindirimdir. Besin küçük parçalara ayrılınca enzimlerin etki edeceği yüzey artar, kimyasal sindirim hızlanır. <small>(her biri 1 puan)</small>"
+   ],
+   "hata": "Hidrada tek açıklık olduğu için atık oluşmadığını düşünmek. Atıklar da ağız görevi gören aynı açıklıktan çıkar.",
+   "metin": "Şekilde iki omurgasız hayvanın sindirim yapısı sadeleştirilerek verilmiştir. Kırmızı ok besinin girişini, gri ok atıkların çıkışını gösteriyor. 2 numaralı yapı besini biriktirir, 3 numaralı yapıda ise besin kum tanelerinin yardımıyla öğütülür.",
+   "sekil": "<img data-svg=\"biyoloji-10-1d2y-s5.svg\" width=\"595\" height=\"172\" alt=\"Hidranın tek açıklıklı sindirim boşluğu ile toprak solucanının 1’den 5’e numaralandırılmış sindirim kanalı\">"
+  },
+  {
+   "no": 8,
+   "ad": "Villustan kalbe",
+   "kod": "BİY.10.1.6",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "1, 2 ve 3 numaralı yapıların adlarını yazınız.",
+    "Glikoz, amino asit ve yağların sindirim ürünleri 2 ve 3 numaralı yapılardan hangisine geçer? Yazınız.",
+    "Kana geçen glikozun, kalbe ulaşmadan önce hangi organa uğradığını ve bunun yararını yazınız.",
+    "Bir hastalıkta villuslar kısalıp düzleşiyor. Bu kişinin hücrelerinde ATP üretiminin neden azalabileceğini açıklayınız."
+   ],
+   "cevap": [
+    "1: epitel hücresi (tek katlı epitel), 2: kan kılcalı, 3: lenf kılcalı (lenf damarı). <small>(her biri 1 puan)</small>",
+    "Glikoz ve amino asitler <strong>2</strong> numaralı yapıya, yağların sindirim ürünleri <strong>3</strong> numaralı yapıya geçer. (Yağ asidi ve gliserol epitel hücresinde yeniden yağa dönüştürülüp lenfe verilir.) <small>(her besin 1 puan)</small>",
+    "<strong>Karaciğere</strong> uğrar. Karaciğer fazla glikozu glikojen olarak depolar, kan şekerinin dengelenmesine yardım eder. <small>(her biri 1 puan)</small>",
+    "Emilim yüzeyi küçülür, kana daha az besin yapı taşı geçer. Hücrelere solunumda kullanılacak yeterli besin ulaşmadığı için ATP üretimi azalır. <small>(emilim 1, ATP 1 puan)</small>"
+   ],
+   "hata": "Bütün besinlerin kan kılcalına geçtiğini düşünmek. Yağların sindirim ürünleri önce lenf dolaşımına katılır.",
+   "metin": "Şekilde ince bağırsaktaki bir villusun boyuna kesiti sadeleştirilerek verilmiştir.",
+   "sekil": "<img data-svg=\"biyoloji-10-1d2y-s8.svg\" width=\"234\" height=\"197\" alt=\"İnce bağırsaktaki villusun boyuna kesiti; yüzeydeki hücreler, kılcallar ve ortadaki damar 1, 2, 3 ile numaralandırılmış\">"
+  },
+  {
+   "no": 10,
+   "ad": "Üç besin, tek yol",
+   "kod": "BİY.10.1.8",
+   "puan": [
+    5,
+    2,
+    3
+   ],
+   "sik": [
+    "1, 2, 3, 4 ve 5 numaralı kutulara yazılması gerekenleri belirtiniz.",
+    "X olayında amino asitlerin yapısından hangi grup ayrılır? İnsanda NH₃’ün dönüştürüldüğü azotlu atığı yazınız.",
+    "Glikoz ile 5 numaralı yapı taşının oksijenli solunumda izlediği yolları, <strong>bir</strong> ortak ve <strong>bir</strong> farklı yön yazarak karşılaştırınız."
+   ],
+   "cevap": [
+    "1: piruvat, 2: asetil-CoA, 3: Krebs döngüsü, 4: gliserol, 5: yağ asitleri. <small>(her biri 1 puan)</small>",
+    "<strong>Amino grubu</strong> ayrılır. NH₃ (amonyak) karaciğerde <strong>üreye</strong> dönüştürülür. <small>(her biri 1 puan)</small>",
+    "Ortak: İkisi de asetil-CoA’ya dönüşür, Krebs döngüsü ve ETS’den geçer; CO₂, H₂O ve ATP oluşur. Farklı: Glikoz glikolizden geçip piruvata dönüşür, yağ asitleri glikolizden geçmez. <small>(her biri 1,5 puan)</small>"
+   ],
+   "hata": "Gliserol ile yağ asidinin aynı basamaktan katıldığını yazmak. Gliserol glikolizin ara basamaklarından, yağ asidi asetil-CoA’dan katılır.",
+   "metin": "Şemada karbohidrat, yağ ve proteinlerin hücresel solunuma katılma yolları gösterilmiştir. 1, 2 ve 3 solunumun basamaklarını; 4 ve 5 yağların yapı taşlarını gösteriyor. X olayında amino asitlerden NH₃ ayrılmaktadır.",
+   "sekil": "<img data-svg=\"biyoloji-10-1d2y-s10.svg\" width=\"510\" height=\"285\" alt=\"Yağ, karbohidrat ve proteinlerin hücresel solunuma katılma şeması; 1-5 numaralı kutular boş bırakılmış\">"
+  },
+  {
+   "no": 13,
+   "ad": "Mayanın şişirdiği balonlar",
+   "kod": "BİY.10.1.9",
+   "puan": [
+    2,
+    3,
+    2,
+    3
+   ],
+   "sik": [
+    "Deneyin bağımsız ve bağımlı değişkenini yazınız.",
+    "Balonu şişiren gazın ve bu olayın adını, olay sırasında oluşan diğer ürünü yazınız.",
+    "K şişesinin balonu neden şişmemiştir? Bu şişenin deneydeki görevini de yazınız.",
+    "Bu malzemelerle “Sıcaklık, mayanın fermantasyon hızını etkiler.” hipotezini sınayacak bir deneyi kısaca tasarlayınız. Neyi değiştireceğinizi ve neyi sabit tutacağınızı belirtiniz."
+   ],
+   "cevap": [
+    "Bağımsız: şeker miktarı. Bağımlı: balonun çapı (çıkan gaz miktarı). <small>(her biri 1 puan)</small>",
+    "Gaz: <strong>karbondioksit</strong>. Olay: <strong>etil alkol fermantasyonu</strong>. Diğer ürün: <strong>etil alkol</strong>. (ATP de üretilir.) <small>(her biri 1 puan)</small>",
+    "Mayanın parçalayacağı şeker yoktur, bu nedenle ölçülebilir gaz çıkmamıştır. K, kontrol grubudur; şişmenin şekerden kaynaklandığını gösterir. <small>(her biri 1 puan)</small>",
+    "Örnek: Üç şişeye eşit maya, su ve şeker konur; şişeler 5 °C, 20 °C ve 35 °C’taki ortamlarda aynı süre bekletilir, balon çapları karşılaştırılır. Yalnız sıcaklık değiştirilir. <small>(değişen 1, sabit tutulan 1, ölçüm 1 puan)</small>"
+   ],
+   "hata": "Balonu şişiren gazın oksijen olduğunu yazmak. Maya fermantasyonda karbondioksit çıkarır.",
+   "metin": "Dört özdeş şişeye eşit miktarda maya ve 35 °C’ta su konuyor. Şişelere farklı miktarlarda şeker eklenip ağızlarına balon geçiriliyor. Aynı ortamda 1 saat bekletildikten sonra balonların çapı ölçülüyor.",
+   "sekil": "<img data-svg=\"biyoloji-10-1d2y-s13.svg\" width=\"544\" height=\"199\" alt=\"Maya deneyi: şeker miktarı 0, 5, 10 ve 20 g olan K, L, M, N şişelerinde balon çapları 0, 5, 8 ve 10 cm\">"
+  }
+ ],
+ "hatalar": [
+  "ATP’nin yapısındaki şekeri deoksiriboz ya da glikoz yazmak. ATP’de riboz bulunur.",
+  "Bitkinin ışıkta solunum yapmadığını düşünmek. Solunum ışıkta da karanlıkta da sürer.",
+  "Besinin doğrudan lizozoma girdiğini düşünmek. Önce besin kofulu oluşur, sonra lizozom onunla birleşir.",
+  "Safranın safra kesesinde üretildiğini yazmak. Safra karaciğerde üretilir, safra kesesinde depolanır.",
+  "Bir enzimin her ortamda aynı hızla çalıştığını düşünmek. Her enzimin en etkili olduğu bir pH vardır.",
+  "pH’ın düşmesini asitliğin azalması olarak yorumlamak. pH küçüldükçe ortam daha asidik olur."
+ ]
+}

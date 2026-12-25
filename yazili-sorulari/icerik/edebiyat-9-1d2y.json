@@ -1,0 +1,205 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "TDE2.2 · T1",
+   "“Sözün İnceliği” (1. tema): şiir ve denemede anlam oluşturma",
+   [
+    2,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "TDE4.3 · T1",
+   "“Sözün İnceliği” (1. tema): edebî yazıda kural uygulama",
+   [
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "TDE2.2 · T2",
+   "“Anlam Arayışı” (2. tema): hikâye ve anıda anlam oluşturma",
+   [
+    3,
+    4,
+    4,
+    5
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   4,
+   5,
+   7,
+   9,
+   11
+  ],
+  [
+   2,
+   6,
+   8,
+   10,
+   12,
+   13
+  ],
+  [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  [
+   1,
+   6,
+   7,
+   8,
+   9,
+   12,
+   13
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Teşbih</strong> bir varlığı başka bir varlığa benzetmektir. <strong>Teşhis</strong> insana özgü bir özelliği insan dışı varlığa vermek, <strong>intak</strong> o varlığı konuşturmaktır.</li><li><strong>Tenasüp</strong> anlamca ilgili sözcükleri bir arada kullanmak, <strong>tezat</strong> karşıt kavramları bir araya getirmektir.</li><li><strong>Ahenk</strong> ölçü, uyak, redif, sözcük ve ses tekrarıyla sağlanır.</li><li><strong>Deneme</strong> kesin yargılara varmadan, kişisel görüşü içten bir dille anlatır. Yazar kendisiyle ya da okurla konuşur gibidir.</li><li><strong>Konu</strong> metinde neyin anlatıldığı, <strong>tema</strong> işlenen soyut kavram, <strong>ana düşünce</strong> okura verilmek istenen yargıdır.</li><li><strong>Açık ileti</strong> metinde doğrudan söylenir, <strong>örtük ileti</strong> olaylardan ve sözlerden sezilir.</li><li><strong>Hikâye</strong> kurmacadır; olay, kişi, mekân, zaman, çatışma ve anlatıcıdan oluşur. <strong>Anı</strong> yaşanmış olayları yazarın kendi ağzından aktarır.</li><li><strong>Hâkim bakış açılı anlatıcı</strong> kişilerin iç dünyasını da bilir. <strong>Kahraman anlatıcı</strong> “ben” diye konuşur.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Taş kulaklı köprü",
+   "kod": "TDE2.2 · T1",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Tablodaki her dizede öne çıkan söz sanatını ve gerekçesini yazınız. Her dize için <strong>farklı</strong> bir sanat belirtiniz.",
+    "Selin anlatıldığı dizedeki benzetmenin <strong>benzeyen</strong> ve <strong>kendisine benzetilen</strong> ögelerini yazınız.",
+    "“Su çekildi, köprü kaldı.” sözünden hareketle şiirin iletisini bir cümleyle yazınız."
+   ],
+   "cevap": [
+    "<strong>1. dize: teşbih.</strong> Köprü yaşlı bir dedeye benzetilmiştir. <strong>2. dize: teşhis.</strong> Ağaçlara ve evlere korkma, susma gibi insan davranışları verilmiştir. (Ağaçların eğilmesi korkuya bağlandığı için hüsnütalil de kabul edilir.) <strong>3. dize: intak.</strong> Köprü konuşturulmuştur. <small>(her dizede sanat 1, gerekçe 1 puan)</small>",
+    "Benzeyen: <strong>sel</strong>. Kendisine benzetilen: <strong>gözü dönmüş at</strong>. <small>(her biri 1 puan)</small>",
+    "Örnek: Sıkıntılar gelip geçer; sabırlı ve sağlam olanlar ayakta kalır. <em>Benzer yanıtlar kabul edilir.</em>"
+   ],
+   "hata": "İntak ile teşhisi karıştırmak. Varlık yalnızca insan gibi davranıyorsa teşhis, söz söylüyorsa intak vardır.",
+   "on": "<figure class=\"okuma\"><figcaption>Eski Köprü</figcaption><div class=\"siir\"><p>İki yakayı barıştıran yaşlı bir dededir köprü,<br>Sırtında yüz yılın ayak izleri.<br>Nehir her gece aynı masalı anlatır ona,<br>O dinler, taş kulağını suya dayayıp.</p><p>Bir gün sel geldi, gözü dönmüş bir at gibi;<br>Ağaçlar eğildi, evler sustu korkudan.<br>Köprü, “Geçecek,” dedi suya, “sen de yorulursun.”<br>Sabah oldu; su çekildi, köprü kaldı.</p></div><div class=\"yansekil\"><img data-svg=\"edebiyat-9-1d2y-s1.svg\" width=\"206\" height=\"94\" alt=\"Nehrin üzerinde üç kemerli eski taş köprü\"></div><p class=\"kaynak\">Bu set için yazılmıştır.</p></figure>",
+   "metin": "Soruları “Eski Köprü” şiirine göre cevaplayınız.",
+   "tablo": "<table><tr><th>Dize</th><th>Söz sanatı</th><th>Gerekçe</th></tr><tr><td>İki yakayı barıştıran yaşlı bir dededir köprü</td><td></td><td></td></tr><tr><td>Ağaçlar eğildi, evler sustu korkudan</td><td></td><td></td></tr><tr><td>Köprü, “Geçecek,” dedi suya</td><td></td><td></td></tr></table>"
+  },
+  {
+   "no": 5,
+   "ad": "Gece vakti istasyon",
+   "kod": "TDE4.3 · T1",
+   "puan": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "Paragraf 60-90 sözcükten oluşmalı ve görseldeki yeri betimlemelidir.",
+    "En az bir teşbih ve bir teşhis bulunmalıdır.",
+    "Görme ve işitme duyularına seslenen en az birer ayrıntı yer almalıdır.",
+    "“Peron, bavul, saat” sözcüklerinin üçü de kullanılmalıdır.",
+    "<p>Yazım ve noktalama kurallarına uyulmalıdır.</p>"
+   ],
+   "cevap": [
+    "Sözcük sayısı 60-90 arasındaysa 1, metin olay anlatmak yerine istasyonu betimliyorsa 1 puan.",
+    "Doğru kurulmuş bir teşbih 1, bir teşhis 1 puan.",
+    "Görme ayrıntısı 1, işitme ayrıntısı 1 puan.",
+    "Üç sözcük de geçiyorsa 2, iki sözcük geçiyorsa 1 puan.",
+    "En çok bir yanlış varsa 2, iki ya da üç yanlış varsa 1 puan.<br><strong>Örnek yazı:</strong> Peron, son yolcusunu da uğurlamış, gecenin içinde tek başına kalmıştı. Sokak lambası, uykusu kaçmış bir bekçi gibi başını öne eğmişti. Sarı ışığı bankın üstündeki kırmızı bavula dökülüyordu. Duvardaki yaşlı saat, sessizliğe her saniye küçük bir çentik atıyordu. Raylar gümüş rengi iki ırmak gibi karanlığa akıyor, uzakta dağlar omuz omuza uyuyordu. Rüzgâr bekleme salonunun camını tıkırdattı. Kimse kapıyı açmadı; istasyon, sabahın ilk trenini düşleyerek yeniden sustu.<br>(Teşbih: “bekçi gibi”, “ırmak gibi”. Teşhis: “omuz omuza uyuyordu”, “düşleyerek sustu”.)"
+   ],
+   "hata": "Betimleme yapmak yerine istasyonda geçen bir olayı baştan sona anlatmak.",
+   "metin": "Aşağıdaki görselde geceleyin ıssız bir istasyon görülüyor. Bu görselden yola çıkarak edebî bir dille <strong>betimleyici bir paragraf</strong> yazınız. Paragrafınız aşağıdaki maddelere uygun olsun.",
+   "sekil": "<img data-svg=\"edebiyat-9-1d2y-s5.svg\" width=\"650\" height=\"190\" alt=\"Gece ıssız bir tren istasyonu: saatli istasyon binası, sokak lambası, bankta kırmızı bavul, raylar ve arkada dağlar\">"
+  },
+  {
+   "no": 6,
+   "ad": "Zarftan çıkan cümle",
+   "kod": "TDE4.3 · T1",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Paragraftaki altı yanlışı bulup doğru biçimleriyle tabloya yazınız.",
+    "Düzelttiğiniz yanlışlardan <strong>ikisinin</strong> hangi kurala aykırı olduğunu açıklayınız.",
+    "Öğrencinin zarfa yazdığı cümle neden edebî bir söyleyiştir? Cümledeki söz sanatını da belirterek açıklayınız."
+   ],
+   "cevap": [
+    "geçen → <strong>Geçen</strong>, Herkez → <strong>Herkes</strong>, yazdım; → <strong>yazdım:</strong>, Yinede → <strong>Yine de</strong>, anladımki → <strong>anladım ki</strong>, değilmi → <strong>değil mi</strong>. <small>(her biri 1 puan)</small>",
+    "Şunlardan ikisi: Cümle büyük harfle başlar. Aktarılacak sözden önce iki nokta kullanılır. Bağlaç olan “de” ve “ki” ayrı yazılır. Soru eki “mi” ayrı yazılır. “Herkes” sözcüğü “s” ile biter. <small>(her kural 1 puan)</small>",
+    "Kar, bir mektuba benzetilmiştir: <strong>teşbih</strong>. (Gökyüzünün mektup bırakması nedeniyle teşhis de kabul edilir.) Cümle bilgi vermez; sözcüklere yeni anlam yükleyerek duygu uyandırır. <small>(sanat 1, açıklama 1 puan)</small>"
+   ],
+   "hata": "“cuma” sözcüğünü de yanlış sayıp büyük harfle yazmak. Belirli bir tarih bildirmeyen gün adları küçük harfle başlar.",
+   "on": "<figure class=\"okuma\"><figcaption>Renkli Zarflar</figcaption>geçen cuma edebiyat öğretmenimiz bize renkli zarflar dağıttı. “Herkez bir duygusunu tek cümleyle yazsın.” dedi. Ben uzun süre düşündüm, pencereden yağan karı izledim. Sonra zarfın üstüne şunu yazdım; “Kar, gökyüzünün yere bıraktığı sessiz bir mektuptur.” Zarflar açılırken hiç kimse yazanın adını söylemedi. Yinede bazı cümlelerin sahibini hemen tanıdık. O gün anladımki söz inceldikçe insana daha çok yaklaşıyor. Sizce de öyle değilmi?<p class=\"kaynak\">Bu set için yazılmıştır.</p></figure>",
+   "metin": "Bir öğrenci, edebiyat dersindeki etkinliği anlatan yukarıdaki paragrafı yazmıştır. Paragrafta <strong>altı</strong> yazım ya da noktalama yanlışı vardır.",
+   "tablo": "<table><tr><th></th><th>Yanlış</th><th>Doğru</th><th></th><th>Yanlış</th><th>Doğru</th></tr><tr><td>1</td><td></td><td></td><td>4</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td>5</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td>6</td><td></td><td></td></tr></table>"
+  },
+  {
+   "no": 10,
+   "ad": "Denizi ilk kez görmek",
+   "kod": "TDE2.2 · T2",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "İki metni verilen ölçütlere göre karşılaştırarak tabloyu doldurunuz.",
+    "I. metinden, gerçek hayatta olamayacak bir ifade bulup bu ifadenin anlatıma katkısını yazınız.",
+    "İki metnin yazılış amaçları arasındaki farkı açıklayınız."
+   ],
+   "cevap": [
+    "<strong>Türü:</strong> I. hikâye, II. anı. <strong>Anlatıcısı:</strong> I. olayın dışında, üçüncü kişi anlatıcı; II. olayı yaşayan yazarın kendisi (ben). <strong>Gerçeklikle ilişkisi:</strong> I. kurmacadır; II. yaşanmış bir olaya dayanır, tarih ve yer bildirir. <small>(her hücre 1 puan)</small>",
+    "“Deniz o sırada adını Yusuf’un kulağına kendisi fısıldıyordu.” Deniz kişileştirilmiş; çocuğun hayranlığı daha etkili duyurulmuştur. <small>(ifade 1, katkı 1 puan)</small>",
+    "I. metin okurda duygu uyandırmak, estetik zevk vermek için; II. metin yaşanan bir olayı paylaşmak ve unutulmasını önlemek için yazılmıştır. <small>(her biri 1 puan)</small>"
+   ],
+   "hata": "Kişi ve yer adı geçtiği için I. metni de gerçek sanmak. Hikâyedeki kişiler de kurmaca olabilir.",
+   "on": "<div class=\"izgara\"><div><figure class=\"okuma\"><figcaption>I. Metin</figcaption>Kamyon tepeyi aşınca Yusuf ayağa kalktı. Aşağıda, dağların arasında ters çevrilmiş bir gökyüzü yatıyordu. “Bu ne?” diye bağırdı. Kimse cevap vermedi; çünkü deniz o sırada adını Yusuf’un kulağına kendisi fısıldıyordu. Yusuf cebinden köyünün taşını çıkardı, suya doğru salladı: “Sana dağlardan selam getirdim!”<p class=\"kaynak\">Bu set için yazılmıştır.</p></figure></div><div><figure class=\"okuma\"><figcaption>II. Metin</figcaption>Denizi ilk kez 2003 yılının temmuzunda, on bir yaşındayken gördüm. Belediyenin düzenlediği geziyle Yozgat’tan Samsun’a gitmiştik. Öğretmenimiz Sevgi Hanım kıyıda bizi sıraya dizdi. Suyun tuzlu olduğunu kitaptan biliyordum ama inanmamıştım; tadına bakınca yüzümü buruşturdum. O günkü fotoğrafta hâlâ öyle dururum.<p class=\"kaynak\">Bu set için yazılmıştır.</p></figure></div></div>",
+   "metin": "Yukarıdaki iki metni okuyup soruları cevaplayınız.",
+   "tablo": "<table><tr><th>Ölçüt</th><th>I. Metin</th><th>II. Metin</th></tr><tr><td>Türü</td><td></td><td></td></tr><tr><td>Anlatıcısı</td><td></td><td></td></tr><tr><td>Gerçeklikle ilişkisi</td><td></td><td></td></tr></table>"
+  },
+  {
+   "no": 12,
+   "ad": "Vitrindeki kırmızı",
+   "kod": "TDE2.2 · T2",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Hikâyeden <strong>betimleyici</strong> ve <strong>öyküleyici</strong> anlatıma birer örnek cümle bulup yazınız.",
+    "Kerem, son cümledeki soruyu neden sormuş olabilir? Metindeki ipuçlarından yararlanarak açıklayınız.",
+    "Bisiklet, hikâyenin başında ve sonunda Kerem için neyi temsil etmektedir? Karşılaştırınız."
+   ],
+   "cevap": [
+    "<strong>Betimleyici:</strong> “Selesinin altında küçük bir zil, gidonunda gümüş rengi bir çizgi vardı.” <strong>Öyküleyici:</strong> “Bugün kapıyı itti, avucundaki parayı tezgâha bıraktı.” Uygun başka cümleler de kabul edilir. <small>(her biri 1 puan)</small>",
+    "Bisikletle Ali’nin babasının ilaçlarını getirmeyi (ya da eşya taşıyarak onlara yardım etmeyi) düşünmektedir. İpuçları: eczanenin uzak olması, babanın zor yürümesi, Ali’nin geç kalışının nedenini anlaması. <small>(çıkarım 2, iki ipucu 2 puan)</small> <em>Benzer yanıtlar kabul edilir.</em>",
+    "Başta <strong>kendi isteğini, hayalini</strong>; sonunda <strong>yardımlaşmayı, paylaşmayı</strong> temsil eder. Aynı eşya, Kerem’in bakışı değiştiği için yeni bir anlam kazanır. <small>(her biri 2 puan)</small>"
+   ],
+   "hata": "“Bisikleti almaktan vazgeçti.” demek. Sepet sorusu, bisikleti başka bir amaçla da almak istediğini gösterir.",
+   "on": "<figure class=\"okuma\"><figcaption>Kırmızı Bisiklet</figcaption><p>Bisiklet üç haftadır vitrindeydi. Selesinin altında küçük bir zil, gidonunda gümüş rengi bir çizgi vardı. Öğleden sonra güneş cama vurunca kaldırıma ince bir kırmızılık düşerdi.</p><p>Kerem her gün okul çıkışı o kırmızılığın içinde dururdu. Kumbarasındaki para dün akşam tamam olmuştu. Bugün kapıyı itti, avucundaki parayı tezgâha bıraktı. Tam o sırada kapı yeniden açıldı; sınıf arkadaşı Ali, zorlukla yürüyen babasının koluna girmişti. “Eczane uzak,” diyordu babası, “biraz oturalım.” Kerem, Ali’nin her sabah okula neden geç kaldığını ilk kez anladı.</p><p>Tezgâhtaki paraya baktı, sonra bisiklete. “Amca,” dedi satıcıya, “bunun arkasına sepet de takılır mı?”</p><div class=\"yansekil\"><img data-svg=\"edebiyat-9-1d2y-s12.svg\" width=\"173\" height=\"127\" alt=\"Vitrinde duran kırmızı bisiklet\"></div><p class=\"kaynak\">Bu set için yazılmıştır.</p></figure>",
+   "metin": "Soruları “Kırmızı Bisiklet” hikâyesine göre cevaplayınız."
+  }
+ ],
+ "hatalar": [
+  "Tenasüp için yalnızca sanatın adını yazıp birbiriyle ilgili sözcükleri göstermemek.",
+  "Üçüncü kişili her anlatımı “gözlemci bakış açısı” saymak. Anlatıcı duyguları da biliyorsa bakış açısı hâkimdir.",
+  "Yalnızca “Ben diliyle yazılmıştır.” demek. Hikâyede de “ben” anlatıcı olabilir; anıda anlatılanın yaşanmış olması belirleyicidir.",
+  "Örtük ileti olarak metindeki bir cümleyi aynen yazmak. Örtük ileti kendi cümlenizle ifade edilmelidir.",
+  "Olayları anlatıldıkları sıraya göre dizmek. Soru, olayların gerçekleştiği zamanı istiyor."
+ ]
+}
