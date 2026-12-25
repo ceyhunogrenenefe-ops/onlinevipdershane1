@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/nav-contact.css">
+<link rel="stylesheet" href="assets/nav-contact.css?v=2">
 <style>
 :root {
   --navy:   #1a3fad;
@@ -372,10 +372,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="nav-links" id="navLinks">
       <a href="/" class="">Ana Sayfa</a>
     <div class="prog-dropdown" id="progDropdown">
-      <button class="prog-dropdown-btn" id="progBtn" onclick="toggleProgList()" onmouseenter="openProgList()">
+      <button class="prog-dropdown-btn" id="progBtn" onclick="toggleProgList()" onmouseenter="matchMedia('(min-width:1221px) and (hover:hover)').matches&&openProgList()">
         Programlar <span id="progArrow" style="font-size:10px;transition:.2s;">▾</span>
       </button>
-      <div class="prog-list" id="progList" onmouseleave="closeProgList()">
+      <div class="prog-list" id="progList" onmouseleave="matchMedia('(min-width:1221px) and (hover:hover)').matches&&closeProgList()">
         <a href="/programlar/lgs.html">
           <span class="prog-list-icon">🏆</span>
           <span class="prog-list-info"><span class="prog-list-name">LGS Hazırlık</span><span class="prog-list-price">12.000₺ / ay · 8. Sınıf</span></span>
@@ -445,7 +445,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     </div>
     <div class="nav-right">
-      <a href="https://www.dersonlinevipkocluk.com/login" target="_blank" class="btn-login">🔐 Sisteme Giriş</a>
+      <a href="https://www.dersonlinevipkocluk.com/login" target="_blank" class="btn-login"><span class="nav-short">Giriş</span><span class="nav-long">🔐 Sisteme Giriş</span></a>
       <a href="/iletisim.html" class="btn-cta">Hemen Başvur →</a>
     </div>
     <button class="nav-hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menü">
@@ -1474,7 +1474,7 @@ if (document.readyState === 'loading') {
   <div class="footer-top">
     <div class="foot-brand">
       <img src="assets/img/ovd-logo.png" alt="Online VIP Dershane" style="height:48px;filter:brightness(0) invert(1);opacity:.85;">
-      <p>Türkiye'nin en büyük yapay zeka destekli online dershanesi. Kişiye özel programlar, canlı dersler, 7/24 destek.</p>
+      <p>2. sınıftan YKS’ye online dershane. En fazla 10 kişilik canlı sınıflar, haftalık birebir koçluk, 3 gün ücretsiz deneme.</p>
       <div class="foot-contact">
         <a href="tel:08503034014">📞 0850 303 40 14</a>
         <a href="mailto:info@onlinevipdershane.com">✉️ info@onlinevipdershane.com</a>
@@ -1517,7 +1517,7 @@ if (document.readyState === 'loading') {
   </div>
   <div class="foot-bottom">
     <p>© 2026 Online VIP Dershane. Tüm hakları saklıdır.</p>
-    <p>Türkiye'nin En Büyük YZ Destekli Online Dershanesi</p>
+    <p>2. sınıftan YKS’ye canlı online dershane</p>
   </div>
 </footer>
 

@@ -25,7 +25,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="assets/cart.css?v=4">
-<link rel="stylesheet" href="assets/nav-contact.css">
+<link rel="stylesheet" href="assets/nav-contact.css?v=2">
 <link rel="stylesheet" href="assets/nav-mobile.css?v=1">
 <link rel="stylesheet" href="assets/icons.css">
 <link rel="stylesheet" href="assets/kadro.css?v=20261221">
@@ -848,10 +848,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="nav-links" id="navLinks">
       <a href="/" class="active">Ana Sayfa</a>
     <div class="prog-dropdown" id="progDropdown">
-      <button class="prog-dropdown-btn" id="progBtn" onclick="toggleProgList()" onmouseenter="openProgList()">
+      <button class="prog-dropdown-btn" id="progBtn" onclick="toggleProgList()" onmouseenter="matchMedia('(min-width:1221px) and (hover:hover)').matches&&openProgList()">
         Programlar <span id="progArrow" style="font-size:10px;transition:.2s;">▾</span>
       </button>
-      <div class="prog-list" id="progList" onmouseleave="closeProgList()">
+      <div class="prog-list" id="progList" onmouseleave="matchMedia('(min-width:1221px) and (hover:hover)').matches&&closeProgList()">
         <a href="/programlar/lgs.html">
           <span class="prog-list-icon" data-icon="trophy"></span>
           <span class="prog-list-info"><span class="prog-list-name">LGS Hazırlık</span><span class="prog-list-price">12.000₺ / ay · 8. Sınıf</span></span>
@@ -1555,7 +1555,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="footer-top">
     <div class="foot-brand">
       <img src="assets/img/ovd-logo.png" alt="Online VIP Dershane" style="height:60px;filter:brightness(0) invert(1);opacity:.85;">
-      <p>Türkiye'nin en büyük yapay zeka destekli online dershanesi. Kişiye özel programlar, canlı dersler, 7/24 destek.</p>
+      <p>2. sınıftan YKS’ye online dershane. En fazla 10 kişilik canlı sınıflar, haftalık birebir koçluk, 3 gün ücretsiz deneme.</p>
       <div class="foot-contact">
         <a href="tel:08503034014">0850 303 40 14</a>
         <a href="mailto:info@onlinevipdershane.com">info@onlinevipdershane.com</a>

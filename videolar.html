@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/cart.css?v=4">
-<link rel="stylesheet" href="assets/nav-contact.css">
+<link rel="stylesheet" href="assets/nav-contact.css?v=2">
 <link rel="stylesheet" href="assets/video-gallery.css?v=1">
 <style>
 :root{--navy:#1a3fad;--accent:#e8232a;--accent2:#c8191f;--text:#1a1f36;--muted:#6e6e73;--border:#e5e5e7;--light:#f5f5f7;}
@@ -104,7 +104,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav class="nav">
   <div class="nav-in">
     <a href="index.html" class="nav-logo"><img src="assets/img/ovd-logo.png" alt="Online VIP Dershane" width="280" height="68" decoding="async"></a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a href="index.html">Ana Sayfa</a>
       <a href="programlar/index.html">Programlar</a>
       <a href="ozel-ders.html" style="color:#e8232a;font-weight:700;">Özel Ders</a>
@@ -131,6 +131,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="nav-right">
       <a href="kayit.html" class="btn-cta">Kayıt Ol</a>
     </div>
+    <button class="nav-hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menü"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
