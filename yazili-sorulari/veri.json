@@ -1314,7 +1314,144 @@
             "sayfa": 10,
             "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/18b077e5-0f9a-4e16-9e90-80af6344cd30/pdf.pdf"
           }
-        ]
+        ],
+        "arsiv": {
+          "yil": "2024-2025",
+          "kaynak": "https://odsgm.meb.gov.tr/www/1-donem-2-yazili-ornek-soru-kitapciklari-2024-2025/icerik/1365/tr",
+          "cozum": {
+            "5": "https://meb.ai/7cv1xc",
+            "8": "https://meb.ai/7cv1xc",
+            "12": "https://meb.ai/cVe31E"
+          },
+          "dersler": [
+            {
+              "sinif": 5,
+              "ders": "Türkçe",
+              "sayfa": 6,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/turk5.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "Matematik",
+              "sayfa": 7,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/mat5.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "Fen Bilimleri",
+              "sayfa": 6,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/fen5.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "Sosyal Bilgiler",
+              "sayfa": 5,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/sos5.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "İngilizce",
+              "sayfa": 6,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/ing5.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "Din Kültürü",
+              "sayfa": 5,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/dkab5.pdf"
+            },
+            {
+              "sinif": 8,
+              "ders": "Türkçe",
+              "sayfa": 6,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/turk8.pdf"
+            },
+            {
+              "sinif": 8,
+              "ders": "Matematik",
+              "sayfa": 7,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/mat8.pdf"
+            },
+            {
+              "sinif": 8,
+              "ders": "Fen Bilimleri",
+              "sayfa": 6,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/fen8.pdf"
+            },
+            {
+              "sinif": 8,
+              "ders": "İnkılap Tarihi",
+              "sayfa": 4,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/sos8.pdf"
+            },
+            {
+              "sinif": 8,
+              "ders": "İngilizce",
+              "sayfa": 8,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/ing8.pdf"
+            },
+            {
+              "sinif": 8,
+              "ders": "Din Kültürü",
+              "sayfa": 4,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/dkab8.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "Edebiyat",
+              "sayfa": 7,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/tde12.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "Matematik",
+              "sayfa": 5,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/mat12.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "Fizik",
+              "sayfa": 6,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/fiz12.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "Kimya",
+              "sayfa": 10,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/kim12.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "Biyoloji",
+              "sayfa": 4,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/biyo12.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "İnkılap Tarihi",
+              "sayfa": 7,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/tar12.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "Coğrafya",
+              "sayfa": 6,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/cog12.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "İngilizce",
+              "sayfa": 8,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/ing12.pdf"
+            },
+            {
+              "sinif": 12,
+              "ders": "Din Kültürü",
+              "sayfa": 4,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/dkab12.pdf"
+            }
+          ]
+        }
       }
     }
   ]
