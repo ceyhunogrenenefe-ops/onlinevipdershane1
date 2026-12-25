@@ -23,6 +23,41 @@
       "permanent": true
     },
     {
+      "source": "/programlar/kamplar.html",
+      "destination": "/programlar/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/programlar/kamp-9-hazirlik.html",
+      "destination": "/programlar/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/programlar/kamp-lgs.html",
+      "destination": "/programlar/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/programlar/kamp-56.html",
+      "destination": "/programlar/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/programlar/kamp-910.html",
+      "destination": "/programlar/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/programlar/kamp-maarif-tyt.html",
+      "destination": "/programlar/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/programlar/kamp-tyt.html",
+      "destination": "/programlar/index.html",
+      "permanent": false
+    },
+    {
       "source": "/blog.html",
       "destination": "/blog",
       "permanent": true

@@ -459,6 +459,9 @@
     'kocluk.html': 'kocluk',
   };
 
+  /** Sezon disi yaz kamplari: sepette onerilmez. Yazin bu listeyi bosaltin. */
+  var YAZ_KAMPI = { kamplar: 1, kamp9Hazirlik: 1, kampLgs: 1, kamp56: 1, kamp910: 1, kampMaarifTyt: 1, kampTyt: 1 };
+
   /** Sepetteki urunlere gore onerilecek ilgili programlar */
   var RELATED = {
     lgs: ['kampLgs', 'kamp9Hazirlik', 'yazili'],
@@ -589,7 +592,7 @@
     (cartIds || []).forEach(function (id) {
       var related = RELATED[id] || [];
       related.forEach(function (relId, index) {
-        if (inCart[relId] || !PRODUCTS[relId]) return;
+        if (inCart[relId] || !PRODUCTS[relId] || YAZ_KAMPI[relId]) return;
         scores[relId] = (scores[relId] || 0) + (related.length - index);
       });
     });
