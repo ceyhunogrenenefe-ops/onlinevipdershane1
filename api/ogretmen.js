@@ -120,7 +120,7 @@ function page(t, others, all) {
   const what = t.job || (t.branch ? `${t.branch} Öğretmeni` : 'Öğretmen');
   const title = `${t.name} — ${what} | Online VIP Dershane`;
   const desc = clip(t.bio || `${t.name}, ${what}. Online VIP Dershane’de canlı ders veriyor.`, 155);
-  const img = t.photo ? abs(t.photo) : `${SITE}/assets/img/hero/slide-ana.jpg`;
+  const img = t.photo ? abs(t.photo) : `${SITE}/assets/img/paylasim/index.jpg?v=20261225`;
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -139,10 +139,13 @@ function page(t, others, all) {
   };
   const head = `<link rel="canonical" href="${url}">
 <meta property="og:type" content="profile">
+<meta property="og:site_name" content="Online VIP Dershane">
+<meta property="og:locale" content="tr_TR">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${esc(img)}">
+<meta name="twitter:card" content="${t.photo ? 'summary' : 'summary_large_image'}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>`;
   return file('ozel-ders-ogretmen.html')
