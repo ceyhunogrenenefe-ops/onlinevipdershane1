@@ -107,7 +107,9 @@ const lastmod = (file) => {
 };
 const pages = [['/', 'index.html']];
 for (const f of ['hakkimizda', 'kadromuz', 'ozel-ders', 'online-matematik-ozel-ders', '9-sinif-online-ders', 'premium-paketler', 'basarilarimiz', 'videolar', 'iletisim', 'kayit', 'ucretsiz-ogrenci-analizi', 'kitap-atolyesi', 'kariyer', 'gizlilik', 'cerez', 'satis', 'iade', 'kullanici']) pages.push([`/${f}.html`, `${f}.html`]);
-for (const f of fs.readdirSync(path.join(ROOT, 'programlar')).sort()) if (f.endsWith('.html')) pages.push([`/programlar/${f}`, `programlar/${f}`]);
+// Yaz kampı sayfaları sezon dışında kapalı (vercel.json /programlar'a yönlendirir); yazın bu süzgeci ve yönlendirmeleri kaldırın.
+const YAZ_KAMPI = /^(kamplar|kamp-.+)\.html$/;
+for (const f of fs.readdirSync(path.join(ROOT, 'programlar')).sort()) if (f.endsWith('.html') && !YAZ_KAMPI.test(f)) pages.push([`/programlar/${f}`, `programlar/${f}`]);
 pages.push(['/deneme-kulubu', 'deneme-kulubu.html']);
 for (const f of fs.readdirSync(path.join(ROOT, 'deneme-kulubu')).sort()) if (f.endsWith('.html')) pages.push([`/deneme-kulubu/${f.replace('.html', '')}`, `deneme-kulubu/${f}`]);
 pages.push(['/yazili-sorulari', 'yazili-sorulari/index.html']);
