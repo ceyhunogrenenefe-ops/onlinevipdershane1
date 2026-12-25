@@ -17,7 +17,15 @@
 <link rel="stylesheet" href="assets/nav-contact.css?v=2">
 <link rel="stylesheet" href="assets/checkout-chrome.css">
 <link rel="stylesheet" href="assets/assessment.css">
-<style>body{font-family:Nunito,sans-serif;background:#f8f9fc;color:#1a1f36;margin:0}</style>
+<style>body{font-family:Nunito,sans-serif;background:#f8f9fc;color:#1a1f36;margin:0}
+.analiz-baslik{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(24px,5vw,34px);line-height:1.15;margin:0 0 8px;color:#0d1f5c}
+.analiz-bilgi{margin-top:36px;line-height:1.65;font-size:15px}
+.analiz-bilgi h2{font-family:'Bricolage Grotesque',sans-serif;font-size:21px;line-height:1.25;margin:26px 0 8px;color:#0d1f5c}
+.analiz-bilgi p{margin:0 0 10px}
+.analiz-bilgi ul{margin:0 0 10px;padding-left:20px}
+.analiz-bilgi a{color:#1a3fad;font-weight:700}
+@media print{.analiz-bilgi{display:none}}
+</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17235832134"></script>
 <script src="assets/analytics-config.js"></script>
 <script src="assets/gtag-init.js"></script>
@@ -39,19 +47,36 @@
   </div>
 </nav>
 <main class="assess-wrap" id="assessRoot">
-  <p style="font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1a3fad;margin:0 0 6px">Ücretsiz ön değerlendirme</p>
-  <p class="assess-lead" style="margin-bottom:8px">Olduğunuz yerden olmak istediğiniz yere.</p>
+  <h1 class="analiz-baslik">Ücretsiz öğrenci analizi</h1>
+  <p class="assess-lead" style="margin-bottom:8px">12 kısa soruyla öğrencinin çalışma düzenini ve destek ihtiyacını görün. Yaklaşık 3 dakika sürer.</p>
   <div class="assess-progress" aria-hidden="true"><span></span></div>
-  <div class="assess-meta"><span data-step-label>Adım 1</span><span data-pct>%0</span></div>
+  <div class="assess-meta"><span data-step-label>Adım 1 / 13</span><span data-pct>%0</span></div>
   <div class="assess-card">
-    <h1 data-title>Hazırlanıyor</h1>
+    <h2 data-title>Değerlendirmeyi kim için yapıyorsunuz?</h2>
     <div class="assess-err" data-err role="alert"></div>
-    <div data-body></div>
+    <div data-body><div class="assess-opts" role="radiogroup"><label class="assess-opt"><input type="radio" name="who" value="cocuk"> Çocuğum için</label><label class="assess-opt"><input type="radio" name="who" value="kendim"> Kendim için</label></div></div>
     <div class="assess-nav">
       <button type="button" class="assess-back" data-back>Geri</button>
       <button type="button" class="assess-next" data-next>Devam et</button>
     </div>
   </div>
+  <section class="analiz-bilgi">
+    <h2>Analizde neler soruluyor?</h2>
+    <p>Sınıf, hedef (okul başarısı, LGS, TYT, AYT veya YÖS), zorlanılan dersler ve son deneme sonucu sorulur. Ardından haftalık plan, ödev takibi, denemelere katılım, yanlış analizi ve günlük çalışma süresi gelir. 3. sınıftan 12. sınıfa kadar bütün öğrenciler ve mezunlar için uygundur.</p>
+    <h2>Sonuçta ne görürsünüz?</h2>
+    <p>Dört alanda 100 üzerinden puan çıkar:</p>
+    <ul>
+      <li>Akademik hazırbulunuşluk</li>
+      <li>Çalışma düzeni</li>
+      <li>Sınav hazırlık seviyesi</li>
+      <li>Takip ve koçluk ihtiyacı</li>
+    </ul>
+    <p>Güçlü görünen ve desteklenmesi gereken alanlar ile önerilen sonraki adım da yazılır.</p>
+    <h2>Bu bir sınav mı?</h2>
+    <p>Hayır. Sonuç, verdiğiniz cevaplardan çıkan bir ön değerlendirmedir. Konu bazlı seviyeyi görmek için sonuç sayfasından ücretsiz seviye belirleme testine geçebilir ya da eğitim danışmanımızla ücretsiz görüşme günü seçebilirsiniz.</p>
+    <h2>Hangi bilgiler isteniyor?</h2>
+    <p>Sonucu görmek için veli adı ve cep telefonu gerekir; e-posta ve il isteğe bağlıdır. Bilgilerin nasıl kullanıldığını <a href="gizlilik.html">Gizlilik ve KVKK</a> sayfasında okuyabilirsiniz.</p>
+  </section>
 </main>
 <footer class="checkout-footer">
   <p><strong>ONLİNE VIP DERSHANECİLİK EĞİTİM VE DANIŞMANLIK HİZMETLERİ LTD. ŞTİ.</strong></p>

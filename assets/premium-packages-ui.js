@@ -147,14 +147,18 @@
     );
   }
 
-  function renderGrid(el, packages) {
+  /** Kartların HTML'i; sayfaya önceden yazmak için scripts/build-premium-paketler.js de kullanır. */
+  function gridHtml(packages) {
     // Tek ders paketinin guncel fiyati: tasarruf yuzdesi buna gore
     try {
       var tek = (packages || []).filter(function (x) { return x.lessons === 1; })[0];
       cardHtml._tekDers = tek ? tek.unitPrice : 1100;
     } catch (_) { cardHtml._tekDers = 1100; }
-    if (!el) return;
-    el.innerHTML = packages.map(cardHtml).join('');
+    return packages.map(cardHtml).join('');
+  }
+
+  function renderGrid(el, packages) {
+    if (el) el.innerHTML = gridHtml(packages);
   }
 
   function buyPackage(packageId, teacher) {
@@ -199,6 +203,11 @@
     var grid = document.getElementById(opts.gridId || 'premiumPackageGrid');
     var teacher = opts.teacher || qs('ogretmen') || qs('teacher') || '';
 
+    // Sayfadaki hazır kartların düğmeleri hemen çalışır. Öğretmen seçiliyse kartlar,
+    // o öğretmenin ücreti gelene kadar gizlenir; yanlış tutar bir an bile görünmez.
+    if (grid && teacher) grid.innerHTML = '';
+    bindClicks(grid, teacher);
+
     var packages = FALLBACK_PACKAGES;
     try {
       var res = await fetch('/api/premium-packages');
@@ -242,8 +251,7 @@
     }
 
     renderGrid(grid, packages);
-    bindClicks(grid, teacher);
   }
 
-  global.OVD_PREMIUM_PACKAGES = { init: init, formatPrice: formatPrice, buyPackage: buyPackage };
+  global.OVD_PREMIUM_PACKAGES = { init: init, gridHtml: gridHtml, formatPrice: formatPrice, buyPackage: buyPackage };
 })(typeof window !== 'undefined' ? window : global);
