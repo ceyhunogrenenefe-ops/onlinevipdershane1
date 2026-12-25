@@ -1,0 +1,309 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "DKAB.8.1.1",
+   "Kader ve kaza inancı",
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "DKAB.8.1.2",
+   "İnsanın iradesi ve kader",
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "DKAB.8.1.3",
+   "Kaderle ilgili kavramlar",
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "DKAB.8.1.4",
+   "Yanlış kader anlayışları",
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "DKAB.8.1.5",
+   "Hz. Musa",
+   [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "DKAB.8.1.6",
+   "Ayetelkürsi ve anlamı",
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "DKAB.8.2.1",
+   "Paylaşma ve yardımlaşma",
+   [
+    1,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "DKAB.8.2.2",
+   "Zekât ve sadaka",
+   [
+    1,
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "DKAB.8.2.3",
+   "Zekât ve sadakanın faydaları",
+   [
+    1,
+    2,
+    2,
+    1,
+    2
+   ]
+  ],
+  [
+   "DKAB.8.2.4",
+   "Hz. Şuayb",
+   [
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "DKAB.8.2.5",
+   "Maûn suresi ve anlamı",
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "DKAB.8.3.1",
+   "Din, birey ve toplum",
+   [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   5,
+   7,
+   8,
+   11,
+   15,
+   16
+  ],
+  [
+   1,
+   3,
+   8,
+   9,
+   11,
+   12,
+   14,
+   15,
+   16
+  ],
+  [
+   4,
+   6,
+   7,
+   9,
+   12,
+   13,
+   15
+  ],
+  [
+   1,
+   2,
+   7,
+   9,
+   10,
+   13,
+   14
+  ],
+  [
+   3,
+   4,
+   6,
+   8,
+   10,
+   11,
+   13,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>İrade:</strong> Külli irade Allah’ın sınırsız iradesidir. Cüzi irade insana verilen sınırlı seçme gücüdür.</li><li><strong>Kader sorusu:</strong> Önce insanın elinde olanı, sonra olmayanı ayır.</li><li><strong>Kıssa sorusu:</strong> Olayı kısa yaz, dersi bugünkü hayata bağla.</li><li><strong>Zekât:</strong> Nisap, dinen zengin sayılmanın alt sınırıdır. Hesaptan önce malın türüne bak.</li><li><strong>Fayda sorusu:</strong> Yarar kişiye mi, topluma mı? Soruda isteneni yaz.</li><li><strong>Ayet ve hadis:</strong> Verilen sözden ayrılma, anlamını kendi cümlenle açıkla.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Nehir’in dört cümlesi",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Cümleleri külli irade ve cüzi irade diye ayırınız.",
+    "Ayete göre Nehir hangi cümlelerin sonucundan sorumludur? Nedenini yazınız.",
+    "Nehir, “Allah yalan söyleyeceğimi biliyordu, demek ki mecburdum.” diyor. Ona cevap veriniz."
+   ],
+   "cevap": [
+    "Külli irade: 1 ve 3. Cüzi irade: 2 ve 4. <small>(Her biri 1 puan.)</small>",
+    "2 ve 4 <small>(1 puan)</small>. Bunları kendisi seçmiştir; yararı da zararı da kendisinedir <small>(2 puan)</small>.",
+    "Örnek: Allah her şeyi bilir ama bu bilgi seni zorlamaz <small>(2 puan)</small>. Doğruyu söyleyebilirdin, yalanı sen seçtin <small>(1 puan)</small>."
+   ],
+   "hata": "Yalnızca 4. cümleden sorumlu olduğunu yazmak. İnsan iyi seçimlerinin de karşılığını görür.",
+   "metin": "Nehir, kendini tanıtmak için dört cümle yazdı.<figure class=\"okuma\"><p>“… Herkesin kazandığı iyilik kendi yararına, kötülük de kendi zararınadır…” (Bakara suresi, 286. ayet)</p></figure>",
+   "tablo": "<table><tr><th></th><th>Cümle</th></tr><tr><td>1</td><td>Van’da doğdum.</td></tr><tr><td>2</td><td>Bu yıl voleybol takımına katıldım.</td></tr><tr><td>3</td><td>Kan grubum sıfırdır.</td></tr><tr><td>4</td><td>Dün antrenmana gitmedim, antrenörüme “Hastaydım.” diye yalan söyledim.</td></tr></table>"
+  },
+  {
+   "no": 3,
+   "ad": "Bağlanmayan kayık",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Cemal hadisteki hangi adımı atlamıştır? Kayık için ne yapmalıydı?",
+    "Cemal’in sabah söylediklerine “rızık” kavramını kullanarak cevap veriniz.",
+    "“İskelenin yanındaki çınar üç yüz yıl yaşadı, geçen kış kurudu.” Bu cümlenin hangi bölümü ömür, hangi bölümü ecel ile ilgilidir?"
+   ],
+   "cevap": [
+    "Tedbir alma adımını <small>(1 puan)</small>. Kayığı sağlam bir iple bağlamalı ya da kıyıya çekmeli, sonra Allah’a güvenmeliydi <small>(2 puan)</small>.",
+    "Rızkı veren Allah’tır <small>(2 puan)</small>. Ama rızka ulaşmak için çalışmak gerekir; Cemal kayığını onarıp yeniden denize açılmalıdır <small>(2 puan)</small>.",
+    "Üç yüz yıl yaşaması ömürdür <small>(2 puan; yaşanan süre)</small>. Kuruması eceldir <small>(1 puan; ömrün sona ermesi)</small>."
+   ],
+   "hata": "“Hiç tevekkül etmedi.” yazıp bırakmak. Cemal Allah’a güvendiğini söylüyor; eksik olan, tedbirdir.",
+   "metin": "<figure class=\"okuma\"><p>Akşam rüzgâr çıkınca balıkçı Cemal kayığını bağlamadı. “Allah’a emanet, bir şey olmaz.” deyip eve gitti. Gece dalgalar kayığı kayalara vurdu. Sabah iskeleye oturdu: “Demek rızkım buraya kadarmış. Artık çalışmayacağım.”</p></figure><figure class=\"okuma\"><p>Bir sahabi, “Devemi bağlayıp da mı tevekkül edeyim, bağlamadan mı?” diye sordu. Peygamber’imiz “Önce onu bağla, sonra Allah’a tevekkül et!” buyurdu. (Tirmizî, Sıfatü’l-Kıyâme, 60)</p></figure>"
+  },
+  {
+   "no": 8,
+   "ad": "Kadir Bey’in zekât defteri",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Hangi varlıkları için zekât vermesi gerekmez? Nedenini yazınız.",
+    "Altın ve fındık için vereceği zekâtı hesaplayınız. İşlemlerinizi gösteriniz.",
+    "Kadir Bey, zekâtını verdikten sonra “Malım temizlendi.” diyor. Bununla ne anlatmak istemiştir?"
+   ],
+   "cevap": [
+    "Ev ve otomobil <small>(1 puan)</small>. İkisi de barınma ve ulaşım gibi temel ihtiyaçlar içindir <small>(2 puan)</small>.",
+    "Altın: 120 ÷ 40 = 3 gram <small>(2 puan)</small>. Fındık: masraflı olduğu için 1800 ÷ 20 = 90 kilogram <small>(2 puan)</small>.",
+    "Malında yoksulların hakkı vardı <small>(1 puan)</small>. Bu hakkı sahiplerine verince geriye yalnızca kendisine helal olan kaldı <small>(2 puan)</small>."
+   ],
+   "hata": "Fındığı 10’a bölmek. Onda bir, masraf yapılmayan ürün içindir.",
+   "metin": "Kadir Bey’in borcu yoktur. Altını bir yıldır elindedir. Zekâtını hesaplamak için sahip olduklarını yazdı.",
+   "tablo": "<table><tr><th>Varlığı</th><th>Bilgi</th></tr><tr><td>Altın</td><td>120 gram; altının nisabı 80,18 gramdır.</td></tr><tr><td>Fındık</td><td>1800 kilogram; gübre ve sulama için para harcamıştır.</td></tr><tr><td>Ev</td><td>Ailesiyle birlikte oturmaktadır.</td></tr><tr><td>Otomobil</td><td>İşine onunla gidip gelmektedir.</td></tr></table>"
+  },
+  {
+   "no": 14,
+   "ad": "Medyen çarşısında iki ölçü",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Tüccar bir günde beş müşteriye satış yaparsa toplam kaç ölçek buğday eksik verir? Bu davranış neden kul hakkıdır?",
+    "Hz. Şuayb kavmine eski durumlarını neden hatırlatmış olabilir?",
+    "Medyen halkının çoğu uyarılara rağmen değişmedi. Bu kıssadan bugün için bir ders çıkarınız."
+   ],
+   "cevap": [
+    "10 − 8 = 2, 5 × 2 = 10 ölçek <small>(2 puan)</small>. Müşteri, parasını ödediği malı tam alamaz <small>(2 puan)</small>.",
+    "Nimetleri Allah’ın verdiğini hatırlayıp şükretmeleri ve yanlıştan dönmeleri için. <small>(3 puan)</small>",
+    "Örnek: Uyarıları dinlemeli, haksız kazançtan vazgeçmeliyiz <small>(2 puan)</small>; çünkü haksızlıkta direnmek topluma da zarar verir, sonu iyi olmaz <small>(1 puan)</small>."
+   ],
+   "hata": "Yalnızca eksik satmaya bakmak. Tüccar alırken tam ölçüyor; yani hileyi bilerek yapıyor.",
+   "metin": "Tablo, Medyen’deki bir tüccarı temsilî olarak anlatır. (Sayılar örnektir.)<figure class=\"okuma\"><p>Hz. Şuayb kavmine şöyle dedi: “… Unutmayın ki vaktiyle sizin sayınız pek azdı, sonra Allah sizi çoğalttı…” (A‘râf suresi, 86. ayet)</p></figure>",
+   "tablo": "<table><tr><th>İş</th><th>Söylediği miktar</th><th>Gerçek miktar</th></tr><tr><td>Köylüden buğday alırken</td><td>10 ölçek</td><td>10 ölçek</td></tr><tr><td>Müşteriye buğday satarken</td><td>10 ölçek</td><td>8 ölçek</td></tr></table>"
+  },
+  {
+   "no": 15,
+   "ad": "Öğretmen bakarken",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Atakan’ın iki davranışı hangi ayetlerdeki uyarıları hatırlatır? Eşleştirip nedenini yazınız.",
+    "Sureye göre insanın yoksula ilgisiz kalması, ahiret inancıyla nasıl ilişkilidir?",
+    "Namazını önemseyen bir öğrencinin arkadaşlarına davranışı nasıl olmalıdır? Bir örnek yazınız."
+   ],
+   "cevap": [
+    "Öğretmen bakarken çalışması: 6. ayet, çünkü gösteriş yapmaktadır <small>(2 puan)</small>. Silgiyi vermemesi ve verene karışması: 7. ayet, çünkü küçük yardıma engel olmaktadır <small>(2 puan)</small>.",
+    "Hesap gününe inanmayan kişi yaptıklarının karşılığını düşünmez, yoksulu umursamaz <small>(2 puan)</small>. İnanan kişi ise sorumluluk duyar <small>(1 puan)</small>.",
+    "Örnek: Yardımsever ve samimi olmalıdır <small>(1 puan)</small>. Kimse görmese de eşyasını paylaşır <small>(2 puan)</small>."
+   ],
+   "hata": "Surenin namazı kınadığını sanmak. Kınanan, namazı ciddiye almamak ve gösteriştir.",
+   "metin": "<figure class=\"okuma\"><figcaption>Maûn suresinin anlamı</figcaption><p>(1) Gördün mü, o hesap ve ceza gününü yalanlayanı? (2-3) İşte o, yetimi itip kakan, yoksula yedirmeyi özendirmeyen kimsedir. (4) Yazıklar olsun o namaz kılanlara ki (5) onlar namazlarını ciddiye almazlar. (6) Onlar (namazlarıyla) gösteriş yaparlar. (7) Ufacık bir yardıma bile engel olurlar.</p></figure><p>Atakan, öğretmeni bakarken kitaplıktaki kitapları düzeltiyor, öğretmen gidince bırakıyor. Silgisini isteyen arkadaşına “Kendin al.” diyor; başkasının vermesine de karışıyor.</p>"
+  }
+ ],
+ "hatalar": [
+  "“Kader yoktur.” yazmak. Yanlış olan kadere inanmak değil, ihmale kaderi bahane etmektir.",
+  "Hadisi “Zalimi de savun.” diye anlamak. Zalime yardım, onun yaptığı haksızlığı durdurmaktır.",
+  "Ayeti “Bir lira verirsen yedi yüz lira kazanırsın.” diye anlamak. Karşılık Allah katındadır.",
+  "Üç kişilik hesap yapmak. Küçük çocukların fitresini aile büyükleri verir."
+ ]
+}

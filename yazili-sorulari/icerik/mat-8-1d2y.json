@@ -1,0 +1,351 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "M.8.1.3.2",
+   "Karekökün hangi iki doğal sayı arasında olduğu",
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "M.8.1.3.4",
+   "Kareköklü ifadelerde çarpma ve bölme",
+   [
+    1,
+    1,
+    1,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "M.8.1.3.5",
+   "Kareköklü ifadelerde toplama ve çıkarma",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+   ]
+  ],
+  [
+   "M.8.1.3.6",
+   "Sonucu doğal sayı yapan çarpanlar",
+   [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "M.8.1.3.7",
+   "Ondalık ifadelerin karekökleri",
+   [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "M.8.1.3.8",
+   "Gerçek sayılar",
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "M.8.4.1.1",
+   "Çizgi ve sütun grafiklerini yorumlama",
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "M.8.4.1.2",
+   "Uygun grafik ve grafik dönüşümleri",
+   [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "M.8.5.1.1",
+   "Olası durumlar",
+   [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "M.8.5.1.2",
+   "Daha fazla, eşit, daha az olasılık",
+   [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "M.8.5.1.3",
+   "Eşit şanslı çıktılar",
+   [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "M.8.5.1.5",
+   "Basit bir olayın olasılığı",
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "M.8.2.1.1",
+   "Basit cebirsel ifadeler",
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   4,
+   7,
+   9,
+   10,
+   11,
+   13,
+   14,
+   16,
+   17,
+   18
+  ],
+  [
+   3,
+   4,
+   6,
+   8,
+   10,
+   12,
+   15,
+   16,
+   17
+  ],
+  [
+   1,
+   2,
+   5,
+   7,
+   11,
+   12,
+   13,
+   15
+  ],
+  [
+   3,
+   5,
+   6,
+   7,
+   9,
+   10,
+   13,
+   14,
+   15
+  ],
+  [
+   2,
+   3,
+   5,
+   6,
+   7,
+   11,
+   12,
+   13,
+   14
+  ],
+  [
+   3,
+   4,
+   5,
+   9,
+   11,
+   13,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Çarpma, bölme:</strong> katsayılar kendi arasında, kök içleri kendi arasında işlem görür.</li><li><strong>Toplama, çıkarma:</strong> önce kök içlerini aynı yap, sonra yalnız katsayıları topla ya da çıkar.</li><li><strong>Ondalık karekök:</strong> sayıyı kesir olarak yaz, payın ve paydanın karekökünü al.</li><li><strong>Daire grafiği:</strong> bütün 360°’dir. 1 kişiye düşen açı = 360 ÷ toplam sayı.</li><li><strong>Olasılık:</strong> istenen durum sayısı ÷ olası durum sayısı.</li></ul>",
+ "sorular": [
+  {
+   "no": 4,
+   "ad": "Uzayan çubuk",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Parçaların uzunluklarını <math><mi>a</mi><msqrt><mi>b</mi></msqrt></math> biçiminde yazınız.",
+    "Tamamen açılan çubuğun uzunluğu kaç desimetredir?",
+    "Tamamen kapanan çubuğun uzunluğu en uzun parçanınki kadardır. Çubuk açılınca kaç desimetre uzar?"
+   ],
+   "cevap": [
+    "<math><msqrt><mn>98</mn></msqrt></math> = <math><mn>7</mn><msqrt><mn>2</mn></msqrt></math>; <math><msqrt><mn>72</mn></msqrt></math> = <math><mn>6</mn><msqrt><mn>2</mn></msqrt></math>; <math><msqrt><mn>32</mn></msqrt></math> = <math><mn>4</mn><msqrt><mn>2</mn></msqrt></math> <small>(her biri 1 puan)</small>.",
+    "Parçaların toplamı: <math><mn>7</mn><msqrt><mn>2</mn></msqrt></math> + <math><mn>6</mn><msqrt><mn>2</mn></msqrt></math> + <math><mn>4</mn><msqrt><mn>2</mn></msqrt></math> = <math><mn>17</mn><msqrt><mn>2</mn></msqrt></math> <small>(2 puan)</small>. İki yerde <math><msqrt><mn>2</mn></msqrt></math> dm iç içedir: <math><mn>17</mn><msqrt><mn>2</mn></msqrt></math> − <math><mn>2</mn><msqrt><mn>2</mn></msqrt></math> = <math><mn>15</mn><msqrt><mn>2</mn></msqrt></math> dm <small>(2 puan)</small>.",
+    "<math><mn>15</mn><msqrt><mn>2</mn></msqrt></math> − <math><mn>7</mn><msqrt><mn>2</mn></msqrt></math> = <math><mn>8</mn><msqrt><mn>2</mn></msqrt></math> dm <small>(3 puan)</small>."
+   ],
+   "hata": "Kök içlerini toplayıp <math><msqrt><mn>202</mn></msqrt></math> yazmak ya da iç içe kalan kısmı bir kez çıkarmak.",
+   "metin": "Bir teleskop çubuk, iç içe geçen üç parçadan oluşuyor. Parçaların uzunlukları <math><msqrt><mn>98</mn></msqrt></math> dm, <math><msqrt><mn>72</mn></msqrt></math> dm ve <math><msqrt><mn>32</mn></msqrt></math> dm’dir. Çubuk tamamen açıldığında, art arda gelen her iki parça <math><msqrt><mn>2</mn></msqrt></math> dm boyunca iç içe kalıyor.",
+   "sekil": "<img data-svg=\"mat-8-1d2y-s4.svg\" width=\"378\" height=\"33\" alt=\"Tamamen açılmış, üç parçalı teleskop çubuk; parçaların uzunlukları soldan sağa √98, √72 ve √32 dm\">"
+  },
+  {
+   "no": 6,
+   "ad": "Kökü yok eden kartlar",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Hangi kartlar puan kazandırır? Her birinin çarpım sonucunu yazınız.",
+    "<strong>a</strong> sıfırdan farklı bir doğal sayıdır. <math><mi>a</mi><msqrt><mn>2</mn></msqrt></math> kartı seçilince sonuç 60’tan küçük çıkıyor. <strong>a</strong> hangi değerleri alabilir?",
+    "Lara, “<math><msqrt><mn>50</mn></msqrt></math> sayısını doğal sayı yapan tek çarpan <math><msqrt><mn>50</mn></msqrt></math>’dir.” diyor. Lara haklı mıdır? Bu çarpanların ortak özelliğini açıklayınız."
+   ],
+   "cevap": [
+    "<math><msqrt><mn>50</mn></msqrt></math> = <math><mn>5</mn><msqrt><mn>2</mn></msqrt></math>’dir <small>(1 puan)</small>. <math><msqrt><mn>50</mn></msqrt></math> × <math><msqrt><mn>2</mn></msqrt></math> = 10; <math><msqrt><mn>50</mn></msqrt></math> × <math><mn>3</mn><msqrt><mn>2</mn></msqrt></math> = 30; <math><msqrt><mn>50</mn></msqrt></math> × <math><msqrt><mn>8</mn></msqrt></math> = 20 <small>(3 puan)</small>. <math><msqrt><mn>5</mn></msqrt></math> ve <math><msqrt><mn>10</mn></msqrt></math> kartları kazandırmaz.",
+    "<math><mn>5</mn><msqrt><mn>2</mn></msqrt></math> çarpı <math><mi>a</mi><msqrt><mn>2</mn></msqrt></math>, 10 çarpı <strong>a</strong> eder <small>(2 puan)</small>. 60’tan küçük olması için <strong>a</strong> 1, 2, 3, 4 ya da 5 olabilir <small>(1 puan)</small>.",
+    "Haklı değildir; örneğin <math><msqrt><mn>2</mn></msqrt></math> de doğal sayı yapar <small>(1 puan)</small>. <math><msqrt><mn>50</mn></msqrt></math> = <math><mn>5</mn><msqrt><mn>2</mn></msqrt></math> olduğundan çarpan, bir doğal sayı ile <math><msqrt><mn>2</mn></msqrt></math>’nin çarpımı biçiminde yazılabilmelidir <small>(2 puan)</small>."
+   ],
+   "hata": "<math><msqrt><mn>8</mn></msqrt></math> kartını elemek. <math><msqrt><mn>8</mn></msqrt></math> = <math><mn>2</mn><msqrt><mn>2</mn></msqrt></math> olduğundan kök içi 2’dir ve sonuç doğal sayı olur.",
+   "metin": "Bir oyunda ekranda <math><msqrt><mn>50</mn></msqrt></math> sayısı görünüyor. Oyuncu bir kart seçiyor ve ekrandaki sayı ile karttaki sayı çarpılıyor. Sonuç <strong>doğal sayı</strong> olursa oyuncu puan kazanıyor.",
+   "tablo": "<table><tr><td><strong>Kartlar</strong></td><td><math><msqrt><mn>2</mn></msqrt></math></td><td><math><msqrt><mn>5</mn></msqrt></math></td><td><math><mn>3</mn><msqrt><mn>2</mn></msqrt></math></td><td><math><msqrt><mn>8</mn></msqrt></math></td><td><math><msqrt><mn>10</mn></msqrt></math></td></tr></table>"
+  },
+  {
+   "no": 11,
+   "ad": "Çiftlikteki hayvanlar",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Her türden kaç hayvan vardır?",
+    "Verileri yandaki eksenlerde sütun grafiğiyle gösteriniz.",
+    "Daire grafiğinin sütun grafiğine göre bir üstün, bir zayıf yönünü yazınız."
+   ],
+   "cevap": [
+    "1 hayvan 360 ÷ 120 = 3° ile gösterilir. Tavuk: 150 ÷ 3 = 50; koyun: 120 ÷ 3 = 40; keçi: 60 ÷ 3 = 20; inek: 30 ÷ 3 = 10 <small>(her biri 1 puan)</small>.",
+    "Sütunların yükseklikleri sırayla 50, 40, 20 ve 10 olur <small>(2 puan)</small>. Genişlikler ve aralıklar eşittir <small>(1 puan)</small>.",
+    "Üstün yönü: Her türün bütün içindeki payını gösterir <small>(1 puan)</small>. Zayıf yönü: Hayvan sayıları doğrudan okunamaz, birbirine yakın dilimleri ayırt etmek zordur <small>(2 puan)</small>."
+   ],
+   "hata": "Merkez açılarını hayvan sayısı sanıp sütunları 150, 120, 60 ve 30 çizmek.",
+   "metin": "Bir çiftlikteki <strong>120 hayvanın</strong> türlerine göre dağılımı daire grafiğinde gösterilmiştir. Aynı veri sütun grafiğine dönüştürülecektir.",
+   "sekil": "<img data-svg=\"mat-8-1d2y-s11.svg\" width=\"402\" height=\"124\" alt=\"Solda daire grafiği: tavuk 150°, koyun 120°, keçi 60°, inek 30°. Sağda hayvan sayısı 0’dan 60’a bölünmüş, sütunları çizilmemiş eksenler\">"
+  },
+  {
+   "no": 14,
+   "ad": "Fide kasası",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Alınan fidenin türü için “eşit”, “daha fazla” ve “daha az” sözcüklerini kullanarak olasılıkları karşılaştıran üç cümle yazınız.",
+    "Patlıcan gelme olasılığının öteki iki türün her birinden daha fazla olması isteniyor. Kasaya en az kaç patlıcan fidesi eklenmelidir?",
+    "Günlük hayattan, bir olayın olasılığının ötekinden daha fazla olduğu bir örnek yazınız. Nedenini açıklayınız."
+   ],
+   "cevap": [
+    "Örnek: Domates ve biber gelme olasılıkları eşittir. Domates gelme olasılığı patlıcandan daha fazladır. Patlıcan gelme olasılığı biberden daha azdır <small>(her cümle 1 puan)</small>.",
+    "Patlıcan sayısı 12’den fazla, yani en az 13 olmalıdır <small>(2 puan)</small>. 13 − 5 = 8 fide <small>(2 puan)</small>.",
+    "Örnek: 20 dolma ve 6 kurşun kalem bulunan kutudan rastgele alınan kalemin dolma kalem olma olasılığı daha fazladır <small>(2 puan)</small>. Çünkü dolma kalemlerin sayısı daha çoktur <small>(1 puan)</small>."
+   ],
+   "hata": "Patlıcan sayısını 12’ye tamamlayıp 7 yazmak. O zaman olasılıklar eşit olur, daha fazla olmaz.",
+   "metin": "Bir kasada aynı büyüklükte saksılarda <strong>12 domates</strong>, <strong>12 biber</strong> ve <strong>5 patlıcan</strong> fidesi vardır. Fidelerin üstü örtülüdür. Kasadan rastgele bir fide alınacaktır."
+  },
+  {
+   "no": 17,
+   "ad": "Okul korosu",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Seçilen öğrencinin 8. sınıf öğrencisi olma olasılığı kaçtır?",
+    "Seçilen öğrencinin kalın ses grubundan olma olasılığı kaçtır?",
+    "Koroya yeni 8. sınıf öğrencileri katılıyor. 8. sınıf öğrencisi seçilme olasılığının <math><mfrac><mn>3</mn><mn>5</mn></mfrac></math> olması için kaç öğrenci katılmalıdır?"
+   ],
+   "cevap": [
+    "Koroda 6 + 16 = 22 tane 8. sınıf öğrencisi vardır <small>(1 puan)</small>. <math><mfrac><mn>22</mn><mn>40</mn></mfrac></math> = <math><mfrac><mn>11</mn><mn>20</mn></mfrac></math> <small>(2 puan)</small>.",
+    "Kalın ses: 8 + 16 = 24 öğrenci <small>(1 puan)</small>. <math><mfrac><mn>24</mn><mn>40</mn></mfrac></math> = <math><mfrac><mn>3</mn><mn>5</mn></mfrac></math> <small>(2 puan)</small>.",
+    "Yedinci sınıf öğrencilerinin sayısı 18’de kalır ve bütünün <math><mfrac><mn>2</mn><mn>5</mn></mfrac></math>’si olur <small>(2 puan)</small>. Bütün: 18 ÷ 2 × 5 = 45 öğrenci <small>(1 puan)</small>. 45 − 40 = 5 öğrenci <small>(1 puan)</small>."
+   ],
+   "hata": "Yeni gelenleri yalnız paya eklemek. Katılan öğrenciler olası durum sayısını da artırır.",
+   "metin": "Okul korosundaki 40 öğrencinin sınıflara ve ses gruplarına göre dağılımı tabloda verilmiştir. Konserde solo söyleyecek öğrenci kura ile seçilecektir.",
+   "tablo": "<table><tr><th></th><th>İnce ses</th><th>Kalın ses</th></tr><tr><td>7. sınıf</td><td>10</td><td>8</td></tr><tr><td>8. sınıf</td><td>6</td><td>16</td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "Haftada 7 gün olduğu için olası durum sayısına 7 yazmak. Çekilen şey gün adı değil, 30 kâğıttan biridir.",
+  "Kişi sayılarını doğrudan derece olarak yazmak. Bütün, 90° değil 360° ile gösterilir.",
+  "Alan 100 kat küçülünce kenarın da 100 kat küçüldüğünü düşünmek.",
+  "Son şıkta paydayı 36 bırakmak. Satılan koltuklar artık olası durum değildir."
+ ]
+}

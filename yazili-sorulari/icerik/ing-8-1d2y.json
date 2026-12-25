@@ -1,0 +1,311 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "E8.1.R1",
+   "Friendship: arkadaşlık metni okuma",
+   [
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "E8.1.R2",
+   "Friendship: davet okuma",
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "E8.1.W1",
+   "Friendship: özür mektubu yazma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "E8.2.R1",
+   "Teen Life: okuma",
+   [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "E8.2.W1",
+   "Teen Life: paragraf yazma",
+   [
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "E8.3.R1",
+   "In the Kitchen: tarif okuma",
+   [
+    1,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "E8.3.R2",
+   "In the Kitchen: sözcük anlamı tahmini",
+   [
+    1,
+    1,
+    0,
+    1,
+    2
+   ]
+  ],
+  [
+   "E8.3.W1",
+   "In the Kitchen: tarif yazma",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "E8.4.R1",
+   "On the Phone: okuma",
+   [
+    1,
+    2,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "E8.4.W1",
+   "On the Phone: konuşma yazma",
+   [
+    0,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "E8.5.R1",
+   "The Internet: ana fikir bulma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "E8.5.R2",
+   "The Internet: ayrıntı bulma",
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   4,
+   6,
+   7,
+   9,
+   11
+  ],
+  [
+   4,
+   8,
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   1,
+   5,
+   6,
+   10,
+   12,
+   14
+  ],
+  [
+   3,
+   6,
+   7,
+   9,
+   11,
+   12,
+   15
+  ],
+  [
+   2,
+   6,
+   7,
+   8,
+   10,
+   12,
+   13,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Davet:</strong> Would you like to join us? <strong>Ret:</strong> I’d love to, but I can’t because …</li><li><strong>Sevme:</strong> enjoy, like, hate + fiil-ing: I enjoy swimming.</li><li><strong>Tarif:</strong> Fiille başla, sıra sözcüğü ekle: First, peel the potatoes.</li><li><strong>Telefon:</strong> Kendini “This is …” diye tanıt, <strong>please</strong> kullan.</li><li><strong>Bilmediğin sözcük:</strong> Önündeki ve arkasındaki cümleyi oku, sonra tahmin et.</li><li><strong>Main idea</strong> bütün metni, <strong>detail</strong> tek bir bilgiyi anlatır.</li></ul>",
+ "sorular": [
+  {
+   "no": 4,
+   "ad": "Sunday mornings",
+   "kod": "",
+   "puan": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "sik": [
+    "Why does Defne get up late on Sundays?",
+    "What do Defne’s friends think about her clothes?",
+    "Does Uras stop playing folk music because of his classmates? How do you know?",
+    "Why does Nil enjoy working at the market?"
+   ],
+   "cevap": [
+    "Because she can’t stand getting up early. / She hates getting up early. <small>(2 puan)</small>",
+    "They think her clothes are impressive. <small>(2 puan)</small>",
+    "No <small>(1 puan)</small>. He plays every Sunday. / He doesn’t care. / He is keen on it. <small>(2 puan)</small>",
+    "Because she meets lots of people there. / She likes talking to people. <small>(3 puan)</small>"
+   ],
+   "hata": "“I can’t stand” kalıbını “ayakta duramam” sanmak. Anlamı “dayanamam, hiç sevmem”dir.",
+   "metin": "Three teenagers write about their Sunday mornings. (Üç gencin pazar sabahlarını okuyunuz.)",
+   "tablo": "<table><tr><td><strong>Defne</strong></td><td>I can’t stand getting up early, so I seldom leave my room before eleven. Then I make my own clothes with my mum’s old dresses. My friends think they are impressive.</td></tr><tr><td><strong>Uras</strong></td><td>I play the bağlama with my grandfather every Sunday. Some classmates think folk music is ridiculous for a teenager, but I don’t care. I’m really keen on it.</td></tr><tr><td><strong>Nil</strong></td><td>I help my aunt at the market. It’s terrific! I meet lots of people there. I prefer talking to people to sending messages.</td></tr></table>"
+  },
+  {
+   "no": 6,
+   "ad": "Grandma’s secret jar",
+   "kod": "",
+   "puan": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "sik": [
+    "What is the text about? Write one sentence.",
+    "The boiled water is cool now. What do you do next?",
+    "Why shouldn’t you open the jar for three weeks?",
+    "Is this a good recipe for tonight’s dinner? Why / Why not?"
+   ],
+   "cevap": [
+    "It is about making pickles (at home). / How to make (cucumber) pickles. <small>(3 puan)</small>",
+    "Add salt and vinegar and mix (well). <small>(2 puan)</small>",
+    "Because the cucumbers need time to become tasty. <small>(3 puan)</small>",
+    "No <small>(1 puan)</small>, because the pickles are ready after three weeks. <small>(1 puan)</small>"
+   ],
+   "hata": "a şıkkına “cucumbers” yazmak. Metin salatalığı değil, turşunun nasıl yapıldığını anlatıyor.",
+   "metin": "Read the text. (Metni okuyunuz.)<figure class=\"okuma\"><p>Do you like sour and salty food? Here is my grandma’s way. First, wash two kilos of small cucumbers and put them in a big glass jar with some garlic. Then boil some water. When it is cool, add salt and vinegar and mix well. After that, pour the water into the jar. The cucumbers must stay under the water. Finally, close the jar and leave it in a cool, dark place. Don’t open it for three weeks, because the cucumbers need time to become tasty. Be patient! Good pickles are never quick.</p></figure>"
+  },
+  {
+   "no": 9,
+   "ad": "Banana milk",
+   "kod": "",
+   "puan": [
+    8,
+    2
+   ],
+   "sik": [
+    "How do you make banana milk? Write one sentence for each picture. Use “First, Then, After that, Finally”.",
+    "Which two kitchen tools do you use in pictures 1 and 3?"
+   ],
+   "cevap": [
+    "Örnek: First, slice (chop / cut) the bananas. Then pour the milk into the bowl. After that, mix them with a spoon. Finally, pour the banana milk into a glass. <small>(Her cümle 2 puan: sıra sözcüğü 1, doğru fiil ve cümle 1.)</small>",
+    "A knife and a spoon. <small>(Her biri 1 puan.)</small>"
+   ],
+   "hata": "Dört cümlede de put yazmak. Resimdeki işe uygun fiili seç: slice, pour, mix.",
+   "metin": "Look at the pictures. (Resimleri inceleyiniz.)",
+   "sekil": "<img data-svg=\"ing-8-1d2y-s9.svg\" width=\"493\" height=\"125\" alt=\"Muzlu süt için dört resim: 1 kesme tahtasında dilimlenmiş muzlar ve bıçak, 2 muzların üzerine kâseye dökülen süt, 3 kâsede dönen kaşık, 4 kâseden bardağa dökülen içecek\">"
+  },
+  {
+   "no": 11,
+   "ad": "The violin in the taxi",
+   "kod": "",
+   "puan": [
+    3,
+    2,
+    2,
+    3
+   ],
+   "sik": [
+    "Why is Nuran calling City Taxi?",
+    "Why can’t the clerk speak to Mr Soylu?",
+    "What will the clerk do in ten minutes?",
+    "Why is Nuran in a hurry?"
+   ],
+   "cevap": [
+    "Because she left her violin in a taxi. <small>(3 puan)</small>",
+    "Because his line is engaged. / He is on another call. <small>(2 puan)</small>",
+    "She / He will get back to Nuran. / She / He will call Nuran (again). <small>(2 puan)</small>",
+    "Because her concert starts at six. <small>(3 puan)</small>"
+   ],
+   "hata": "“Engaged” sözcüğünü burada “nişanlı” diye anlamak. Telefon için line is engaged “hat meşgul” demektir.",
+   "metin": "Read the phone conversation. (Telefon konuşmasını okuyunuz.)<figure class=\"okuma\"><p><strong>Clerk:</strong> City Taxi, good afternoon. How can I help you?</p><p><strong>Nuran:</strong> Hello, my name is Nuran Alkan. I left my violin in one of your taxis this morning.</p><p><strong>Clerk:</strong> Oh, I’m sorry to hear that. Do you remember the driver’s name?</p><p><strong>Nuran:</strong> Yes, it was Mr Soylu. He took me to the music school at ten.</p><p><strong>Clerk:</strong> Hang on a minute, please. I’ll call him on the other phone… I’m afraid his line is engaged. Please give me your number. I’ll get back to you in ten minutes.</p><p><strong>Nuran:</strong> Of course, but please be quick. My concert starts at six!</p></figure>"
+  },
+  {
+   "no": 12,
+   "ad": "Press one, please",
+   "kod": "",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "Which number should they press? Ms Keser wants to bring her 30 students. Koray can’t find his scarf.",
+    "You want to speak to a person. What should you do?",
+    "All the lines are busy. What information should you leave?",
+    "Can you speak to someone on Monday? Why / Why not?"
+   ],
+   "cevap": [
+    "Ms Keser: 3 <small>(2 puan)</small>. Koray: 2 <small>(2 puan)</small>.",
+    "I should hold the line. / Hold the line. <small>(2 puan)</small>",
+    "My name and number. <small>(Her biri 1 puan.)</small>",
+    "No <small>(1 puan)</small>, because the lines are open from Tuesday to Saturday. <small>(1 puan)</small>"
+   ],
+   "hata": "Hold the line kalıbını “telefonu kapat” sanmak. Anlamı “hatta kal, bekle”dir; kapatmak hang up’tır.",
+   "metin": "You are calling Moon Theatre, and you hear this message. (Tiyatronun telefonundaki kaydı okuyunuz.)<figure class=\"okuma\"><p>Welcome to Moon Theatre. Our lines are open from 9 a.m. to 6 p.m., Tuesday to Saturday. To buy tickets, press 1. If you lost something at the theatre, press 2. For school visits, press 3. To listen to this message again, press 4. If you would like to speak to someone, please hold the line. All our lines may be busy at the moment. In that case, leave your name and number after the tone, and we will call you back on the same day.</p></figure>"
+  }
+ ],
+ "hatalar": [
+  "Yalnızca “I can’t come” yazmak. Mektup hem özür hem neden istiyor: I’m sorry, but … because …",
+  "“She can’t stand listen” yazmak. Can’t stand, like, enjoy, hate sözcüklerinden sonra fiil -ing alır.",
+  "“I am Damla” diye başlamak. Telefonda “This is Damla” ya da “It’s Damla” denir.",
+  "Username ile password’ü karıştırmak. Şifre sitede değişir, kullanıcı adı bilgisayar odasında."
+ ]
+}

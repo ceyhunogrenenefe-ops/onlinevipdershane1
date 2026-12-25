@@ -1,0 +1,312 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "İTA.8.2.2",
+   "I. Dünya Savaşı’nda Osmanlı Devleti",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "İTA.8.2.3",
+   "Mondros ve ilk tepkiler",
+   [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "İTA.8.2.4",
+   "Kuvâ-yı Millîye ve cemiyetler",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "İTA.8.2.5",
+   "Millî Mücadele’ye hazırlık",
+   [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "İTA.8.2.6",
+   "Misakımillî ve Meclisin açılışı",
+   [
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1
+   ]
+  ],
+  [
+   "İTA.8.2.7",
+   "Meclise karşı ayaklanmalar",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "İTA.8.2.8",
+   "Sevr Antlaşması’na tepkiler",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "İTA.8.3.1",
+   "Doğu ve Güney cepheleri",
+   [
+    0,
+    1,
+    2,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "İTA.8.3.2",
+   "Batı Cephesi",
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   3,
+   5,
+   6,
+   7,
+   9,
+   11
+  ],
+  [
+   2,
+   4,
+   5,
+   8,
+   10,
+   12,
+   13
+  ],
+  [
+   3,
+   6,
+   7,
+   9,
+   11,
+   13,
+   14,
+   15
+  ],
+  [
+   4,
+   5,
+   7,
+   8,
+   10,
+   12
+  ],
+  [
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   11
+  ],
+  [
+   3,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   15
+  ],
+  [
+   1,
+   2,
+   4,
+   6,
+   8,
+   11,
+   13,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li>Madde sorusunda yaz: <strong>ne diyor, kime yarıyor, sonucu ne?</strong></li><li>Üç anahtar: <strong>vatanın bütünlüğü, ulusal egemenlik, tam bağımsızlık</strong>.</li><li>Kararın yalnızca adını değil, <strong>neden alındığını</strong> da açıkla.</li><li>Ayaklanmalarda <strong>neden, önlem ve sonucu</strong> birbirinden ayır.</li><li>Cephe sorularında <strong>askerî</strong> ve <strong>siyasi</strong> sonucu ayrı düşün.</li><li>Batı Cephesi bu yazılıda <strong>Kütahya-Eskişehir Muharebeleri’ne</strong> kadardır.</li></ul>",
+ "sorular": [
+  {
+   "no": 4,
+   "ad": "Üç bildiri",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Her bildiri hangi tür cemiyete aittir: millî, azınlık, millî varlığa düşman? Birer ipucu yazınız.",
+    "3. bildiriyi yazanlar devleti yaşatmak istediklerini söylüyor. Önerdikleri yol neden yanlıştır?",
+    "1. bildirideki cemiyet silah dışında hangi yolla hakkını savunabilir?"
+   ],
+   "cevap": [
+    "1: Millî, “izin vermeyeceğiz”. 2: Azınlık, “Yunanistan’a katılmalı”. 3: Millî varlığa düşman, “İngiltere’nin koruması”. <small>(Grup 1, ipucu 1 puan.)</small>",
+    "Başka bir devletin koruması altındaki ülke bağımsız olamaz, kararlarını kendisi veremez. <small>(2 puan)</small>",
+    "Örnek: Miting düzenler, gazete çıkarır, bölgede Türklerin yaşadığını belgelerle dünyaya duyurur. <small>(2 puan)</small>"
+   ],
+   "hata": "3. bildiriyi millî saymak. Cemiyetin sözüne değil, önerdiği yolun sonucuna bak.",
+   "metin": "1919’da farklı cemiyetlerin üç üyesi, görüşlerini birer bildiriyle duyuruyor. (Bildiriler bu soru için yazılmıştır.)",
+   "tablo": "<table><tr><td><strong>1. bildiri</strong></td><td>Edirne Türk’tür! Trakya’nın Yunanistan’a verilmesine izin vermeyeceğiz.</td></tr><tr><td><strong>2. bildiri</strong></td><td>Trakya ve İzmir Yunanistan’a katılmalı, eski Bizans yeniden kurulmalıdır.</td></tr><tr><td><strong>3. bildiri</strong></td><td>Gücümüz tükendi. İngiltere’nin koruması altına girersek yaşarız.</td></tr></table>"
+  },
+  {
+   "no": 6,
+   "ad": "Telgrafın gücü",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Her olayda telgrafın kullanılması ya da kesilmesi hangi amaca hizmet etmiştir?",
+    "Bu olaylar Mustafa Kemal’in hangi liderlik özelliğini gösterir? Nedenini yazınız.",
+    "Sivas’ta kararları duyurmak için ayrıca gazete çıkarıldı. Gazetenin telgraftan üstün yönü nedir?"
+   ],
+   "cevap": [
+    "1: Ülkeyi savunacak gücü korumak. 2: Komutanların ortak karar almasını sağlamak. 3: İstanbul Hükûmeti’ne baskı yapmak. <small>(Her biri 2 puan.)</small>",
+    "Örnek: Planlı çalışması, çünkü her adımda önce haberleşmeyi ve desteği sağlamıştır. Birleştiricilik de olur. <small>(2 puan)</small>",
+    "Gazete halka ulaşır, konuyu ayrıntılı anlatır ve elden ele okunur. <small>(2 puan)</small>"
+   ],
+   "hata": "Üç olaya da “haberleşmek için” yazmak. Haberleşme araçtır, amaç her olayda farklıdır.",
+   "metin": "Millî Mücadele’nin hazırlık döneminde telgraf önemli bir araçtı.",
+   "tablo": "<table><tr><th></th><th>Olay</th></tr><tr><td>1</td><td>Samsun: Komutanlara telgraf çekildi, orduyu dağıtmamaları istendi.</td></tr><tr><td>2</td><td>Amasya: Erzurum’daki Kâzım Karabekir’in genelgeye onayı telgrafla alındı.</td></tr><tr><td>3</td><td>Sivas: Anadolu’nun İstanbul’la telgraf bağlantısı kesildi. Damat Ferit Hükûmeti istifa etti.</td></tr></table>"
+  },
+  {
+   "no": 8,
+   "ad": "İki meclis",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Tablodaki hangi fark, ulusal egemenlik bakımından en önemlisidir? Neden?",
+    "Bir meclisin işgal altındaki şehirde çalışması, bağımsız karar almasını nasıl etkiler?",
+    "İlk meclisin kabul ettiği Misakımillî’yi ikincisi de hedef aldı. Bu, millet hakkında ne gösterir?"
+   ],
+   "cevap": [
+    "Üstündeki güç <small>(2 puan)</small>. Ankara’da son sözü padişah değil, milletin seçtiği Meclis söylüyordu <small>(2 puan)</small>.",
+    "Üyeler baskı görür, tutuklanabilir. İşgalcilerin istemediği kararları almak ve uygulamak zorlaşır. <small>(3 puan)</small>",
+    "Meclis değişse de milletin vatan ve bağımsızlık isteği değişmemiştir. <small>(3 puan)</small>"
+   ],
+   "hata": "Açılış yerini ya da tarihini en önemli fark saymak. Egemenlik, son sözü kimin söylediğiyle ilgilidir.",
+   "metin": "Tabloda, aynı yıl açılan iki meclis karşılaştırılmıştır.",
+   "tablo": "<table><tr><th></th><th>Mebusan Meclisi</th><th>Büyük Millet Meclisi</th></tr><tr><td>Açılış</td><td>12 Ocak 1920, İstanbul</td><td>23 Nisan 1920, Ankara</td></tr><tr><td>Üstündeki güç</td><td>Padişah</td><td>Yoktur</td></tr><tr><td>Durumu</td><td>İşgalden sonra dağıldı</td><td>Savaş boyunca çalıştı</td></tr></table>"
+  },
+  {
+   "no": 9,
+   "ad": "Ankara’nın çevresi",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Ayaklanmaların bu yerlerde çıkması Ankara’daki Meclisi nasıl zor durumda bırakır? Krokiden yararlanınız.",
+    "İngilizler, Boğazlar’a yakın Adapazarı ve Bolu çevresindeki ayaklanmaları neden desteklemiş olabilir?",
+    "Ayaklanmaları bastırmaya giden birlikler Batı Cephesi’ni nasıl etkiler?"
+   ],
+   "cevap": [
+    "Ayaklanmalar Ankara’nın dört yanındadır <small>(2 puan)</small>. Ulaşım ve haberleşme kesilebilir, Meclisin güvenliği tehlikeye girer <small>(2 puan)</small>.",
+    "Boğazlar’ı ellerinde tutmak istediler. Bu çevrede millî kuvvetlerin güçlenmesini önlemeye çalıştılar. <small>(3 puan)</small>",
+    "Düşmana karşı savaşan asker azalır, Yunan ordusu daha kolay ilerler. <small>(3 puan)</small>"
+   ],
+   "hata": "Krokiyi kullanmadan genel cevap yazmak. Şehirlerin Ankara’ya göre yerini belirtmelisin.",
+   "metin": "Krokide, Büyük Millet Meclisine karşı ayaklanma çıkan yerlerden bazıları kırmızıyla gösterilmiştir. (Şehirlerin yerleri yaklaşıktır, sınır ve kıyı çizilmemiştir.)",
+   "sekil": "<img data-svg=\"ink-8-1d2y-s9.svg\" width=\"473\" height=\"131\" alt=\"Kroki: ortada Ankara; ayaklanma çıkan Adapazarı ve Bolu kuzeybatısında, Balıkesir ve Afyon batısında, Konya güneyinde, Yozgat doğusunda. İstanbul ve Batı Cephesi de işaretli\">"
+  },
+  {
+   "no": 11,
+   "ad": "Ateşkesten Sevr’e",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "İki antlaşma arasındaki benzerliği her konu için birer cümleyle yazınız.",
+    "Sevr bir ateşkes değil, barış antlaşmasıdır. Bu yüzden hükümleri neden daha tehlikelidir?",
+    "Sevr’e göre azınlık haklarına uyulmazsa İstanbul Türklerden alınabilecekti. Bu şart devleti nasıl baskı altında tutar?"
+   ],
+   "cevap": [
+    "Boğazlar: İkisinde de Türk denetiminden çıkıyor <small>(2 puan)</small>. Ordu: İkisinde de ülke savunmasız bırakılıyor <small>(2 puan)</small>.",
+    "Ateşkes savaşı durdurur, geçicidir. Barış antlaşması ise kayıpları kalıcı duruma getirir. <small>(3 puan)</small>",
+    "Başkentini yitirmemek için İtilaf Devletleri’nin iç işlerine karışmasına boyun eğer. <small>(3 puan)</small>"
+   ],
+   "hata": "Benzerlik yerine iki hükmü alt alta yazmak. Ortak sonucu tek cümlede söyle.",
+   "metin": "Tabloda iki antlaşmanın aynı konulardaki hükümleri karşılaştırılmıştır.",
+   "tablo": "<table><tr><th>Konu</th><th>Mondros (1918)</th><th>Sevr (1920)</th></tr><tr><td>Boğazlar</td><td>Açılacak, İtilaf Devletleri denetleyecek.</td><td>Uluslararası bir komisyon yönetecek.</td></tr><tr><td>Ordu</td><td>Büyük bölümü terhis edilecek.</td><td>50 700 kişiyle sınırlı olacak, ağır silahı olmayacak.</td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "Söylenen nedeni gerçek neden sanmak. Tablonun iki sütununu ayrı ayrı oku.",
+  "İki yönü yazıp kanıtı unutmak. Her yön için metinden bir davranış göster.",
+  "Olayları yalnızca sırayla yazmak. Soru, olaylar arasındaki neden–sonuç bağını istiyor.",
+  "Değeri yazıp kanıtı eklememek. Her değer için metinden bir davranış göstermelisin."
+ ]
+}

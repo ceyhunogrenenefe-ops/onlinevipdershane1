@@ -387,9 +387,12 @@ function dersSayfasi(d, s) {
   const kok = `assets/yazili-sorulari/${d.id}`;
   const n = c.plan.length;
   const adet = c.plan.map((p) => p.length);
-  const meb = d.meb && d.meb.dersler.find((x) => x.sinif === s.sinif && x.ders === s.ders);
+  const mebBul = (l) => l.find((x) => x.sinif === s.sinif && x.ders === s.ders);
+  const meb = d.meb && mebBul(d.meb.dersler);
+  const eskiMeb = d.meb && !meb && mebBul(mebArsiv(d.meb));
   const tarih = c.tarih ? `${c.tarih} günü bütün ülkede aynı sorularla yapılır` : `${d.tarih} tarihlerinde yapılır`;
-  const konuAdlari = c.kapsam.map((k) => k[1]);
+  // "Şiir (2); kısa metin (7)": ayraçtaki senaryo numarası yalnız tabloda anlamlı
+  const konuAdlari = c.kapsam.map((k) => k[1].replace(/ \(\d[\d, ]*\)/g, ''));
   const sss = [
     [`${sd} ${d.yazili}. yazılı ne zaman?`, c.tarih ? `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılı ${esc(tarih)}.` : `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılılar ${esc(tarih)}. Kesin günü ve saati okulun duyurur.`],
     [`${sd} ${d.donem}. dönem ${d.yazili}. yazılı konuları neler?`, `${c.ulkeGeneli ? 'MEB’in 2025-2026 dağılımında şu konular vardı: ' : ''}${esc(konuAdlari.join('; '))}.`],
@@ -437,7 +440,8 @@ ${c.kapsam.map((k) => `<tr><th scope="row">${esc(k[1])}</th>${k[2].map((x) => `<
 </tbody></table></div>
 <p>Setimizde her senaryo için çözeceğin sorular:</p>
 <ul class="yd-plan">${c.plan.map((p, i) => `<li><b>Senaryo ${i + 1}:</b> ${p.join(', ')}</li>`).join('')}</ul>${meb ? `
-<p>MEB’in kendi hazırladığı sorulara da bak: <a href="${esc(meb.pdf)}" target="_blank" rel="noopener">MEB ${esc(sd)} örnek soruları (PDF, ${meb.sayfa} sayfa)</a></p>` : ''}
+<p>MEB’in kendi hazırladığı sorulara da bak: <a href="${esc(meb.pdf)}" target="_blank" rel="noopener">MEB ${esc(sd)} örnek soruları (PDF, ${meb.sayfa} sayfa)</a></p>` : ''}${eskiMeb ? `
+<p>MEB’in ${d.meb.arsiv.yil} yılında yayımladığı sorulara da bak: <a href="${esc(eskiMeb.pdf)}" target="_blank" rel="noopener">MEB ${esc(sd)} örnek soruları (PDF, ${eskiMeb.sayfa} sayfa)</a></p>` : ''}
 </div></section>
 <section class="yd-sec" id="hatirla"><div class="yd">
 <h2>Yazılıdan önce hatırla</h2>
