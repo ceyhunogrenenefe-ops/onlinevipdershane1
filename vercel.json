@@ -393,6 +393,126 @@
       "permanent": true
     },
     {
+      "source": "/urunler",
+      "destination": "/programlar/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/urunler/",
+      "destination": "/programlar/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/sss",
+      "destination": "/hakkimizda.html#sss",
+      "permanent": true
+    },
+    {
+      "source": "/sss/",
+      "destination": "/hakkimizda.html#sss",
+      "permanent": true
+    },
+    {
+      "source": "/kadromuz",
+      "destination": "/kadromuz.html",
+      "permanent": true
+    },
+    {
+      "source": "/kadromuz/",
+      "destination": "/kadromuz.html",
+      "permanent": true
+    },
+    {
+      "source": "/videolar",
+      "destination": "/videolar.html",
+      "permanent": true
+    },
+    {
+      "source": "/videolar/",
+      "destination": "/videolar.html",
+      "permanent": true
+    },
+    {
+      "source": "/basarilarimiz",
+      "destination": "/basarilarimiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/basarilarimiz/",
+      "destination": "/basarilarimiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/kamplar",
+      "destination": "/programlar/ara-tatil-kamplari.html",
+      "permanent": false
+    },
+    {
+      "source": "/kamplar/",
+      "destination": "/programlar/ara-tatil-kamplari.html",
+      "permanent": false
+    },
+    {
+      "source": "/lgs",
+      "destination": "/programlar/lgs.html",
+      "permanent": true
+    },
+    {
+      "source": "/lgs/",
+      "destination": "/programlar/lgs.html",
+      "permanent": true
+    },
+    {
+      "source": "/yks",
+      "destination": "/programlar/yks.html",
+      "permanent": true
+    },
+    {
+      "source": "/yks/",
+      "destination": "/programlar/yks.html",
+      "permanent": true
+    },
+    {
+      "source": "/ortaokul",
+      "destination": "/programlar/ortaokul.html",
+      "permanent": true
+    },
+    {
+      "source": "/ortaokul/",
+      "destination": "/programlar/ortaokul.html",
+      "permanent": true
+    },
+    {
+      "source": "/lise",
+      "destination": "/programlar/lise.html",
+      "permanent": true
+    },
+    {
+      "source": "/lise/",
+      "destination": "/programlar/lise.html",
+      "permanent": true
+    },
+    {
+      "source": "/ilkokul",
+      "destination": "/programlar/ilkokul.html",
+      "permanent": true
+    },
+    {
+      "source": "/ilkokul/",
+      "destination": "/programlar/ilkokul.html",
+      "permanent": true
+    },
+    {
+      "source": "/kocluk",
+      "destination": "/programlar/kocluk.html",
+      "permanent": true
+    },
+    {
+      "source": "/kocluk/",
+      "destination": "/programlar/kocluk.html",
+      "permanent": true
+    },
+    {
       "source": "/hakkimizda",
       "destination": "/hakkimizda.html",
       "permanent": true

@@ -23,6 +23,12 @@ var BEKLENEN = {
 
 assert.strictEqual(dk.PACKAGES.length, 10, '10 paket olmali');
 
+/** Sınıf sayfaları JavaScript çalışmadan da bağlı olmalı (arama ve yapay zekâ botları) */
+var hub = require('fs').readFileSync(require('path').join(__dirname, '..', 'deneme-kulubu.html'), 'utf8');
+dk.PACKAGES.forEach(function (p) {
+  assert.ok(hub.indexOf('href="/deneme-kulubu/' + p.slug + '"') !== -1, p.slug + ' sayfasi deneme-kulubu.html icinde bagli degil');
+});
+
 Object.keys(BEKLENEN).forEach(function (slug) {
   var pkg = dk.bySlug(slug);
   assert.ok(pkg, slug + ' paketi yok');
