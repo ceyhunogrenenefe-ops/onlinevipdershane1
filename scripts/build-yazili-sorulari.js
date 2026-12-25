@@ -558,7 +558,7 @@ ${c.sorular.map((q, i) => soruKarti(d, s, c, q, i + 1)).join('\n')}
 </div></section>
 ${video ? `<section class="yd-sec" id="video"><div class="yd">
 <h2>Video çözümler</h2>
-<p>Setteki ${Object.keys(video.sureler).length} sorunun çözümünü öğretmenimizle adım adım izle.</p>
+<p>Setteki ${Object.keys(video.sureler).length} sorunun çözümünü ${video.yapaySes ? '' : 'öğretmenimizle '}adım adım izle.</p>
 <a class="vc yd-video" href="https://youtu.be/${video.youtube}" target="_blank" rel="noopener" data-v="https://www.youtube-nocookie.com/embed/${video.youtube}?autoplay=1&rel=0&playsinline=1"><img src="https://i.ytimg.com/vi/${video.youtube}/hqdefault.jpg" width="480" height="360" loading="lazy" alt=""><span>▶ ${esc(sd)} video çözümlerini aç</span></a>
 </div></section>
 ` : ''}<section class="yd-sec" id="hatalar"><div class="yd">
