@@ -1,10 +1,12 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
-const { donemler, videolu, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik } = require('./build-yazili-sorulari.js');
+const { donemler, videolu, yuzlu, yuzVeri, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik } = require('./build-yazili-sorulari.js');
 
 const ROOT = path.join(__dirname, '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8').replace(/\r\n/g, '\n');
+const SITE = 'https://onlinevipdershane.com';
+const duz = (h) => h.replace(/<[^>]+>/g, '').trim();
 const sitemap = read('sitemap.xml');
 const sayfalar = [['yazili-sorulari/index.html', merkez(), '/yazili-sorulari']];
 assert.strictEqual(new Set(donemler.map((d) => d.id)).size, donemler.length, 'tekrarlanan donem');
@@ -50,7 +52,22 @@ for (const d of donemler) {
     assert.ok(!cevaplar.has(s.cevap), `${ad}: cevap adresi iki kez kullanilmis`);
     cevaplar.add(s.cevap);
     if (s.ozet) assert.ok(s.ozet.sayfa > 0 && s.ozet.pratik > 0 && s.ozet.dosya === s.dosya.replace(/sorulari$/, 'konu-ozeti'), `${ad}: ozet bilgisi hatali`);
-    if (s.yuz) assert.ok(read(`cevap/${s.yuz.cevap}/index.html`).includes(`<h1>${s.sinif}. Sınıf ${s.ders} 100 Soruda ${d.donem}. Dönem ${d.yazili}. Yazılı: Çözümler</h1>`), `${ad}: 100 soruda cevap sayfasi baska sete ait`);
+    if (s.yuz) assert.ok(read(`cevap/${s.yuz.cevap}/index.html`).includes(`<h1>${s.sinif}. Sınıf ${s.ders} 100 Soruda ${d.donem}. Dönem ${d.yazili}. Yazılı: ${yuzVeri(s) ? 'Sorular ve Çözümler' : 'Çözümler'}</h1>`), `${ad}: 100 soruda cevap sayfasi baska sete ait`);
+    const yv = yuzVeri(s);
+    if (yv) {
+      const h = read(`cevap/${s.yuz.cevap}/index.html`);
+      const url = `${SITE}/cevap/${s.yuz.cevap}`;
+      assert.ok(h === yuzlu(h, d, s), `${ad}: 100 soruda sayfasi guncel degil: npm run yazili:build`);
+      assert.ok(yv.cevap === s.yuz.cevap && yv.sorular.length === 100 && yv.sorular.every((q) => duz(q).length > 12), `${ad}: 100 soru eksik`);
+      assert.deepStrictEqual([...h.matchAll(/<h2 id="k(\d+)">/g)].map((x) => Number(x[1])), yv.konular.map((k) => k.bas), `${ad}: 100 soruda konulari sayfayla uyusmuyor`);
+      assert.strictEqual((h.match(/<summary>Çözümü göster<\/summary>/g) || []).length, 100, `${ad}: cozum dugmesi eksik`);
+      assert.ok(!/noindex/.test(h) && h.includes(`<link rel="canonical" href="${url}">`), `${ad}: 100 soruda sayfasi aramaya kapali`);
+      assert.ok(read('sitemap.xml').includes(`<loc>${url}</loc>`), `${ad}: 100 soruda sayfasi site haritasinda yok`);
+      const img = [...h.matchAll(/<img src="\/([^"?]+)\?v=\w+" alt="([^"]*)" width="\d+" height="\d+"/g)];
+      assert.ok(img.length === (h.match(/<img /g) || []).length && img.every((x) => x[2].length > 4 && fs.existsSync(path.join(ROOT, x[1]))), `${ad}: 100 soruda sekil eksik`);
+      assert.ok(!/\{S\}|\[\[|undefined/.test(h), `${ad}: 100 soruda sayfasinda artik yazi`);
+      assert.doesNotThrow(() => h.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/).slice(1).map((x) => JSON.parse(x)), `${ad}: yapisal veri hatali`);
+    }
     if (s.video) {
       assert.match(s.video.youtube, /^[\w-]{11}$/, `${ad}: YouTube kimligi hatali`);
       const t = Object.values(s.video.sureler);

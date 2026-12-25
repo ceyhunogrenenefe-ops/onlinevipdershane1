@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="69" height="69" viewBox="0 0 69 69">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-130.18505,286.50758)" d="M130.18505 217.50757H199.18505V286.50758H130.18505Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,-130.18505,286.50758)" d="M0 0H595.2756V841.8898H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,-130.18505,286.50758)" d="M506.59056 833.8898H555.5906V784.8898H506.59056Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+</g>
+<path transform="matrix(1,0,0,1,2.5,2.5)" d="M0 32C0 14.342912 14.342912 0 32 0 49.65709 0 64 14.342912 64 32 64 49.65709 49.65709 64 32 64 14.342912 64 0 49.65709 0 32" fill="#ffffff"/>
+<path transform="matrix(1,0,0,1,2.5,2.5)" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#22304f" d="M0 32C0 14.342912 14.342912 0 32 0 49.65709 0 64 14.342912 64 32 64 49.65709 49.65709 64 32 64 14.342912 64 0 49.65709 0 32"/>
+<path transform="matrix(1,0,0,1,34.5,6.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0V4"/>
+<path transform="matrix(1,0,0,1,48.5,10.251282)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0-2 3.4641016"/>
+<path transform="matrix(1,0,0,1,58.748704,20.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0-3.4641016 2"/>
+<path transform="matrix(1,0,0,1,62.5,34.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0H-4"/>
+<path transform="matrix(1,0,0,1,58.748704,48.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0-3.4641016-2"/>
+<path transform="matrix(1,0,0,1,48.5,58.74872)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0-2-3.4641016"/>
+<path transform="matrix(1,0,0,1,34.5,62.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0V-4"/>
+<path transform="matrix(1,0,0,1,20.5,58.74872)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0 2-3.4641016"/>
+<path transform="matrix(1,0,0,1,10.251282,48.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0 3.4641016-2"/>
+<path transform="matrix(1,0,0,1,6.5,34.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0H4"/>
+<path transform="matrix(1,0,0,1,10.251282,20.5)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0 3.4641016 2"/>
+<path transform="matrix(1,0,0,1,20.5,10.251282)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#5b6677" d="M0 0 2 3.4641016"/>
+<path transform="matrix(1,0,0,1,34.5,34.5)" stroke-width="1.8" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#1f478f" d="M0 0V-22"/>
+<path transform="matrix(1,0,0,1,34.5,34.5)" stroke-width="2.6" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#e8322f" d="M0 0H-15"/>
+<path transform="matrix(1,0,0,1,32.300004,32.299989)" d="M0 2.2C0 .9860752 .9860752 0 2.2 0 3.4139248 0 4.4 .9860752 4.4 2.2 4.4 3.4139248 3.4139248 4.4 2.2 4.4 .9860752 4.4 0 3.4139248 0 2.2" fill="#22304f"/>
+<path transform="matrix(1,0,0,1,167.45275,-481.3822)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#c9d5ea" d="M0 0 .00000000000004487657 732.89"/>
+</g>
+</g>
+</svg>

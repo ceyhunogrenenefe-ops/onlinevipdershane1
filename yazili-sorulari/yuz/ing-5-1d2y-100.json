@@ -1,0 +1,189 @@
+{
+ "cevap": "ing-5-1d2y-100",
+ "konular": [
+  {
+   "bas": 1,
+   "ad": "School Life: okuma",
+   "hatirla": "<strong>Hatırla:</strong> Konu soruluyorsa metne <strong>hızlıca</strong> göz at. Ayrıntı soruluyorsa soru sözcüğüne bak: <strong>who</strong> kişi, <strong>where</strong> yer, <strong>when</strong> zaman, <strong>why</strong> neden.<br><strong>Örnek:</strong> “Where is the lab?” → metinde <em>lab</em> sözcüğünü bul, yanındaki yeri yaz: <em>on the second floor</em>.<br><strong>Dikkat:</strong> He, she, they gibi sözcüklerin kimi anlattığını <strong>önceki cümleden</strong> bul."
+  },
+  {
+   "bas": 17,
+   "ad": "School Life: sözcük, dil bilgisi",
+   "hatirla": "<strong>Hatırla:</strong> I <strong>am</strong>; he, she, it <strong>is</strong>; we, you, they <strong>are</strong>. <strong>Can’t</strong> ve <strong>mustn’t</strong> yasak bildirir, ardından <strong>yalın fiil</strong> gelir. Do you like + <strong>-ing</strong>?<br><strong>Örnek:</strong> <em>You mustn’t shout here.</em> (Burada bağırmamalısın.) <em>Do you like dancing?</em><br><strong>Dikkat: Who</strong> kişiyi, <strong>what</strong> şeyi sorar. Ülke adları büyük harfle başlar."
+  },
+  {
+   "bas": 30,
+   "ad": "Classroom Life: okuma",
+   "hatirla": "<strong>Hatırla:</strong> Ders programında önce <strong>günü</strong>, sonra <strong>saati</strong> bul. Before <strong>önce</strong>, after <strong>sonra</strong> demektir. <strong>How many</strong> sayı, <strong>what time</strong> saat sorar.<br><strong>Örnek:</strong> Ders 9.00’da başlıyor ve 40 dakika sürüyorsa <em>It finishes at 9.40.</em><br><strong>Dikkat:</strong> Metinde iki gün ya da iki yer varsa ikisini de çiz, sonra hangisinin sorulduğuna karar ver."
+  },
+  {
+   "bas": 49,
+   "ad": "Classroom Life: sözcük, dil bilgisi",
+   "hatirla": "<strong>Hatırla:</strong> Tekil: <strong>There is</strong>, çoğul: <strong>There are</strong>. Saat: <strong>past</strong> geçiyor, <strong>to</strong> var. Fiilden sonra: me, you, him, her, it, us, them.<br><strong>Örnek:</strong> 7.15 <em>quarter past seven</em> 7.45 <em>quarter to eight Help her, please.</em><br><strong>Dikkat: Borrow</strong> ödünç almak, <strong>lend</strong> ödünç vermektir."
+  },
+  {
+   "bas": 62,
+   "ad": "Personal Life: okuma",
+   "hatirla": "<strong>Hatırla:</strong> Kişi anlatan metinde <strong>boy, saç, giysi</strong> ve <strong>günlük işleri</strong> ayrı ayrı işaretle. Sıklık: never 0, <strong>rarely</strong>, <strong>sometimes</strong>, always her zaman.<br><strong>Örnek:</strong> <em>She rarely goes out.</em> → Nadiren dışarı çıkar, yani çoğunlukla evdedir.<br><strong>Dikkat: Both</strong> “ikisi de” demektir. Bu bilgi iki kişiyi birbirinden ayırmaz."
+  },
+  {
+   "bas": 74,
+   "ad": "Personal Life: sözcük, dil bilgisi",
+   "hatirla": "<strong>Hatırla:</strong> He, she, it ile fiil <strong>-s</strong> alır: plays, goes. Sıklık sözcüğü <strong>fiilden önce</strong> gelir. I → my, he → <strong>his</strong>, she → <strong>her</strong>, we → our.<br><strong>Örnek:</strong> <em>He always plays chess. He plays chess, doesn’t he?</em><br><strong>Dikkat:</strong> Does ve doesn’t varsa fiilde -s olmaz: <em>She doesn’t play.</em>"
+  },
+  {
+   "bas": 87,
+   "ad": "Writing: yazma",
+   "hatirla": "<strong>Hatırla:</strong> Verilen <strong>her bilgiyi bir cümleye</strong> çevir. Sıra: <strong>kişi + fiil + diğerleri</strong>. Bitirince büyük harf, fiil ve noktayı denetle.<br><strong>Örnek:</strong> Club: film club → <em>I am in the film club.</em> Hair: long → <em>She has got long hair.</em><br><strong>Dikkat:</strong> Yalnızca sözcük yazmak yetmez. Her cümlede bir <strong>fiil</strong> olmalı."
+  }
+ ],
+ "metinler": [
+  {
+   "ilk": 1,
+   "son": 3,
+   "html": "<div class=\"ok\"><b class=\"kb\">Welcome to our school!</b><p>Lale Secondary School has got three floors. The canteen and the library are on the first floor. The science lab is on the second floor. The conference hall is on the third floor, and it is very big. The sports field is behind the school. Mrs Akın is our school secretary. Her office is next to the library.</p></div>"
+  },
+  {
+   "ilk": 4,
+   "son": 6,
+   "html": "<div class=\"ok\"><b class=\"kb\">Club news</b><p>The chess club starts at three o’clock on Monday. The music club wants new singers. The film club watches a film every Friday in the conference hall. Come and bring a friend!</p></div>"
+  },
+  {
+   "ilk": 10,
+   "son": 12,
+   "html": "<div class=\"ok\"><b class=\"kb\">A special day</b><p>Today is 29 October, Republic Day. There are red and white flags at the school gate. The folk dance club is on the sports field at ten o’clock. The drama club is in the conference hall at eleven o’clock. The art club’s pictures are on the notice board. Our parents are here, too. We sing the national anthem together.</p></div>"
+  },
+  {
+   "ilk": 30,
+   "son": 32,
+   "html": "<div class=\"ok\"><b class=\"kb\">Nehir’s Thursday</b><table><tr><th>9.00</th><th>9.50</th><th>10.40</th><th>11.30</th><th>12.10</th></tr><tr><td>Science</td><td>Science</td><td>Art</td><td>P.E.</td><td>lunch</td></tr></table></div>"
+  },
+  {
+   "ilk": 33,
+   "son": 35,
+   "html": "<div class=\"ok\"><b class=\"kb\">Our classroom</b><p>Our classroom is big and clean. There is a colourful poster on the wall. The dictionaries are on the bookshelf. There are fifty books there, too. The rubbish bin is behind the door. We hang our coats next to the door. My pencil case is blue, and it is always on my desk.</p></div>"
+  },
+  {
+   "ilk": 36,
+   "son": 37,
+   "html": "<div class=\"ok\"><b class=\"kb\">Two messages</b><p><strong>Berk:</strong> Hi, Ozan! I am at home today. I don’t feel all right. Can you lend me your Social Studies notebook?<br><strong>Ozan:</strong> Sure! We have got Social Studies on Friday. Let’s meet at the school gate at quarter past eight. Bring your dictionary, too.</p></div>"
+  },
+  {
+   "ilk": 41,
+   "son": 43,
+   "html": "<div class=\"ok\"><b class=\"kb\">My new friend</b><p>There is a new student in our class. Her name is Aylin, and she is from Kazakhstan. She sits next to me. She hasn’t got a dictionary, so I lend her my dictionary. She doesn’t know the classroom rules. I tell her: “Raise your hand, speak quietly and don’t be late.” We both love Music. We have got it on Tuesday and Friday.</p></div>"
+  },
+  {
+   "ilk": 62,
+   "son": 64,
+   "html": "<div class=\"ok\"><b class=\"kb\">……………………………</b><p>This is my cousin, Toprak. He is twelve years old. He is tall and thin. He has got short, curly hair and brown eyes. He always wears a red cap and comfortable shoes. He loves travelling.</p></div>"
+  },
+  {
+   "ilk": 68,
+   "son": 69,
+   "html": "<div class=\"ok\"><b class=\"kb\">Asya’s evenings</b><p>Asya does her homework first. Then she helps her father in the kitchen. She sometimes draws pictures, but she rarely watches TV. She goes to bed at half past nine. On Saturday she goes to bed late because her family watches a film together.</p></div>"
+  }
+ ],
+ "sorular": [
+  "<p>Read the text quickly. What is it about? Write a few words.</p>",
+  "<p>Where is the conference hall?</p>",
+  "<p>You want to talk to the school secretary. Which place is next to her office?</p>",
+  "<p>Write the names of the three clubs in the text.</p>",
+  "<p>When and where does the film club watch a film?</p>",
+  "<p>Deniz loves singing. Which club is good for her? Write the words that help you.</p>",
+  "<p>Read the text and answer the questions.</p><div class=\"ok\"><b class=\"kb\">Yuna in Bursa</b><p>Hello! I am Yuna from South Korea. I am eleven. I am a new student at Gonca Secondary School in Bursa. My best friend here is Duru. She is in the art club, but I am in the technology club. My favourite place is the IT lab because I love computers. Our club teacher, Mr Yalın, is very friendly. He says “Be on time!” every day.</p></div><ol><li>Where is Yuna from? <small>(2 puan)</small></li><li>Which club is Duru in? <small>(3 puan)</small></li><li>Why does Yuna like the IT lab? <small>(3 puan)</small></li><li>What does Mr Yalın say every day? <small>(2 puan)</small></li></ol>",
+  "<p>Read the signs quickly.</p><div class=\"ok\"><b class=\"kb\">Sign 1</b><p>Quiet, please! You can’t eat or shout here. You can borrow two books for a week.</p></div><div class=\"ok\"><b class=\"kb\">Sign 2</b><p>Always wear your gloves and glasses. You mustn’t touch the bottles. Do the experiment with your teacher.</p></div><div class=\"ok\"><b class=\"kb\">Sign 3</b><p>Wash your hands first. Then take your lunch and sit down. Please clean your table after lunch.</p></div><ol><li>Write the school place for each sign. <small>(6 puan)</small></li><li>How many books can you borrow? <small>(2 puan)</small></li><li>What do you do before lunch? <small>(2 puan)</small></li></ol>",
+  "<p>Read the messages and complete the table.</p><div class=\"ok\"><b class=\"kb\">Our friends around the world</b><p><strong>Luca:</strong> My home is in Rome, Italy. I am in the folk dance club. I don’t like football.<br><strong>Sofia:</strong> I am from Spain. We play chess in our club every Tuesday.<br><strong>Kenji:</strong> My school is in Tokyo, Japan. We clean our classroom every day. I sing in the music club.</p></div><table><tr><th>Name</th><th>Country</th><th>Club</th></tr><tr><td>Luca</td><td></td><td></td></tr><tr><td>Sofia</td><td></td><td></td></tr><tr><td>Kenji</td><td></td><td></td></tr></table><ol><li>Complete the table. <small>(6 puan)</small></li><li>Does Luca like football? <small>(2 puan)</small></li><li>What do the students do every day in Kenji’s school? <small>(2 puan)</small></li></ol>",
+  "<p>Write the time and the place for the folk dance club and the drama club.</p>",
+  "<p>What can the parents see on the notice board?</p>",
+  "<p>Is this an ordinary school day? Write two clues from the text.</p>",
+  "<p>Read the letter quickly.</p><div class=\"ok\"><b class=\"kb\">Dear parents,</b><p>Our environment club meets on Wednesday. There are twenty students in the club. They water the flowers in the school garden and collect old batteries. This month they want to make a small garden near the canteen. They need gloves, water bottles and flowers. Can you help us? Please call Mr Öz, the school secretary.</p></div><ol><li>Who is the letter to? <small>(2 puan)</small></li><li>Write two things the club needs. <small>(4 puan)</small></li><li>Who can you call? <small>(2 puan)</small></li><li>What does the club want to make? <small>(2 puan)</small></li></ol>",
+  "<p>Read the text and look at the plan.</p><div class=\"ok\"><b class=\"kb\">Our floor</b><p>There are four rooms on our floor. Room 1 is the library. The canteen is next to the library. The art room is between the canteen and the lab.</p></div><img src=\"{S}/ing-5-1d2y-100-14.svg\" alt=\"Four rooms side by side: Room 1, Room 2, Room 3, Room 4\" width=\"236\" height=\"48\" loading=\"lazy\"><ol><li>Write the names of Rooms 2, 3 and 4. <small>(6 puan)</small></li><li>Efe is in Room 3. He is hungry. Which room is good for him? <small>(2 puan)</small></li><li>What can you do in Room 1? <small>(2 puan)</small></li></ol>",
+  "<p>Read the two texts and compare the schools.</p><div class=\"ok\"><b class=\"kb\">Ela</b><p>My school is in İzmir, Türkiye. We wear a blue uniform. The lessons start at half past eight. There are ten clubs. I am in the ballet club. We can’t use our phones at school.</p></div><div class=\"ok\"><b class=\"kb\">Oliver</b><p>My school is in London, in the UK. We wear a green uniform. The lessons start at nine o’clock. There are six clubs. I am in the drama club. Phones? No, we can’t use them!</p></div><ol><li>Write two things that are the same. <small>(4 puan)</small></li><li>Write two things that are different. <small>(4 puan)</small></li><li>Which country is Oliver’s school in? <small>(2 puan)</small></li></ol>",
+  "<p>Read the text. Kaan’s sentences are wrong. Write the correct sentences.</p><div class=\"ok\"><b class=\"kb\">Our school team</b><p>Mr Tunç teaches P.E. at our school. He helps the basketball team, too. The players meet on the sports field on Tuesday and Thursday. On rainy days they can’t play there, so they go to the conference hall and watch basketball films.</p></div><ol><li>Kaan: “Mr Tunç is a Maths teacher.” <small>(3 puan)</small></li><li>Kaan: “The team meets on Wednesday.” <small>(3 puan)</small></li><li>Kaan: “On rainy days the team plays on the sports field.” <small>(4 puan)</small></li></ol>",
+  "<p>Read the clues. Write the places and things at school.<br>1. We go into the school here.<br>2. We watch the school show in this big hall.<br>3. We read the school news on it.</p>",
+  "<p>Write the countries.<br>Ankara is in Türkiye. Beijing is in …………… . Moscow is in …………… . Baku is in …………… .</p>",
+  "<p>Complete with the correct form of “be”.<br>I …………… in the sports club. My friends …………… in the film club. Our coach …………… very funny.</p>",
+  "<p>Write “a” or “an”.<br>…………… environment club  …………… uniform<br>…………… assistant  …………… gate</p>",
+  "<p>Write one question word in each gap.<br>– …………… is your favourite club? – The science club.<br>– …………… is your art teacher? – Mrs Işık.</p>",
+  "<p>Write the club for each activity.<br>1. We make robots and use computers.<br>2. We draw and paint.<br>3. We solve number problems.</p>",
+  "<p>Look at the notes on the wall.</p><table><tr><th>The lab</th><th>The library</th><th>The corridor</th></tr><tr><td>No food!</td><td>No phones!</td><td>No running!</td></tr></table><ol><li>Write three rules. Use “mustn’t” or “can’t”. <small>(6 puan)</small></li><li>Write one rule for the canteen. Start with “Please”. <small>(4 puan)</small></li></ol>",
+  "<p>Put the words in the correct order.<br>1. like / you / taking / Do / photos / ?<br>2. fight / mustn’t / at school / You / .</p>",
+  "<p>Complete the conversation.</p><div class=\"ok\"><b class=\"kb\">Hello!</b><p><strong>Leo:</strong> Hi! I’m Leo. <strong>(1)</strong> …………… is your name?<br><strong>Selin:</strong> My name is Selin. <strong>(2)</strong> …………… you a new student?<br><strong>Leo:</strong> Yes, I am. I’m from Argentina. This is my sister, Ana. <strong>(3)</strong> …………… is in the chess club.<br><strong>Selin:</strong> Great! Do you like <strong>(4)</strong> …………… (play) chess, too?<br><strong>Leo:</strong> No, I <strong>(5)</strong> …………… . I like swimming.</p></div><ol><li>Write one word in each gap. <small>(5 puan)</small></li><li>Is Leo from Brazil? Write a short answer. <small>(2 puan)</small></li><li>Write a question to Ana. Use “Do you like …?” <small>(3 puan)</small></li></ol>",
+  "<p>Read the clues and write the words.</p><table><tr><th>Clue</th><th>Person</th></tr><tr><td>1. She writes letters and answers the school phone.</td><td></td></tr><tr><td>2. He works with the volleyball team.</td><td></td></tr><tr><td>3. She helps the teacher in the lab.</td><td></td></tr></table><ol><li>Write the people in the table. <small>(6 puan)</small></li><li>Kerem wants to help plants and animals. Which club is good for him? <small>(2 puan)</small></li><li>Complete the country: Ottawa is in C………… . <small>(2 puan)</small></li></ol>",
+  "<p>There is one mistake in each sentence. Write the correct sentences.<br>1. You can’t running in the library.<br>2. My sister and I am in the ballet club.<br>3. Who is your favourite country?</p>",
+  "<p>Your school has got an International Day. Help the students.</p><table><tr><th>Clue</th><th>Country</th></tr><tr><td>1. The Eiffel Tower is here.</td><td></td></tr><tr><td>2. Beijing is a city in this country.</td><td></td></tr><tr><td>3. Big Ben is here.</td><td></td></tr></table><ol><li>Write the countries in the table. <small>(6 puan)</small></li><li>The dance show needs a stage and many seats. Which school place is good? <small>(2 puan)</small></li><li>They want big, colourful posters. Which club can help? <small>(2 puan)</small></li></ol>",
+  "<p>Mia is a new student at your school. Read the answers and the note.</p><table><tr><th>School rules</th></tr><tr><td>no shouting in the library · no food in the lab</td></tr></table><ol><li>Write Mia’s question: “……………………………?” – “My favourite lesson is Art.” <small>(3 puan)</small></li><li>Write Mia’s question: “……………………………?” – “Mr Er is our coach.” <small>(3 puan)</small></li><li>Write the two rules for Mia. Use full sentences. <small>(4 puan)</small></li></ol>",
+  "<p>What lessons has Nehir got on Thursday?</p>",
+  "<p>What time does the Art lesson start?</p>",
+  "<p>Which lesson is a double lesson?</p>",
+  "<p>What can you see on the wall?</p>",
+  "<p>How many books are there on the bookshelf?</p>",
+  "<p>Where do the students hang their coats?</p>",
+  "<p>What does Berk need?</p>",
+  "<p>What time do Berk and Ozan meet on Friday?</p>",
+  "<p>Read the notes quickly.</p><div class=\"ok\"><b class=\"kb\">Note 1</b><p>LOST! My new pencil case is not in my bag. It is green. There are two rubbers and a ruler in it. Please help me! Aslı, 5-C</p></div><div class=\"ok\"><b class=\"kb\">Note 2</b><p>FOUND! There is a small notebook under a desk in the IT lab. There are English words in it. Is it your notebook? Please come to Room 8.</p></div><ol><li>What is each note about? <small>(4 puan)</small></li><li>What is in Aslı’s pencil case? <small>(3 puan)</small></li><li>Where do you go for the notebook? <small>(3 puan)</small></li></ol>",
+  "<p>Read the timetable and the note.</p><table><tr><th>Day</th><th>Morning</th><th>Afternoon</th></tr><tr><td>Monday</td><td>Maths</td><td>Art</td></tr><tr><td>Tuesday</td><td>Science</td><td>Drama</td></tr><tr><td>Wednesday</td><td>Turkish</td><td>IT</td></tr><tr><td>Thursday</td><td>English</td><td>Maths</td></tr><tr><td>Friday</td><td>P.E.</td><td>Music</td></tr></table><p>The first morning lesson starts at half past nine. The first afternoon lesson starts at quarter past one. Every lesson is forty minutes.</p><ol><li>What lesson is there on Wednesday afternoon? <small>(2 puan)</small></li><li>What time does the Drama lesson start and finish? <small>(5 puan)</small></li><li>Which lesson is on two different days? <small>(3 puan)</small></li></ol>",
+  "<p>Read the text quickly.</p><div class=\"ok\"><b class=\"kb\">5-A this week</b><p>On Monday and Tuesday, Mert tidies up the bookshelf. On Wednesday, Su cleans the board after every lesson. On Thursday, Alp takes the rubbish out. On Friday, we all hang our pictures on the wall. Please help your friends!</p></div><ol><li>Write a new title for the text. <small>(4 puan)</small></li><li>Who cleans the board, and when? <small>(3 puan)</small></li><li>What do all the students do on Friday? <small>(3 puan)</small></li></ol>",
+  "<p>Why does the writer lend Aylin a dictionary?</p>",
+  "<p>Write two classroom rules from the text.</p>",
+  "<p>Today is Wednesday. When is the next Music lesson? How do you know?</p>",
+  "<p>Read the text and help Elvan.</p><div class=\"ok\"><b class=\"kb\">Elvan’s break</b><p>The break is ten minutes. Elvan wants to eat her sandwich. She needs four minutes. She wants to tidy up her desk. She needs two minutes. She wants to borrow a magazine from the library, too. She needs five minutes.</p></div><ol><li>How many minutes does Elvan need for the three things? <small>(4 puan)</small></li><li>Can she do the three things in one break? Why? <small>(3 puan)</small></li><li>Write two things she can do in one break. <small>(3 puan)</small></li></ol>",
+  "<p>Read the clues about Friday.</p><div class=\"ok\"><b class=\"kb\">Four lessons</b><p>There are four lessons on Friday. The first lesson is Maths. Art is the last lesson. The English lesson is after the Science lesson. There is a break after every lesson.</p></div><ol><li>Write the lessons in the correct order. <small>(6 puan)</small></li><li>How many breaks are there before the Art lesson? <small>(2 puan)</small></li><li>We need colour pencils for one lesson. Which lesson is it? <small>(2 puan)</small></li></ol>",
+  "<p>Read the class messages quickly.</p><div class=\"ok\"><b class=\"kb\">Message 1</b><p>There is a quiz on Thursday! Study the numbers from fifty to a hundred.</p></div><div class=\"ok\"><b class=\"kb\">Message 2</b><p>It is cold in the morning, and the wind is loud. Please don’t leave the door open.</p></div><div class=\"ok\"><b class=\"kb\">Message 3</b><p>We have got new adventure books. You can take a book on Monday and bring it back the next Monday.</p></div><ol><li>What is each message about? Write one or two words. <small>(6 puan)</small></li><li>What do the students study for the quiz? <small>(2 puan)</small></li><li>How many days can you keep a book? <small>(2 puan)</small></li></ol>",
+  "<p>Look at the classroom. The sentences are wrong. Write the correct sentences.</p><img src=\"{S}/ing-5-1d2y-100-47.svg\" alt=\"A classroom with a clock, a board, two desks, a bin and a bookcase\" width=\"244\" height=\"108\" loading=\"lazy\"><ol><li>“It is half past ten.” <small>(4 puan)</small></li><li>“There are three desks.” <small>(3 puan)</small></li><li>“The rubbish bin is on a desk.” <small>(3 puan)</small></li></ol>",
+  "<p>Read the texts quickly.</p><div class=\"ok\"><b class=\"kb\">Naz, 11</b><p>I know, many students don’t like Monday. I love it! Our first lesson is Music, and we always start the week with a song.</p></div><div class=\"ok\"><b class=\"kb\">Kuzey, 11</b><p>Thursday is great because we have got double IT. I love computers! Monday is difficult for me. Our first lesson is Maths.</p></div><ol><li>What are the texts about? <small>(3 puan)</small></li><li>Are Naz and Kuzey in the same class? How do you know? <small>(4 puan)</small></li><li>Why does Kuzey like Thursday? <small>(3 puan)</small></li></ol>",
+  "<p>What time is it? Write the times in words.</p><img src=\"{S}/ing-5-1d2y-100-49.svg\" alt=\"Three clocks: A, B and C\" width=\"244\" height=\"82\" loading=\"lazy\">",
+  "<p>Read the clues and write the classroom words.<br>1. It shows our lessons and days.<br>2. We sit on it.<br>3. We correct pencil mistakes with it.</p>",
+  "<p>Write the missing days.<br>Monday, …………… , Wednesday, …………… , Friday, …………… , Sunday</p>",
+  "<p>Write the numbers in words: 56  73  88</p>",
+  "<p>Complete with the correct form of “be”.<br>There …………… twelve posters in the corridor.<br>There …………… a new student in our class.<br>…………… there a break at ten o’clock?</p>",
+  "<p>Write one word in each gap.<br>1. This is Mr Şen. Can you help …………… ?<br>2. These are my notebooks. Please hold …………… .<br>3. I haven’t got a pen. Can you lend …………… a pen?</p>",
+  "<p>Read the clues.</p><table><tr><th>We do this</th><th>Subject</th></tr><tr><td>1. We learn about maps and our country.</td><td></td></tr><tr><td>2. We run and play volleyball.</td><td></td></tr><tr><td>3. We sing and play the guitar.</td><td></td></tr></table><ol><li>Write the school subjects in the table. <small>(6 puan)</small></li><li>Write the opposites: start × …………… , quietly × …………… <small>(4 puan)</small></li></ol>",
+  "<p>Complete the classroom sentences with a verb.</p><div class=\"ok\"><b class=\"kb\">In the classroom</b><p>1. There is paper on the floor. Let’s …………… up the classroom.<br>2. Your coat is on the floor. Please …………… it next to the door.<br>3. I have got two pens. I can …………… you a pen.</p></div><ol><li>Write one verb in each gap. <small>(6 puan)</small></li><li>Write two objects from your pencil case. <small>(2 puan)</small></li><li>How many minutes are there in an hour? Write the number in words. <small>(2 puan)</small></li></ol>",
+  "<p>Read the answers and write the questions.</p><ol><li>“……………………………………?” – “The Maths lesson starts at ten o’clock.” <small>(4 puan)</small></li><li>“……………………………………?” – “No, there isn’t a poster on the door.” <small>(3 puan)</small></li><li>Correct the sentence: “There is fifty chairs in the room.” <small>(3 puan)</small></li></ol>",
+  "<p>Put the words in the correct order.<br>1. have / We / on Friday / Drama / got / .<br>2. does / What time / finish / the film / ?</p>",
+  "<p>It is ten to nine. Beril is at the school gate. Her lesson starts at nine o’clock. She walks to the classroom in five minutes. Is she late? Write the time now in numbers, too.</p>",
+  "<p>Miss Ak’s classroom has got some problems.</p><table><tr><th>Problem</th><th>They need…</th></tr><tr><td>1. She can’t write on the board.</td><td></td></tr><tr><td>2. The books are on the floor.</td><td></td></tr><tr><td>3. The students throw paper on the floor.</td><td></td></tr></table><ol><li>Write one classroom object for each problem. <small>(6 puan)</small></li><li>Write a question. Use “borrow” and a classroom object. <small>(2 puan)</small></li><li>Today is Sunday. Which day is the next school day? <small>(2 puan)</small></li></ol>",
+  "<p>Look at the table about Class 5-B.</p><table><tr><th>posters</th><th>clock</th><th>computers</th></tr><tr><td>3</td><td>1</td><td>0</td></tr></table><ol><li>Write two sentences. Use “There is” and “There are”. <small>(4 puan)</small></li><li>Complete: “……………… any computers in the classroom?” – “No, …………………… .” <small>(4 puan)</small></li><li>Write one word for the bold words: “Please help <strong>Ali and me</strong>.” <small>(2 puan)</small></li></ol>",
+  "<p>Read the text quickly. Write a title for it.</p>",
+  "<p>Write two adjectives for Toprak’s hair.</p>",
+  "<p>What does Toprak always wear?</p>",
+  "<p>Read the message. What does Bade want?</p><div class=\"ok\"><b class=\"kb\">To: Mum</b><p>Hi, Mum! It is very cold today. My gloves are old and too small. My hands are always cold! Can we go shopping at the weekend? Love, Bade</p></div>",
+  "<p>Read the texts quickly.</p><div class=\"ok\"><b class=\"kb\">Text 1</b><p>My mornings are never slow. First I put on my uniform. Then I eat eggs and cheese with my brother. He is always hungry! We put our books in our bags and walk to school.</p></div><div class=\"ok\"><b class=\"kb\">Text 2</b><p>Our school has got a fashion show on Saturday. Ada wears a long, silver dress. Bora wears a funny hat and big sunglasses. Come and watch us!</p></div><ol><li>What is each text about? <small>(4 puan)</small></li><li>When is the fashion show? <small>(3 puan)</small></li><li>What does Bora wear? <small>(3 puan)</small></li></ol>",
+  "<p>Read the text quickly.</p><div class=\"ok\"><b class=\"kb\">Attention, please!</b><p>A little boy is in front of the toy shop. He can’t find his father. His name is Ege, and he is five years old. He has got straight, brown hair and a round face. His jacket is thick and green. Are you his father? Please come to the toy shop!</p></div><ol><li>What is the text about? <small>(3 puan)</small></li><li>Write two things about Ege’s face, hair or clothes. <small>(4 puan)</small></li><li>Where is Ege? <small>(3 puan)</small></li></ol>",
+  "<p>Asya draws pictures and watches TV. Which one does she do more? Write the words that help you.</p>",
+  "<p>Why does Asya go to bed late on Saturday?</p>",
+  "<p>Read the text and answer the questions.</p><div class=\"ok\"><b class=\"kb\">My uncle Hakan</b><p>My uncle Hakan is an adventurer. He travels to different countries every summer. He always takes a map, a hat and his old boots. He never wears new boots on a long path because they hurt his feet. In the evening he reads his map and finds a path for the next day. He sends me a postcard from every country.</p></div><ol><li>What does Hakan always take? Write three things. <small>(3 puan)</small></li><li>Why doesn’t he wear new boots on a long path? <small>(4 puan)</small></li><li>What does he do in the evening? <small>(3 puan)</small></li></ol>",
+  "<p>Read the texts quickly. Who are these people?</p><div class=\"ok\"><b class=\"kb\">Text A</b><p>I get up at five o’clock. I put on my white jacket and my white hat. I wash my hands and make bread. The bread is ready at seven o’clock. People come and buy it for breakfast.</p></div><div class=\"ok\"><b class=\"kb\">Text B</b><p>I wear shorts, a T-shirt and comfortable shoes. I run every morning. I never eat fast food. I play matches with my team on Sunday.</p></div><ol><li>Write a job for each person. <small>(4 puan)</small></li><li>Write one clue for each job. <small>(4 puan)</small></li><li>Who gets up at five o’clock: A or B? <small>(2 puan)</small></li></ol>",
+  "<p>Read the text about two sisters.</p><div class=\"ok\"><b class=\"kb\">Derin and Alya</b><p>Derin and Alya are sisters. They have got oval faces and brown eyes. Derin has got long, wavy hair, but Alya’s hair is short and straight. Derin always wears dresses. Alya never wears dresses. She loves her jeans. They both wear silver necklaces. In the evening Derin reads magazines, and Alya plays video games.</p></div><ol><li>Write two things that are the same. <small>(4 puan)</small></li><li>Write two things that are different. <small>(4 puan)</small></li><li>You see one of the sisters. She wears jeans and a necklace. Who is she? <small>(2 puan)</small></li></ol>",
+  "<p>Read the text and find the correct order.</p><div class=\"ok\"><b class=\"kb\">Umut’s morning</b><p>Umut leaves home at quarter past eight. He gets up at half past seven. He puts on his white shirt after breakfast because he doesn’t want a dirty shirt. He always brushes his teeth before he leaves home.</p></div><ol><li>Write three things Umut does before he leaves home. <small>(3 puan)</small></li><li>Why does he put on his shirt after breakfast? <small>(4 puan)</small></li><li>He gets up and leaves home. How many minutes are there between them? <small>(3 puan)</small></li></ol>",
+  "<p>Write the parts of the body.<br>1. We see with them.<br>2. We smell with it.<br>3. We kick a ball with it.</p>",
+  "<p>Write the clothes and accessories.<br>1. You wear it on your neck in winter.<br>2. You wear it with trousers. It is long and thin.<br>3. It shows the time on your arm.</p>",
+  "<p>Complete with “my, your, his, her, our” or “their”.<br>1. Ayla loves …………… new bag.<br>2. We wear …………… uniforms every day.<br>3. Mr Kurt puts on …………… hat.</p>",
+  "<p>Write the correct form of the verbs.<br>1. Pınar …………… (read) a magazine every week.<br>2. My parents …………… (go) shopping on Sunday.<br>3. My brother …………… (watch) films at the weekend.</p>",
+  "<p>Look at the pictures. Write two adjectives for each person’s hair.</p><img src=\"{S}/ing-5-1d2y-100-78.svg\" alt=\"Ali has got short curly hair; Ece has got long straight hair\" width=\"204\" height=\"80\" loading=\"lazy\">",
+  "<p>Write the plurals.<br>one foot – two ……………<br>one tooth – many ……………<br>one dress – three ……………</p>",
+  "<p>Read the situations. Write the words.</p><ol><li>It is a snowy day. Write three things you wear. <small>(3 puan)</small></li><li>It is sunny, and you are near the sea. Write three things you wear. <small>(3 puan)</small></li><li>Write a sentence about your friend’s height and a sentence about your friend’s hair. <small>(4 puan)</small></li></ol>",
+  "<p>Look at Ceren’s week.</p><table><tr><th>Activity</th><th>Days a week</th></tr><tr><td>play the piano</td><td>7</td></tr><tr><td>draw pictures</td><td>3</td></tr><tr><td>eat fast food</td><td>0</td></tr></table><p>Use “never”, “sometimes” and “always”.</p><ol><li>Write three sentences about Ceren. <small>(6 puan)</small></li><li>“Does Ceren eat fast food?” Write a short answer. <small>(2 puan)</small></li><li>Complete: “Ceren plays the piano, ………………………?” <small>(2 puan)</small></li></ol>",
+  "<p>Complete the question tags.<br>1. You like adventure books, …………… ?<br>2. Your brother wears glasses, …………… ?<br>3. They go out every Sunday, …………… ?</p>",
+  "<p>Tuna draws maps.<br>1. Make this sentence negative.<br>2. Make it a question.</p>",
+  "<p>Complete the text. The first letters can help you.</p><div class=\"ok\"><b class=\"kb\">My grandmother</b><p>My grandmother is not tall. She is <strong>s</strong>………… . Her hair is not straight. It is <strong>c</strong>………… . Her eyes are not very good, so she wears <strong>g</strong>………… . She always smiles.</p></div><ol><li>Write one word in each gap. <small>(6 puan)</small></li><li>Write the accessory: we open it on rainy days. <small>(2 puan)</small></li><li>Write the part of the body: we wear a ring on it. <small>(2 puan)</small></li></ol>",
+  "<p>There is one mistake in each sentence. Find it and write the correct sentence.</p><div class=\"ok\"><b class=\"kb\">My sister Naz</b><p>1. My sister Naz get up at seven o’clock.<br>2. She has breakfast with his family.<br>3. She watches never TV in the morning.</p></div><ol><li>Sentence 1 <small>(3 puan)</small></li><li>Sentence 2 <small>(3 puan)</small></li><li>Sentence 3 <small>(4 puan)</small></li></ol>",
+  "<p>A reporter asks you questions for the school magazine.</p><ol><li>Write the reporter’s question: “……………………………………?” – “I get up at quarter to seven.” <small>(3 puan)</small></li><li>Answer the question with a full sentence: “How often do you read a book?” <small>(3 puan)</small></li><li>Duru says: “I always wear my blue jacket.” Write this sentence about Duru. Start with “She”. <small>(4 puan)</small></li></ol>",
+  "<p>Look at the card. Write two sentences about Emir.</p><table><tr><th>Name</th><th>Country</th><th>Club</th></tr><tr><td>Emir</td><td>Azerbaijan</td><td>chess club</td></tr></table>",
+  "<p>Write two rules for the science lab. Start with “Don’t”.</p>",
+  "<p>Write two sentences about your classroom. Use “There is” and “There are”.</p>",
+  "<p>Look at the notes. Write three sentences about Ahmet.</p><table><tr><th>Height</th><th>Hair</th><th>Clothes</th></tr><tr><td>tall</td><td>short, wavy</td><td>a black jacket</td></tr></table>",
+  "<p>Your school celebrates National Sovereignty and Children’s Day. Use the notes and write an invitation.</p><table><tr><th>Notes</th><th>23 April</th></tr><tr><td>Place</td><td>the conference hall</td></tr><tr><td>Time</td><td>ten o’clock</td></tr><tr><td>Clubs</td><td>music club, folk dance club</td></tr><tr><td>Who?</td><td>students and parents</td></tr></table><ol><li>Write four sentences for the invitation. <small>(8 puan)</small></li><li>Write a title for the invitation. <small>(2 puan)</small></li></ol>",
+  "<p>Use the notes and write about Lara’s Monday.</p><table><tr><th>Notes</th><th>Monday</th></tr><tr><td>First lesson</td><td>9.00, English</td></tr><tr><td>Break</td><td>ten minutes</td></tr><tr><td>After lunch</td><td>P.E.</td></tr><tr><td>Favourite lesson</td><td>English</td></tr></table><ol><li>Write four sentences. <small>(8 puan)</small></li><li>What does Lara bring for the P.E. lesson? Write one sentence. <small>(2 puan)</small></li></ol>",
+  "<p>Use the information and write about Zafer, the adventurer.</p><table><tr><th>Notes</th><th>Zafer</th></tr><tr><td>Looks</td><td>tall, short curly hair</td></tr><tr><td>Clothes</td><td>a thick jacket, boots</td></tr><tr><td>Always</td><td>read a map</td></tr><tr><td>Never</td><td>watch TV</td></tr></table><ol><li>Write four sentences about Zafer. <small>(8 puan)</small></li><li>Write one sentence about you. Use “always” or “never”. <small>(2 puan)</small></li></ol>",
+  "<p>Your new friend Emma lives in Canada. Write an e-mail to Emma about your school. Think about: your school’s name, two places, a club, a school rule.</p><ol><li>Write at least five sentences. <small>(8 puan)</small></li><li>Write a greeting and an ending for your e-mail. <small>(2 puan)</small></li></ol>",
+  "<p>Write about your classroom. Think about: classroom objects, numbers, your seat, your favourite lesson, a classroom rule.</p><ol><li>Write at least five sentences. <small>(8 puan)</small></li><li>Write a title for your text. <small>(2 puan)</small></li></ol>",
+  "<p>Write the sentence with capital letters and correct punctuation.<br><em>on tuesday we have got english with mr kaya</em></p>",
+  "<p>Your school wants a new club. Make a plan and write about your club.</p><table><tr><th>Club</th><th>Day</th><th>Place</th><th>Activity</th></tr><tr><td></td><td></td><td></td><td></td></tr></table><ol><li>Complete the plan. <small>(4 puan)</small></li><li>Use your plan and write three sentences. <small>(4 puan)</small></li><li>Write one rule for your club. <small>(2 puan)</small></li></ol>",
+  "<p>Diego is from Mexico. He is a new student in your class. Write a note to help him.</p><ol><li>Write three classroom rules. Use “Don’t” in one rule. <small>(6 puan)</small></li><li>Write two sentences about your lessons and their days. <small>(4 puan)</small></li></ol>",
+  "<p>Complete the chart about your day. Then write about your day.</p><table><tr><th>Time</th><th>What do you do?</th></tr><tr><td>……………</td><td></td></tr><tr><td>……………</td><td></td></tr><tr><td>……………</td><td></td></tr></table><ol><li>Complete the chart: three times and three activities. <small>(3 puan)</small></li><li>Write four sentences about your day. Use “always” and “sometimes”. <small>(7 puan)</small></li></ol>",
+  "<p>Read Bilge’s words. Then write about her.</p><div class=\"ok\"><p><strong>Bilge says:</strong><br>I am short, and I have got curly hair. I get up at six o’clock. I always wear my green scarf. I don’t watch TV. I love my cat.</p></div><ol><li>Write four sentences about Bilge. Start with “Bilge” or “She”. <small>(8 puan)</small></li><li>Are you like Bilge? Write one sentence about you. <small>(2 puan)</small></li></ol>"
+ ]
+}

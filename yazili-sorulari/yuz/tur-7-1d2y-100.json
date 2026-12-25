@@ -1,0 +1,219 @@
+{
+ "cevap": "tur-7-1d2y-100",
+ "konular": [
+  {
+   "bas": 1,
+   "ad": "Söz varlığı",
+   "hatirla": "<strong>Hatırla:</strong> Bilmediğin sözcüğün anlamını <strong>önündeki ve ardındaki cümlelerden</strong> çıkar, sonra yerine koyup dene.<br><strong>Örnek:</strong> “Yol <strong>çetindi</strong>, her adımda durup dinlendik.” → çetin: <strong>zor</strong><br><strong>Dikkat:</strong> Deyim ve atasözlerini sözcük sözcük değil, bütün olarak açıkla."
+  },
+  {
+   "bas": 13,
+   "ad": "Metnin anlamı ve çıkarım",
+   "hatirla": "<strong>Hatırla:</strong> Önce <strong>metinde yazanı</strong> bul. Yazmıyorsa ipuçlarını birleştirip <strong>çıkarım</strong> yap.<br><strong>Örnek:</strong> “Mektubu dört kez okudu, cebine koydu.” → Yazan kişi onun için <strong>değerli</strong>.<br><strong>Dikkat:</strong> Çıkarımını metindeki bir söz ya da davranışla destekle. Ana fikirde kişi adı kullanma."
+  },
+  {
+   "bas": 35,
+   "ad": "Metnin yapısı ve özetleme",
+   "hatirla": "<strong>Hatırla:</strong> Hikâyede <strong>serim, düğüm, çözüm</strong>; bilgilendirici metinde <strong>giriş, gelişme, sonuç</strong> vardır. Sebep-sonuç metni “Neden, ne oldu?” sorularını cevaplar.<br><strong>Örnek:</strong> “Yağmur yağmadı, <strong>bu yüzden</strong> baraj boşaldı.” → sebep: yağmur yağmaması<br><strong>Dikkat:</strong> Özete kendi yorumunu ve küçük ayrıntıları katma."
+  },
+  {
+   "bas": 49,
+   "ad": "Düşünceyi geliştirme ve ikna",
+   "hatirla": "<strong>Hatırla:</strong> Geliştirme yolları: <strong>tanımlama, örneklendirme, karşılaştırma, benzetme, sayısal veri, tanık gösterme.</strong> İkna teknikleri: <strong>karşılıkta bulunma, tutarlılık, toplumsal kanıt, sevgi, otorite, kıtlık, karşıtlık, uzlaşma.</strong><br><strong>Örnek:</strong> “Göl, ovanın aynası gibidir.” → <strong>benzetme</strong>; “Verdiğim her sözü tuttum.” → <strong>tutarlılık</strong><br><strong>Dikkat:</strong> Tekniğin adını yazmadan önce sor: Kanıt mı sunuluyor, duyguya mı sesleniliyor?"
+  },
+  {
+   "bas": 61,
+   "ad": "Şiir ve söz sanatları",
+   "hatirla": "<strong>Hatırla:</strong> Şiirin satırı <strong>mısra</strong>, dört mısralık bölümü <strong>dörtlüktür</strong>. Mısra sonlarındaki <strong>ses benzerliği</strong> ahenk sağlar.<br><strong>Örnek:</strong> “Dağlar uykuya daldı.” → <strong>kişileştirme</strong>; “Tilki ‘Gel!’ dedi.” → <strong>konuşturma</strong><br><strong>Dikkat:</strong> Varlık söz söylüyorsa konuşturma, yalnızca insan gibi davranıyorsa kişileştirme vardır."
+  },
+  {
+   "bas": 73,
+   "ad": "Karşılaştırma ve görsel okuma",
+   "hatirla": "<strong>Hatırla:</strong> Karşılaştırmada iki şeyi <strong>aynı yönden</strong> ele al. Görselde önce <strong>ne var</strong>, sonra <strong>ne anlatıyor</strong> diye sor.<br><strong>Örnek:</strong> Tren ile otobüs: <strong>İkisi de</strong> yolcu taşır. Tren rayda, otobüs <strong>ise</strong> yolda gider.<br><strong>Dikkat:</strong> Sınıflandırırken tek bir ölçüt kullan."
+  },
+  {
+   "bas": 81,
+   "ad": "Yazma",
+   "hatirla": "<strong>Hatırla: Planla, yaz, denetle.</strong> Önce istenen türü (sebep-sonuç, ikna, karşılaştırma, hikâye, özet) belirle.<br><strong>Örnek:</strong> İkna paragrafı: <strong>öneri + gerekçe + karşı kaygıya çözüm</strong><br><strong>Dikkat:</strong> İstenen cümle sayısını say. Bitirince yazım ve noktalamayı denetle."
+  },
+  {
+   "bas": 91,
+   "ad": "Yazım ve noktalama",
+   "hatirla": "<strong>Hatırla:</strong> İkilemeler <strong>ayrı</strong>, pekiştirmeli sözcükler <strong>bitişik</strong> yazılır. <strong>Noktalı virgül</strong>, virgülden daha büyük bir ayrım gösterir.<br><strong>Örnek: yavaş yavaş</strong>, <strong>bembeyaz</strong>; “Ali elma, armut<strong>;</strong> Ela üzüm, kiraz aldı.”<br><strong>Dikkat:</strong> Düzeltme işareti anlamı değiştirebilir: “kar” yağar, “kâr” kazanılır."
+  }
+ ],
+ "metinler": [
+  {
+   "ilk": 1,
+   "son": 3,
+   "html": "<div class=\"ok\"><b class=\"kb\">Yetmişinde Kulaç</b><p>Hacer Nine yetmiş yaşında yüzme kursuna yazıldı. Önceleri suya girmeye <strong>çekiniyor</strong>, havuzun kenarında oturup gençleri izliyordu. Eğitmeni onu zorlamadı, her gün bir basamak aşağı inmesini istedi. Hacer Nine’nin <strong>azmi</strong> kursta dilden dile dolaştı; yağmur, kar demeden geldi, tek ders kaçırmadı. Üç ay sonra havuzu boydan boya geçti. Torunu şaşırınca güldü: “İnsan, <strong>ununu eleyip eleğini astığını</strong> sandığı gün yaşlanır.”</p></div>"
+  },
+  {
+   "ilk": 6,
+   "son": 8,
+   "html": "<div class=\"ok\"><b class=\"kb\">Derenin Suyu</b><p>İki köy, aynı derenin suyu yüzünden yıllardır <strong>ihtilaf</strong> içindeydi. Biri sabah tarlasını sulasa öteki akşama su bulamaz, tartışma çıkardı. Öğretmen Suna Hanım iki muhtarı okulda buluşturdu. Muhtarlar önce <strong>burnundan kıl aldırmadı</strong>; ikisi de “İlk adımı o atsın.” dedi. Suna Hanım tahtaya günleri yazdı. Akşam olduğunda <strong>mutabık kalmışlardı</strong>: Tek günler bir köyün, çift günler ötekinindi. O yaz kimse susuz kalmadı.</p></div>"
+  },
+  {
+   "ilk": 13,
+   "son": 16,
+   "html": "<div class=\"ok\"><b class=\"kb\">Savur’dan Anıtkabir’e</b><p>Aziz Sancar 1946’da Mardin’in Savur ilçesinde doğdu. İstanbul’da tıp okudu, sonra ABD’ye giderek hücreleri araştırdı. Merak ettiği soru şuydu: Bozulan DNA, hücrede nasıl onarılıyor? Cevabı yıllarca laboratuvarda aradı. 2015’te iki bilim insanıyla birlikte Nobel Kimya Ödülü’nü aldı. Ertesi yıl 19 Mayıs’ta madalyasını Anıtkabir’e armağan etti. Bu madalyaya bakan gençler, uzun bir çalışmanın sonunu değil, bir davetin başını görüyor.</p></div>"
+  },
+  {
+   "ilk": 17,
+   "son": 22,
+   "html": "<div class=\"ok\"><b class=\"kb\">Tek Sözcük</b><p>Ece, sınıf gazetesinin kapağını gece yarısına kadar çizdi, fotoğrafını Baran’a gönderdi. Baran’dan tek sözcük geldi: “Tamam…” Ece üç noktaya uzun uzun baktı. Beğenmemişti işte! Sabah Baran’ın selamını duymazdan geldi, kapağı çantasından çıkarmadı. Öğle arasında Baran yanına oturdu. Elinde çerçeveletilmiş bir çıktı vardı: Ece’nin kapağı. “Dün kardeşim ateşlendi, uzun yazamadım.” dedi. “Bunu asmadan önce sana göstermek istedim.” Ece çantasına baktı, yanakları kızardı.</p></div>"
+  },
+  {
+   "ilk": 23,
+   "son": 26,
+   "html": "<div class=\"ok\"><b class=\"kb\">Kıyıdaki Kayıklar</b><p>Millî Mücadele yıllarında İnebolu’da büyük gemilerin yanaşabileceği bir liman yoktu. Cephane getiren gemiler açıkta demirler, denizciler dalgalara aldırmadan küçük kayıklarla gemiye giderdi. Kıyıda bekleyenler sandıkları elden ele aktarırdı. Sonra sıra kağnılara gelirdi; cephane Kastamonu ve Çankırı üzerinden Ankara’ya ulaştırılırdı. Bu yol bugün İstiklal Yolu diye anılıyor. Türkiye Büyük Millet Meclisi 1924’te İnebolulu denizcilerin loncasına İstiklal Madalyası verdi. O madalyada, adı hiçbir kitapta yazmayan insanların da payı var.</p></div>"
+  },
+  {
+   "ilk": 27,
+   "son": 31,
+   "html": "<div class=\"ok\"><b class=\"kb\">Köşedeki Ev</b><p>Şoför Celal Bey, her akşam çarşı durağından yaşlı bir adamı alırdı. Adam hiç konuşmaz, köşedeki evin önünden geçerken camdan bakar, sonraki durakta inerdi. Evin ışığı yanıyorsa gülümser, yanmıyorsa şapkasını kucağına koyup susardı. Bir akşam ışık üst üste üçüncü kez yanmadı. Celal Bey durağı beklemedi, otobüsü evin önünde durdurdu. “Bu durak yeni mi?” diye sordu adam. “Yalnız bu akşamlık.” dedi Celal Bey. Az sonra pencerede ışık yandı; perdede iki gölge vardı.</p></div>"
+  },
+  {
+   "ilk": 32,
+   "son": 34,
+   "html": "<div class=\"ok\"><b class=\"kb\">Üç Saniye</b><p>Hızlı cevap, çoğu zaman iyi cevap sanılıyor. Telefonumuz titrer titremez yazıyoruz; karşımızdaki sözünü bitirmeden cümlemizi hazırlıyoruz. Oysa bahçıvan, tohumu ektiği gün toprağı eşelemez. Söz de biraz beklemek ister. Bizimle konuşan kişiye üç saniyelik bir sessizlik bırakmak, ona “Söylediğin bende yer buldu.” demektir. Kimileri “Sessizlik soğukluktur.” diyor. Bence acele verilmiş cevap daha soğuktur.</p></div>"
+  },
+  {
+   "ilk": 35,
+   "son": 38,
+   "html": "<div class=\"ok\"><b class=\"kb\">Şehir Neden Daha Sıcak?</b><p>Yaz akşamlarında şehir merkezi, çevresindeki kırlardan daha sıcak olur. Bunun başlıca sebebi, toprağın ve bitkilerin yerini asfaltla betonun almasıdır. Bu yüzeyler gündüz ısıyı emer, akşam geri verir. Ağaçların azalması yüzünden gölge de azalır, yapraklardan buharlaşan suyun serinliği kaybolur. Sonuç olarak evlerde daha çok klima çalışır, elektrik tüketimi artar. Bu nedenle kimi şehirlerde sokaklar ağaçlandırılıyor, çatılara bitki ekiliyor.</p></div>"
+  },
+  {
+   "ilk": 41,
+   "son": 44,
+   "html": "<div class=\"ok\"><b class=\"kb\">Parmak Ucundaki Harfler</b><p>Louis Braille, üç yaşında geçirdiği kaza yüzünden birkaç yıl içinde görme yetisini tümüyle yitirdi. Okulundaki kabartma harfli kitaplar ağırdı, sayıları da çok azdı. O yıllarda bir subay, karanlıkta parmakla okunabilen, on iki noktalı bir yazı geliştirmişti. Ancak bu işaretler parmak ucuna sığmıyordu. Braille nokta sayısını altıya indirdi; böylece bir harf tek dokunuşla okunabildi. Okulu bu alfabeyi o öldükten iki yıl sonra, 1854’te resmen kabul etti. Bugün asansör düğmelerinde, ilaç kutularında bu altı noktanın izine rastlarız.</p></div>"
+  },
+  {
+   "ilk": 49,
+   "son": 51,
+   "html": "<div class=\"ok\"><b class=\"kb\">Yokuş Aşağı Bisiklet</b><p>(I) Alışkanlık, sık sık yinelenen ve zamanla kendiliğinden yapılan davranıştır. (II) İyi bir alışkanlık, yokuş aşağı giden bisiklet gibidir; başta biz iteriz, sonra o bizi taşır. (III) Her gün 10 sayfa okuyan biri, bir yılda 3650 sayfa okur. (IV) Diş fırçalamak, masayı toplamak, erken yatmak da böyle kazanılır. (V) Kötü alışkanlık kolay başlar, zor bırakılır; iyi alışkanlık ise zor başlar, kolay sürer.</p></div>"
+  },
+  {
+   "ilk": 55,
+   "son": 57,
+   "html": "<div class=\"ok\"><b class=\"kb\">7-C’den Mektup</b><p>Sayın Müdürüm, geçen yıl kütüphaneyi her cuma düzenlemeye söz vermiştik; bir hafta bile aksatmadık. Bu yıl bahçedeki boş alana sebze ekmek istiyoruz. Orası şimdi çamurlu ve bomboş, baharda ise domates kokan bir bahçe olabilir. Ziraat mühendisi Nermin Hanım toprağı inceledi, “Burada sebze yetişir.” dedi. Teneffüste sulama yapmamız sizi kaygılandırıyorsa öğle arasında da sulayabiliriz.</p></div>"
+  },
+  {
+   "ilk": 61,
+   "son": 64,
+   "html": "<div class=\"ok\"><b class=\"kb\">Irmağın Öyküsü</b><p>Dağdan indim ince ince,  Değirmenin türküsüydüm,<br>Taşlar yol verdi sessizce.  Kuru tarlanın düşüydüm.<br>“Yorulma!” dedi bir söğüt,  Vardım, orası maviydi;<br>Deniz güldü ben gelince.  Ben de mavi bir öyküydüm.</p></div>"
+  },
+  {
+   "ilk": 67,
+   "son": 70,
+   "html": "<div class=\"ok\"><b class=\"kb\">Kağnı İzi</b><p>Kağnılar yürüdü yağmurda, karda,<br>Analar ıslandı, mermi ıslanmaz.<br>Bir ninni söylendi ıssız yollarda,<br>Toprak bu sesleri asla unutmaz.<br>Karanlık uzundu, umut küçük mum,<br>Sabaha dek yandı, sönmedi yine.<br>Şimdi bu ovada özgürce yurdum,<br>Selam durur eski kağnı izine.</p></div>"
+  },
+  {
+   "ilk": 74,
+   "son": 76,
+   "html": "<div class=\"ok\"><b class=\"kb\">İki Usta</b><p>Çömlekçi Naciye ile marangoz Rıza, aynı sokakta otuz yıldır çalışır. Naciye’nin dükkânı sessizdir; o, çamuru yoğururken kimseyle konuşmaz. Rıza’nın dükkânından çekiç sesi de sohbet de eksik olmaz. Naciye işi çırağına bir kez gösterir, sonra kenara çekilir. Rıza ise her adımda çırağının yanında durur, yanlışı anında düzeltir. Akşam olunca ikisi de çırağına aynı soruyu sorar: “Bugün ne öğrendin?”</p></div>"
+  }
+ ],
+ "sorular": [
+  "<p>Metne göre “azim” ne demek olabilir? Tahmininizi yazınız.</p>",
+  "<p>Metindeki “çekiniyor” sözcüğünün yerine anlamı bozmayan başka bir sözcük yazınız. Hacer Nine’nin hangi davranışı çekindiğini gösterir?</p>",
+  "<p>“Ununu elemek, eleğini asmak” deyimi metinde hangi anlamda kullanılmıştır?</p>",
+  "<p>Altı çizili sözcüklerin zıt anlamlılarını sırasıyla yazınız.</p><div class=\"ok\"><p><u>Sabırsız</u> sürücü, <u>dar</u> yolda birden <u>hızlandı</u>.</p></div>",
+  "<p>Noktalı yerlere uygun ikilemeyi yazınız.</p><p class=\"kz\"><span>bir bir</span><span>mırıl mırıl</span><span>ıvır zıvır</span></p><div class=\"ok\"><p><strong>K:</strong> Dolabın alt rafı ……………. doluydu.<br><strong>L:</strong> Annesi bebeğe ……………. ninni söyledi.<br><strong>M:</strong> Sis dağılınca tepeler ……………. göründü.</p></div>",
+  "<p>İki köy yıllardır “ihtilaf” içindedir.</p><ol><li>“İhtilaf” sözcüğünün anlamını tahmin ediniz. <small>(3 puan)</small></li><li>Tahmininizi destekleyen bir ipucunu yazınız. <small>(3 puan)</small></li><li>Sözcüğü anlamına uygun bir cümlede kullanınız. <small>(4 puan)</small></li></ol>",
+  "<p>Muhtarlar akşam “mutabık kalmıştır”.</p><ol><li>“Mutabık kalmak” ne demektir? <small>(4 puan)</small></li><li>Muhtarlar hangi konuda mutabık kalmıştır? <small>(3 puan)</small></li><li>Bu söz ile “ihtilaf” sözcüğü arasında nasıl bir anlam ilişkisi vardır? <small>(3 puan)</small></li></ol>",
+  "<p>“Burnundan kıl aldırmamak” deyiminin anlamını yazınız. Muhtarların hangi sözü bu tutumu gösteriyor?</p>",
+  "<p>“Göz” sözcüğü üç cümlede farklı anlamlardadır.</p><div class=\"ok\"><p><strong>K:</strong> Rüzgâr esince gözüme toz kaçtı.<br><strong>L:</strong> Mektuplar çekmecenin alt gözündeydi.<br><strong>M:</strong> Yaz sonunda pınarın gözü kurudu.</p></div><ol><li>Sözcüğün her cümledeki anlamını yazınız. <small>(6 puan)</small></li><li>Hangi cümlede ilk akla gelen anlamıyla kullanılmıştır? <small>(1 puan)</small></li><li>İçinde “göz” sözcüğü geçen bir deyimi cümlede kullanınız. <small>(3 puan)</small></li></ol>",
+  "<p>Zeynep her gün beş yabancı sözcük öğrenip cebindeki kâğıda yazdı. Yıl sonunda yabancı dildeki ilk hikâye kitabını bitirdi.</p><ol><li>Bu durumu anlatan bir atasözü yazınız. <small>(3 puan)</small></li><li>Atasözünün bu duruma neden uyduğunu açıklayınız. <small>(4 puan)</small></li><li>Bu atasözünü söyleyebileceğiniz başka bir olay anlatınız. <small>(3 puan)</small></li></ol>",
+  "<p>Koyu yazılmış sözcükleri inceleyiniz.</p><div class=\"ok\"><p>Kerem, eleştirileri <strong>sükûnetle</strong> dinledi; sesini yükseltmedi, kimsenin sözünü kesmedi. Oysa Tuna <strong>hiddetle</strong> ayağa kalktı, defterini masaya çarptı.</p></div><ol><li>İki sözcüğün anlamını yazınız. <small>(4 puan)</small></li><li>Bu sözcüklerin zıt anlamlı olduğunu düşündüren bağlantı sözünü bulunuz. <small>(2 puan)</small></li><li>İki sözcüğü de kullanarak bir cümle kurunuz. <small>(4 puan)</small></li></ol>",
+  "<p>“Çok sevindi.” cümlesini farklı biçimlerde anlatınız.</p><ol><li>Aynı anlamı bir deyimle anlatan bir cümle yazınız. <small>(3 puan)</small></li><li>Aynı anlamı bir benzetmeyle anlatan bir cümle yazınız. <small>(3 puan)</small></li><li>Bir gazete haberinde “Çok sevindi.” mi, deyimli cümle mi daha uygundur? Neden? <small>(4 puan)</small></li></ol>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Aziz Sancar hangi sorunun cevabını aramıştır? <small>(4 puan)</small></li><li>Nobel’i hangi yıl, hangi alanda almıştır? <small>(3 puan)</small></li><li>Madalyasını nereye armağan etmiştir? <small>(3 puan)</small></li></ol>",
+  "<p>Aziz Sancar ödülü tek başına mı almıştır? Metindeki kanıtı yazınız.</p>",
+  "<p>“Cevabı yıllarca laboratuvarda aradı.” cümlesi, Aziz Sancar’ın hangi kişilik özelliğini gösterir?</p>",
+  "<p>Son cümleye göre madalya gençleri neye davet ediyor?</p>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Ece, Baran’a neyin fotoğrafını göndermiştir? <small>(3 puan)</small></li><li>Baran neden kısa cevap yazmıştır? <small>(4 puan)</small></li><li>Baran öğle arasında yanında ne getirmiştir? <small>(3 puan)</small></li></ol>",
+  "<p>Ece, Baran’ın iletisini nasıl yorumlamıştır? Bunu gösteren cümleyi metinden yazınız.</p>",
+  "<p>Ece’nin Baran’a kırıldığını gösteren iki davranışı yazınız.</p>",
+  "<p>Metnin sonunda Ece’nin yanakları neden kızarmıştır?</p>",
+  "<p>Baran, kapağı beğendiğini hiç söylemiyor. Beğendiğini hangi davranışlarından anlıyoruz?</p>",
+  "<p>Ece ile Baran arasında bir yanlış anlama yaşanmıştır.</p><ol><li>Ece bu yanlış anlamayı nasıl önleyebilirdi? <small>(3 puan)</small></li><li>Baran nasıl bir ileti yazsaydı sorun çıkmazdı? <small>(3 puan)</small></li><li>Bu metinden çıkardığınız ana fikri yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Gemiler neden açıkta demirliyordu? <small>(4 puan)</small></li><li>Cephane gemiden Ankara’ya varana kadar hangi iki araçla taşınıyordu? <small>(4 puan)</small></li><li>Kağnılar hangi iki şehirden geçiyordu? <small>(2 puan)</small></li></ol>",
+  "<p>Sandıkların “elden ele” aktarılması, o günün insanları hakkında ne düşündürüyor?</p>",
+  "<p>Metnin son cümlesi üzerinde düşününüz.</p><ol><li>Adı kitaplarda yazmayan bu insanlar kimler olabilir? Metinden yararlanarak iki örnek veriniz. <small>(4 puan)</small></li><li>Yazar bu cümleyle okurda hangi duyguyu uyandırmak istiyor? <small>(3 puan)</small></li><li>O kıyıda siz olsaydınız hangi işi üstlenirdiniz? Nedenini metne bağlayarak yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Metinden kanıtlanabilir bir bilgi ile yazarın kişisel düşüncesini anlatan birer cümle bulup yazınız.</p>",
+  "<p>Yaşlı adamın davranışlarını düşününüz.</p><ol><li>Adam hangi durumda gülümsüyor? <small>(3 puan)</small></li><li>Işık yanmadığında ne hissediyor? <small>(3 puan)</small></li><li>Bu evde kim yaşıyor olabilir? Tahmininizi bir ipucuyla destekleyiniz. <small>(4 puan)</small></li></ol>",
+  "<p>Celal Bey’in otobüsü evin önünde durdurması onun nasıl biri olduğunu gösterir?</p>",
+  "<p>“Perdede iki gölge vardı.” cümlesinden hangi sonuç çıkar?</p>",
+  "<p>Kişilerin konuşmalarını ve metnin bütününü düşününüz.</p><ol><li>Celal Bey “Yalnız bu akşamlık.” derken aslında ne demek istiyor? <small>(4 puan)</small></li><li>Yaşlı adam bu eve daha önce neden gitmemiş olabilir? <small>(3 puan)</small></li><li>Metnin ana fikrini yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Yazar, evde kimin yaşadığını hiç söylemiyor.</p><ol><li>Bu tercih okuru nasıl etkiler? <small>(4 puan)</small></li><li>Bu bilgiyi açıkça veren bir cümle yazınız. <small>(3 puan)</small></li><li>Sizce metnin hangi hâli daha etkilidir? Neden? <small>(3 puan)</small></li></ol>",
+  "<p>Yazarın düşüncelerini belirleyiniz.</p><ol><li>Yazar bahçıvan örneğini niçin vermiştir? <small>(4 puan)</small></li><li>Savunduğu düşünceyi bir cümleyle yazınız. <small>(3 puan)</small></li><li>Yazarın katılmadığı görüş nedir? <small>(3 puan)</small></li></ol>",
+  "<p>Yazarın önerisi hangi durumda uygun olmaz? Bir örnek verip nedenini açıklayınız.</p>",
+  "<p>Metnin başlığını düşününüz.</p><ol><li>Başlık ile metin arasındaki ilişkiyi açıklayınız. <small>(3 puan)</small></li><li>Metne uygun yeni bir başlık yazınız. <small>(3 puan)</small></li><li>Yazarın önerisini uygulayan bir kişinin yaşadığı kısa bir durum anlatınız. <small>(4 puan)</small></li></ol>",
+  "<p>Bu metni internette aratacak olsanız hangi üç anahtar kelimeyi yazardınız?</p>",
+  "<p>Metindeki bilgileri sebep ve sonuç olarak belirleyiniz.</p><ol><li>Şehrin daha sıcak olmasının iki sebebini yazınız. <small>(4 puan)</small></li><li>Klimaların çok çalışmasının sonucu nedir? <small>(2 puan)</small></li><li>Sorunu azaltmak için yapılan iki işi yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Metinde sebep ya da sonuç bildiren üç söz bulup yazınız.</p>",
+  "<p>Metnin bütünü hangi soruya cevap vermektedir? Bir soru cümlesiyle yazınız.</p>",
+  "<p>Bir hikâyenin üç bölümü karışık verilmiştir. Hangisi serim, hangisi düğüm, hangisi çözüm bölümündendir?</p><div class=\"ok\"><p><strong>K:</strong> Topu geri attı; o günden sonra takımın kalecisi oldu.<br><strong>L:</strong> Kasabaya yeni taşınan Nil, okul bahçesinde tek başına oturuyordu.<br><strong>M:</strong> Ayağının dibine bir top yuvarlandı. Herkes ona bakıyordu, ne yapacağını bilemedi.</p></div>",
+  "<p>Bir hikâyenin serim bölümünü okuyan kişi, genellikle hangi üç bilgiyi öğrenir?</p>",
+  "<p>Soruları metne göre cevaplayınız.</p><ol><li>Okuldaki kabartma harfli kitapların iki sorunu nedir? <small>(4 puan)</small></li><li>On iki noktalı yazıyı parmakla okumak neden zordu? <small>(3 puan)</small></li><li>Braille bu güçlüğü nasıl gidermiştir? <small>(3 puan)</small></li></ol>",
+  "<p>Metni özetleyeceksiniz.</p><ol><li>Özette mutlaka bulunması gereken iki bilgiyi yazınız. <small>(4 puan)</small></li><li>Özete alınmayabilecek bir ayrıntı yazınız. <small>(2 puan)</small></li><li>Metni en çok iki cümleyle özetleyiniz. <small>(4 puan)</small></li></ol>",
+  "<p>“Görme engelliler” sözü metinde geçmiyor. Bu söz yine de metnin anahtar kelimelerinden biri olabilir mi? Neden?</p>",
+  "<p>Metni giriş, gelişme ve sonuç bölümlerine ayırınız.</p><ol><li>Sonuç bölümü hangi sözcükle başlar? <small>(2 puan)</small></li><li>Giriş bölümünde okura hangi bilgi verilmiştir? <small>(4 puan)</small></li><li>Sonuç bölümü, gelişme bölümüne nasıl bağlanmıştır? <small>(4 puan)</small></li></ol>",
+  "<p>Dört olayı sebep-sonuç sırasına koyunuz. Sonra ilk iki olayı “bu yüzden” sözüyle bağlayınız.</p><div class=\"ok\"><p><strong>K:</strong> Elektrikler kesildi.  <strong>L:</strong> Şiddetli bir fırtına çıktı.<br><strong>M:</strong> Dondurmalar eridi.  <strong>N:</strong> Elektrik direği devrildi.</p></div>",
+  "<p>Dört cümleden anlamlı bir paragraf oluşacaktır.</p><div class=\"ok\"><p><strong>I.</strong> Bu küçük adımlar birikir, sonunda alışkanlık kendiliğinden sürer.<br><strong>II.</strong> Yeni bir alışkanlık kazanmak isteyen çoğu kişi, işe büyük bir hedefle başlar.<br><strong>III.</strong> Oysa günde iki sayfa okumak gibi küçük bir adım, yorgun günlerde bile atılabilir.<br><strong>IV.</strong> Büyük hedef birkaç günde yorar ve bırakılır.</p></div><ol><li>Cümleleri sıralayınız. <small>(4 puan)</small></li><li>Giriş ve sonuç cümlelerinin numaralarını yazınız. <small>(2 puan)</small></li><li>Sırayı bulmanıza yardım eden iki sözü yazınız, nedenini açıklayınız. <small>(4 puan)</small></li></ol>",
+  "<p>Öğrencinin özetini inceleyiniz.</p><div class=\"ok\"><p><strong>Metin:</strong> Harun, dedesinin eski radyosunu onarmak için üç hafta uğraştı. Kabloları temizledi, yanık bir parçayı değiştirdi. Radyo çalışınca dedesi, gençliğinde sevdiği bir türküyü duydu; uzun süre konuşamadı.<br><strong>Öğrenci özeti:</strong> Eski radyolar çok güzeldir. Harun kabloları temizledi, yanık bir parçayı değiştirdi.</p></div><ol><li>Özetteki iki yanlışı açıklayınız. <small>(4 puan)</small></li><li>Metni en çok iki cümleyle siz özetleyiniz. <small>(6 puan)</small></li></ol>",
+  "<p>Düğüm bölümü olmayan bir hikâyede okur ne kaybeder? Bir örnekle açıklayınız.</p>",
+  "<p>Yazar, düşüncesini I ve II numaralı cümlelerde hangi yollarla geliştirmiştir?</p>",
+  "<p>III numaralı cümlede hangi yol kullanılmıştır? Yazar bu yolla neyi göstermek istiyor?</p>",
+  "<p>IV ve V numaralı cümleleri inceleyiniz.</p><ol><li>IV numaralı cümlede hangi yol kullanılmıştır? <small>(3 puan)</small></li><li>V numaralı cümlede hangi iki şey karşılaştırılmıştır? <small>(4 puan)</small></li><li>V’te karşılaştırma yapıldığını gösteren sözcüğü yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Bu parçada hangi düşünceyi geliştirme yolu kullanılmıştır? Nasıl anladınız?</p><div class=\"ok\"><p>Yolumuzu bilimle aydınlatmalıyız. Atatürk de “Hayatta en hakiki mürşit ilimdir.” diyerek bize bu yolu göstermiştir.</p></div>",
+  "<p>Bir kurs afişinde “Son üç gün! Yalnızca 20 kişilik yer kaldı.” yazıyor. Hangi ikna tekniği kullanılmıştır? Hangi sözlerden anladınız?</p>",
+  "<p>Üç sözde üç farklı ikna tekniği vardır.</p><div class=\"ok\"><p><strong>K:</strong> “Diş hekimleri bu fırçayı öneriyor.”<br><strong>L:</strong> “Okulumuzdaki 10 öğrenciden 9’u geri dönüşüm kutusunu kullanıyor. Ya sen?”<br><strong>M:</strong> “Geçen hafta sana notlarımı vermiştim. Bugün de sen pankart için bana yardım eder misin?”</p></div><ol><li>Her sözdeki ikna tekniğini yazınız. <small>(6 puan)</small></li><li>L’deki teknik okuru nasıl etkiler? <small>(4 puan)</small></li></ol>",
+  "<p>Mektubu inceleyiniz.</p><ol><li>Öğrencilerin isteği nedir? <small>(2 puan)</small></li><li>“Tutarlılık” tekniğinin kullanıldığı cümlede hangi kanıt var? <small>(4 puan)</small></li><li>“Karşıtlık” tekniğinde neyle ne yan yana getirilmiştir? <small>(4 puan)</small></li></ol>",
+  "<p>Nermin Hanım’ın sözünün aktarılması hangi ikna tekniğidir? Bu söz neden etkilidir?</p>",
+  "<p>Mektubun son cümlesinde hangi ikna tekniği kullanılmıştır? Açıklayınız.</p>",
+  "<p>“Düzenli uyku, öğrenmeyi kolaylaştırır.” düşüncesini üç farklı yolla geliştiriniz.</p><ol><li>Benzetme içeren bir cümle <small>(3 puan)</small></li><li>Örneklendirme içeren bir cümle <small>(3 puan)</small></li><li>Karşılaştırma içeren bir cümle <small>(4 puan)</small></li></ol>",
+  "<p>Reklamı eleştirel bir gözle okuyunuz.</p><div class=\"ok\"><p><strong>Reklam:</strong> “Hepinizin sevdiği yüzücü Deniz Yalın bu kalemi kullanıyor! Üstelik yalnız bugün yarı fiyatına!”</p></div><ol><li>Reklamdaki iki ikna tekniğini yazınız. <small>(4 puan)</small></li><li>Yüzücünün bu kalemi kullanması, kalemin iyi olduğunu kanıtlar mı? Neden? <small>(3 puan)</small></li><li>Kalemi almadan önce sorulması gereken bir soru yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Bir yazar, düşüncesini baştan sona yalnızca benzetmelerle anlatmış; hiç örnek ve sayısal veri kullanmamıştır. Bu yazının bir güçlü, bir zayıf yanını açıklayınız.</p>",
+  "<p>Şiir kaç dörtlükten, kaç mısradan oluşmaktadır?</p>",
+  "<p>İkinci dörtlükte mısra sonlarındaki ses benzerliğini kuran üç sözcüğü yazınız. Bu benzerlik şiire ne kazandırır?</p>",
+  "<p>Birinci dörtlüğü inceleyiniz.</p><ol><li>Şiirde konuşan “ben” kimdir? <small>(3 puan)</small></li><li>İnsan gibi davranan iki varlığı ve davranışlarını yazınız. <small>(4 puan)</small></li><li>İnsana özgü davranışların başka varlıklara verilmesine ne ad verilir? <small>(3 puan)</small></li></ol>",
+  "<p>Şiirde konuşturma sanatının yapıldığı mısrayı yazınız.</p>",
+  "<p>K ve L’deki söz sanatlarını yazınız.</p><div class=\"ok\"><p><strong>K:</strong> Kar, köyün üstüne pamuk gibi yağdı.<br><strong>L:</strong> Aynı gün hem ağladık hem güldük.</p></div>",
+  "<p>Dizeleri okuyunuz.</p><div class=\"ok\"><p><strong>K:</strong> Bir damla gözyaşım dereler doldurdu.<br><strong>L:</strong> Dışım yaz bahçesi, içim kara kış.<br><strong>M:</strong> Eski kapı her gelene söylenir.</p></div><ol><li>K’de abartma, M’de kişileştirme olduğunu gösteren sözleri yazınız. <small>(4 puan)</small></li><li>L’de hangi iki kavram karşıtlık oluşturuyor? <small>(2 puan)</small></li><li>K’deki abartma hangi duyguyu güçlendiriyor? <small>(4 puan)</small></li></ol>",
+  "<p>Şiirin anlamını inceleyiniz.</p><ol><li>Şiir hangi dönemi anlatmaktadır? <small>(2 puan)</small></li><li>“Analar ıslandı, mermi ıslanmaz.” mısrasında annelerin hangi davranışı anlatılıyor? <small>(5 puan)</small></li><li>Şiirin ana duygusu nedir? <small>(3 puan)</small></li></ol>",
+  "<p>Birinci dörtlükte hangi mısraların sonları birbirine benzemektedir? Benzer sesleri de yazınız.</p>",
+  "<p>İkinci dörtlükteki anlatımı inceleyiniz.</p><ol><li>Umut neye benzetilmiştir? <small>(2 puan)</small></li><li>Bu benzetme umut hakkında ne söylüyor? <small>(4 puan)</small></li><li>“Karanlık” sözcüğü şiirde neyi anlatıyor? <small>(4 puan)</small></li></ol>",
+  "<p>Bu cümleyi şiirin ilk dörtlüğüyle karşılaştırıp şiirin düzyazıdan ayrılan iki özelliğini yazınız.</p><div class=\"ok\"><p>O kış kağnılar, yağmur ve kar altında cephane taşıdı.</p></div>",
+  "<p>Dörtlükte iki boşluk bırakılmıştır.</p><div class=\"ok\"><p>Bir söz vardır, buz gibidir,<br>Bir söz vardır, ………………………… .<br>Kırma dostunun kalbini,<br>……………………………………… .</p></div><ol><li>İkinci mısrayı, birinciyle karşıtlık kuracak biçimde tamamlayınız. <small>(4 puan)</small></li><li>Dördüncü mısrayı, ikinci mısrayla ses benzerliği kurarak yazınız. <small>(4 puan)</small></li><li>Birinci mısradaki söz sanatının adını yazınız. <small>(2 puan)</small></li></ol>",
+  "<p>“Zaman çabuk geçiyor.” düşüncesini üç ayrı söz sanatıyla anlatınız.</p><ol><li>Kişileştirme içeren bir cümle <small>(3 puan)</small></li><li>Benzetme içeren bir cümle <small>(3 puan)</small></li><li>Abartma içeren bir cümle <small>(4 puan)</small></li></ol>",
+  "<p>Afişte basamakların üzerindeki sayılar yaşları göstermektedir.</p><img src=\"{S}/tur-7-1d2y-100-73.svg\" alt=\"“Basamak sayısı bitmez!” yazılı afişte kitaplı basamaklar: 7, 17, 37, 77\" width=\"244\" height=\"116\" loading=\"lazy\"><ol><li>Bütün basamaklarda ortak olan nesne nedir? <small>(3 puan)</small></li><li>“77” yazılı basamak neden çizilmiş olabilir? <small>(3 puan)</small></li><li>Afişin iletisini bir cümleyle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>İki ustanın ortak iki yönünü yazınız.</p>",
+  "<p>İki dükkânın ortamı arasındaki farkı “ise” sözcüğünü kullanarak yazınız.</p>",
+  "<p>Ustaların öğretme yollarını karşılaştırınız.</p><ol><li>İki ustanın öğretme yolu arasındaki farkı yazınız. <small>(4 puan)</small></li><li>Naciye’nin yolunun çırağa bir yararını yazınız. <small>(3 puan)</small></li><li>Siz hangi ustanın yanında çalışmak isterdiniz? Neden? <small>(3 puan)</small></li></ol>",
+  "<p>İki metni karşılaştırınız.</p><div class=\"ok\"><p><strong>1. metin:</strong> Telefonlar okul girişinde toplanmalı. Teneffüste herkes ekrana bakınca ne oyun kalıyor ne sohbet.<br><strong>2. metin:</strong> Telefonu yasaklamak yerine doğru kullanmayı öğretelim. Derste araştırma yaparken telefon çok işimize yarıyor.</p></div><ol><li>Metinlerin ortak konusu nedir? <small>(2 puan)</small></li><li>Her yazar neyi savunuyor? <small>(4 puan)</small></li><li>Her yazarın gerekçesini yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Grafik, Mina’nın beş haftalık okuma süresini göstermektedir.</p><img src=\"{S}/tur-7-1d2y-100-78.svg\" alt=\"Çizgi grafiği, Mina’nın günlük ortalama okuma süresi: 1. hafta 10, 2. hafta 20, 3. hafta 15, 4. hafta 30, 5. hafta 40 dakika\" width=\"248\" height=\"140\" loading=\"lazy\"><ol><li>Okuma süresi hangi haftada bir önceki haftaya göre azalmıştır? <small>(3 puan)</small></li><li>Son hafta, ilk haftadan kaç dakika fazla okumuştur? <small>(3 puan)</small></li><li>Grafikten çıkan sonucu bir cümleyle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Sözleri kullanılma amacına göre gruplayınız.</p><p class=\"kz\"><span>Kolay gelsin.</span><span>Özür dilerim.</span><span>Eline sağlık.</span><span>Geçmiş olsun.</span><span>Kusura bakma.</span><span>Teşekkür ederim.</span></p><ol><li>Sözleri üç gruba ayırıp grupları adlandırınız. <small>(6 puan)</small></li><li>“Affedersin.” sözünü hangi gruba koyarsınız? <small>(2 puan)</small></li><li>Bu sözleri farklı bir ölçüte göre gruplamak için bir ölçüt öneriniz. <small>(2 puan)</small></li></ol>",
+  "<p>Okul panosundaki afişte “Suyumuzu boşa harcamayalım!” yazıyor. Yazının altındaki resimde çocuklar, sonuna kadar açık bir musluğun altında neşeyle dans ediyor.</p><ol><li>Yazı ile resim birbirini destekliyor mu? Açıklayınız. <small>(5 puan)</small></li><li>Yazıya uygun bir resim öneriniz, nedenini yazınız. <small>(5 puan)</small></li></ol>",
+  "<p>“Az uyumak” konusunda biri <strong>çünkü</strong>, öteki <strong>bu yüzden</strong> sözüyle kurulmuş iki sebep-sonuç cümlesi yazınız.</p>",
+  "<p>Bu serim bölümüne, merak uyandıran üç cümlelik bir düğüm bölümü ekleyiniz.</p><div class=\"ok\"><p>Dağ köyünün tek postacısı İdris, o sabah çantasını açtı. En altta, üzerinde kendi adı yazan bir zarf duruyordu.</p></div>",
+  "<p>Emekli öğretmeninizi okulunuzdaki resim sergisine çağıran bir e-posta yazınız.</p><ol><li>Uygun bir hitap sözü yazınız. <small>(2 puan)</small></li><li>Serginin yerini ve zamanını bildiren, nedenini de belirttiğiniz iki üç cümlelik daveti yazınız. <small>(6 puan)</small></li><li>Uygun bir bitiriş sözü yazınız. <small>(2 puan)</small></li></ol>",
+  "<p>Mahallenizdeki parkın lambaları aylardır yanmıyor. Bu durumu sebep-sonuç ilişkisiyle anlatacaksınız.</p><ol><li>Bir sebep ve iki sonuç belirleyiniz. <small>(3 puan)</small></li><li>Bunlardan yararlanarak en az dört cümlelik bir sebep-sonuç paragrafı yazınız. <small>(7 puan)</small></li></ol>",
+  "<p>Arkadaşınızı, haftada bir gün telefonları bırakıp parkta buluşmaya ikna edeceksiniz.</p><ol><li>Kullanacağınız iki ikna tekniğini yazınız. <small>(2 puan)</small></li><li>En az beş cümlelik bir ikna paragrafı yazınız. <small>(8 puan)</small></li></ol>",
+  "<p><strong>Tek başına</strong> çalışmak ile <strong>grupla</strong> çalışmayı karşılaştıracaksınız.</p><ol><li>Bir benzerlik ve iki fark yazınız. <small>(3 puan)</small></li><li>Bunları kullanarak en az dört cümlelik bir paragraf yazınız. Son cümlede vardığınız yargıyı belirtiniz. <small>(7 puan)</small></li></ol>",
+  "<p>Metni özetleyiniz.</p><div class=\"ok\"><p>Kasabanın tek köprüsü selde yıkıldı. Karşı kıyıdaki yirmi öğrenci okula gidemedi. Öğretmenleri Alper Bey her sabah mavi sandalıyla karşıya geçti, dersi çınarın altında yaptı. Köylüler de boş durmadı; kimi tomruk taşıdı, kimi halat ördü. Bir ay sonra asma köprü hazırdı. Köprüden ilk geçen, elinde tebeşir kutusuyla Alper Bey oldu.</p></div><ol><li>Özette bulunması gereken üç önemli bilgiyi yazınız. <small>(3 puan)</small></li><li>Metni en çok üç cümleyle, kendi sözlerinizle özetleyiniz. <small>(7 puan)</small></li></ol>",
+  "<p>Millî Mücadele’de cephane taşımış bir kağnının tekerleğisiniz. Bugün bir müzedesiniz. Yaşadıklarınızı anlatan bir hikâye yazacaksınız.</p><ol><li>Hikâyenizin yerini, kişilerini ve sorununu birkaç sözcükle belirleyiniz. <small>(3 puan)</small></li><li>Serim, düğüm ve çözümü olan, en az altı cümlelik hikâyenizi yazınız. <small>(7 puan)</small></li></ol>",
+  "<p>Grup arkadaşınız Arda size bu iletiyi gönderdi.</p><div class=\"ok\"><p><strong>Arda:</strong> Yarınki sunuma gelmiyorum. Zaten fikrimi soran yok.</p></div><ol><li>Arda ne hissediyor? Bunu hangi sözünden anladınız? <small>(3 puan)</small></li><li>Arda’ya duygusunu anladığınızı gösteren, çözüm de öneren en az dört cümlelik bir cevap yazınız. <small>(7 puan)</small></li></ol>",
+  "<p>“Hata yapmak, öğrenmenin bir parçasıdır.” düşüncesini savunan bir paragraf yazacaksınız.</p><ol><li>En az beş cümlelik paragrafınızı yazınız. Benzetme, örneklendirme, karşılaştırma ve tanımlamadan en az ikisini kullanınız. <small>(8 puan)</small></li><li>Kullandığınız iki yolu ve bulundukları cümleleri belirtiniz. <small>(2 puan)</small></li></ol>",
+  "<p>İkilemelerin yazımındaki yanlışları düzelterek cümleyi yeniden yazınız.</p><div class=\"ok\"><p>Çocuklar koşa-koşa geldi, müzenin yolunu sora, sora buldu.</p></div>",
+  "<p>Her kutucuğa hangi noktalama işareti konmalıdır? Adlarını yazınız.</p><div class=\"ok\"><p><strong>K:</strong> Selin ☐ yüzmeyi, koşmayı ve resim yapmayı sever.<br><strong>L:</strong> “Ben aslında ☐ ” dedi ve sustu.<br><strong>M:</strong> Sivas ☐ Erzincan yolu kar nedeniyle kapandı.</p></div>",
+  "<p>Düzeltme işareti (^) eksik olan iki sözcüğü doğru yazınız.</p><div class=\"ok\"><p>Halam hala köyden dönmedi.<br>Rüzgar bütün gece esti.</p></div>",
+  "<p>Sözcüklerin pekiştirilmiş biçimlerini yazınız: <strong>temiz, doğru, sarı, kuru</strong></p>",
+  "<p>Cümlede büyük harf yanlışları vardır.</p><div class=\"ok\"><p>geçen pazar ılgaz dağı’ndan inip çankırı kalesi’ne çıktık.</p></div><ol><li>Cümleyi doğru biçimde yeniden yazınız. <small>(6 puan)</small></li><li>“Dağı” sözcüğünün ilk harfi neden büyük yazılır? <small>(4 puan)</small></li></ol>",
+  "<p>İki örnekte üç nokta kullanılmıştır.</p><div class=\"ok\"><p><strong>K:</strong> — Bu resmi kim yaptı?<br>— Ben…<br><strong>L:</strong> Kapı ardına kadar açıktı ve içeride…</p></div><ol><li>K’de üç nokta neden kullanılmıştır? <small>(4 puan)</small></li><li>L’de üç nokta neden kullanılmıştır? <small>(4 puan)</small></li><li>L’yi siz tamamlayınız. <small>(2 puan)</small></li></ol>",
+  "<p>Noktalı virgülün görevlerini belirleyiniz.</p><div class=\"ok\"><p><strong>K:</strong> Babam; ablamı, dedemi ve beni istasyonda bekledi.<br><strong>L:</strong> Kerem çay, simit; Ayça süt, poğaça istedi.</p></div><ol><li>K’deki görevini yazınız. <small>(3 puan)</small></li><li>L’deki görevini yazınız. <small>(3 puan)</small></li><li>L’deki görevle kullandığınız bir cümle yazınız. <small>(4 puan)</small></li></ol>",
+  "<p>Parçada altı yazım ve noktalama yanlışı vardır.</p><div class=\"ok\"><p>10 kasım sabahı Anıtkabire gittik. Yol boyunca kimse konuşmadı herkes önüne bakıyordu. Öğretmenimiz yavaş-yavaş yürüyün. dedi.</p></div><ol><li>Parçayı doğru biçimde yeniden yazınız. <small>(6 puan)</small></li><li>Düzelttiğiniz yanlışlardan ikisinin nedenini açıklayınız. <small>(4 puan)</small></li></ol>",
+  "<p>Kısa çizginin iki örnekteki kullanımını inceleyiniz.</p><div class=\"ok\"><p>Konya-Antalya yolu  1919-1922 yılları</p></div><ol><li>Kısa çizgi bu örneklere hangi anlamı katmıştır? <small>(4 puan)</small></li><li>“1919-1922 yılları” sözünü kısa çizgi kullanmadan yazınız. <small>(3 puan)</small></li><li>Kısa çizgiyi aynı görevde kullandığınız bir cümle yazınız. <small>(3 puan)</small></li></ol>",
+  "<p>Aynı soruya üç cevap verilmiştir.</p><div class=\"ok\"><p>— Yarın provaya gelecek misin?<br><strong>K:</strong> Gelirim.  <strong>L:</strong> Gelirim!  <strong>M:</strong> Gelirim…</p></div><ol><li>Her cevabın uyandırdığı anlamı yazınız. <small>(6 puan)</small></li><li>Yazılı iletişimde noktalama işaretleri neden önemlidir? Bu örnekten yararlanarak açıklayınız. <small>(4 puan)</small></li></ol>"
+ ]
+}
