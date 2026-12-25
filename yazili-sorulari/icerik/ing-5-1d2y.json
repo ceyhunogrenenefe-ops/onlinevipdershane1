@@ -1,0 +1,355 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "ENG.5.1.R2",
+   "School Life: hızlı okuma",
+   [
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "ENG.5.1.R3",
+   "School Life: dikkatli okuma",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.5.1.V1",
+   "School Life: sözcük bilgisi",
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.5.1.G1",
+   "School Life: dil bilgisi",
+   [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.5.1.W3",
+   "School Life: yönlendirmeli yazma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "ENG.5.1.W4",
+   "School Life: bireysel yazma",
+   [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.5.2.R2",
+   "Classroom Life: hızlı okuma",
+   [
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "ENG.5.2.R3",
+   "Classroom Life: dikkatli okuma",
+   [
+    1,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.5.2.V1",
+   "Classroom Life: sözcük bilgisi",
+   [
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "ENG.5.2.G1",
+   "Classroom Life: dil bilgisi",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "ENG.5.2.W3",
+   "Classroom Life: yönlendirmeli yazma",
+   [
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.5.2.W4",
+   "Classroom Life: bireysel yazma",
+   [
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.5.3.R2",
+   "Personal Life: hızlı okuma",
+   [
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.5.3.R3",
+   "Personal Life: dikkatli okuma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "ENG.5.3.V1",
+   "Personal Life: sözcük bilgisi",
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "ENG.5.3.G1",
+   "Personal Life: dil bilgisi",
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.5.3.W3",
+   "Personal Life: yönlendirmeli yazma",
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   4,
+   6,
+   8,
+   14
+  ],
+  [
+   1,
+   4,
+   8,
+   9,
+   12,
+   16
+  ],
+  [
+   2,
+   3,
+   7,
+   13,
+   14,
+   17
+  ],
+  [
+   1,
+   5,
+   7,
+   10,
+   11,
+   15,
+   16
+  ],
+  [
+   1,
+   3,
+   7,
+   8,
+   9,
+   14,
+   17,
+   18
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Am, is, are:</strong> I am, he / she / it is, we / you / they are.</li><li><strong>Can’t, mustn’t:</strong> yasak bildirir, ardından fiil yalın gelir: You mustn’t run.</li><li><strong>There is</strong> tekil, <strong>there are</strong> çoğul: There is a map. There are ten desks.</li><li><strong>Saat:</strong> half past (buçuk), quarter past (çeyrek geçiyor), quarter to (çeyrek var).</li><li><strong>He, she, it</strong> ile fiil -s alır: She always reads.</li><li><strong>Yazarken:</strong> cümle, özel ad, gün ve ülke adları büyük harfle başlar.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Arda’s school",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Where is the science lab?",
+    "Who is the basketball coach?",
+    "Can Arda wear jeans and a T-shirt on Friday? How do you know?"
+   ],
+   "cevap": [
+    "It is next to the library. <small>(3 puan; yalnız “library” yazan 1 puan alır.)</small>",
+    "Mr Kaya. <small>(3 puan)</small>",
+    "Yes, he can <small>(2 puan)</small>. On Friday students can wear their own clothes. <small>(2 puan)</small>"
+   ],
+   "hata": "c şıkkında yalnızca “Yes” yazmak. “How do you know?” metinden kanıt ister.",
+   "metin": "Read the text carefully. (Metni dikkatlice okuyunuz.)<figure class=\"okuma\"><p>Hi! I’m Arda. My school has got a big sports field and a small library. The science lab is next to the library. Mr Kaya is our PE teacher and our basketball coach. Mrs Demir is the school secretary. We wear a uniform from Monday to Thursday. On Friday we can wear our own clothes. We mustn’t shout in the library.</p></figure>"
+  },
+  {
+   "no": 4,
+   "ad": "A new friend",
+   "kod": "",
+   "puan": [
+    5,
+    3,
+    2
+   ],
+   "sik": [
+    "Complete the gaps.",
+    "Write a question with “Do you like …?” and answer it.",
+    "Write a rule for the library with “mustn’t”."
+   ],
+   "cevap": [
+    "1: am, 2: What, 3: Do, 4: She, 5: can’t / mustn’t <small>(her biri 1 puan)</small>.",
+    "Örnek: Do you like reading books? <small>(2 puan)</small> – Yes, I do. / No, I don’t. <small>(1 puan)</small>",
+    "Örnek: You mustn’t shout in the library. <small>(2 puan)</small>"
+   ],
+   "hata": "“You mustn’t to shout” yazmak. Can’t ve mustn’t sözcüklerinden sonra fiil yalın gelir.",
+   "metin": "Complete the conversation. Write one word in each gap. (Her boşluğa bir sözcük yazınız.)<figure class=\"okuma\"><p><strong>Mia:</strong> Hello! My name is Mia. I <strong>(1)</strong> ………………… from Canada.</p><p><strong>Can:</strong> Hi, Mia! I’m Can. <strong>(2)</strong> ………………… is your favourite subject?</p><p><strong>Mia:</strong> It’s Art. <strong>(3)</strong> ………………… you like painting?</p><p><strong>Can:</strong> Yes, I do. Look! This is our art teacher, Mrs Acar. <strong>(4)</strong> ………………… is very kind.</p><p><strong>Mia:</strong> Great! Can we eat in the art room?</p><p><strong>Can:</strong> No, we <strong>(5)</strong> ………………… eat here. We eat in the canteen.</p></figure>"
+  },
+  {
+   "no": 8,
+   "ad": "Zeynep’s timetable",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "What lessons has Zeynep got on Wednesday?",
+    "What time does the second lesson start? Show how you find it.",
+    "How many Maths lessons has Zeynep got?"
+   ],
+   "cevap": [
+    "Maths, Social Studies and Art <small>(her biri 1 puan)</small>.",
+    "9.00 + 40 minutes + 10 minutes = 9.50 <small>(2 puan)</small>. It starts at ten to ten. <small>(2 puan; “nine fifty” ya da 9.50 de kabul edilir.)</small>",
+    "Three <small>(3 puan)</small>."
+   ],
+   "hata": "Teneffüsü unutup 9.40 yazmak. O saatte ikinci ders başlamaz, birinci ders biter.",
+   "metin": "Look at the timetable and read the note. (Ders programını ve notu inceleyiniz.)<figure class=\"okuma\"><p><strong>Note:</strong> The first lesson starts at nine o’clock. Every lesson is forty minutes. Every break is ten minutes.</p></figure>",
+   "tablo": "<table><tr><th>Day</th><th>Lesson 1</th><th>Lesson 2</th><th>Lesson 3</th></tr><tr><td>Monday</td><td>Turkish</td><td>Maths</td><td>Music</td></tr><tr><td>Tuesday</td><td>Science</td><td>English</td><td>Maths</td></tr><tr><td>Wednesday</td><td>Maths</td><td>Social Studies</td><td>Art</td></tr></table>"
+  },
+  {
+   "no": 10,
+   "ad": "Clocks and lessons",
+   "kod": "",
+   "puan": [
+    6,
+    4
+   ],
+   "sik": [
+    "What time is it? Write the times in words.",
+    "Write the school subjects: “We learn about plants and animals in …………………… .” “We draw and paint in …………………… .”"
+   ],
+   "cevap": [
+    "A: It is half past eight. B: It is quarter past ten. C: It is quarter to two. <small>(Her biri 2 puan.)</small>",
+    "Science <small>(2 puan)</small>, Art <small>(2 puan)</small>."
+   ],
+   "hata": "C saatine “quarter to one” demek. “To” kullanınca yaklaşan saat söylenir: ikiye çeyrek var.",
+   "metin": "Look at the clocks. (Saatleri inceleyiniz.)",
+   "sekil": "<img data-svg=\"ing-5-1d2y-s10.svg\" width=\"423\" height=\"107\" alt=\"Üç saat: A’da akrep 8 ile 9 arasında, yelkovan 6’da; B’de akrep 10’u biraz geçmiş, yelkovan 3’te; C’de akrep 2’ye yakın, yelkovan 9’da\">"
+  },
+  {
+   "no": 17,
+   "ad": "How often?",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Write three sentences about Mert. Use never, sometimes and always.",
+    "Complete with “her” or “our”: “Ela loves ……… new coat.” “We love ……… school.”",
+    "Complete the question tag: “She draws pictures, …………………………?”"
+   ],
+   "cevap": [
+    "He always reads a book. He never plays video games. He sometimes goes shopping. <small>(Her biri 2 puan: sıklık sözcüğü 1, fiildeki -s takısı 1.)</small>",
+    "her <small>(1 puan)</small>, our <small>(1 puan)</small>.",
+    "doesn’t she? <small>(2 puan)</small>"
+   ],
+   "hata": "Fiile -s eklemeyi unutmak: “He always read”. He, she, it ile reads, plays, goes denir.",
+   "metin": "Look at the table about Mert. (Mert hakkındaki tabloyu inceleyiniz.)",
+   "tablo": "<table><tr><th>Activity</th><th>never</th><th>sometimes</th><th>always</th></tr><tr><td>read a book</td><td></td><td></td><td>✓</td></tr><tr><td>play video games</td><td>✓</td><td></td><td></td></tr><tr><td>go shopping</td><td></td><td>✓</td><td></td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "Borrow ile lend’i karıştırmak. Borrow ödünç almak, lend ödünç vermektir.",
+  "“Not run in the classroom” yazmak. Olumsuz emir cümlesi Don’t ile başlar.",
+  "Gün adlarını küçük harfle yazmak. İngilizcede gün adları her zaman büyük harfle başlar: Thursday.",
+  "“He is short hair” yazmak. Saç için has got, boy için is kullanılır."
+ ]
+}

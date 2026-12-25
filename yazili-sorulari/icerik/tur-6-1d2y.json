@@ -1,0 +1,418 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "T.O.6.5",
+   "Sözcüğün anlamını tahmin etme",
+   [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.O.6.6",
+   "Metinde açıkça söylenenler",
+   [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.O.6.7",
+   "Görselle iletilen anlam",
+   [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.O.6.8",
+   "Derin anlam: basit çıkarım",
+   [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.O.6.9",
+   "Derin anlam: üst düzey çıkarım",
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.O.6.10",
+   "Metin içi karşılaştırma",
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.O.6.11",
+   "Metinler arası karşılaştırma",
+   [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.O.6.12",
+   "Metindekileri sınıflandırma",
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.O.6.16",
+   "Anahtar kelimeler",
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.O.6.18",
+   "Şiirin biçim özellikleri",
+   [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.O.6.19",
+   "Düşünceyi geliştirme yolları",
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.O.6.21",
+   "Söz varlığı",
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.Y.6.7",
+   "Yaratıcı yazı",
+   [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.Y.6.9",
+   "Yazıda karşılaştırma",
+   [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.Y.6.10",
+   "Yazıda sınıflandırma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.Y.6.11",
+   "Yazılı yorum",
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.Y.6.17",
+   "Yazıda düşünceyi geliştirme",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.Y.6.21",
+   "Yazım ve noktalama",
+   [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   2,
+   6,
+   9,
+   13,
+   18
+  ],
+  [
+   1,
+   3,
+   4,
+   7,
+   10,
+   14,
+   18
+  ],
+  [
+   2,
+   4,
+   6,
+   8,
+   12,
+   13,
+   16
+  ],
+  [
+   1,
+   3,
+   5,
+   9,
+   10,
+   14,
+   15
+  ],
+  [
+   2,
+   3,
+   5,
+   7,
+   10,
+   11,
+   13,
+   18
+  ],
+  [
+   2,
+   3,
+   5,
+   8,
+   10,
+   12,
+   16,
+   17
+  ],
+  [
+   1,
+   2,
+   5,
+   6,
+   8,
+   10,
+   11,
+   17,
+   18
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Tahmin:</strong> Bilmediğin sözcüğün anlamını çevresindeki cümlelerden bul, sonra yerine koyup dene.</li><li><strong>Ana fikir:</strong> Metindeki kişilerin adı geçmeden söylenen, genel bir yargıdır.</li><li><strong>Karşılaştırma:</strong> İki varlığı aynı yönden ele al. <strong>Sınıflandırma:</strong> Tek ölçüt kullan, grupları adlandır.</li><li><strong>Hikâye yazarken:</strong> Bir sorun kur, sonunda çöz, başlık koy. Bitirince yazımı denetle.</li><li><strong>Derin anlam:</strong> Yazmayanı ipucundan çıkar, metindeki bir söz ya da davranışla kanıtla.</li><li><strong>Düşünceyi geliştirme:</strong> tanımlama, örneklendirme, karşılaştırma, benzetme, sayısal veri, tanık gösterme.</li><li><strong>Hece ölçüsü:</strong> Dizelerdeki hece sayıları eşittir. Bir dizede kaç ünlü varsa o kadar hece vardır.</li><li><strong>Yazım:</strong> Bağlaç olan “de, ki” ve soru eki “mi” ayrı; ek olan “-de, -ki” bitişik yazılır.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Beyaz kıtaya yolculuk",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "“Tedarik etmek” sözünün anlamını metinden yararlanarak tahmin ediniz.",
+    "“Metanetli” sözcüğünün anlamını yazınız. Bu anlama ulaşmanızı sağlayan ipucunu metinden gösteriniz.",
+    "“Metanetli” sözcüğünü kendi kurduğunuz bir cümlede kullanınız."
+   ],
+   "cevap": [
+    "Gerekli şeyleri bulup sağlamak, elde etmek <small>(3 puan)</small>.",
+    "Güçlüklere dayanan, dayanıklı <small>(2 puan)</small>. İpucu: Başı dönmesine, midesi bulanmasına karşın nöbetini bırakmaması <small>(2 puan)</small>.",
+    "Örnek: “Deprem günlerinde halkımız çok metanetliydi.” Anlama uygunluk <small>(2 puan)</small>, düzgün cümle <small>(1 puan)</small>."
+   ],
+   "hata": "“Metanetli” için “neşeli” yazmak. Ekin sözü duyduktan sonra gülüyor; kaptan ise onun gece boyunca gösterdiği dayanıklılığı övüyor.",
+   "metin": "<figure class=\"okuma\"><p>Gemi Antarktika’ya doğru yola çıkmadan önce ekip, gerekli her şeyi <strong>tedarik etti</strong>: Kalın giysiler dikildi, ilaçlar alındı, üç ay yetecek yiyecek depoya taşındı. Yolculuğun ilk haftası sakin geçti. Sonra dalgalar gemiyi beşik gibi sallamaya başladı. Genç araştırmacı Ekin’in başı döndü, midesi bulandı; yine de nöbetini bırakmadı. Sabah kaptan yanına geldi: “Sen <strong>metanetli</strong> bir denizci oldun.” dedi. Ekin’in yorgun yüzü güldü.</p></figure>"
+  },
+  {
+   "no": 8,
+   "ad": "Kış kapıya gelmeden",
+   "kod": "",
+   "puan": [
+    6,
+    4
+   ],
+   "sik": [
+    "Metindeki altı sebze ve meyveyi saklanma yöntemine göre üç gruba ayırıp tabloya yazınız. Grupları adlandırınız.",
+    "Aynı altı yiyeceği başka bir ölçüte göre iki gruba ayırınız. Kullandığınız ölçütü belirtiniz."
+   ],
+   "cevap": [
+    "Kurutulanlar: biber, kayısı. Turşusu kurulanlar: salatalık, lahana. Reçeli yapılanlar: çilek, erik <small>(her grup 1 puan, her grup adı 1 puan)</small>.",
+    "Örnek ölçüt: tür <small>(1 puan)</small>. Sebzeler: biber, salatalık, lahana; meyveler: kayısı, çilek, erik <small>(3 puan)</small>. “Tuzlu – tatlı” gibi, altı yiyeceği de kapsayan başka ölçütler kabul edilir."
+   ],
+   "hata": "Bir yiyeceği iki gruba birden yazmak ya da dışarıda bırakmak. Tek ölçüt kullanılırsa her yiyecek yalnızca bir gruba girer.",
+   "metin": "<figure class=\"okuma\"><p>Eylül gelince Fatma Nine’nin bahçesi şenlenir. Biberler iplere dizilip güneşe asılır, kayısılar bezlerin üstünde kurutulur. Salatalıklarla lahanalar, turşu olmak için tuzlu suya yatırılır. Çilekler şekerle ağır ağır kaynar, reçel olur; ardından aynı tencereye erikler girer. Akşam mahalle, sirke ve şeker kokar.</p></figure>",
+   "tablo": "<table><tr><th>…………</th><th>…………</th><th>…………</th></tr><tr><td></td><td></td><td></td></tr></table>"
+  },
+  {
+   "no": 10,
+   "ad": "Saçaktaki konuk",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "Şiirin ikinci dizesini hecelerine ayırınız. Şiir kaçlı hece ölçüsüyle yazılmıştır?",
+    "Bir öğrenci ilk iki dizeyi “Saçağa, gagasında bir damla suyla bir kırlangıç kondu.” diye yazmıştır. Şiirin hangi iki biçim özelliği kaybolmuştur?",
+    "Kırlangıcın nota vereceği cevabı, şiirin ölçüsüne uygun bir dizeyle yazınız."
+   ],
+   "cevap": [
+    "Ga-ga-sın-da / bir / dam-la / su <small>(2 puan)</small>. 8’li hece ölçüsü <small>(2 puan)</small>.",
+    "Dizelere bölünme <small>(2 puan)</small> ve hece ölçüsü <small>(2 puan)</small> kaybolmuştur. “Dörtlük düzeni” ya da “ahenk” cevabı da kabul edilir.",
+    "Örnek: “Döneceğim, bekle beni.” Dö-ne-ce-ğim bek-le be-ni: 8 hece. Anlama uygunluk <small>(1 puan)</small>, sekiz hece <small>(1 puan)</small>."
+   ],
+   "hata": "Dizedeki sözcükleri saymak. İkinci dizede dört sözcük, sekiz hece vardır; ölçü heceyle bulunur.",
+   "metin": "<figure class=\"okuma\"><figcaption>Kırlangıç</figcaption><p>Saçağa kondu kırlangıç,<br>Gagasında bir damla su.<br>Yuva yaptı karış karış,<br>Sardı onu yaz kokusu.</p><p>Güz gelince göç başladı,<br>Sessiz kaldı bizim saçak.<br>Yuvaya bir not bıraktım:<br>“Kapımız sana hep açık.”</p></figure>"
+  },
+  {
+   "no": 13,
+   "ad": "On dakikalık durgunluk",
+   "kod": "",
+   "puan": [
+    3,
+    7
+   ],
+   "sik": [
+    "Hikâyenizin yerini, sizden başka bir kişisini ve çözülecek sorununu kısaca yazınız.",
+    "En az altı cümlelik hikâyenizi yazınız. Hikâyenizi beklenmedik bir sonla bitiriniz."
+   ],
+   "cevap": [
+    "Yer <small>(1 puan)</small>, kişi <small>(1 puan)</small>, sorun <small>(1 puan)</small>. Örnek: nehir kıyısı; düşmek üzere olan bir bisikletli; on dakika dolmadan onu kurtarmak.",
+    "Olayların birbirine bağlanması <small>(2 puan)</small>, üç sözcüğün anlamlı kullanılması <small>(2 puan)</small>, beklenmedik son <small>(2 puan)</small>, yazım ve noktalama <small>(1 puan)</small>. Örnek: “Islığım bile havada asılı kaldı. <strong>Köprüde</strong> bir çocuk, bisikletinden düşerken donmuştu. Kıyıdan ceketime <strong>kum</strong> doldurup altına yaydım. Süre bitti, çocuk yumuşacık kuma düştü. Bana bakıp fısıldadı: ‘Geçen sefer de ben seni kurtarmıştım.’”"
+   ],
+   "hata": "Verilen sözcükleri hikâyeyle bağ kurmadan araya sıkıştırmak. Her sözcüğün olayda bir görevi olmalıdır.",
+   "metin": "<p>Bir gece yarısı şehirdeki bütün saatler durdu. İnsanlar, arabalar, hatta havadaki yapraklar olduğu yerde kaldı. Yalnızca siz hareket edebiliyorsunuz ve bu durum on dakika sürecek.</p><p>Bir hikâye yazacaksınız. Hikâyenizde şu üç sözcük mutlaka geçsin:</p><figure class=\"okuma\"><p><strong>ıslık · köprü · kum</strong></p></figure>"
+  },
+  {
+   "no": 18,
+   "ad": "Müze günlüğünü düzelt",
+   "kod": "",
+   "puan": [
+    8,
+    2
+   ],
+   "sik": [
+    "Parçadaki sekiz yanlışı düzelterek parçayı yeniden yazınız.",
+    "“Müzede kuzenim de vardı.” cümlesindeki iki “de”den hangisi ektir? Nasıl anladınız?"
+   ],
+   "cevap": [
+    "<strong>A</strong>blam <strong>A</strong>nkara <strong>Ü</strong>niversitesinde okuyor. Dün <strong>o da</strong> bizimle müzeye geldi. Görevli bize üç eser gösterdi<strong>:</strong> madalya, kılıç ve sancak. Ben “Fotoğraf çekebilir <strong>mi</strong>yiz<strong>?</strong>” diye sordum. Öyle heyecanlandım <strong>ki</strong> sesim titredi. Düzeltmeler: üç büyük harf, o da, iki nokta, çekebilir miyiz, soru işareti, heyecanlandım ki <small>(her biri 1 puan)</small>.",
+    "“Müzede” sözcüğündeki “-de” ektir <small>(1 puan)</small>. Çıkarılınca cümlenin anlamı bozulur; “kuzenim de” sözündeki “de” çıkarılınca bozulmaz <small>(1 puan)</small>."
+   ],
+   "hata": "“Ankara Üniversitesi’nde” yazmak. Kurum, kuruluş ve okul adlarına gelen ekler kesme işaretiyle ayrılmaz.",
+   "metin": "Bir öğrencinin günlüğünden alınan bu parçada yazım ve noktalama yanlışları vardır:<figure class=\"okuma\"><p>ablam ankara üniversitesinde okuyor. Dün oda bizimle müzeye geldi. Görevli bize üç eser gösterdi madalya, kılıç ve sancak. Ben “Fotoğraf çekebilirmiyiz” diye sordum. Öyle heyecanlandımki sesim titredi.</p></figure>"
+  }
+ ],
+ "hatalar": [
+  "“Sakin” sözcüğünün zıttını “sakin değil” diye yazmak. Olumsuzluk, zıt anlam demek değildir.",
+  "Paragrafta eşyaları tek tek sıralamak. Sınıflandırma yazısında önce grup, sonra o gruba girenler söylenir.",
+  "Haberi yeniden özetlemek. Yorum, haberde yazmayan düşüncenizi ve bunun nedenini içerir.",
+  "Tanık gösterirken sözün kime ait olduğunu yazmamak. Sözü söyleyen kişi belirtilmeli, söz tırnak içine alınmalıdır."
+ ]
+}

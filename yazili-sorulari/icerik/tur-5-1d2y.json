@@ -1,0 +1,384 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "T.O.5.5",
+   "Sözcüğün anlamını tahmin etme",
+   [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.O.5.6",
+   "Metinde açıkça söylenenler",
+   [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.O.5.7",
+   "Görselle iletilen anlam",
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.O.5.11",
+   "Metindekileri sınıflandırma",
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.O.5.13",
+   "Hikâye unsurları",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.O.5.15",
+   "Anahtar kelimeler",
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.O.5.17",
+   "Şiirin biçim özellikleri",
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.O.5.18",
+   "Düşünceyi geliştirme yolları",
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.O.5.19",
+   "Söz sanatları",
+   [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "T.O.5.20",
+   "Söz varlığı",
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.Y.5.5",
+   "Yaratıcı yazı",
+   [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "T.Y.5.8",
+   "Yazıda sınıflandırma",
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.Y.5.13",
+   "Doğru ve etkili cümle",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "T.Y.5.15",
+   "Bağlantı ifadeleri",
+   [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "T.Y.5.16",
+   "Yazım ve noktalama",
+   [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   5,
+   7,
+   11,
+   13,
+   14
+  ],
+  [
+   1,
+   2,
+   6,
+   7,
+   12,
+   17,
+   18
+  ],
+  [
+   1,
+   2,
+   5,
+   8,
+   9,
+   11,
+   14
+  ],
+  [
+   3,
+   6,
+   8,
+   10,
+   13,
+   17,
+   18
+  ],
+  [
+   2,
+   4,
+   5,
+   8,
+   9,
+   12,
+   14,
+   15
+  ],
+  [
+   3,
+   4,
+   6,
+   10,
+   11,
+   13,
+   15,
+   16
+  ],
+  [
+   1,
+   2,
+   4,
+   5,
+   8,
+   9,
+   12,
+   17,
+   18
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Hikâye unsurları:</strong> kişiler, yer, zaman, olay. <strong>Mısra</strong> tek satır, <strong>dörtlük</strong> dört mısradır.</li><li><strong>Söz sanatları:</strong> benzetme (gibi, kadar), kişileştirme (insan özelliği), konuşturma (söz söyletme).</li><li><strong>Düşünceyi geliştirme:</strong> tanımlama (nedir?), örneklendirme, karşılaştırma, benzetme.</li><li><strong>Metin:</strong> Önce soruyu oku, sonra metni. Cevabı metindeki bir sözle kanıtla.</li><li><strong>Anahtar kelime:</strong> Çıkarılınca metnin konusu eksik kalan sözcüktür. Örnekler anahtar kelime değildir.</li><li><strong>Bağlantı ifadeleri:</strong> ayrıca (ekleme), örneğin (örnek), önce ve sonra (zaman), ne yazık ki (duygu).</li><li><strong>Yazı yazarken:</strong> başlık koy, paragrafa ayır, bitirince yazım ve noktalamayı denetle.</li><li><strong>Yazım:</strong> Cümle ve özel ad büyük harfle başlar. Özel ada gelen ek kesmeyle ayrılır.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Bir Kitap Bir Raf",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Öğrenciler kitapları dağıtmadan önce ne yapmıştır?",
+    "Kitapların bir bölümü neden komşu köyün okuluna verilmiştir?",
+    "Köydeki öğrenciler teşekkürlerini nasıl göstermiştir?"
+   ],
+   "cevap": [
+    "Kitapları türlerine göre ayırıp etiketlemiştir <small>(3 puan; yalnızca birini yazan 2 puan alır)</small>.",
+    "Köy okulunun kütüphanesi su baskınında zarar gördüğü için <small>(4 puan)</small>.",
+    "Kendi yaptıkları kitap ayraçlarını göndererek <small>(3 puan)</small>."
+   ],
+   "hata": "Metinde olmayan bir neden yazmak: “Köyde kitap yoktu.” Yüzey anlam sorularının cevabı metinde açıkça yazar.",
+   "metin": "<figure class=\"okuma\"><p>5-C sınıfı, nisan ayında “Bir Kitap Bir Raf” adlı bir çalışma başlattı. Öğrenciler üç hafta boyunca evlerinde okudukları kitapları okula getirdi. Toplanan kitapları türlerine göre ayırıp etiketledi. Sonra kitapların bir bölümünü okul kütüphanesine, bir bölümünü komşu köyün okuluna verdi. Çünkü köy okulunun kütüphanesi su baskınında zarar görmüştü. Köydeki öğrenciler de onlara kendi yaptıkları kitap ayraçlarını yolladı.</p></figure>"
+  },
+  {
+   "no": 6,
+   "ad": "Duran saat",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "Hikâyenin kişilerini, yerini ve zamanını yazınız.",
+    "Hikâyedeki sorun nedir, nasıl çözülmüştür?",
+    "Kerem’in bir kişilik özelliğini yazınız. Bunu metindeki bir davranışıyla kanıtlayınız."
+   ],
+   "cevap": [
+    "Kişiler: Kerem, dedesi, müşteri <small>(2 puan; Kerem ve dedesi yeterlidir)</small>. Yer: saatçi dükkânı <small>(1 puan)</small>. Zaman: cumartesi öğleden sonra <small>(1 puan)</small>.",
+    "Sorun: Duvardaki saatin durması <small>(2 puan)</small>. Çözüm: Kerem’in çarkların arasındaki çiviyi cımbızla çıkarması <small>(2 puan)</small>.",
+    "Örnek: Dikkatli ya da becerikli <small>(1 puan)</small>, çünkü çiviyi cımbızla yavaşça çıkarmıştır <small>(1 puan)</small>."
+   ],
+   "hata": "Özelliği yazıp kanıt göstermemek. Kanıt, kişinin metindeki bir davranışı ya da sözüdür.",
+   "metin": "<figure class=\"okuma\"><p>Cumartesi öğleden sonra Kerem, dedesinin saatçi dükkânındaydı. Duvardaki sarkaçlı saat birden durdu. Dedesi o sırada bir müşteriyle ilgileniyordu. Kerem saatin kapağını açtı ve küçük bir çivinin çarkların arasına düştüğünü gördü. Çiviyi cımbızla yavaşça çıkardı. Sarkaç yeniden sallanmaya başladı. Dedesi arkasını dönüp güldü: “Bu dükkânın artık iki ustası var.”</p></figure>"
+  },
+  {
+   "no": 8,
+   "ad": "Tohum",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "Bu şiir kaç dörtlükten ve toplam kaç mısradan oluşmaktadır?",
+    "Bu şiirin biçim bakımından düzyazıdan ayrılan iki özelliğini yazınız.",
+    "Şiirin ikinci dörtlüğünün ilk iki mısrasını düzyazı cümlesi olarak yeniden yazınız."
+   ],
+   "cevap": [
+    "2 dörtlük <small>(2 puan)</small>, 8 mısra <small>(2 puan)</small>.",
+    "Mısralar hâlinde yazılmıştır, satırlar sayfanın sonuna kadar uzamaz <small>(2 puan)</small>. Paragraflardan değil dörtlüklerden oluşur <small>(2 puan)</small>.",
+    "Örnek: “Bir sabah filizin iki yaprak uzattığını gördüm.” <small>(2 puan)</small>"
+   ],
+   "hata": "Mısra ile dörtlüğü karıştırmak. Mısra tek satırdır; dört mısra bir dörtlük oluşturur.",
+   "metin": "<figure class=\"okuma\"><figcaption>Tohum</figcaption><p>Bir tohum attım toprağa,<br>Sabırla bekledim onu.<br>Güneş güldü, yağmur indi,<br>Uzundu kışın yolu.</p><p>Bir sabah baktım ki filiz<br>Uzatmış iki yaprak.<br>Meğer umut dediğin şey<br>Bir avuç sıcak toprak.</p></figure>"
+  },
+  {
+   "no": 10,
+   "ad": "Denizin ışığı",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "I, II ve III numaralı cümlelerde kullanılan düşünceyi geliştirme yollarını yazınız.",
+    "III numaralı cümlede neler karşılaştırılmıştır?",
+    "Metne, örneklendirme içeren bir cümle ekleyiniz."
+   ],
+   "cevap": [
+    "I: tanımlama, II: benzetme, III: karşılaştırma <small>(her biri 2 puan)</small>.",
+    "Fenerlerin eskiden yakılma biçimi ile bugünkü yanma biçimi <small>(2 puan)</small>.",
+    "Örnek: “Ahırkapı ve Şile fenerleri ülkemizdeki deniz fenerlerine örnektir.” “Örneğin, gibi, mesela” ile kurulan uygun her cümle kabul edilir <small>(2 puan)</small>."
+   ],
+   "hata": "II. cümleye tanımlama demek. Cümle fenerin ne olduğunu değil, neye benzediğini söylüyor.",
+   "metin": "<figure class=\"okuma\"><p>(I) Deniz feneri, gemilere geceleri yol gösteren ışıklı kuledir. (II) Karanlıkta yanan dev bir mum gibidir. (III) Eskiden fenerin ışığını bir bekçi yakardı, bugün ise ışıkların çoğu kendiliğinden yanıyor. Kaptanlar bu ışığa bakarak kıyının nerede olduğunu anlar.</p></figure>"
+  },
+  {
+   "no": 18,
+   "ad": "Düzeltme masası",
+   "kod": "",
+   "puan": [
+    8,
+    2
+   ],
+   "sik": [
+    "Metindeki sekiz yanlışı düzelterek metni yeniden yazınız.",
+    "“Kitaplığımızdan” sözcüğünü hecelerine ayırınız."
+   ],
+   "cevap": [
+    "<strong>G</strong>eçen cumartesi dedemle <strong>A</strong>nkara<strong>’</strong>ya gittik<strong>.</strong> Anıtkabir<strong>’</strong>de uzun süre kaldık<strong>. S</strong>en oraya hiç gittin mi<strong>?</strong> Düzeltmeler: üç büyük harf, iki kesme işareti, iki nokta, bir soru işareti <small>(her biri 1 puan)</small>.",
+    "ki-tap-lı-ğı-mız-dan <small>(2 puan; bir yanlış varsa 1 puan)</small>."
+   ],
+   "hata": "Özel ada gelen eki kesme işaretiyle ayırmayı unutmak ya da soru cümlesinin sonuna nokta koymak.",
+   "metin": "Okul gazetesine gelen bir yazıda yazım ve noktalama yanlışları vardır:<figure class=\"okuma\"><p>geçen cumartesi dedemle ankaraya gittik Anıtkabirde uzun süre kaldık sen oraya hiç gittin mi</p></figure>"
+  }
+ ],
+ "hatalar": [
+  "Grupları “birinci grup, ikinci grup” diye adlandırmak. Grup adı, içindekilerin ortak özelliğini söylemelidir.",
+  "“Bulut gürledi.” yazmak. Gürlemek insana özgü değildir; buluta ağlamak, küsmek, gülmek gibi bir insan özelliği verilmelidir.",
+  "“Gibi” geçen cümleyi kişileştirme sanmak. “Gibi” çoğunlukla benzetme kurar.",
+  "Hikâyeyi sonuca bağlamadan bitirmek. Kalemin ikna olup olmadığı mutlaka yazılmalıdır."
+ ]
+}

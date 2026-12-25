@@ -1,0 +1,238 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "MAT.6.1.5",
+   "Ondalık gösterimlerde basamak değeri",
+   [
+    1,
+    0,
+    1,
+    0,
+    2
+   ]
+  ],
+  [
+   "MAT.6.1.6",
+   "Kesir ve bölme ilişkisi: sonlu ve devirli gösterim",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.6.1.7",
+   "Kesir, ondalık ve yüzde problemleri",
+   [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "MAT.6.1.8",
+   "Uzunluk ölçme birimleri",
+   [
+    1,
+    2,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "MAT.6.5.1",
+   "Kategorik ve nicel (kesikli) veriyle çalışma",
+   [
+    2,
+    2,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "MAT.6.6.1",
+   "Deneysel olasılık",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   3,
+   5,
+   7,
+   10,
+   13,
+   14
+  ],
+  [
+   4,
+   6,
+   8,
+   11,
+   12,
+   13,
+   15
+  ],
+  [
+   2,
+   3,
+   7,
+   9,
+   11,
+   14
+  ],
+  [
+   4,
+   5,
+   8,
+   10,
+   12,
+   15,
+   16
+  ],
+  [
+   1,
+   2,
+   3,
+   6,
+   9,
+   12
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Basamaklar:</strong> virgülün sağında sırayla onda birler, yüzde birler ve binde birler vardır.</li><li><strong>Kesir bir bölmedir:</strong> pay ÷ payda. Bölme biterse gösterim sonlu, rakamlar hep tekrar ederse devirlidir.</li><li><strong>Toplama ve çıkarmada</strong> paydaları eşitle. <strong>Bölmede</strong> ikinci kesri ters çevirip çarp.</li><li><strong>Yüzde:</strong> %35, bütünün 100 eş parçasından 35’idir. Hangi bütünün yüzdesi olduğunu bul.</li><li><strong>Uzunluk:</strong> 1 km = 1000 m, 1 m = 10 dm = 100 cm = 1000 mm. İşlemden önce birimleri eşitle.</li><li><strong>Veri:</strong> ortanca için önce sırala. Tepe değer en çok görülen, açıklık en büyük ile en küçüğün farkıdır.</li><li><strong>Göreli sıklık:</strong> olayın gerçekleşme sayısı ÷ deney sayısı</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Uzun atlama çizgisi",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Kaan’ın ve Lara’nın atlayış uzunluklarını yazınız.",
+    "Mert’in atlayışı sayı doğrusunda hangi iki çizginin arasındadır? Bu çizgilerden hangisine daha yakındır?",
+    "Üç atlayışı uzundan kısaya sıralayınız. Mert’in sonucundaki 8 rakamının basamak değerini kesirle yazınız."
+   ],
+   "cevap": [
+    "Her parça 0,1 ÷ 10 = 0,01 m’dir. Kaan: 5,2 + 0,03 = 5,23 m <small>(2 puan)</small>. Lara: 5,2 + 0,08 = 5,28 m <small>(2 puan)</small>.",
+    "5,24 ile 5,25’in arasındadır <small>(2 puan)</small>. 5,25’e uzaklığı 0,002; 5,24’e uzaklığı 0,008 olduğundan 5,25’e daha yakındır <small>(1 puan)</small>.",
+    "5,28 &gt; 5,248 &gt; 5,23, yani Lara, Mert, Kaan <small>(2 puan)</small>. 8 binde birler basamağındadır: <math><mfrac><mn>8</mn><mn>1000</mn></mfrac></math> <small>(1 puan)</small>."
+   ],
+   "hata": "Basamağı çok diye 5,248’i en büyük sayı sanmak. Önce onda birler, sonra yüzde birler karşılaştırılır.",
+   "metin": "Atletizm yarışında atlayış uzunlukları metre olarak bir sayı doğrusunda gösteriliyor. 5,2 ile 5,3 arası 10 eş parçaya ayrılmıştır. K noktası Kaan’ın, L noktası Lara’nın atlayışını gösteriyor. Mert ise <strong>5,248 m</strong> atlamıştır.",
+   "sekil": "<img data-svg=\"mat-6-1d2y-s2.svg\" width=\"403\" height=\"61\" alt=\"Sayı doğrusu: 5,2 ile 5,3 arası 10 eş parçaya bölünmüş; K üçüncü, L sekizinci çizgide\">"
+  },
+  {
+   "no": 6,
+   "ad": "Bisiklet taksitle",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Bisikletin indirimli fiyatı kaç liradır?",
+    "Peşin ödenen para kaç liradır?",
+    "Bir taksit kaç liradır?"
+   ],
+   "cevap": [
+    "İndirim: 6400 × <math><mfrac><mn>15</mn><mn>100</mn></mfrac></math> = 960 TL <small>(2 puan)</small>. 6400 − 960 = 5440 TL <small>(2 puan)</small>.",
+    "5440 × <math><mfrac><mn>2</mn><mn>5</mn></mfrac></math> = 2176 TL <small>(3 puan)</small>.",
+    "Kalan: 5440 − 2176 = 3264 TL <small>(1 puan)</small>. 3264 ÷ 4 = 816 TL <small>(2 puan)</small>."
+   ],
+   "hata": "Peşinatı etiket fiyatı üzerinden hesaplamak. <math><mfrac><mn>2</mn><mn>5</mn></mfrac></math>, indirimli fiyatın kesridir.",
+   "metin": "Etiket fiyatı <strong>6400 TL</strong> olan bir bisiklete <strong>%15</strong> indirim yapılıyor. Azra’nın ailesi indirimli fiyatın <math><mfrac><mn>2</mn><mn>5</mn></mfrac></math>’sini peşin ödüyor. Kalan parayı 4 eşit taksitte ödeyecektir.",
+   "sekil": "<img data-svg=\"mat-6-1d2y-s6.svg\" width=\"193\" height=\"57\" alt=\"Fiyat etiketi: 6400 TL, yüzde 15 indirim\">"
+  },
+  {
+   "no": 8,
+   "ad": "Kalabalık sofra",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "10 kişilik çorba için kaç su bardağı mercimek ve kaç tatlı kaşığı tuz gerekir?",
+    "Evde yalnızca 3 su bardağı mercimek olsaydı bu tarifle kaç kişilik çorba yapılabilirdi?",
+    "Bir su bardağı <strong>0,2 litre</strong> su alıyor. 10 kişilik çorba için kaç litre su gerekir?"
+   ],
+   "cevap": [
+    "Miktarlar 10 ÷ 4 = 2,5 katına çıkar <small>(1 puan)</small>. Mercimek: <math><mfrac><mn>3</mn><mn>2</mn></mfrac></math> × <math><mfrac><mn>5</mn><mn>2</mn></mfrac></math> = <math><mfrac><mn>15</mn><mn>4</mn></mfrac></math> = 3<math><mfrac><mn>3</mn><mn>4</mn></mfrac></math> su bardağı <small>(2 puan)</small>. Tuz: <math><mfrac><mn>3</mn><mn>4</mn></mfrac></math> × <math><mfrac><mn>5</mn><mn>2</mn></mfrac></math> = <math><mfrac><mn>15</mn><mn>8</mn></mfrac></math> = 1<math><mfrac><mn>7</mn><mn>8</mn></mfrac></math> tatlı kaşığı <small>(1 puan)</small>.",
+    "3 ÷ <math><mfrac><mn>3</mn><mn>2</mn></mfrac></math> = 2, yani tarifin 2 katı yapılabilir <small>(2 puan)</small>. 2 × 4 = 8 kişilik <small>(1 puan)</small>.",
+    "6 × 2,5 = 15 su bardağı <small>(1 puan)</small>. 15 × 0,2 = 3 litre <small>(2 puan)</small>."
+   ],
+   "hata": "4 kişiden 10 kişiye geçerken bütün malzemelere 6 eklemek. Miktarlar aynı katla çarpılır.",
+   "metin": "Mercimek çorbasının <strong>4 kişilik</strong> tarifi tabloda verilmiştir. Doruk aynı çorbadan <strong>10 kişilik</strong> yapacaktır.",
+   "tablo": "<table><tr><th>Mercimek</th><th>Su</th><th>Tuz</th></tr><tr><td>1<math><mfrac><mn>1</mn><mn>2</mn></mfrac></math> su bardağı</td><td>6 su bardağı</td><td><math><mfrac><mn>3</mn><mn>4</mn></mfrac></math> tatlı kaşığı</td></tr></table>"
+  },
+  {
+   "no": 10,
+   "ad": "Adım sayar",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Nehir evden okula kaç adımda gider?",
+    "Nehir’in adım sayarı bir günde 4000 adım gösteriyor. Nehir o gün kaç kilometre yürümüştür?",
+    "Kardeşinin bir adımı <strong>4,8 dm</strong>’dir. Kardeşi b şıkkındaki yolu kaç adımda yürür?"
+   ],
+   "cevap": [
+    "1,5 × 1000 = 1500 m <small>(1 puan)</small>. 1500 × 100 = 150 000 cm <small>(1 puan)</small>. 150 000 ÷ 60 = 2500 adım <small>(2 puan)</small>.",
+    "4000 × 60 = 240 000 cm <small>(1 puan)</small>. 240 000 cm = 2400 m = 2,4 km <small>(2 puan)</small>.",
+    "4,8 dm = 48 cm <small>(1 puan)</small>. 240 000 ÷ 48 = 5000 adım <small>(2 puan)</small>."
+   ],
+   "hata": "Birimleri eşitlemeden 1500’ü 60’a bölmek. Yol metre, adım santimetre ile verilmiştir.",
+   "metin": "Nehir’in bir adımının uzunluğu <strong>60 cm</strong>’dir. Evi ile okulu arasındaki yol <strong>1,5 km</strong>’dir. Nehir’in bütün adımları eşit uzunluktadır."
+  },
+  {
+   "no": 13,
+   "ad": "Kütüphanenin defteri",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Verileri kök-yaprak gösterimiyle gösteriniz.",
+    "Verilerin ortancasını, tepe değerini ve açıklığını bulunuz.",
+    "Kütüphaneye bir günde ortalama kaç öğrenci gelmiştir?"
+   ],
+   "cevap": [
+    "Kök 1, yaprak 9; kök 2, yapraklar 2 7 7 7; kök 3, yapraklar 0 4 8; kök 4, yapraklar 1 2 5 <small>(4 puan; kökler 1, yapraklar 2, küçükten büyüğe sıralama 1)</small>.",
+    "11 veri sıralanınca ortadaki, yani 6. veri 30’dur; ortanca 30 <small>(1 puan)</small>. Tepe değer 27 <small>(1 puan)</small>. Açıklık: 45 − 19 = 26 <small>(1 puan)</small>.",
+    "Toplam 352’dir <small>(2 puan)</small>. 352 ÷ 11 = 32 öğrenci <small>(1 puan)</small>."
+   ],
+   "hata": "Kök-yaprak gösteriminde 27’yi bir kez yazmak. Veri üç kez geçtiği için 7 yaprağı da üç kez yazılır.",
+   "metin": "Bir okul kütüphanesine 11 gün boyunca gelen öğrenci sayıları aşağıda verilmiştir.<figure class=\"okuma\"><p><strong>34, 27, 41, 27, 19, 38, 45, 22, 30, 27, 42</strong></p></figure>"
+  }
+ ],
+ "hatalar": [
+  "Kesri sadeleştirmeden paydaya bakıp karar vermek.",
+  "Bölmeyi birkaç adım sonra bırakıp “devretmiyor” demek. Kalan yeniden 1 olunca rakamlar baştan tekrar eder.",
+  "Tam sayılı kesirleri çarparken tam kısımları ve kesirleri ayrı ayrı çarpmak. Önce bileşik kesre çevrilir.",
+  "Ortalama için 1, 2, 3, 4 ve 5’i toplayıp 5’e bölmek. Her gün sayısı, üzerindeki nokta kadar sayılır."
+ ]
+}

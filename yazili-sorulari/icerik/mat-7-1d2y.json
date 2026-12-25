@@ -1,0 +1,279 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "MAT.7.1.4",
+   "Rasyonel sayılarla problemler",
+   [
+    0,
+    1,
+    0,
+    1,
+    2
+   ]
+  ],
+  [
+   "MAT.7.4.1",
+   "Eş küplerle yapılar ve görünümleri",
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "MAT.7.4.2",
+   "Dikdörtgenler prizmasının yüzey alanı",
+   [
+    1,
+    2,
+    2,
+    0,
+    0
+   ]
+  ],
+  [
+   "MAT.7.4.3",
+   "Hacmi eş nesnelerle ölçme",
+   [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.7.4.4",
+   "Hacim bağıntısı",
+   [
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "MAT.7.4.5",
+   "Hacim ve sıvı ölçme birimleri",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.7.4.6",
+   "Yüzey alanı ve hacim problemleri",
+   [
+    2,
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "MAT.7.6.1",
+   "Nicel ve kategorik veriyle araştırma",
+   [
+    2,
+    2,
+    2,
+    1,
+    0
+   ]
+  ],
+  [
+   "MAT.7.6.2",
+   "Veriye dayalı sonuçları eleştirme",
+   [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   3,
+   4,
+   7,
+   8,
+   10,
+   11,
+   13,
+   14,
+   16
+  ],
+  [
+   1,
+   4,
+   5,
+   7,
+   9,
+   10,
+   12,
+   13,
+   15
+  ],
+  [
+   4,
+   5,
+   7,
+   8,
+   11,
+   14,
+   15
+  ],
+  [
+   2,
+   3,
+   6,
+   9,
+   10,
+   12,
+   15
+  ],
+  [
+   1,
+   2,
+   6,
+   7,
+   8,
+   11,
+   12
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Rasyonel sayılar:</strong> toplarken ve çıkarırken paydaları eşitle. Bölerken ikinci sayıyı ters çevirip çarp.</li><li><strong>Görünümler:</strong> önden ve arkadan, sağdan ve soldan görünümler birbirinin simetriğidir.</li><li><strong>Yüzey alanı:</strong> altı yüzün alanları toplamıdır: 2 × (a × b + a × c + b × c).</li><li><strong>Hacim:</strong> taban alanı × yükseklik. Ayrıtların birimi aynı olmalıdır.</li><li><strong>Birimler:</strong> 1 m³ = 1000 dm³, 1 dm³ = 1000 cm³, 1 dm³ = 1 L, 1 cm³ = 1 mL.</li><li><strong>Ortalama mutlak sapma:</strong> verilerin ortalamaya uzaklıklarının ortalamasıdır. Küçükse veriler birbirine yakındır.</li><li><strong>Grafiğe bakarken</strong> eksenin kaçtan başladığını ve verinin kimlerden toplandığını kontrol et.</li></ul>",
+ "sorular": [
+  {
+   "no": 4,
+   "ad": "Kutunun açınımı",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Kutunun üç farklı ayrıtının uzunluğunu bulunuz.",
+    "Kutunun yüzey alanını hesaplayınız.",
+    "Bu açınım, sığabileceği en küçük dikdörtgen kartondan tek parça olarak kesiliyor. Kaç santimetrekare karton artar?"
+   ],
+   "cevap": [
+    "5 cm ve 12 cm şekilde verilmiştir <small>(1 puan)</small>. Dört yan yüzün genişliği 5, □, 5, □ biçimindedir. 18 − 2 × 5 = 8 ve 8 ÷ 2 = 4 cm <small>(2 puan)</small>.",
+    "Yüzler: 5 × 4 = 20, 5 × 12 = 60, 4 × 12 = 48 cm² <small>(2 puan)</small>. 2 × (20 + 60 + 48) = 256 cm² <small>(2 puan)</small>.",
+    "Kartonun boyutları 18 cm ve 4 + 12 + 4 = 20 cm’dir <small>(1 puan)</small>. 18 × 20 = 360 cm² <small>(1 puan)</small>. 360 − 256 = 104 cm² <small>(1 puan)</small>."
+   ],
+   "hata": "18 cm’yi kutunun bir ayrıtı sanmak. 18 cm, yan yana duran dört yüzün genişlikleri toplamıdır.",
+   "metin": "Şekilde, dikdörtgenler prizması biçimindeki bir ilaç kutusunun açınımı verilmiştir. Yapıştırma payı yoktur.",
+   "sekil": "<img data-svg=\"mat-7-1d2y-s4.svg\" width=\"143\" height=\"150\" alt=\"Kutunun açınımı: 12 cm boyunda yan yana dört dikdörtgen, toplam genişlikleri 18 cm; ilk dikdörtgenin genişliği 5 cm, altında ve üstünde birer küçük dikdörtgen var\">"
+  },
+  {
+   "no": 8,
+   "ad": "Okulun su sebili",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "19 litreyi santilitre, mililitre ve desimetreküp cinsinden yazınız.",
+    "Dolu bir damacanadan kaç bardak su dolar?",
+    "Okulda bir ayda <strong>0,76 m³</strong> su içilmiştir. Bu miktar kaç damacana suya eşittir?"
+   ],
+   "cevap": [
+    "1900 cL; 19 000 mL; 19 dm³ <small>(her biri 1 puan)</small>.",
+    "19 000 ÷ 200 = 95 bardak <small>(3 puan; birimleri eşitlemek 1, sonuç 2)</small>.",
+    "0,76 × 1000 = 760 dm³ <small>(2 puan)</small>. 760 dm³ = 760 L <small>(1 puan)</small>. 760 ÷ 19 = 40 damacana <small>(1 puan)</small>."
+   ],
+   "hata": "1 m³’ü 100 L sanmak. 1 m = 10 dm olduğundan 1 m³ = 10 × 10 × 10 = 1000 dm³ = 1000 L’dir.",
+   "metin": "Bir okuldaki su sebiline <strong>19 litrelik</strong> damacanalar takılıyor. Öğrenciler <strong>200 mL</strong>’lik bardaklar kullanıyor."
+  },
+  {
+   "no": 9,
+   "ad": "Dört kap",
+   "kod": "",
+   "puan": [
+    4,
+    2,
+    4
+   ],
+   "sik": [
+    "Bütün miktarları mililitre cinsinden yazınız.",
+    "Kapları çok sıvı alandan az alana doğru sıralayınız.",
+    "Bir şişede 2 L portakal suyu vardır. Dört kap da bu şişeden doldurulursa şişede kaç mililitre portakal suyu kalır? Kalan miktarı santimetreküp olarak da yazınız."
+   ],
+   "cevap": [
+    "A: 450 mL; B: 420 mL; C: 430 mL; D: 440 mL <small>(her biri 1 puan)</small>.",
+    "A, D, C, B <small>(2 puan)</small>.",
+    "450 + 420 + 430 + 440 = 1740 mL <small>(1 puan)</small>. 2 L = 2000 mL ve 2000 − 1740 = 260 mL <small>(2 puan)</small>. 1 mL = 1 cm³ olduğundan 260 cm³ <small>(1 puan)</small>."
+   ],
+   "hata": "Birimlere bakmadan sayıları karşılaştırıp 430 cm³’ü en büyük sanmak.",
+   "metin": "Dört boş kabın alabileceği en çok sıvı miktarı tabloda verilmiştir.",
+   "tablo": "<table><tr><th>A kabı</th><th>B kabı</th><th>C kabı</th><th>D kabı</th></tr><tr><td>0,45 dm³</td><td>4,2 dL</td><td>430 cm³</td><td>44 cL</td></tr></table>"
+  },
+  {
+   "no": 13,
+   "ad": "Yavru köpeğin kütlesi",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Verileri çizgi grafiğiyle gösteriniz.",
+    "Kütle hangi iki hafta arasında en çok artmıştır? Artış kaç kilogramdır? Bu durum grafikte nasıl görünür?",
+    "Bu veri için çizgi grafiği neden uygundur?"
+   ],
+   "cevap": [
+    "Noktalar: (4; 1), (5; 1,5), (6; 2,5), (7; 4), (8; 5), (9; 5,5). Doğru işaretlenen noktalar 3, noktaları sırayla birleştirmek 1 puan.",
+    "Artış en çok 6 ile 7. haftalar arasındadır <small>(1 puan)</small>. 4 − 2,5 = 1,5 kg <small>(1 puan)</small>. Grafikte en dik parça bu aralıktadır <small>(1 puan)</small>.",
+    "Kütle ölçülerek elde edilen nicel (sürekli) veridir <small>(1 puan)</small>. Veri zamana göre toplanmıştır; çizgi grafiği zamanla değişimi, artışın hızlandığı ve yavaşladığı yerleri gösterir <small>(2 puan)</small>."
+   ],
+   "hata": "En çok artışı, kütlenin en büyük olduğu haftada aramak. Artış için ardışık iki değerin farkına bakılır.",
+   "metin": "Bir barınakta doğan yavru köpek her hafta tartılıyor. Sonuçlar tablodadır.",
+   "tablo": "<table><tr><th>Yaş (hafta)</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr><tr><td>Kütle (kg)</td><td>1</td><td>1,5</td><td>2,5</td><td>4</td><td>5</td><td>5,5</td></tr></table>",
+   "sekil": "<img data-svg=\"mat-7-1d2y-s13.svg\" width=\"326\" height=\"129\" alt=\"Çizgi grafiği için boş eksenler: yatayda 4’ten 9’a yaş (hafta), dikeyde 0’dan 6’ya kütle (kg)\">"
+  },
+  {
+   "no": 15,
+   "ad": "Kaç saat uyuyoruz?",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Araştırmanın evrenini ve örneklemini yazınız. Örneklemin kura ile seçilmesi neden doğrudur?",
+    "Uyku sürelerinin aritmetik ortalamasını ve ortancasını bulunuz.",
+    "Örnekleme <strong>4,5 saat</strong> uyuyan bir öğrenci daha eklenirse ortalama ve ortanca kaç olur? Hangisi daha çok etkilenir?"
+   ],
+   "cevap": [
+    "Evren: okuldaki 600 öğrenci <small>(1 puan)</small>. Örneklem: seçilen 10 öğrenci <small>(1 puan)</small>. Kurada herkesin seçilme şansı eşittir, örneklem evreni daha iyi temsil eder <small>(1 puan)</small>.",
+    "Toplam: 3 × 7 + 7,5 + 4 × 8 + 8,5 + 9 = 78; 78 ÷ 10 = 7,8 saat <small>(2 puan)</small>. Sıralı verinin 5. ve 6. değerleri 8’dir; ortanca 8 saat <small>(2 puan)</small>.",
+    "(78 + 4,5) ÷ 11 = 7,5 saat <small>(1 puan)</small>. Ortanca yine 8 saattir <small>(1 puan)</small>. Uç değerden ortalama etkilenir <small>(1 puan)</small>."
+   ],
+   "hata": "Ortalama için 7; 7,5; 8; 8,5; 9 sayılarını toplayıp 5’e bölmek. Her nokta ayrı bir veridir.",
+   "metin": "Rehber öğretmen, 600 öğrencili bir okulda öğrencilerin gece kaç saat uyuduğunu araştırıyor. Bütün öğrencilerin arasından <strong>kura ile</strong> 10 kişi seçiyor. Sonuçlar nokta grafiğindedir.",
+   "sekil": "<img data-svg=\"mat-7-1d2y-s15.svg\" width=\"303\" height=\"91\" alt=\"Nokta grafiği: 7 saatte 3, 7,5 saatte 1, 8 saatte 4, 8,5 saatte 1, 9 saatte 1 nokta\">"
+  }
+ ],
+ "hatalar": [
+  "Yükseklik artınca altı yüzün de büyüdüğünü düşünmek.",
+  "Metre ile verilen ölçüleri santimetreye çevirmeden bölmek ya da tabanı da boyanacak alana katmak.",
+  "Yüzey alanından yalnız bir yüzü çıkarmak. Birleşen iki yüzün ikisi de içeride kalır.",
+  "Sapmaları işaretleriyle toplayıp 0 bulmak. Sapma, ortalamaya uzaklıktır; negatif olamaz."
+ ]
+}

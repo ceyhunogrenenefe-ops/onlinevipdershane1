@@ -1,0 +1,362 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "ENG.6.1.R2",
+   "School Life: hızlı okuma",
+   [
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "ENG.6.1.R3",
+   "School Life: dikkatli okuma",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.6.1.V1",
+   "School Life: sözcük bilgisi",
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.6.1.G1",
+   "School Life: dil bilgisi",
+   [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.6.1.W3",
+   "School Life: örneğe göre yazma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "ENG.6.2.R2",
+   "Classroom Life: hızlı okuma",
+   [
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "ENG.6.2.R3",
+   "Classroom Life: dikkatli okuma",
+   [
+    1,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.6.2.V1",
+   "Classroom Life: sözcük bilgisi",
+   [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "ENG.6.2.G1",
+   "Classroom Life: dil bilgisi",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "ENG.6.2.W3",
+   "Classroom Life: örneğe göre yazma",
+   [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.6.2.W4",
+   "Classroom Life: bireysel yazma",
+   [
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "ENG.6.3.R2",
+   "Personal Life: hızlı okuma",
+   [
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.6.3.R3",
+   "Personal Life: dikkatli okuma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "ENG.6.3.V1",
+   "Personal Life: sözcük bilgisi",
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "ENG.6.3.G1",
+   "Personal Life: dil bilgisi",
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.6.3.W3",
+   "Personal Life: örneğe göre yazma",
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "ENG.6.3.W4",
+   "Personal Life: bireysel yazma",
+   [
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   4,
+   7,
+   10,
+   12
+  ],
+  [
+   1,
+   4,
+   7,
+   14,
+   18
+  ],
+  [
+   2,
+   3,
+   6,
+   11,
+   12,
+   16
+  ],
+  [
+   1,
+   5,
+   6,
+   8,
+   9,
+   13,
+   15
+  ],
+  [
+   1,
+   3,
+   6,
+   7,
+   8,
+   12,
+   16,
+   17
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Her zamanki iş:</strong> She reads every day. <strong>Şu anki iş:</strong> She is reading now.</li><li><strong>Fiilden sonra:</strong> me, you, him, her, it, us, them: The teacher helps us.</li><li><strong>Karşılaştırma:</strong> taller than (daha uzun), the tallest (en uzun), more patient than.</li><li><strong>Whose</strong> “kimin” diye sorar: Whose bag is this?</li><li><strong>Sıra sayılarının</strong> çoğu -th alır: sixth (altıncı), tenth (onuncu).</li><li><strong>Örnek metin verilirse</strong> cümle yapısını kullan, bilgileri nottan al.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Three answers",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "What is each answer about? Write a few words.",
+    "What time does this person’s day start?",
+    "Is this person a student? How do you know?"
+   ],
+   "cevap": [
+    "Örnek: Answer 1: morning routine / a school day. Answer 2: a celebration / Children’s Day. Answer 3: school rules. <small>(Her biri 2 puan; aynı anlama gelen cevap kabul edilir.)</small>",
+    "At half past seven. <small>(2 puan)</small>",
+    "No <small>(1 puan)</small>. Örnek: He / She greets the students at the gate. / He / She has got an office. <small>(1 puan)</small>"
+   ],
+   "hata": "Konu yerine metnin bir cümlesini yazmak. Bu soruya iki üç sözcük yeter: school rules.",
+   "metin": "This is an interview from the school magazine. The reporter’s questions are missing. Read the answers quickly. (Cevapları hızlıca okuyunuz.)",
+   "tablo": "<table><tr><td><strong>Answer 1</strong></td><td>My day starts at half past seven. I greet the students at the gate and check the classrooms. Then I read my e-mails in my office.</td></tr><tr><td><strong>Answer 2</strong></td><td>We all love Children’s Day! The students dance, sing and fly kites in the garden. I give a short speech before the show.</td></tr><tr><td><strong>Answer 3</strong></td><td>Follow the instructions, listen to each other and never run on the stairs. A happy school needs these.</td></tr></table>"
+  },
+  {
+   "no": 4,
+   "ad": "An e-mail to Mina",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Write the correct form of the words in brackets.",
+    "Complete with “a”, “an” or “the”: “Mr Ural has got …… old bag. …… bag is full of balls.”",
+    "Put the words in the correct order: always / us / Mr Ural / greets / ."
+   ],
+   "cevap": [
+    "1: teaches, 2: come, 3: her, 4: gets, 5: watches, 6: us <small>(her biri 1 puan)</small>.",
+    "an, The <small>(her biri 1 puan)</small>. İlk kez söylenen çanta için an, aynı çantadan ikinci kez söz ederken the kullanılır.",
+    "Mr Ural always greets us. <small>(2 puan)</small>"
+   ],
+   "hata": "“Teachs, watchs” yazmak. -ch ile biten fiiller -es alır: teaches, watches.",
+   "metin": "Read Deren’s e-mail. (Deren’in e-postasını okuyunuz.)<figure class=\"okuma\"><p>Hi, Mina! I am in the table tennis club this term. Our coach is Mr Ural. He <strong>(1)</strong> ………………… (teach) us new moves every week. My friends Ada and Can <strong>(2)</strong> ………………… (come) to the club, too. Ada is very good, but I like playing with <strong>(3)</strong> ………………… (she). She never <strong>(4)</strong> ………………… (get) angry. After the games, Mr Ural <strong>(5)</strong> ………………… (watch) our videos and shows <strong>(6)</strong> ………………… (we) our mistakes.</p></figure>"
+  },
+  {
+   "no": 7,
+   "ad": "The spelling contest",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Where are the students now?",
+    "What is Deniz doing now? Is this normal for her?",
+    "Which class is winning? Write its points in words."
+   ],
+   "cevap": [
+    "They are in the conference hall. <small>(2 puan)</small>",
+    "She is repeating the difficult words silently <small>(2 puan)</small>. No, it isn’t. She usually jokes with everybody. <small>(2 puan)</small>",
+    "6-C <small>(2 puan)</small>. Three hundred and fifteen. <small>(2 puan)</small>"
+   ],
+   "hata": "315’i “three hundreds and fifteen” diye yazmak. Sayıdan sonra hundred -s almaz.",
+   "metin": "Read the text carefully. (Metni dikkatlice okuyunuz.)<figure class=\"okuma\"><p>It is Thursday, and we normally have Maths at eleven o’clock. But today 6-B and 6-C are having a spelling contest in the conference hall. One student from each class goes to the stage and spells a word. Mr Uygur is marking the answers. My friend Deniz is waiting for her turn. She usually jokes with everybody, but now she is repeating the difficult words silently. The contest finishes at twelve. At the moment 6-B has got 290 points, and 6-C has got 315 points.</p></figure>"
+  },
+  {
+   "no": 13,
+   "ad": "My brother and I",
+   "kod": "",
+   "puan": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "sik": [
+    "What is the same about Yiğit and Kerem? Write two things.",
+    "Who is stronger?",
+    "Why does Kerem always find his things easily?",
+    "Is Kerem a good brother? How do you know?"
+   ],
+   "cevap": [
+    "They have got dark hair and brown eyes. <small>(Her biri 1 puan.)</small>",
+    "Kerem is stronger. <small>(2 puan)</small>",
+    "Because he is (more) organised. <small>(3 puan)</small>",
+    "Yes, he is <small>(1 puan)</small>. He helps Yiğit in the morning. / He finds Yiğit’s trainers. <small>(2 puan)</small>"
+   ],
+   "hata": "c şıkkına “Because I am organised” yazmak. Soruda Kerem var: he is organised.",
+   "metin": "Read the text carefully. (Metni dikkatlice okuyunuz.)<figure class=\"okuma\"><p>My name is Yiğit. Everybody says, “You and your brother are the same!” It isn’t true. Kerem and I have got dark hair and brown eyes, but he is taller and stronger than me. Our personalities are different, too. Kerem seems serious, and he thinks before he speaks. I am the noisiest person at home! Kerem is more organised than me, so he always finds his things easily. I look for my trainers every morning. Kerem helps me and says, “They are under the sofa again!”</p></figure>"
+  },
+  {
+   "no": 16,
+   "ad": "Sports day",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "Compare Arel and Lila. Use “fast”.",
+    "Write a sentence about Ozan’s bag. Use “the” and “heavy”.",
+    "Write the question: “……………………………?” – “They are Lila’s trainers.”",
+    "Complete: Arel …………… black trainers. Lila and Ozan …………… sports bags."
+   ],
+   "cevap": [
+    "Lila is faster than Arel. <small>(faster 2, than 1 puan. “Arel is slower than Lila” de kabul edilir.)</small>",
+    "Ozan’s bag is the heaviest (of the three bags). <small>(the 1, heaviest 2 puan.)</small>",
+    "Whose trainers are these / they? <small>(2 puan)</small>",
+    "has got <small>(1 puan)</small>, have got <small>(1 puan)</small>."
+   ],
+   "hata": "En büyük sayıya bakıp Arel’i hızlı sanmak. Koşuda süresi en az olan en hızlıdır.",
+   "metin": "Look at the table about three friends. (Üç arkadaş hakkındaki tabloyu inceleyiniz.)",
+   "tablo": "<table><tr><th></th><th>Arel</th><th>Lila</th><th>Ozan</th></tr><tr><td>100-metre run</td><td>18 seconds</td><td>15 seconds</td><td>17 seconds</td></tr><tr><td>Sports bag</td><td>4 kg</td><td>3 kg</td><td>6 kg</td></tr><tr><td>Trainers</td><td>black</td><td>white</td><td>blue</td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "“Fiveth, twelveth, twenty-twoth” yazmak. Doğrusu fifth, twelfth, twenty-second.",
+  "Knee ile ankle’ı karıştırmak. Knee dizdir, bacağın ortasındadır; ankle ayak bileğidir.",
+  "“She is long hair” ya da “She is younger Mr Ak” yazmak. Saç için has got, karşılaştırma için than gerekir.",
+  "“I have got twelve years old” yazmak. Yaş için am kullanılır: I am twelve years old."
+ ]
+}

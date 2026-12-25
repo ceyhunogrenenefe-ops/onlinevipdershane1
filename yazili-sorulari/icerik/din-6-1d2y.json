@@ -1,0 +1,260 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "DKAB.6.1.2",
+   "Vahyin gönderiliş amacı",
+   [
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "DKAB.6.1.3",
+   "İlahi kitaplar",
+   [
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "DKAB.6.1.4",
+   "Felak suresi ve anlamı",
+   [
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "DKAB.6.2.1",
+   "Oruç ve Kur’an ayı Ramazan",
+   [
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "DKAB.6.2.3",
+   "Orucun insana kazandırdıkları",
+   [
+    1,
+    2,
+    2,
+    1,
+    2
+   ]
+  ],
+  [
+   "DKAB.6.2.4",
+   "İftar duası ve anlamı",
+   [
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "DKAB.6.3.1",
+   "Doğru sözlü olmak",
+   [
+    2,
+    2,
+    1,
+    2,
+    0
+   ]
+  ],
+  [
+   "DKAB.6.3.2",
+   "Merhametli olmak",
+   [
+    1,
+    1,
+    0,
+    1,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   4,
+   6,
+   8,
+   11,
+   13,
+   14,
+   16
+  ],
+  [
+   7,
+   8,
+   9,
+   11,
+   13,
+   14,
+   16
+  ],
+  [
+   2,
+   3,
+   6,
+   9,
+   10,
+   12,
+   15
+  ],
+  [
+   3,
+   4,
+   10,
+   13,
+   15,
+   16
+  ],
+  [
+   1,
+   5,
+   7,
+   8,
+   9,
+   12
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Vahiy:</strong> Allah’ın, peygamberleri aracılığıyla insanlara gönderdiği mesajlardır. İnanç, ibadet, ahlak ve toplumsal hayatla ilgilidir.</li><li><strong>Felak suresi:</strong> “Felak”, sabah aydınlığı demektir. Sure, Allah’a sığınmayı öğretir.</li><li><strong>Ramazan:</strong> Mukabele, Kur’an’ı bir kişi okurken ötekilerin takip etmesidir.</li><li><strong>Orucun kazandırdıkları:</strong> Soruda kişinin kendisi mi, toplum mu soruluyor? Önce onu belirle, sonra nedenini ekle.</li><li><strong>İftar duası:</strong> Allah’a iman, güven ve şükür dile getirilir.</li><li><strong>Doğru sözlü olmak:</strong> söz, davranış ve niyette dürüst olmaktır. Yarım doğru söylemek ya da gerçeği gizlemek buna uymaz.</li><li><strong>Merhamet:</strong> Bir canlının sıkıntısına üzülmek ve onu gidermek için çaba göstermektir.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "İki soru, farklı cevaplar",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "İkinci soruya verilen cevaplar neden birbirinden farklı olmuştur?",
+    "Allah bu tür konularda insanlara nasıl yol göstermiştir? Bunun temel amacını da yazınız.",
+    "Vahiy gönderilmeseydi insanlar neyi öğrenemezdi? Bir örnek yazınız."
+   ],
+   "cevap": [
+    "Bu sorunun cevabı deneyle bulunamaz. İnsan yalnızca aklını kullandığında cevaplar kişiden kişiye değişir. <small>(3 puan)</small>",
+    "Peygamberleri aracılığıyla vahiy göndermiştir <small>(2 puan)</small>. Amaç, insanları doğru yola yöneltmek, dünya ve ahirette mutlu olmalarını sağlamaktır <small>(2 puan)</small>.",
+    "Örnek: Ölümden sonra ne olacağını, Allah’a nasıl ibadet edeceğini. <small>(Biri yeterlidir, 3 puan.)</small>"
+   ],
+   "hata": "Aklı gereksiz göstermek. Akıl değerlidir, vahyi de akılla anlarız; ama akıl her sorunun cevabını tek başına bulamaz.",
+   "metin": "<figure class=\"okuma\"><p>Fen dersinde herkes “Buz erirken neye dönüşür?” sorusuna aynı cevabı verdi: suya. Sonra Asude tahtaya başka bir soru yazdı: “Hayatın anlamı nedir?” Sınıftan birbirinden farklı on iki cevap çıktı. Kimse hangisinin doğru olduğunu deneyle gösteremedi.</p></figure>"
+  },
+  {
+   "no": 7,
+   "ad": "Ela’nın iki ayı",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Tablodaki değişikliklerden hangisi oruçla, hangisi Kur’an’la ilgilidir?",
+    "Ela’nın katıldığı mukabele, Peygamber’imiz ile Cebrail’in hangi uygulamasını örnek alır?",
+    "Ela, Ramazan’dan sonra hangi alışkanlığını sürdürmelidir? Nedenini yazınız."
+   ],
+   "cevap": [
+    "Oruç: öğünlerin sahur ve iftar olması <small>(2 puan)</small>. Kur’an: her gün mukabeleye gitmesi <small>(2 puan)</small>.",
+    "Ramazan ayında, o zamana kadar inen ayetleri karşılıklı okumalarını. <small>(3 puan)</small>",
+    "Örnek: Her gün Kur’an okumayı sürdürmelidir <small>(1 puan)</small>. Çünkü Kur’an yalnızca Ramazan’da değil, her zaman yol gösterir <small>(2 puan)</small>."
+   ],
+   "hata": "Teravihi Kur’an okuma etkinliği saymak. Teravih namazdır.",
+   "metin": "Ela, Şaban ayı ile Ramazan ayındaki günlerini karşılaştırdı.",
+   "tablo": "<table><tr><th></th><th>Şaban ayı</th><th>Ramazan ayı</th></tr><tr><td><strong>Öğünler</strong></td><td>Kahvaltı, öğle, akşam</td><td>Sahur ve iftar</td></tr><tr><td><strong>Kur’an okuma</strong></td><td>Haftada bir sayfa</td><td>Her gün camide mukabele</td></tr><tr><td><strong>Yatsıdan sonra</strong></td><td>Kitap okuma</td><td>Teravih namazı</td></tr></table>"
+  },
+  {
+   "no": 9,
+   "ad": "Sokağımızda iftar",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "İftarın sokaktakilere sağladığı iki yararı metindeki olaylarla gösteriniz.",
+    "Ramazan’da verilen fitre de topluma katkı sağlar. Fitre ile bu sofra arasındaki benzerliği yazınız.",
+    "Bu dayanışmanın Ramazan’dan sonra sürmesi için bir öneri yazınız."
+   ],
+   "cevap": [
+    "Örnek: Küsler barıştı: Salih Bey ile Kemal Bey tokalaştı. Komşuluk güçlendi: Yeni taşınan aile komşularını tanıdı. Yardımlaşma arttı: Yaşlılara yemek götürüldü. <small>(İkisi yeterlidir; yarar 1, olay 1 puan.)</small>",
+    "İkisi de elimizdekini ihtiyacı olanlarla paylaşmayı sağlar, dayanışmayı artırır. <small>(3 puan)</small>",
+    "Örnek: Her ayın ilk cumartesi günü sokakta ortak bir kahvaltı yapılabilir. <small>(3 puan)</small>"
+   ],
+   "hata": "“Sabırlı oldular.” gibi bireysel bir kazanım yazmak. Soru, sokaktakilerin birbirine etkisini istiyor.",
+   "metin": "<figure class=\"okuma\"><p>Papatya Sokağı’nda herkes evinden bir tabak yemek getirdi, uzun bir sofra kuruldu. Aylardır konuşmayan Salih Bey ile Kemal Bey yan yana oturdu; iftardan sonra tokalaştılar. Sokağa yeni taşınan aile komşularını ilk kez tanıdı. Sofrada kalan yemekler kaplara konup tek başına yaşayan yaşlılara götürüldü.</p></figure>"
+  },
+  {
+   "no": 13,
+   "ad": "“Akşama sürprizim var”",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Ceren’in davranışını ayete göre değerlendiriniz.",
+    "Bu olay kardeşinin Ceren’e karşı duygusunu nasıl etkiler?",
+    "Ceren kardeşini doğru bir sözle nasıl sakinleştirebilirdi?"
+   ],
+   "cevap": [
+    "Davranışı yanlıştır <small>(1 puan)</small>. Ayet, yapılmayacak bir şeyin söylenmesini kınar; Ceren tutmayacağı bir söz vererek kardeşini aldatmıştır <small>(3 puan)</small>.",
+    "Kardeşi hayal kırıklığı yaşar, ablasının sözlerine güvenmemeye başlar. <small>(3 puan)</small>",
+    "Örnek: “Üzüldüğünü görüyorum. Gel, birlikte salıncağa binelim.” <small>(Söz, yapılabilecek bir şey olmalıdır; 3 puan.)</small>"
+   ],
+   "hata": "“Küçük çocuğa söylenen yalan sayılmaz.” demek. Doğru sözlü olmak yaşa göre değişmez.",
+   "metin": "<figure class=\"okuma\"><p>Ceren’in küçük kardeşi parkta ağlıyordu. Ceren onu susturmak için “Ağlama, akşam sana kocaman bir sürprizim var!” dedi. Aklında hiçbir sürpriz yoktu. Kardeşi bütün akşam kapıda bekledi.</p></figure><figure class=\"okuma\"><p>“Ey iman edenler! Yapmayacağınız şeyleri niçin söylüyorsunuz?” (Saff suresi, 2. ayet)</p></figure>"
+  },
+  {
+   "no": 15,
+   "ad": "Medyen’den bugüne",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "Hangi ürünler eksik çıkmıştır? Kaçar gram eksiktir?",
+    "Hz. Şuayb kavmini alışveriş konusunda nasıl uyarmıştır? Bu uyarı tablodaki durumla neden ilgilidir?",
+    "Bu durum müşterilerle market arasındaki ilişkiyi nasıl etkiler?"
+   ],
+   "cevap": [
+    "Zeytin: 1000 − 920 = 80 g; peynir: 500 − 450 = 50 g eksiktir <small>(her ürün 1, her sonuç 1 puan)</small>.",
+    "Ölçüyü ve tartıyı tam yapmalarını, insanların hakkını yememelerini istemiştir <small>(2 puan)</small>. Eksik paket satmak da müşterinin hakkını yemektir <small>(2 puan)</small>.",
+    "Müşteriler markete güvenmez, oradan alışveriş yapmaz. <small>(2 puan)</small>"
+   ],
+   "hata": "Yalnızca “az koymuşlar” yazmak. Eksik tartının hem yalan hem hak yeme olduğunu belirt.",
+   "metin": "Medyen halkı bir şey alırken tam ölçer, satarken eksik ölçerdi. Allah onlara Hz. Şuayb’ı peygamber olarak gönderdi. Bugün bir denetim görevlisi de markette üç paketi tartmıştır.",
+   "tablo": "<table><tr><th>Ürün</th><th>Etikette yazan</th><th>Tartıda çıkan</th></tr><tr><td>Zeytin</td><td>1000 g</td><td>920 g</td></tr><tr><td>Pirinç</td><td>2500 g</td><td>2500 g</td></tr><tr><td>Peynir</td><td>500 g</td><td>450 g</td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "Zebur ile İncil’in yerini karıştırmak. Hz. Davud, Hz. İsa’dan önce yaşamıştır.",
+  "Özete surede olmayan bilgi eklemek. Yalnızca ayetlerde geçen düşünceleri kendi cümlelerinle yaz.",
+  "Değer yerine olayı yeniden anlatmak. Önce değerin adını yaz, sonra oruçla bağını kur.",
+  "Yalnızca “acımak” yazmak. Merhamet eden kişi üzülmekle kalmaz, sıkıntıyı gidermek için bir şey yapar."
+ ]
+}

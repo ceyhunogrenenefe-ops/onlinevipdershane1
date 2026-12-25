@@ -1,0 +1,271 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "DKAB.7.1.1",
+   "Varlıklar âlemi, melekler",
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "DKAB.7.1.2",
+   "Dünya ve ahiret hayatı",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "DKAB.7.1.3",
+   "Melek ve ahiret inancının etkileri",
+   [
+    1,
+    1,
+    0,
+    0,
+    2
+   ]
+  ],
+  [
+   "DKAB.7.1.4",
+   "Nâs suresi ve anlamı",
+   [
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "DKAB.7.2.1",
+   "Hac ve umre",
+   [
+    0,
+    1,
+    2,
+    2,
+    1
+   ]
+  ],
+  [
+   "DKAB.7.2.2",
+   "Kurban",
+   [
+    1,
+    2,
+    2,
+    1,
+    1
+   ]
+  ],
+  [
+   "DKAB.7.2.3",
+   "Hac ve kurbanın kültüre yansıması",
+   [
+    2,
+    1,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "DKAB.7.2.4",
+   "Kâfirun suresi ve anlamı",
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "DKAB.7.3.1",
+   "Din anlayışında yorum farkları",
+   [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   3,
+   8,
+   11,
+   12,
+   14,
+   16
+  ],
+  [
+   1,
+   4,
+   6,
+   8,
+   9,
+   12,
+   15,
+   16
+  ],
+  [
+   2,
+   5,
+   6,
+   7,
+   8,
+   9,
+   13,
+   15
+  ],
+  [
+   1,
+   5,
+   6,
+   7,
+   10,
+   11,
+   13
+  ],
+  [
+   3,
+   4,
+   7,
+   10,
+   11,
+   13
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Gayb:</strong> Duyularla bilinemeyen âlemdir. Gaybı yalnızca Allah bilir.</li><li><strong>Ahiret:</strong> Dünya hayatından sonraki sonsuz hayattır. İnsan ölünce ahiret hayatı başlamış olur.</li><li><strong>Nâs suresi:</strong> “Nâs”, insanlar demektir. Sure Allah’a sığınmayı öğretir.</li><li><strong>Hac ve umre:</strong> Hac farz, umre sünnettir. Hac belirli günlerde yapılır.</li><li><strong>Kurban:</strong> Allah’a yakınlaşmak için, belirli günlerde ibadet niyetiyle kesilir. Mal ile yapılan bir ibadettir.</li><li><strong>Gelenek soruları:</strong> Önce geleneği, sonra yaşattığı değeri yaz.</li><li><strong>Sure soruları:</strong> Anlamı özetlerken surede geçmeyen bilgi ekleme.</li><li><strong>Din ve din anlayışı:</strong> Din Allah tarafından gönderilmiştir. Din anlayışı, insanların dini anlama biçimidir.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Üç ayet, üç aşama",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Her ayet, ahiret hayatının hangi aşamasını anlatır?",
+    "Bu üç aşamayı oluş sırasına koyunuz.",
+    "Dünyada iyilik yapan ile zulmeden kişinin ahirette aynı sonuçla karşılaşmaması Allah’ın hangi özelliğini gösterir? Nedenini açıklayınız."
+   ],
+   "cevap": [
+    "A: mizan, B: ölüm, C: baas (yeniden diriliş) <small>(her biri 1 puan)</small>.",
+    "Ölüm, baas, mizan ya da B, C, A. <small>(3 puan)</small>",
+    "Allah’ın adil olduğunu gösterir <small>(2 puan)</small>. Çünkü ahirette herkes dünyada yaptıklarının karşılığını görür, kimseye haksızlık edilmez <small>(2 puan)</small>."
+   ],
+   "hata": "C ayetine “kıyamet” yazmak. Ayette ikinci kez üflenmesi ve insanların kalkması anlatılır; bu baastır.",
+   "metin": "",
+   "tablo": "<table><tr><th>Ayet</th><th>Söz</th></tr><tr><td>A</td><td>“O gün amellerin tartılması da haktır. Kimlerin sevabı ağır basarsa işte onlar kurtuluşa erenlerdir.” (A’râf suresi, 8. ayet)</td></tr><tr><td>B</td><td>“Her nefis ölümü tadacaktır…” (Âl-i İmrân suresi, 185. ayet)</td></tr><tr><td>C</td><td>“Sonra ona (sûra) bir daha üflenir, bir de bakarsın onlar kalkmış bekliyorlar.” (Zümer suresi, 68. ayet)</td></tr></table>"
+  },
+  {
+   "no": 4,
+   "ad": "Ceviz fidanı",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Hatice Nine’nin sözünde ahiret inancı nasıl görülür?",
+    "Hatice Nine’nin davranışındaki iki değeri yazınız ve her birini metne dayandırınız.",
+    "Ahiret inancı, büyük bir zorlukla karşılaşan insana nasıl güç verir?"
+   ],
+   "cevap": [
+    "Yaptığı iyiliğin karşılığını dünyada görmese de ahirette göreceğine inanmaktadır. <small>(3 puan)</small>",
+    "Örnek: Çalışkanlık: İleri yaşına rağmen fidan diker. Cömertlik: Meyveyi başkaları yesin ister. Merhamet: Kuşları da düşünür. <small>(İkisi yeterlidir; değer 1, kanıt 1 puan.)</small>",
+    "Dünyanın bir imtihan yeri olduğunu bilir, sabreder. Hayatın bu dünyadan ibaret olmadığını düşünmek ona umut verir. <small>(Biri yeterlidir, 3 puan.)</small>"
+   ],
+   "hata": "Değeri yazıp kanıtı unutmak. Soru, metinden bir söz ya da davranış da istiyor.",
+   "metin": "<figure class=\"okuma\"><p>Seksen yaşındaki Hatice Nine bahçesine ceviz fidanı dikiyordu. Torunu, “Nineciğim, bu ağaç yıllar sonra meyve verir. Belki sen göremezsin.” dedi. Hatice Nine toprağı bastırdı: “Olsun yavrum. Yiyen çocuklar olur, kuşlar olur. Emeğimin karşılığı Allah katında kaybolmaz.”</p></figure>"
+  },
+  {
+   "no": 6,
+   "ad": "Rehberin krokisi",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Krokideki dört yerde yapılan birer hac görevini yazınız.",
+    "Kafile Arife Günü, güneş battıktan sonra Arafat’tan ayrılıyor. Nereye gider ve Mina’daki görevi için ne hazırlar?",
+    "Umre yapan bir kişi bu dört yerden hangisine görev için mutlaka gider? Ötekilere neden gitmesi gerekmez?"
+   ],
+   "cevap": [
+    "Kâbe: tavaf. Mina: şeytan taşlama ya da kurban kesimi. Müzdelife: vakfe. Arafat: vakfe. <small>(Her biri 1 puan.)</small>",
+    "Müzdelife’ye gider <small>(1 puan)</small>. Şeytan taşlamada kullanacağı küçük taşları toplar <small>(2 puan)</small>.",
+    "Kâbe’ye gider, çünkü umrede de tavaf vardır <small>(1 puan)</small>. Vakfe ve şeytan taşlama yalnızca hacda yapılır <small>(2 puan)</small>."
+   ],
+   "hata": "Say için Mina ya da Arafat yazmak. Say, Kâbe’nin yakınındaki Safa ile Merve arasında yapılır.",
+   "metin": "Bir hac rehberi, kafilesine görev yerlerini aşağıdaki basit krokiyle anlattı. (Kroki ölçeksizdir.)",
+   "sekil": "<img data-svg=\"din-7-1d2y-s6.svg\" width=\"473\" height=\"69\" alt=\"Kroki: soldan sağa Kâbe (Mekke), Mina, Müzdelife ve Arafat\">"
+  },
+  {
+   "no": 10,
+   "ad": "İki ailenin paylaşımı",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Hangi ailenin paylaşımı Peygamber’imizin tavsiyesine uygundur? İşlemle gösteriniz.",
+    "Kaya ailesi bu tavsiyeye uymak için ev halkına ayırdığı etten kaç kilogramını, kimlere vermelidir?",
+    "Kurban etini paylaşmak, veren kişiyi ve et alamayan aileyi nasıl etkiler?"
+   ],
+   "cevap": [
+    "Çınar ailesinin <small>(1 puan)</small>. Peygamber’imiz etin üçe bölünmesini tavsiye etmiştir: 24 ÷ 3 = 8 kg <small>(2 puan)</small>.",
+    "20 − 8 = 12 kg vermelidir <small>(1 puan)</small>. 8 kg’ını ihtiyaç sahiplerine, 4 kg’ını akraba ve komşulara verir <small>(2 puan)</small>.",
+    "Örnek: Veren kişi: Cömert olmayı öğrenir, malını Allah için paylaşır <small>(2 puan)</small>. Et alamayan aile: Unutulmadığını hisseder, bayram sevincine katılır <small>(2 puan)</small>."
+   ],
+   "hata": "Üçe bölmeyi zorunlu bir kural saymak. Bu bir tavsiyedir; ihtiyaç sahiplerine daha çok da verilebilir. Önemli olan paylaşmaktır.",
+   "metin": "Çınar ve Kaya aileleri kurbanlarından 24’er kilogram et ayırıp aşağıdaki gibi paylaştırdı.",
+   "tablo": "<table><tr><th>Kime ayrıldı?</th><th>Çınar ailesi</th><th>Kaya ailesi</th></tr><tr><td>Ev halkına</td><td>8 kg</td><td>20 kg</td></tr><tr><td>Akraba ve komşulara</td><td>8 kg</td><td>4 kg</td></tr><tr><td>İhtiyaç sahiplerine</td><td>8 kg</td><td>0 kg</td></tr></table>"
+  },
+  {
+   "no": 15,
+   "ad": "Farklı inançtan bir arkadaş",
+   "kod": "",
+   "puan": [
+    6,
+    4
+   ],
+   "sik": [
+    "Ekin’in ve Kaan’ın düşüncelerini ayete göre değerlendiriniz.",
+    "Ekin ve Kaan, inançlarını koruyarak Daniel ile nasıl iyi arkadaş olabilir? İki davranış yazınız."
+   ],
+   "cevap": [
+    "Ekin: Doğru değildir <small>(1 puan)</small>. Ayet, Müslüman’ın inancından taviz vermemesini öğretir; arkadaşlık için başka bir dinin ibadetini yapmak gerekmez <small>(2 puan)</small>. Kaan: Doğru değildir <small>(1 puan)</small>. Ayet herkesin dininin kendisine olduğunu bildirir; kimse inanmaya zorlanamaz, inancı yüzünden dışlanamaz <small>(2 puan)</small>.",
+    "Örnek: Birlikte oyun oynar, derslerde yardımlaşırlar. İnancıyla alay etmez, sorularına nazikçe cevap verirler. <small>(Her davranış 2 puan.)</small>"
+   ],
+   "hata": "Yalnızca Kaan’ı yanlış bulmak. Ekin de inancından taviz vermektedir; ayet iki davranışa da cevap verir.",
+   "metin": "<figure class=\"okuma\"><p>Sınıfa, başka bir dine inanan Daniel geldi.</p><p><strong>Ekin:</strong> “Onunla arkadaş kalmak için ben de onun ibadetlerini yapayım.”</p><p><strong>Kaan:</strong> “Onu bizim gibi inanmaya zorlayalım, yoksa oyuna almayalım.”</p></figure><figure class=\"okuma\"><p>“Sizin dininiz size, benim dinim de banadır.” (Kâfirun suresi, 6. ayet)</p></figure>"
+  }
+ ],
+ "hatalar": [
+  "Melekleri de mikroplar gibi “aletle görülebilir” saymak. Melekler gayb âlemindendir, hiçbir aletle görülemez.",
+  "Kurbanın yalnızca bu olayın anması olduğunu düşünmek. Kurban, Allah’ın rızası için yapılan bir ibadettir.",
+  "Akika etini de ailenin yiyemeyeceğini sanmak. Akika etinden herkes yiyebilir; bu kural adak içindir.",
+  "“Din değişir.” demek. Değişen din değil, insanların onu anlama biçimidir. Temel ilkeler herkes için aynıdır."
+ ]
+}

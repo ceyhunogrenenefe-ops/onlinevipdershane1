@@ -1,0 +1,284 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "SB.7.1.1",
+   "İletişim ve etkileri",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "SB.7.1.2",
+   "Özel gereksinim ve fırsat eşitliği",
+   [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "SB.7.1.3",
+   "Millî meselelerde birlik ve beraberlik",
+   [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "SB.7.2.1",
+   "Küreselleşme ve etkileri",
+   [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "SB.7.2.2",
+   "Bölgesel ve küresel sorunlarda ülkemiz",
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "SB.7.3.1",
+   "Cihan devletine giden politikalar",
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "SB.7.3.2",
+   "Osmanlı’da yapılan yenilikler",
+   [
+    1,
+    2,
+    2,
+    0,
+    0,
+    2,
+    2
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ],
+  [
+   3,
+   7,
+   8,
+   11,
+   12,
+   14,
+   15
+  ],
+  [
+   2,
+   3,
+   6,
+   9,
+   10,
+   13,
+   14,
+   16
+  ],
+  [
+   3,
+   4,
+   7,
+   9,
+   11,
+   13
+  ],
+  [
+   2,
+   5,
+   6,
+   8,
+   10,
+   12
+  ],
+  [
+   3,
+   4,
+   7,
+   8,
+   11,
+   12,
+   15,
+   16
+  ],
+  [
+   1,
+   5,
+   6,
+   9,
+   10,
+   13,
+   15,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li>Küreselleşme <strong>ekonomi, ulaşım, iletişim, kültür, sağlık ve çevre</strong> alanlarında olumlu ve olumsuz etkiler doğurur.</li><li>Türkiye’nin rolünü anlatırken <strong>sorunu, girişimi ve sonucunu</strong> birlikte yaz.</li><li>Osmanlı’nın büyümesini yazarken <strong>fetih, iskân, istimalet, merkezî otorite</strong> ve <strong>denizciliği</strong> birlikte düşün.</li><li>Fetihlerin <strong>siyasi, ekonomik ve dinî</strong> sonuçlarını ayrı ayrı düşün.</li><li>Yenilik sorularında sırayı koru: <strong>sorun, yenilik, sonuç</strong>.</li><li>Kanıt istenince metinden ya da şekilden <strong>somut bir bilgi</strong> göster.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Herkes için müze",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Tablodaki her ziyaretçi için bir düzenleme öneriniz.",
+    "Bu düzenlemeler neden ayrıcalık değil, fırsat eşitliğidir?",
+    "Önerdiğiniz düzenlemelerden biri başka hangi ziyaretçinin işine yarar?"
+   ],
+   "cevap": [
+    "Görme: Eserlerin dokunulabilen kopyaları, sesli betimleme <small>(2 puan)</small>. İşitme: İşaret dili bilen rehber, yazılı anlatım <small>(2 puan)</small>. Otizm: Haftanın bazı saatlerinde az kişili, sessiz gezi <small>(2 puan)</small>.",
+    "Müze gezmek herkesin hakkıdır. Düzenlemeler, bu haktan herkesin yararlanmasını sağlar. <small>(2 puan)</small>",
+    "Örnek: Yazılı anlatım, rehberi duyamayacak kadar arkada kalanlara; dokunulabilen kopyalar küçük çocuklara yarar. <small>(2 puan)</small>"
+   ],
+   "hata": "Hepsi için “yardım edilir” yazmak. Düzenleme, söylenen güçlüğü doğrudan gidermelidir.",
+   "metin": "Bir müze, özel gereksinimli ziyaretçilere neyin zor geldiğini sordu. (Cevaplar bu soru için yazılmıştır.)",
+   "tablo": "<table><tr><th>Ziyaretçi</th><th>Söylediği</th><th>Düzenleme</th></tr><tr><td>Görme engelli</td><td>“Eserler camın arkasında, neye benzediklerini bilmiyorum.”</td><td></td></tr><tr><td>İşitme engelli</td><td>“Rehberin anlattıklarını kaçırıyorum.”</td><td></td></tr><tr><td>Otizmli</td><td>“Kalabalık ve gürültü beni çok yoruyor.”</td><td></td></tr></table>"
+  },
+  {
+   "no": 6,
+   "ad": "Ankara’da buluşan uçaklar",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Türkiye’nin bu olayda üstlendiği göreve ne ad verilir?",
+    "Bu ülkeler, buluşma yeri olarak neden Türkiye’yi kabul etmiş olabilir? İki neden yazınız.",
+    "Bu tür buluşmalar dünya barışına nasıl katkı sağlar? Olaydan yararlanarak açıklayınız."
+   ],
+   "cevap": [
+    "Ara buluculuk <small>(2 puan)</small>.",
+    "Örnek: Bütün taraflarla konuşabilmesi, tarafsız davranması, güvenli olması, iki kıta arasındaki konumu. <small>(Her neden 2 puan.)</small>",
+    "Ülkeler konuşarak bir sorunu çözmüştür <small>(2 puan)</small>. Böylece güven artar, daha büyük sorunları görüşmenin yolu açılır <small>(2 puan)</small>."
+   ],
+   "hata": "Ara bulucunun kararı tek başına verdiğini sanmak. Kararı taraflar verir, ara bulucu görüşmeyi sağlar.",
+   "metin": "<figure class=\"okuma\"><p>1 Ağustos 2024’te Ankara’ya farklı ülkelerden uçaklar indi. ABD, Almanya, Polonya, Slovenya, Norveç, Rusya ve Belarus cezaevlerinde tutulan 26 kişi burada karşılıklı olarak teslim edildi. Birbirine güvenmekte zorlanan ülkeler arasındaki görüşmeleri Türkiye yürütmüştü.</p></figure>"
+  },
+  {
+   "no": 8,
+   "ad": "Dört uygulama, dört sorun",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Tablonun boş sütununu doldurunuz: göç, mülteciler, afet ve insani yardım, küresel iklim krizi.",
+    "Fidan dikmek, 1. uygulamadaki sorunun çözümüne nasıl katkı sağlar?",
+    "2, 3 ve 4 numaralı uygulamalar Türkiye’nin dış politikasındaki hangi ortak anlayışı gösterir?"
+   ],
+   "cevap": [
+    "1: Küresel iklim krizi, 2: Mülteciler, 3: Afet ve insani yardım, 4: Göç <small>(her biri 1 puan)</small>.",
+    "Ağaçlar havadaki karbondioksiti tutar. Isınmaya yol açan gaz azalır. Toprağı koruyarak seli de azaltır. <small>(3 puan)</small>",
+    "İnsani anlayışı: Türkiye, zor durumdaki insanların yanında olur ve ihtiyaçlarını karşılamaya çalışır. <small>(3 puan)</small>"
+   ],
+   "hata": "2 ile 4’ü karıştırmak. Savaştan kaçarak gelme mültecilik, konutla yerleştirme göç uyumu çalışmasıdır.",
+   "metin": "Türkiye’nin bazı uygulamaları tabloda verilmiştir.",
+   "tablo": "<table><tr><th></th><th>Uygulama</th><th>Sorun</th></tr><tr><td>1</td><td>11 Kasım “Millî Ağaçlandırma Günü”nde 81 ilde fidan dikilmesi</td><td></td></tr><tr><td>2</td><td>Savaştan kaçıp gelen çocukların okullara yerleştirilmesi</td><td></td></tr><tr><td>3</td><td>2023’teki selden sonra Libya’da sahra hastaneleri kurulması</td><td></td></tr><tr><td>4</td><td>Bitlis’e yerleşen Ahıska Türkleri için konut yapılması</td><td></td></tr></table>"
+  },
+  {
+   "no": 13,
+   "ad": "Yolların kapısı",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "1 ve 2 numaralı yerleri ve bunları alan padişahları yazınız.",
+    "İki yolun da Osmanlı denetimine girmesi devlete ne kazandırmıştır?",
+    "Avrupalı tüccarlar bu durum karşısında ne yapmak istemiş olabilir? Nedenini yazınız."
+   ],
+   "cevap": [
+    "1: İstanbul, II. Mehmed (Fatih) <small>(2 puan)</small>. 2: Mısır, Yavuz Sultan Selim <small>(2 puan)</small>.",
+    "Geçen mallardan vergi alınmış, hazine zenginleşmiş, ticarette söz sahibi olunmuştur. <small>(3 puan)</small>",
+    "Doğu’ya yeni yollar aramak istemişlerdir, çünkü vergi ödemeden ticaret yapacaklardır. <small>(3 puan)</small>"
+   ],
+   "hata": "Fetihleri yalnızca toprak kazanmak sanmak. Şema, ekonomik kazancı düşünmeni istiyor.",
+   "metin": "Şema, Doğu’nun mallarını Avrupa’ya taşıyan iki ticaret yolunu gösteriyor. Osmanlı Devleti 1 numaralı şehri 1453’te, 2 numaralı ülkeyi 1517’de aldı. (Şema ölçekli değildir.)",
+   "sekil": "<img data-svg=\"sos-7-1d2y-s13.svg\" width=\"473\" height=\"107\" alt=\"Şema: İpek Yolu Çin’den başlayıp 1 numaralı şehirden, Baharat Yolu Hindistan’dan başlayıp 2 numaralı ülkeden geçerek Avrupa’ya ulaşıyor\">"
+  },
+  {
+   "no": 15,
+   "ad": "II. Mahmud’un yenilikleri",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Tablodaki üç boşluğu doldurunuz.",
+    "Karantinanın yakın geçmişte ülkemizde de uygulandığı bir olay yazınız.",
+    "Bu yeniliklerde okulların çokluğu size ne düşündürüyor?"
+   ],
+   "cevap": [
+    "Tıp okulu: Hekim ihtiyacı. Karantina: Salgın hastalıkların yayılması. Harp Okulu: Askerî (eğitim de yazılabilir). <small>(Her biri 2 puan.)</small>",
+    "COVID-19 salgını <small>(2 puan)</small>.",
+    "Yeniliklerin kalıcı olması için eğitimli insan gerektiği düşünülmüştür. <small>(2 puan)</small>"
+   ],
+   "hata": "Yeniliği yinelemek: “Tıp okulu olmadığı için.” Asıl sorun, yeterli hekim bulunmamasıdır.",
+   "metin": "Tabloda II. Mahmud Dönemi’nden bazı yenilikler verilmiştir.",
+   "tablo": "<table><tr><th>Yenilik</th><th>Hangi soruna çözüm?</th><th>Alan</th></tr><tr><td>Tıp okulunun açılması (1827)</td><td></td><td>Eğitim, sağlık</td></tr><tr><td>Karantina uygulamasının düzenlenmesi (1838)</td><td></td><td>Sosyal (sağlık)</td></tr><tr><td>Harp Okulunun açılması (1834)</td><td>Ordunun bilgili subay ihtiyacı</td><td></td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "Mülteci ile göçmeni aynı sanmak. Mülteci can güvenliği olmadığı için ülkesinden ayrılır.",
+  "Duyguyu yazıp nedenini unutmak. Her duygu için metinden bir neden göstermelisin.",
+  "Yalnızca “şehir büyür” yazmak. Hangi yapının neyi sağladığını ayrı ayrı belirt.",
+  "“Türk gölü” sözünü gerçek göl sanmak. Söz, denizdeki egemenliği anlatan bir benzetmedir."
+ ]
+}

@@ -369,8 +369,8 @@ function soruKarti(d, s, c, q, sira) {
   return `<article class="yd-soru" id="soru-${sira}">
 <h3>Soru ${sira}: ${esc(q.ad)}</h3>
 <p class="ys-bilgi">${c.ulkeGeneli ? '' : `Senaryo ${liste(sen.map(String))} · `}10 puan · setteki ${q.no}. soru</p>
-${q.on ? `${sekil(q.on)}\n` : ''}<div class="yd-m">${q.metin}</div>
-${q.sekil ? `<div class="yd-sekil">${sekil(q.sekil)}</div>\n` : ''}${q.tablo ? `<div class="yd-tablo">${q.tablo}</div>\n` : ''}<ol class="yd-sik">${q.sik.map((x, i) => `<li>${x.replace(/^<p>([^]*?)<\/p>$/, '$1')} <span class="yd-puan">(${q.puan[i]} puan)</span></li>`).join('')}</ol>
+${q.on ? `${sekil(q.on)}\n` : ''}${q.metin ? `<div class="yd-m">${q.metin}</div>
+` : ''}${q.sekil ? `<div class="yd-sekil">${sekil(q.sekil)}</div>\n` : ''}${q.tablo ? `<div class="yd-tablo">${q.tablo}</div>\n` : ''}<ol class="yd-sik">${q.sik.map((x, i) => `<li>${x.replace(/^<p>([^]*?)<\/p>$/, '$1')} <span class="yd-puan">(${q.puan[i]} puan)</span></li>`).join('')}</ol>
 <details><summary>Çözümü göster</summary>
 ${q.csekil ? `<div class="yd-sekil">${sekil(q.csekil)}</div>\n` : ''}<ol class="yd-sik">${q.cevap.map((x) => `<li>${x}</li>`).join('')}</ol>
 <p class="yd-hata"><b>Sık yapılan hata:</b> ${q.hata}</p>
@@ -390,14 +390,17 @@ function dersSayfasi(d, s) {
   const mebBul = (l) => l.find((x) => x.sinif === s.sinif && x.ders === s.ders);
   const meb = d.meb && mebBul(d.meb.dersler);
   const eskiMeb = d.meb && !meb && mebBul(mebArsiv(d.meb));
+  const girisli = d.meb && !meb && !eskiMeb && (d.meb.girisli || []).includes(s.sinif);
+  // deneme: ülke geneli sınavın MEB dağılımı yok, tablo setimizden kurduğumuz denemeleri gösterir
+  const SEN = c.deneme ? 'Deneme' : 'Senaryo';
   const tarih = c.tarih ? `${c.tarih} günü bütün ülkede aynı sorularla yapılır` : `${d.tarih} tarihlerinde yapılır`;
   // "Şiir (2); kısa metin (7)": ayraçtaki senaryo numarası yalnız tabloda anlamlı
   const konuAdlari = c.kapsam.map((k) => k[1].replace(/ \(\d[\d, ]*\)/g, ''));
   const sss = [
     [`${sd} ${d.yazili}. yazılı ne zaman?`, c.tarih ? `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılı ${esc(tarih)}.` : `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılılar ${esc(tarih)}. Kesin günü ve saati okulun duyurur.`],
-    [`${sd} ${d.donem}. dönem ${d.yazili}. yazılı konuları neler?`, `${c.ulkeGeneli ? 'MEB’in 2025-2026 dağılımında şu konular vardı: ' : ''}${esc(konuAdlari.join('; '))}.`],
+    [`${sd} ${d.donem}. dönem ${d.yazili}. yazılı konuları neler?`, `${c.deneme ? 'MEB konu dağılımını henüz açıklamadı. Setimizde şu konular var: ' : c.ulkeGeneli ? 'MEB’in 2025-2026 dağılımında şu konular vardı: ' : ''}${esc(konuAdlari.join('; '))}.`],
     c.ulkeGeneli
-      ? ['Bu yazılıda senaryo var mı?', `Hayır. Ülke geneli ortak sınavda okullar senaryo seçmez, herkes aynı soruları çözer. Tablodaki dağılım MEB’in 2025-2026’da yayımladığı ${n} senaryoya aittir ve yalnız fikir verir.`]
+      ? ['Bu yazılıda senaryo var mı?', `Hayır. Ülke geneli ortak sınavda okullar senaryo seçmez, herkes aynı soruları çözer. ${c.deneme ? `Tablodaki ${n} deneme bizim hazırladığımız dağılımdır, MEB’in dağılımı değildir.` : `Tablodaki dağılım MEB’in 2025-2026’da yayımladığı ${n} senaryoya aittir ve yalnız fikir verir.`}`]
       : ['Okulum hangi senaryoyu uygulayacak?', `MEB bu yazılı için ${n} senaryo yayımladı. Okul bunlardan birini seçer ve sorular o senaryoya göre hazırlanır. Hangisinin seçildiğini ders öğretmenine sor.`],
     ...(c.ulkeGeneli ? [] : [[`${sd} ${d.yazili}. yazılıda kaç soru çıkar?`, `MEB’in senaryolarında ${aralik(adet)} soru var. Sayı, okulunun seçtiği senaryoya göre değişir.`]]),
     ['Bu sorular okuldaki yazılıda çıkar mı?', `Bunlar Online VIP Dershane’nin hazırladığı özgün çalışma sorularıdır, okulunun yazılısındaki sorular değildir. ${c.ulkeGeneli ? 'Aynı konuları ve açık uçlu soru tarzını' : 'MEB senaryolarındaki konuları ve açık uçlu soru tarzını'} çalışman için hazırlandı.`],
@@ -408,7 +411,7 @@ function dersSayfasi(d, s) {
   const video = s.video && s.video.yayin ? s.video : null;
   const kapak = `${kok}/${s.dosya}.webp`;
   const title = `${SD} ${adi(d)} Soruları ${d.yil} (PDF)`;
-  const desc = `${SD} ${adi(d).toLowerCase()} soruları ve cevapları ${d.yil}: ${c.ulkeGeneli ? 'soru dağılımı' : `${n} MEB senaryosu`}, konular, ${c.sorular.length} çözümlü örnek soru, ${s.soru} soruluk ücretsiz PDF${s.ozet ? ' ve konu özeti' : ''}.`;
+  const desc = `${SD} ${adi(d).toLowerCase()} soruları ve cevapları ${d.yil}: ${c.deneme ? `${n} deneme` : c.ulkeGeneli ? 'soru dağılımı' : `${n} MEB senaryosu`}, konular, ${c.sorular.length} çözümlü örnek soru, ${s.soru} soruluk ücretsiz PDF${s.ozet ? ' ve konu özeti' : ''}.`;
   const html = JSON.stringify(c);
   return sayfa({
     url, title, desc,
@@ -427,21 +430,22 @@ function dersSayfasi(d, s) {
     body: `<header class="ys-hero"><div class="yd-ust ys-in">
 <p class="ys-yol"><a href="/">Ana Sayfa</a> › <a href="/yazili-sorulari">Yazılı Soruları</a> › <a href="${adres(d)}">${d.yil} ${adi(d)}</a> › ${esc(sd)}</p>
 <h1>${esc(SD)} ${adi(d)} Soruları ve Cevapları</h1>
-<p>${esc(sd)}${s.ders === 'Edebiyat' ? ' (Türk dili ve edebiyatı)' : ''} ${d.donem}. dönem ${d.yazili}. yazılısı ${esc(tarih)}. ${c.ulkeGeneli ? 'MEB soru dağılımını sınavdan önce kılavuzla duyuracak.' : `MEB ${n} senaryo yayımladı, okulun bunlardan birini uygular.`} Aşağıda konuları, ${c.ulkeGeneli ? 'geçen yılın soru dağılımını' : 'her senaryoda hangi konudan kaç soru geleceğini'} ve ${c.sorular.length} çözümlü soruyu bulacaksın.</p>
+<p>${esc(sd)}${s.ders === 'Edebiyat' ? ' (Türk dili ve edebiyatı)' : ''} ${d.donem}. dönem ${d.yazili}. yazılısı ${esc(tarih)}. ${c.ulkeGeneli ? 'MEB soru dağılımını sınavdan önce kılavuzla duyuracak.' : `MEB ${n} senaryo yayımladı, okulun bunlardan birini uygular.`} Aşağıda konuları, ${c.deneme ? 'hazırladığımız denemelerin soru dağılımını' : c.ulkeGeneli ? 'geçen yılın soru dağılımını' : 'her senaryoda hangi konudan kaç soru geleceğini'} ve ${c.sorular.length} çözümlü soruyu bulacaksın.</p>
 <p>${s.soru} soruluk setin tamamı ücretsiz PDF.</p>
 <div class="ys-dugme"><a class="ys-b ana" href="/${kok}/${s.dosya}.pdf" download aria-label="${esc(sd)} sorularını indir">Sorular (PDF)</a>${s.ozet ? `<a class="ys-b" href="/${kok}/${s.ozet.dosya}.pdf" download aria-label="${esc(sd)} konu özetini indir">Konu özeti (PDF)</a>` : ''}<a class="ys-b" href="/${cevapPdf(s.cevap)}" download aria-label="${esc(sd)} cevap anahtarını indir">Cevap anahtarı (PDF)</a></div>
 </div></header>
 <section class="yd-sec" id="konular"><div class="yd">
 <h2>Yazılı konuları ve ${c.ulkeGeneli ? 'soru dağılımı' : 'MEB senaryoları'}</h2>
 ${c.giris ? `<p>${c.giris}</p>` : `<p>Sütunlar MEB’in ${n} senaryosunu, sayılar o senaryoda konudan gelecek soru sayısını gösterir. Okulunun senaryosunda çizgi olan konudan soru gelmez.</p>`}
-<div class="yd-tablo"><table class="yd-sen"><thead><tr><th scope="col">Konu</th>${c.plan.map((_, i) => `<th scope="col"><span aria-hidden="true">${n > 5 ? '' : 'S'}${i + 1}</span><span class="yd-gizli">Senaryo ${i + 1}</span></th>`).join('')}</tr></thead><tbody>
+<div class="yd-tablo"><table class="yd-sen"><thead><tr><th scope="col">Konu</th>${c.plan.map((_, i) => `<th scope="col"><span aria-hidden="true">${n > 5 ? '' : 'S'}${i + 1}</span><span class="yd-gizli">${SEN} ${i + 1}</span></th>`).join('')}</tr></thead><tbody>
 ${c.kapsam.map((k) => `<tr><th scope="row">${esc(k[1])}</th>${k[2].map((x) => `<td>${x ? `<b>${x}</b>` : '–'}</td>`).join('')}</tr>`).join('\n')}
 <tr class="top"><th scope="row">Toplam soru</th>${adet.map((x) => `<td>${x}</td>`).join('')}</tr>
 </tbody></table></div>
-<p>Setimizde her senaryo için çözeceğin sorular:</p>
-<ul class="yd-plan">${c.plan.map((p, i) => `<li><b>Senaryo ${i + 1}:</b> ${p.join(', ')}</li>`).join('')}</ul>${meb ? `
+<p>Setimizde her ${kucuk(SEN)} için çözeceğin sorular:</p>
+<ul class="yd-plan">${c.plan.map((p, i) => `<li><b>${SEN} ${i + 1}:</b> ${p.join(', ')}</li>`).join('')}</ul>${meb ? `
 <p>MEB’in kendi hazırladığı sorulara da bak: <a href="${esc(meb.pdf)}" target="_blank" rel="noopener">MEB ${esc(sd)} örnek soruları (PDF, ${meb.sayfa} sayfa)</a></p>` : ''}${eskiMeb ? `
-<p>MEB’in ${d.meb.arsiv.yil} yılında yayımladığı sorulara da bak: <a href="${esc(eskiMeb.pdf)}" target="_blank" rel="noopener">MEB ${esc(sd)} örnek soruları (PDF, ${eskiMeb.sayfa} sayfa)</a></p>` : ''}
+<p>MEB’in ${d.meb.arsiv.yil} yılında yayımladığı sorulara da bak: <a href="${esc(eskiMeb.pdf)}" target="_blank" rel="noopener">MEB ${esc(sd)} örnek soruları (PDF, ${eskiMeb.sayfa} sayfa)</a></p>` : ''}${girisli ? `
+<p>MEB’in bu yıl hazırladığı ${esc(sd)} örnek soruları <a href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener">MEBİ’de</a>, giriş ister.</p>` : ''}
 </div></section>
 <section class="yd-sec" id="hatirla"><div class="yd">
 <h2>Yazılıdan önce hatırla</h2>
