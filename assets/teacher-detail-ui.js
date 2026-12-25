@@ -23,6 +23,13 @@
     });
   }
 
+  /** Supabase'teki ağır fotoğrafı 640 px'e küçülterek ister; asıl dosya değişmez. */
+  function kucukFoto(url) {
+    var u = String(url || '').trim();
+    if (!/supabase\.co\/storage\/v1\/object\/public\//i.test(u)) return u;
+    return u.split('?')[0].replace('/storage/v1/object/public/', '/storage/v1/render/image/public/') + '?width=640&quality=75&resize=contain';
+  }
+
   function isUsablePhoto(url) {
     var u = String(url || '').trim();
     if (!u) return false;
@@ -405,7 +412,7 @@
     var role = titleCaseTr(t.title || [t.branch, exams.join(' / ')].filter(Boolean).join(' · '));
     var rawPhoto = PHOTO_OVERRIDES[t.slug] || upgradeRemotePhotoUrl(t.photo_url);
     var photo = isUsablePhoto(rawPhoto)
-      ? rawPhoto
+      ? kucukFoto(rawPhoto)
       : PHOTO_FALLBACKS[t.slug] || '/assets/img/ovd-logo.png';
     var bio = t.full_bio || t.short_bio || '';
     var buy = '/premium-paketler.html?ogretmen=' + encodeURIComponent(t.slug);
@@ -421,7 +428,7 @@
           '"' +
           (canHoverVideo ? ' data-video="' + escapeHtml(videoUrl) + '"' : '') +
           '>' +
-            '<img src="' + escapeHtml(photo) + '" alt="' + escapeHtml(name) + '" class="teacher-hero-photo" width="480" height="600">' +
+            '<img src="' + escapeHtml(photo) + '" alt="' + escapeHtml(name) + '" class="teacher-hero-photo" width="480" height="600" onerror="if(/\\/render\\/image\\//.test(this.src)){this.src=this.src.split(\'?\')[0].replace(\'/render/image/\',\'/object/\')}else{this.onerror=null;this.src=\'/assets/img/ovd-logo.png\'}">' +
             (canHoverVideo
               ? '<div class="teacher-video-layer" aria-hidden="true"></div><span class="teacher-video-badge" aria-hidden="true">Tanıtım videosu</span><button type="button" class="teacher-unmute-btn" aria-label="Sesi aç">🔊 Sesi aç</button>'
               : '') +

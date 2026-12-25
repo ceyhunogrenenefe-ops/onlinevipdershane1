@@ -10,6 +10,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const teachersApi = require('./public-teachers.js');
+const { kucukFoto } = require('./_lib/ogretmen-foto');
 
 const SITE = 'https://onlinevipdershane.com';
 const MIN_BIO = 80; // daha kısa tanıtımlı profil açılır ama dizine önerilmez
@@ -61,7 +62,7 @@ const branchOf = (b) => (b in BRANCH_FIX ? BRANCH_FIX[b] : b || '');
 function fromPanel(t) {
   return {
     slug: t.slug, name: t.name, branch: branchOf(t.branch), title: clean(t.title),
-    bio: clean(t.short_bio || t.bio), photo: t.photo_url || '', university: clean(t.university),
+    bio: clean(t.short_bio || t.bio), photo: kucukFoto(t.photo_url), university: clean(t.university),
     years: Number(t.experience_years) || 0, grades: (t.grade_levels || []).map(clean).filter(Boolean),
     fee: Number(t.private_lesson_fee_tl) || 0, minutes: Number(t.private_lesson_duration_min) || 0,
   };

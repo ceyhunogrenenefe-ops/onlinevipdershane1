@@ -4,6 +4,7 @@
  * GET /api/public-teachers?slug=
  */
 const ilAdi = require('./_lib/il-adi');
+const { bozuklariAyikla } = require('./_lib/ogretmen-foto');
 
 function cors(res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -125,7 +126,7 @@ function normalizeTeacher(t) {
   });
 }
 
-function upgradeTeacherPhotos(payload) {
+async function upgradeTeacherPhotos(payload) {
   if (!payload || typeof payload !== 'object') return payload;
   if (Array.isArray(payload.teachers)) {
     payload.teachers = payload.teachers.map(normalizeTeacher);
@@ -133,6 +134,7 @@ function upgradeTeacherPhotos(payload) {
   if (payload.teacher && typeof payload.teacher === 'object') {
     payload.teacher = normalizeTeacher(payload.teacher);
   }
+  await bozuklariAyikla([...(payload.teachers || []), payload.teacher].filter(Boolean));
   return payload;
 }
 
@@ -165,7 +167,7 @@ module.exports = async function handler(req, res) {
 
     if (slug) {
       return res.status(200).json(
-        upgradeTeacherPhotos({
+        await upgradeTeacherPhotos({
           teacher: data.teacher || null,
           availability_slots:
             data.availability_slots || (data.teacher && data.teacher.availability_slots) || [],
@@ -174,7 +176,7 @@ module.exports = async function handler(req, res) {
       );
     }
     return res.status(200).json(
-      upgradeTeacherPhotos({
+      await upgradeTeacherPhotos({
         teachers: data.teachers || [],
         managed_slugs: data.managed_slugs || [],
         source: 'panel'
