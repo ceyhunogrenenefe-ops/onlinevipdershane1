@@ -94,9 +94,9 @@ function campPage(camp) {
 <body class="camp-page camp-page--${camp.id}" data-camp="${camp.id}">
 <nav style="position:sticky;top:0;z-index:200;background:rgba(255,255,255,.97);border-bottom:1px solid #e5e5e7;backdrop-filter:blur(12px);">
   <div style="max-width:1200px;margin:0 auto;padding:0 5%;display:flex;align-items:center;gap:16px;height:68px;">
-    <a href="../index.html"><img src="../assets/img/ovd-logo.png" alt="Online VIP Dershane" style="height:52px;width:auto;object-fit:contain;"></a>
+    <a href="/"><img src="../assets/img/ovd-logo-200.webp" alt="Online VIP Dershane" style="height:52px;width:auto;object-fit:contain;"></a>
     <div style="flex:1;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
-      <a href="../index.html" style="font-size:14px;font-weight:600;color:#6e6e73;padding:7px 12px;border-radius:9px;">Ana Sayfa</a>
+      <a href="/" style="font-size:14px;font-weight:600;color:#6e6e73;padding:7px 12px;border-radius:9px;">Ana Sayfa</a>
       <a href="kamplar.html" style="font-size:14px;font-weight:700;color:#1a3fad;padding:7px 12px;border-radius:9px;background:#f0f5ff;">Yaz Kampları</a>
       <a href="../iletisim.html" style="font-size:14px;font-weight:600;color:#6e6e73;padding:7px 12px;border-radius:9px;">İletişim</a>
     </div>

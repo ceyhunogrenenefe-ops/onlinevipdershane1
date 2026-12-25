@@ -240,8 +240,8 @@ function donemSayfasi(d) {
   const dersler = [...new Set(d.setler.map((s) => s.ders))].sort((a, b) => SIRA.indexOf(a) - SIRA.indexOf(b));
   return sayfa({
     url,
-    title: `${adi(d)} Soruları ve Cevapları ${d.yil} (PDF) | Online VIP Dershane`,
-    desc: `${d.yil} ${adi(d).toLowerCase()} soruları: ${liste(sn.map((n) => `${n}.`))} sınıf ${liste(dersler)}. ${d.setler.some((s) => s.ozet) ? 'Konu özeti, açık' : 'Açık'} uçlu sorular, adım adım cevap anahtarı, ücretsiz PDF.`,
+    title: `${adi(d)} Soruları ve Cevapları ${d.yil} (PDF)`,
+    desc: `${d.yil} ${adi(d).toLowerCase()} soruları: ${sn[0]}–${sn[sn.length - 1]}. sınıf için ${d.setler.length} set. ${d.setler.some((s) => s.ozet) ? 'Konu özeti, açık' : 'Açık'} uçlu sorular, adım adım cevap anahtarı, ücretsiz PDF.`,
     image: `assets/yazili-sorulari/${d.id}/paylasim.jpg`,
     ld: [
       yol(['Ana Sayfa', '/'], ['Yazılı Soruları', '/yazili-sorulari'], [`${d.yil} ${adi(d)}`, url]),
@@ -274,7 +274,7 @@ function merkez() {
   const url = '/yazili-sorulari';
   return sayfa({
     url,
-    title: 'Yazılı Soruları ve Cevap Anahtarları (Ücretsiz PDF) | Online VIP Dershane',
+    title: 'Yazılı Soruları ve Cevapları (Ücretsiz PDF) | Online VIP Dershane',
     desc: 'Ortaokul ve lise yazılı soruları, dönem dönem ve ders ders. Konu özetleri, açık uçlu sorular ve adım adım cevap anahtarları ücretsiz PDF.',
     image: `assets/yazili-sorulari/${donemler[0].id}/paylasim.jpg`,
     ld: [
@@ -359,7 +359,7 @@ function yuzlu(html, d, s, c = yuzVeri(s)) {
   const url = `/cevap/${s.yuz.cevap}`;
   const govde = (x) => x.replace(/\{S\}\/([^"]+)" alt="([^"]*)" width="(\d+)" height="(\d+)"/g, (_, f, alt, w, b) => `/${kok}/soru100/${f}?v=${surum(`${kok}/soru100/${f}`)}" alt="${alt}" width="${Math.round(w * 1.6)}" height="${Math.round(b * 1.6)}"`)
     .replace(/<table>/g, '<div class="tb"><table>').replace(/<\/table>/g, '</table></div>');
-  const title = `${SD} ${adi(d)} 100 Soru ve Çözümü ${d.yil}`;
+  const title = `${SD} ${adi(d)} 100 Soru ${d.yil}`;
   let konu = '';
   const bas = `${SD} ${adi(d).toLowerCase()} için 100 açık uçlu soru ve puanlı çözümü. `;
   for (const k of c.konular) { const y = konu ? `${konu}, ${k.ad}` : k.ad; if ((bas + y).length > 138) break; konu = y; }
@@ -507,8 +507,10 @@ function dersSayfasi(d, s) {
   const ayniDers = d.setler.filter((x) => x.ders === s.ders && x !== s && icerik(x)).sort((a, b) => a.sinif - b.sinif);
   const video = s.video && s.video.yayin ? s.video : null;
   const kapak = `${kok}/${s.dosya}.webp`;
-  const title = `${SD} ${adi(d)} Soruları ${d.yil} (PDF)`;
-  const desc = `${SD} ${adi(d).toLowerCase()} soruları ve cevapları ${d.yil}: ${c.deneme ? `${n} deneme` : c.ulkeGeneli ? 'soru dağılımı' : `${n} MEB senaryosu`}, konular, ${c.sorular.length} çözümlü örnek soru, ${s.soru} soruluk ücretsiz PDF${s.ozet ? ' ve konu özeti' : ''}.`;
+  // Arama sonucunda kesilmesin: başlık 65, açıklama 160 karakteri geçmez (scripts/test-basliklar.js)
+  const kisa = `${SD} ${adi(d)} Soruları ${d.yil}`;
+  const title = kisa.length > 59 ? kisa : `${kisa} (PDF)`;
+  const desc = `${SD} ${adi(d).toLowerCase()} soruları ve cevapları ${d.yil}: ${c.deneme ? `${n} deneme` : c.ulkeGeneli ? 'soru dağılımı' : `${n} MEB senaryosu`}, konular, ${c.sorular.length} çözümlü örnek soru, ${s.soru} soruluk ücretsiz PDF.`;
   const html = JSON.stringify(c);
   return sayfa({
     url, title, desc,

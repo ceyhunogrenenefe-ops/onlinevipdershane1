@@ -140,7 +140,7 @@
 
   function thumbSrc(photo) {
     var file = String(photo || '').split('/').pop() || '';
-    file = file.replace(/\.(png|jpeg|webp)$/i, '.jpg');
+    file = file.replace(/\.(png|jpe?g|webp)$/i, '-240.webp');
     return '/assets/img/kadro/thumbs/' + file + '?v=' + THUMB_VER;
   }
 

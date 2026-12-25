@@ -13,30 +13,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config={
-  theme:{
-    extend:{
-      colors:{
-        navy:{DEFAULT:'#1a3fad',2:'#0f2a7a',3:'#0d1f5c',4:'#071236'},
-        accent:{DEFAULT:'#e8232a',2:'#c8191f'},
-        ink:'#1a1f36',
-        mute:'#64748b',
-        soft:'#f4f7ff'
-      },
-      fontFamily:{
-        display:['Bricolage Grotesque','system-ui','sans-serif'],
-        sans:['Nunito','system-ui','sans-serif']
-      },
-      boxShadow:{
-        soft:'0 12px 40px rgba(26,63,173,.12)',
-        lift:'0 20px 50px rgba(13,31,92,.18)'
-      }
-    }
-  }
-};
-</script>
 <style>
   body{font-family:Nunito,system-ui,sans-serif;color:#1a1f36;background:#fff}
   .font-display{font-family:'Bricolage Grotesque',system-ui,sans-serif}
@@ -128,12 +104,13 @@ tailwind.config={
   }
 .teacher-hero-photo[src$="ovd-logo.png"]{object-fit:contain!important;padding:12%}
 </style>
+<link rel="stylesheet" href="/assets/tasarim.css?v=02bd3b04">
 </head>
 <body class="bg-white text-ink antialiased">
 <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur">
   <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 lg:px-6">
     <a href="/" class="flex items-center gap-2.5">
-      <img src="/assets/img/ovd-logo.png" alt="Online VIP Dershane" class="h-9 w-9 rounded-lg object-contain" width="36" height="36">
+      <img src="/assets/img/ovd-logo-200.webp" alt="Online VIP Dershane" class="h-9 w-9 rounded-lg object-contain" width="36" height="36">
       <span class="font-display text-sm font-extrabold tracking-tight text-navy-3 sm:text-base">Online VIP Dershane</span>
     </a>
     <nav class="flex items-center gap-1 sm:gap-2">

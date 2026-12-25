@@ -25,40 +25,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="assets/img/hero/slide-kitap.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/hero/slide-kitap-960.webp" imagesrcset="assets/img/hero/slide-kitap-480.webp 480w, assets/img/hero/slide-kitap-720.webp 720w, assets/img/hero/slide-kitap-960.webp 960w" imagesizes="100vw" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config={
-  theme:{
-    extend:{
-      colors:{
-        navy:{DEFAULT:'#1a3fad',2:'#0f2a7a',3:'#0d1f5c',4:'#071236'},
-        accent:{DEFAULT:'#e8232a',2:'#c8191f'},
-        ink:'#1a1f36',
-        mute:'#64748b',
-        soft:'#f4f7ff'
-      },
-      fontFamily:{
-        display:['Bricolage Grotesque','system-ui','sans-serif'],
-        sans:['Nunito','system-ui','sans-serif']
-      },
-      boxShadow:{
-        soft:'0 12px 40px rgba(26,63,173,.12)',
-        lift:'0 20px 50px rgba(13,31,92,.18)'
-      },
-      keyframes:{
-        fadeUp:{'0%':{opacity:'0',transform:'translateY(22px)'},'100%':{opacity:'1',transform:'translateY(0)'}},
-        float:{'0%,100%':{transform:'translateY(0)'},'50%':{transform:'translateY(-8px)'}}
-      },
-      animation:{
-        fadeUp:'fadeUp .7s ease forwards',
-        float:'float 5s ease-in-out infinite'
-      }
-    }
-  }
-}
-</script>
 <style>
   html{scroll-behavior:smooth}
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
@@ -88,6 +56,7 @@ tailwind.config={
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17235832134"></script>
 <script src="assets/analytics-config.js"></script>
 <script src="assets/gtag-init.js"></script>
+<link rel="stylesheet" href="assets/tasarim.css?v=02bd3b04">
 </head>
 <body class="font-sans text-ink bg-white antialiased">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NZR5ZLZQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -95,7 +64,7 @@ tailwind.config={
 <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
   <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 lg:px-6">
     <a href="/" class="flex shrink-0 items-center" aria-label="Online VIP Dershane Ana Sayfa">
-      <img src="assets/img/ovd-logo.png" alt="Online VIP Dershane" width="148" height="40" class="h-9 w-auto" decoding="async">
+      <img src="assets/img/ovd-logo-200.webp" alt="Online VIP Dershane" width="148" height="40" class="h-9 w-auto" decoding="async">
     </a>
     <nav class="hidden items-center gap-1 md:flex" aria-label="Sayfa menüsü">
       <a href="#kazanimlar" class="rounded-lg px-3 py-2 text-sm font-semibold text-mute hover:bg-soft hover:text-navy">Kazanımlar</a>
@@ -112,7 +81,7 @@ tailwind.config={
 
 <!-- HERO -->
 <section class="relative overflow-hidden bg-navy-3 text-white">
-  <img src="assets/img/hero/slide-kitap.jpg" alt="" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover object-center opacity-30" fetchpriority="high" decoding="async" aria-hidden="true">
+  <img src="assets/img/hero/slide-kitap-960.webp" srcset="assets/img/hero/slide-kitap-480.webp 480w, assets/img/hero/slide-kitap-720.webp 720w, assets/img/hero/slide-kitap-960.webp 960w" sizes="100vw" alt="" width="960" height="640" class="absolute inset-0 h-full w-full object-cover object-center opacity-30" fetchpriority="high" decoding="async" aria-hidden="true">
   <div class="absolute inset-0 bg-gradient-to-br from-navy-3/90 via-navy-2/75 to-navy/85" aria-hidden="true"></div>
   <div class="relative mx-auto grid max-w-6xl gap-10 px-5 py-16 lg:grid-cols-[1.1fr_.9fr] lg:items-center lg:px-6 lg:py-24">
     <div class="reveal">
@@ -151,7 +120,7 @@ tailwind.config={
   <div class="reveal mx-auto max-w-6xl px-5 text-center lg:px-6">
     <p class="mb-3 text-sm font-bold uppercase tracking-wider text-accent">Program Broşürü</p>
     <h2 class="font-display text-2xl font-extrabold text-ink sm:text-3xl">Yaz programını tek bakışta görün</h2>
-    <img src="assets/img/programlar/kitap.jpg" alt="Kitap Okuma Atölyesi broşürü" width="600" height="750" loading="lazy" decoding="async" style="max-width:min(100%,28rem);height:auto" class="mx-auto mt-8 rounded-2xl border border-slate-200 shadow-soft">
+    <img src="assets/img/programlar/kitap-600.webp" srcset="assets/img/programlar/kitap-480.webp 480w, assets/img/programlar/kitap-600.webp 600w" sizes="(max-width:600px) 90vw, 448px" alt="Kitap Okuma Atölyesi broşürü" width="600" height="600" loading="lazy" decoding="async" style="max-width:min(100%,28rem);height:auto" class="mx-auto mt-8 rounded-2xl border border-slate-200 shadow-soft">
   </div>
 </section>
 
@@ -340,7 +309,7 @@ tailwind.config={
 <footer class="border-t-4 border-accent bg-navy-3 text-slate-300">
   <div class="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-2 lg:grid-cols-4 lg:px-6">
     <div>
-      <img src="assets/img/ovd-logo.png" alt="Online VIP Dershane" width="140" height="38" class="h-9 w-auto brightness-0 invert" loading="lazy" decoding="async">
+      <img src="assets/img/ovd-logo-200.webp" alt="Online VIP Dershane" width="140" height="38" class="h-9 w-auto brightness-0 invert" loading="lazy" decoding="async">
       <p class="mt-4 max-w-xs text-sm leading-relaxed text-slate-400">Türkiye'nin yeni nesil online dershanesi. Kitap okuma atölyesi, VIP gruplar ve sistemli koçluk.</p>
     </div>
     <div>

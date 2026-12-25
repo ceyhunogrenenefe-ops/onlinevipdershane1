@@ -87,7 +87,8 @@
     if (!host) return;
     var list = packagesNow();
     host.innerHTML = list.map(function (p) {
-      var img = p.image ? '<div class="dk-card-img"><img src="/' + esc(p.image) + '" alt="' + esc(p.short) + ' Deneme Kulübü" loading="lazy" width="400" height="220"></div>' : '';
+      var kok = '/' + esc(p.image).replace(/\.jpg$/, '');
+      var img = p.image ? '<div class="dk-card-img"><img src="' + kok + '-720.webp" srcset="' + kok + '-480.webp 480w, ' + kok + '-720.webp 720w" sizes="(max-width:600px) 90vw, 360px" alt="' + esc(p.short) + ' Deneme Kulübü" loading="lazy" width="400" height="220"></div>' : '';
       return '<article class="dk-card' + (p.featured ? ' dk-card--featured' : '') + '">'
         + img
         + '<div class="dk-card-top"><span class="dk-chip">' + esc(p.groupLabel) + '</span></div>'
