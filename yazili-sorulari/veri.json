@@ -1319,47 +1319,10 @@
           "yil": "2024-2025",
           "kaynak": "https://odsgm.meb.gov.tr/www/1-donem-2-yazili-ornek-soru-kitapciklari-2024-2025/icerik/1365/tr",
           "cozum": {
-            "5": "https://meb.ai/7cv1xc",
             "8": "https://meb.ai/7cv1xc",
             "12": "https://meb.ai/cVe31E"
           },
           "dersler": [
-            {
-              "sinif": 5,
-              "ders": "Türkçe",
-              "sayfa": 6,
-              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/turk5.pdf"
-            },
-            {
-              "sinif": 5,
-              "ders": "Matematik",
-              "sayfa": 7,
-              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/mat5.pdf"
-            },
-            {
-              "sinif": 5,
-              "ders": "Fen Bilimleri",
-              "sayfa": 6,
-              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/fen5.pdf"
-            },
-            {
-              "sinif": 5,
-              "ders": "Sosyal Bilgiler",
-              "sayfa": 5,
-              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/sos5.pdf"
-            },
-            {
-              "sinif": 5,
-              "ders": "İngilizce",
-              "sayfa": 6,
-              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/ing5.pdf"
-            },
-            {
-              "sinif": 5,
-              "ders": "Din Kültürü",
-              "sayfa": 5,
-              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/dkab5.pdf"
-            },
             {
               "sinif": 8,
               "ders": "Türkçe",
@@ -1449,6 +1412,118 @@
               "ders": "Din Kültürü",
               "sayfa": 4,
               "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/12/ornek1_2_1/dkab12.pdf"
+            }
+          ]
+        },
+        "kitaplar": {
+          "ad": "1. dönem öğrenme etkinlikleri",
+          "kaynak": {
+            "5": "https://odsgm.meb.gov.tr/www/5sinif-ogrenme-etkinlikleri/icerik/1659",
+            "6": "https://odsgm.meb.gov.tr/www/6sinif-ogrenme-etkinlikleri/icerik/1660",
+            "7": "https://odsgm.meb.gov.tr/www/7sinif-ogrenme-etkinlikleri/icerik/1763"
+          },
+          "dersler": [
+            {
+              "sinif": 5,
+              "ders": "Türkçe",
+              "sayfa": 139,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/tur5_4.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "Matematik",
+              "sayfa": 99,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/mat5_2.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "Fen Bilimleri",
+              "sayfa": 77,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/fen5_2.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "Sosyal Bilgiler",
+              "sayfa": 70,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/sos5_3.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "İngilizce",
+              "sayfa": 97,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/ing5_3.pdf"
+            },
+            {
+              "sinif": 5,
+              "ders": "Din Kültürü",
+              "sayfa": 59,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/dkab5_2.pdf"
+            },
+            {
+              "sinif": 6,
+              "ders": "Türkçe",
+              "sayfa": 177,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/tur6_4.pdf"
+            },
+            {
+              "sinif": 6,
+              "ders": "Matematik",
+              "sayfa": 84,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/mat6_2.pdf"
+            },
+            {
+              "sinif": 6,
+              "ders": "Fen Bilimleri",
+              "sayfa": 135,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/fen6_2.pdf"
+            },
+            {
+              "sinif": 6,
+              "ders": "Sosyal Bilgiler",
+              "sayfa": 81,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/sos6_3.pdf"
+            },
+            {
+              "sinif": 6,
+              "ders": "İngilizce",
+              "sayfa": 89,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/ing6_3.pdf"
+            },
+            {
+              "sinif": 6,
+              "ders": "Din Kültürü",
+              "sayfa": 66,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/dkab6_2.pdf"
+            },
+            {
+              "sinif": 7,
+              "ders": "Türkçe",
+              "sayfa": 162,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/tur7_4.pdf"
+            },
+            {
+              "sinif": 7,
+              "ders": "Matematik",
+              "sayfa": 115,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/mat7_3.pdf"
+            },
+            {
+              "sinif": 7,
+              "ders": "Fen Bilimleri",
+              "sayfa": 83,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/fen7_2.pdf"
+            },
+            {
+              "sinif": 7,
+              "ders": "Sosyal Bilgiler",
+              "sayfa": 80,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/sos7_3.pdf"
+            },
+            {
+              "sinif": 7,
+              "ders": "Din Kültürü",
+              "sayfa": 64,
+              "pdf": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/09/etkinlikler/kitap/dkab7_2.pdf"
             }
           ]
         }

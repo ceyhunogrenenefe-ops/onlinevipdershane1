@@ -14,7 +14,9 @@ for (const d of donemler) {
   sayfalar.push([`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d), adres(d)]);
   if (d.meb) {
     const a = d.meb.arsiv ? d.meb.arsiv.dersler : [];
-    const m = [...d.meb.dersler, ...a];
+    const k = d.meb.kitaplar ? d.meb.kitaplar.dersler : [];
+    const m = [...d.meb.dersler, ...a, ...k];
+    assert.ok(k.every((x) => /^https:\/\/odsgm\.meb\.gov\.tr\//.test(d.meb.kitaplar.kaynak[x.sinif])), `${d.id}: MEB kitap kaynagi eksik`);
     assert.ok(a.every((x) => /^https:\/\/meb\.ai\//.test(d.meb.arsiv.cozum[x.sinif])), `${d.id}: MEB cozum baglantisi eksik`);
     assert.ok(m.length && m.every((x) => x.sinif && x.ders && x.sayfa > 0), `${d.id}: MEB bilgisi eksik`);
     assert.ok(m.every((x) => /^https:\/\/[a-z0-9.-]+\.(eba|meb)\.gov\.tr\/.+\.pdf$/.test(x.pdf)), `${d.id}: MEB sorulari yalniz resmi adrese baglanir`);
