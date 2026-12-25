@@ -13,7 +13,9 @@ for (const d of donemler) {
   assert.strictEqual(d.id, `${d.yil}-${d.donem}-donem-${d.yazili}-yazili`, 'donem kimligi yil/donem/yazili ile uyusmuyor');
   sayfalar.push([`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d), adres(d)]);
   if (d.meb) {
-    const m = d.meb.dersler;
+    const a = d.meb.arsiv ? d.meb.arsiv.dersler : [];
+    const m = [...d.meb.dersler, ...a];
+    assert.ok(a.every((x) => /^https:\/\/meb\.ai\//.test(d.meb.arsiv.cozum[x.sinif])), `${d.id}: MEB cozum baglantisi eksik`);
     assert.ok(m.length && m.every((x) => x.sinif && x.ders && x.sayfa > 0), `${d.id}: MEB bilgisi eksik`);
     assert.ok(m.every((x) => /^https:\/\/[a-z0-9.-]+\.(eba|meb)\.gov\.tr\/.+\.pdf$/.test(x.pdf)), `${d.id}: MEB sorulari yalniz resmi adrese baglanir`);
     assert.strictEqual(new Set(m.map((x) => x.pdf)).size, m.length, `${d.id}: MEB adresi iki kez kullanilmis`);

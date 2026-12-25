@@ -8,6 +8,7 @@
  *      100 soruluk set varsa: python scripts/yazili-pdf-ekle.py --yuz ...
  *      video çözüm geldiyse: python scripts/yazili-pdf-ekle.py --video ...  (cevap sayfasındaki düğmeleri 4. adım koyar)
  *      MEB örnek soruları: döneme "meb" alanı; dosya kopyalanmaz, resmî PDF adresine bağlantı verilir
+ *        (önceki yılın kitapçıkları meb.arsiv içine, yalnız programı değişmeyen sınıflar için)
  *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
  *   4. npm run yazili:build && npm run seo:build && npm test
  *
@@ -80,9 +81,10 @@ h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-bottom:12px}
 .ys-ekran{display:inline-block;margin-top:8px;padding:4px 0;font-size:14px;color:#1a3fad;text-decoration:underline;text-underline-offset:3px}
 .ys-yuz{margin-top:8px;font-size:14px;color:#434a5e}.ys-yuz a{display:inline-block;padding:4px 0;color:#1a3fad;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .ys-meb p{max-width:720px;color:#434a5e;margin-bottom:18px}.ys-meb p a{color:#1a3fad;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.ys-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-bottom:18px}
+.ys-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-bottom:18px;align-items:start}
 .ys-mg>div{border:1px solid #dfe4f0;border-radius:14px;padding:16px 18px}.ys-mg h3{font-size:20px;font-weight:800;margin-bottom:6px}.ys-mg ul{list-style:none}
 .ys-mg li+li{border-top:1px solid #e9edf6}.ys-mg li a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:46px;color:#1a3fad;font-weight:700}
+.ys-mg .ys-bilgi{margin-bottom:6px}.ys-mg .ys-bilgi a{display:inline-block;padding:4px 0}.ys-mg ul+.ys-bilgi,.ys-mg .ys-b+.ys-bilgi{margin-top:16px}
 .ys-mg li a:hover{text-decoration:underline}.ys-mg li span{font-size:14px;font-weight:400;color:#565d70;white-space:nowrap}
 .ys-nasil{padding:44px 5% 8px}.ys-nasil h2{font-size:clamp(22px,2.8vw,28px);margin-bottom:12px}
 .ys-nasil p{max-width:720px;margin-bottom:10px;color:#434a5e}
@@ -170,20 +172,34 @@ function kart(d, s, ilk) {
 </article>`;
 }
 
-/** MEB'in kendi örnek soruları: PDF'ler MEB'in sunucusunda durur, buradan yalnız bağlantı verilir. */
-const mebSiniflar = (m) => [...new Set(m.dersler.map((x) => x.sinif))].sort((a, b) => a - b);
+/**
+ * MEB'in kendi örnek soruları: PDF'ler MEB'in sunucusunda durur, buradan yalnız bağlantı verilir.
+ * dersler: bu yılın açık PDF'leri. girisli: bu yılın soruları yalnız MEBİ'de (giriş ister) olan sınıflar.
+ * arsiv: MEB'in önceki yıl kitapçıkları; yalnız öğretim programı değişmemiş sınıflar eklenir.
+ */
+const mebArsiv = (m) => (m.arsiv ? m.arsiv.dersler : []);
+const mebSiniflar = (m) => [...new Set([...m.dersler.map((x) => x.sinif), ...(m.girisli || []), ...mebArsiv(m).map((x) => x.sinif)])].sort((a, b) => a - b);
+const mebListe = (dersler, n) => `<ul>${dersler.filter((x) => x.sinif === n).sort((a, b) => SIRA.indexOf(a.ders) - SIRA.indexOf(b.ders)).map((x) => `<li><a href="${esc(x.pdf)}" target="_blank" rel="noopener" aria-label="MEB ${n}. sınıf ${esc(x.ders)} örnek soruları, PDF, yeni sekmede açılır">${esc(x.ders)} <span>PDF · ${x.sayfa} sayfa</span></a></li>`).join('')}</ul>`;
+function mebKarti(d, n) {
+  const m = d.meb;
+  const p = [`<h3>${n}. sınıf</h3>`];
+  if (m.dersler.some((x) => x.sinif === n)) p.push(`<p class="ys-bilgi">${d.yil} · cevaplar ve puanlama dosyanın sonunda</p>`, mebListe(m.dersler, n));
+  if ((m.girisli || []).includes(n)) p.push(`<p class="ys-bilgi">${d.yil} soruları MEBİ’de. EBA ya da e-Devlet hesabınla gir, Deneme/Tarama’dan Yazılıya Hazırlanıyorum bölümünü aç.</p>`, `<a class="ys-b" href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener" aria-label="${n}. sınıf örnek soruları için MEBİ’yi aç, yeni sekmede açılır">MEBİ’de aç</a>`);
+  if (mebArsiv(m).some((x) => x.sinif === n)) p.push(`<p class="ys-bilgi">${m.arsiv.yil} kitapçıkları · <a href="${esc(m.arsiv.cozum[n])}" target="_blank" rel="noopener" aria-label="MEB ${n}. sınıf çözüm videoları, yeni sekmede açılır">çözüm videoları</a></p>`, mebListe(mebArsiv(m), n));
+  return `<div>${p.join('')}</div>`;
+}
 function mebBolumu(d) {
   if (!d.meb) return '';
   const m = d.meb;
-  const g = m.girisli || [];
+  const eski = [...new Set(mebArsiv(m).map((x) => x.sinif))];
   return `<section class="ys-sec ys-meb" id="meb-ornek-sorular"><div class="ys-in">
 <h2>MEB’in ${adi(d).toLowerCase()} örnek soruları</h2>
-<p>Millî Eğitim Bakanlığının ${d.yil} için yayımladığı örnek sorular. Derse dokun, PDF açılsın. Cevaplar ve puanlama dosyanın sonunda.</p>
-<div class="ys-mg">
-${mebSiniflar(m).map((n) => `<div><h3>${n}. sınıf</h3><ul>${m.dersler.filter((x) => x.sinif === n).sort((a, b) => SIRA.indexOf(a.ders) - SIRA.indexOf(b.ders)).map((x) => `<li><a href="${esc(x.pdf)}" target="_blank" rel="noopener" aria-label="MEB ${n}. sınıf ${esc(x.ders)} örnek soruları, PDF, yeni sekmede açılır">${esc(x.ders)} <span>PDF · ${x.sayfa} sayfa</span></a></li>`).join('')}</ul></div>`).join('\n')}
+<p>Millî Eğitim Bakanlığının yayımladığı örnek sorular. Derse dokun, PDF açılsın.</p>
+${eski.length ? `<p>${liste(eski.map((n) => `${n}.`))} sınıf PDF’leri ${m.arsiv.yil} yılına ait. Soru tarzını görmek için çöz, konuları öğretmeninin verdiği senaryodan kontrol et.</p>
+` : ''}<div class="ys-mg">
+${mebSiniflar(m).map((n) => mebKarti(d, n)).join('\n')}
 </div>
-${g.length ? `<p>${liste(g.map((n) => `${n}.`))} sınıfların örnek soruları MEBİ’de. <a href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener">mebi.eba.gov.tr</a> adresine EBA ya da e-Devlet hesabınla gir, Yazılıya Hazırlanıyorum bölümünü aç.</p>
-` : ''}<p>Kaynak: <a href="${esc(m.kaynak)}" target="_blank" rel="noopener">MEB Ortaöğretim Genel Müdürlüğü, OGM Materyal</a>. Bu soruları Online VIP Dershane hazırlamadı, dosyalar MEB’in sitesinden açılır.</p>
+<p>Kaynak: <a href="${esc(m.kaynak)}" target="_blank" rel="noopener">MEB Ortaöğretim Genel Müdürlüğü, OGM Materyal</a>${m.arsiv ? ` ve <a href="${esc(m.arsiv.kaynak)}" target="_blank" rel="noopener">MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü</a>` : ''}. Bu soruları Online VIP Dershane hazırlamadı, dosyalar MEB’in sitesinden açılır.</p>
 </div></section>
 `;
 }
