@@ -46,6 +46,15 @@ const ORG = {
   image: `${SITE}/assets/img/hero/slide-ana.jpg`,
   description: '2. sınıftan YKS’ye en fazla 10 kişilik canlı sınıflar ve haftalık birebir koçluk veren online dershane.',
   email: 'info@onlinevipdershane.com',
+  telephone: '+908503034014',
+  // Saatler iletisim.html'deki kartla aynı olmalı.
+  contactPoint: [
+    {
+      '@type': 'ContactPoint', contactType: 'customer service', telephone: '+908503034014', email: 'info@onlinevipdershane.com', areaServed: 'TR', availableLanguage: 'tr',
+      hoursAvailable: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '09:00', closes: '20:00' },
+    },
+    { '@type': 'ContactPoint', contactType: 'WhatsApp', telephone: '+905061877494', url: 'https://wa.me/905061877494', areaServed: 'TR', availableLanguage: 'tr' },
+  ],
   areaServed: 'TR',
   founder: { '@type': 'Person', name: 'Zeynep Özcan' },
   sameAs: ['https://www.instagram.com/onlinevipdershane/', 'https://www.youtube.com/@OnlineVipDershane'],
@@ -65,6 +74,7 @@ const crumbs = (items) => ({
 });
 
 setLd('index.html', [ORG, { '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: 'Online VIP Dershane', inLanguage: 'tr-TR', publisher: ref }]);
+setLd('iletisim.html', [ORG, { '@type': 'ContactPage', url: `${SITE}/iletisim.html`, name: 'İletişim', about: ref, inLanguage: 'tr-TR' }, crumbs([['Ana Sayfa', '/'], ['İletişim', '/iletisim.html']])]);
 setLd('hakkimizda.html', [ORG, { '@type': 'AboutPage', url: `${SITE}/hakkimizda.html`, name: 'Hakkımızda', about: ref, inLanguage: 'tr-TR' }, crumbs([['Ana Sayfa', '/'], ['Hakkımızda', '/hakkimizda.html']])]);
 for (const [f, name] of [['online-matematik-ozel-ders.html', 'Online matematik özel ders'], ['9-sinif-online-ders.html', '9. sınıf online ders']]) {
   setLd(f, [ORG, { '@type': 'WebPage', url: `${SITE}/${f}`, name, description: pick(read(f), /<meta name="description" content="([^"]*)"/), inLanguage: 'tr-TR', publisher: ref }, crumbs([['Ana Sayfa', '/'], [name, `/${f}`]])]);
