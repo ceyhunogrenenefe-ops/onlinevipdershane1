@@ -47,7 +47,11 @@ const adres = (d) => `/yazili-sorulari/${d.id}`;
 const siniflar = (d) => [...new Set(d.setler.map((s) => s.sinif))].sort((a, b) => a - b);
 const setleri = (d, n) => d.setler.filter((s) => s.sinif === n).sort((a, b) => SIRA.indexOf(a.ders) - SIRA.indexOf(b.ders));
 const boyut = (p) => `${Math.round(fs.statSync(path.join(ROOT, p)).size / 1024)} KB`;
-const surum = (p) => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, p))).digest('hex').slice(0, 8);
+// Satır sonu işletim sistemine göre değişmesin diye metin dosyaları LF ile özetlenir
+const surum = (p) => {
+  const b = fs.readFileSync(path.join(ROOT, p));
+  return crypto.createHash('md5').update(/\.(svg|css|js)$/.test(p) ? b.toString('utf8').replace(/\r\n/g, '\n') : b).digest('hex').slice(0, 8);
+};
 const liste = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} ve ${a[a.length - 1]}`);
 
 /** Cevap anahtarının güncel PDF'i: assets/cevap/<adres>/v<en yüksek>/ */
