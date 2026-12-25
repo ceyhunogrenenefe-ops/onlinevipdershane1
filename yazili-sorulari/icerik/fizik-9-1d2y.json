@@ -1,0 +1,281 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "FİZ.9.1.2",
+   "Fizik biliminin alt dalları",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "FİZ.9.1.4",
+   "Fizikle ilgili kurumlar ve kariyer",
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "FİZ.9.2.1",
+   "Temel ve türetilmiş nicelikler",
+   [
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FİZ.9.2.2",
+   "Skaler ve vektörel nicelikler",
+   [
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "FİZ.9.2.3",
+   "Aynı doğrultudaki vektörler",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FİZ.9.2.4",
+   "Vektörlerin toplanması ve bileşenleri",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FİZ.9.2.5",
+   "Doğadaki temel kuvvetler",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FİZ.9.2.6",
+   "Hareketin temel kavramları",
+   [
+    1,
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "FİZ.9.2.7",
+   "Hareket türleri",
+   [
+    1,
+    1,
+    0,
+    0,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   5,
+   7,
+   10,
+   11,
+   16
+  ],
+  [
+   2,
+   6,
+   8,
+   9,
+   12,
+   14,
+   16
+  ],
+  [
+   1,
+   3,
+   4,
+   5,
+   8,
+   10,
+   15
+  ],
+  [
+   3,
+   4,
+   6,
+   7,
+   9,
+   11,
+   15
+  ],
+  [
+   2,
+   3,
+   5,
+   8,
+   10,
+   13,
+   14,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Temel nicelikler (7):</strong> kütle (kg), uzunluk (m), zaman (s), sıcaklık (K), elektrik akımı (A), madde miktarı (mol), ışık şiddeti (cd).</li><li><strong>Skaler:</strong> büyüklük ve birim yeter. <strong>Vektörel:</strong> yön de gerekir (kuvvet, hız, yer değiştirme, ivme).</li><li><strong>Bir vektörün sayıyla çarpımı:</strong> pozitif sayı yönü korur, negatif sayı yönü ters çevirir.</li><li><strong>Bileşke:</strong> uç uca ekleme ve paralelkenar yöntemi aynı sonucu verir. Dik bileşenlerde <math><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msubsup><mi>R</mi><mi>x</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>R</mi><mi>y</mi><mn>2</mn></msubsup></math></li><li><strong>Temel kuvvetler:</strong> güçlü nükleer > elektromanyetik > zayıf nükleer > kütle çekim.</li><li><strong>Yer değiştirme:</strong> <math><mi mathvariant=\"normal\">Δ</mi><mi>x</mi><mo>=</mo><msub><mi>x</mi><mtext>son</mtext></msub><mo>−</mo><msub><mi>x</mi><mtext>ilk</mtext></msub></math> <strong>Ortalama sürat</strong> = alınan yol / süre <strong>Ortalama hız</strong> = yer değiştirme / süre</li><li><strong>Ortalama ivme:</strong> <math><mi>a</mi><mo>=</mo><mfrac><mrow><mi mathvariant=\"normal\">Δ</mi><mi>v</mi></mrow><mrow><mi mathvariant=\"normal\">Δ</mi><mi>t</mi></mrow></mfrac></math>. Hız değişmiyorsa ivme sıfırdır.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Akıllı evde fizik",
+   "kod": "FİZ.9.1.2",
+   "puan": [
+    5,
+    3,
+    2
+   ],
+   "sik": [
+    "Tablonun boş sütununa, her sistemle en çok ilgilenen fizik alt dalını yazınız.",
+    "Garaj kapısını kaldıran motorda akım taşıyan tel, mıknatısların etkisiyle dönüyor ve motor bir süre sonra ısınıyor. Bu olayı inceleyen <strong>iki</strong> alt dalı gerekçeleriyle yazınız.",
+    "Fizik biliminin alt dallara ayrılmasının araştırmacılara sağladığı bir yararı açıklayınız."
+   ],
+   "cevap": [
+    "1: termodinamik, 2: katı hâl fiziği, 3: nükleer fizik, 4: optik, 5: mekanik. <small>(her satır 1 puan)</small>",
+    "<strong>Elektromanyetizma:</strong> akım taşıyan tele mıknatısın kuvvet uygulaması. <strong>Termodinamik:</strong> motorun ısınması. Dönme hareketi gerekçesiyle <strong>mekanik</strong> de kabul edilir. <small>(iki doğru dal 2, gerekçe 1 puan)</small>",
+    "Konular çok geniş olduğundan araştırmacılar belirli bir alanda uzmanlaşır, olaylar daha ayrıntılı incelenir. (Benzer yanıtlar kabul edilir.)"
+   ],
+   "hata": "Bir olayın yalnız tek alt dalla ilgili olduğunu düşünmek.",
+   "metin": "Şekildeki akıllı evde numaralandırılmış beş sistem bulunuyor.",
+   "sekil": "<img data-svg=\"fizik-9-1d2y-s1.svg\" width=\"455\" height=\"174\" alt=\"Akıllı ev: 1 ısı pompası, 2 güneş paneli, 3 duman dedektörü, 4 kapı kamerası, 5 garaj kapısı\">",
+   "tablo": "<table><tr><th></th><th>Sistem ve çalışması</th><th>Fizik alt dalı</th></tr><tr><td>1</td><td>Isı pompası, dış ortamdan aldığı ısıyı evin içine aktarıyor.</td><td></td></tr><tr><td>2</td><td>Güneş panelindeki yarı iletken kristaller elektrik üretiyor.</td><td></td></tr><tr><td>3</td><td>Duman dedektöründeki amerikyum çekirdekleri ışıma yapıyor.</td><td></td></tr><tr><td>4</td><td>Kapı kamerasının merceği ziyaretçinin görüntüsünü oluşturuyor.</td><td></td></tr><tr><td>5</td><td>Garaj kapısı, uygulanan kuvvetle yukarı doğru hareket ediyor.</td><td></td></tr></table>"
+  },
+  {
+   "no": 6,
+   "ad": "Halat çekme yarışı",
+   "kod": "FİZ.9.2.3",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Halata etki eden bileşke kuvvetin büyüklüğünü ve yönünü bulunuz.",
+    "Bileşke kuvvetin sıfır olması için halata eklenmesi gereken tek kuvvetin büyüklüğü ve yönü ne olmalıdır?",
+    "Berk, uyguladığı kuvvetin büyüklüğünü değiştirmeden karşı takıma geçerse bileşke kuvvet ne olur?"
+   ],
+   "cevap": [
+    "Doğuya 120 + 80 = 200 N, batıya 90 + 70 = 160 N. R = 200 − 160 = <strong>40 N, doğuya</strong>. <small>(büyüklük 3, yön 1 puan)</small>",
+    "Bileşkeye eşit büyüklükte ve zıt yönde: <strong>40 N, batıya</strong>.",
+    "Doğuya 120 N, batıya 90 + 70 + 80 = 240 N. R = 240 − 120 = <strong>120 N, batıya</strong>."
+   ],
+   "hata": "Berk taraf değiştirince bileşkenin 80 N değişeceğini düşünmek. Doğudan 80 N eksilir, batıya 80 N eklenir; değişim 160 N’dur.",
+   "metin": "Dört öğrenci bir halatı yatay ve aynı doğrultuda, şekilde gösterilen kuvvetlerle çekiyor.",
+   "sekil": "<img data-svg=\"fizik-9-1d2y-s6.svg\" width=\"441\" height=\"84\" alt=\"Halat çekme: doğuya Ada 120 N ve Berk 80 N, batıya Cem 90 N ve Duru 70 N kuvvet uyguluyor\">"
+  },
+  {
+   "no": 8,
+   "ad": "Üç römorkör, bir gemi",
+   "kod": "FİZ.9.2.4",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Her kuvvetin <math><mi>x</mi></math> ve <math><mi>y</mi></math> bileşenlerini tabloya yazınız.",
+    "Bileşke kuvvetin bileşenlerini bulunuz.",
+    "Bileşke kuvvetin büyüklüğünü hesaplayıp düzlemde gösteriniz."
+   ],
+   "cevap": [
+    "<math><msub><mover accent=\"true\"><mi>F</mi><mo stretchy=\"false\">⃗</mo></mover><mn>1</mn></msub></math>: +30 N, +40 N. <math><msub><mover accent=\"true\"><mi>F</mi><mo stretchy=\"false\">⃗</mo></mover><mn>2</mn></msub></math>: −20 N, +30 N. <math><msub><mover accent=\"true\"><mi>F</mi><mo stretchy=\"false\">⃗</mo></mover><mn>3</mn></msub></math>: +50 N, +10 N. <small>(her bileşen 1 puan)</small>",
+    "<math><msub><mi>R</mi><mi>x</mi></msub></math> = 30 − 20 + 50 = <strong>60 N</strong>, <math><msub><mi>R</mi><mi>y</mi></msub></math> = 40 + 30 + 10 = <strong>80 N</strong>. <small>(her biri 1 puan)</small>",
+    "<math><mi>R</mi><mo>=</mo><msqrt><msup><mn>60</mn><mn>2</mn></msup><mo>+</mo><msup><mn>80</mn><mn>2</mn></msup></msqrt></math> = <strong>100 N</strong>. Vektör 6 birim sağa, 8 birim yukarı çizilir. <small>(büyüklük 1, çizim 1 puan)</small>"
+   ],
+   "hata": "<math><msub><mover accent=\"true\"><mi>F</mi><mo stretchy=\"false\">⃗</mo></mover><mn>2</mn></msub></math> kuvvetinin <math><mi>x</mi></math> bileşenini pozitif almak. Kuvvet sola yöneldiği için −20 N’dur.",
+   "metin": "Üç römorkör bir gemiyi <math><msub><mover accent=\"true\"><mi>F</mi><mo stretchy=\"false\">⃗</mo></mover><mn>1</mn></msub></math>, <math><msub><mover accent=\"true\"><mi>F</mi><mo stretchy=\"false\">⃗</mo></mover><mn>2</mn></msub></math> ve <math><msub><mover accent=\"true\"><mi>F</mi><mo stretchy=\"false\">⃗</mo></mover><mn>3</mn></msub></math> kuvvetleriyle çekiyor. Kuvvetler eşit bölmeli düzlemde gösterilmiştir. <strong>Bir bölme 10 N’a</strong> karşılık geliyor. (Değerler küçük bir model gemi içindir.)",
+   "sekil": "<img data-svg=\"fizik-9-1d2y-s8.svg\" width=\"513\" height=\"202\" alt=\"Birim karelerde bir gemiye uygulanan F1, F2, F3 kuvvetleri ve bileşenlerin yazılacağı boş tablo; bir bölme 10 N\">",
+   "csekil": "<img data-svg=\"fizik-9-1d2y-s8c.svg\" width=\"218\" height=\"202\" alt=\"Üç kuvvetin bileşkesi R: 6 birim sağa, 8 birim yukarı\">"
+  },
+  {
+   "no": 12,
+   "ad": "Parkın çevresinde yürüyüş",
+   "kod": "FİZ.9.2.6",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Derya’nın A’dan C’ye kadar aldığı yolu ve yer değiştirmesinin büyüklüğünü bulunuz.",
+    "Bu aralıktaki ortalama süratini ve ortalama hızının büyüklüğünü hesaplayınız.",
+    "Derya yürüyüşünü D üzerinden A’ya dönerek tamamlarsa tüm tur için ortalama hızı ne olur? Ortalama sürati de aynı değerde midir? Açıklayınız."
+   ],
+   "cevap": [
+    "Alınan yol = 80 + 60 = <strong>140 m</strong>. Yer değiştirme = <math><msqrt><msup><mn>80</mn><mn>2</mn></msup><mo>+</mo><msup><mn>60</mn><mn>2</mn></msup></msqrt></math> = <strong>100 m</strong>. <small>(yol 1, yer değiştirme 2 puan)</small>",
+    "Ortalama sürat = 140 / 50 = <strong>2,8 m/s</strong>. Ortalama hız = 100 / 50 = <strong>2 m/s</strong>. <small>(her biri 1,5 puan)</small>",
+    "Başladığı noktaya döndüğünden yer değiştirme ve ortalama hız <strong>sıfırdır</strong>. Alınan yol 280 m olduğu için ortalama sürat sıfır <strong>değildir</strong>. <small>(hız 2, sürat ve açıklama 2 puan)</small>"
+   ],
+   "hata": "Hareket ettiği için ortalama hızın sıfır olamayacağını düşünmek.",
+   "metin": "Derya, kenarları 80 m ve 60 m olan dikdörtgen biçimindeki parkın A köşesinden yürümeye başlıyor. B köşesinden geçerek <strong>50 s</strong> sonra C köşesine ulaşıyor.",
+   "sekil": "<img data-svg=\"fizik-9-1d2y-s12.svg\" width=\"260\" height=\"179\" alt=\"Kenarları 80 m ve 60 m olan dikdörtgen ABCD parkı; yürüyüş A’dan B’ye, B’den C’ye\">"
+  },
+  {
+   "no": 15,
+   "ad": "Duraktan kalkan otobüs",
+   "kod": "FİZ.9.2.6",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Otobüsün 0–10 s ve 15–25 s aralıklarındaki ortalama ivmesini hesaplayınız.",
+    "10–15 s aralığında hız sabit kalıyor. Bu aralıkta ivme kaçtır? İvmenin bu değeri otobüsün durduğu anlamına gelir mi?",
+    "15–25 s aralığında ivmenin negatif çıkması otobüsün geriye gittiğini gösterir mi? Tablodaki verilerle açıklayınız."
+   ],
+   "cevap": [
+    "0–10 s: a = (20 − 0) / 10 = <strong>+2 m/s²</strong>. 15–25 s: a = (0 − 20) / 10 = <strong>−2 m/s²</strong>. <small>(her biri 2 puan)</small>",
+    "İvme <strong>sıfırdır</strong>, çünkü hız değişmemiştir. Otobüs durmamıştır, 20 m/s hızla ilerlemektedir. <small>(ivme 1, açıklama 2 puan)</small>",
+    "Göstermez. Bu aralıkta hız 20, 10 ve 0 m/s’dir; negatif değer almamıştır. Otobüs hâlâ doğuya giderken <strong>yavaşlamaktadır</strong>; ivme hıza zıt yöndedir."
+   ],
+   "hata": "Sıfır ivmeyi “duruyor”, negatif ivmeyi “geri gidiyor” diye yorumlamak.",
+   "metin": "Doğrusal bir yolda doğuya doğru giden elektrikli otobüsün hızı 5 saniyede bir kaydediliyor. (Doğu yönü pozitif alınmıştır.)",
+   "sekil": "<img data-svg=\"fizik-9-1d2y-s15.svg\" width=\"487\" height=\"72\" alt=\"Duraktan kalkan otobüs: 0. saniyede duruyor, 5. saniyede 10 m/s, 10. saniyede 20 m/s\">",
+   "tablo": "<table><tr><td><strong><math><mi>t</mi></math> (s)</strong></td><td>0</td><td>5</td><td>10</td><td>15</td><td>20</td><td>25</td></tr><tr><td><strong><math><mi>v</mi></math> (m/s)</strong></td><td>0</td><td>10</td><td>20</td><td>20</td><td>10</td><td>0</td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "Birimi tek harfle (N) gösterildiği için kuvveti temel nicelik sanmak. 1 N = 1 kg·m/s²’dir.",
+  "Sürat ile hızı karıştırmak. Sürat skaler, hız vektöreldir.",
+  "Eksi işaretini “daha küçük” diye yorumlamak. Eksi işareti yönün ters olduğunu gösterir.",
+  "Paralelkenarda O noktasından geçmeyen köşegeni bileşke olarak çizmek.",
+  "Adına bakıp en zayıf kuvvetin zayıf nükleer kuvvet olduğunu yazmak. En zayıf olan kütle çekim kuvvetidir.",
+  "Ortalama sürati, süratlerin aritmetik ortalaması sanmak. Her zaman toplam yol toplam süreye bölünür.",
+  "Yuvarlanan cisimler için yalnız “dönme” yazmak. Cisim ilerliyorsa öteleme de vardır."
+ ]
+}

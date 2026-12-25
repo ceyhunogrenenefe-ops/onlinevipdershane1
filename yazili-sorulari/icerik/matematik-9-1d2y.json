@@ -1,0 +1,262 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "MAT.9.1.1",
+   "Üslü ve köklü gösterimler",
+   [
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "MAT.9.1.2",
+   "Gerçek sayı aralıkları ve küme işlemleri",
+   [
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "MAT.9.1.3",
+   "Sayı kümeleri ve özellikleri",
+   [
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "MAT.9.1.4",
+   "İşlem özellikleri ve özdeşlikler",
+   [
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "MAT.9.2.1",
+   "Doğrusal fonksiyonlar",
+   [
+    3,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "MAT.9.2.2",
+   "Mutlak değer fonksiyonu",
+   [
+    1,
+    2,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.9.2.3",
+   "Denklem ve eşitsizlik problemleri",
+   [
+    2,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "MAT.9.3.1",
+   "Üçgende açı ve kenar özellikleri",
+   [
+    1,
+    2,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   3,
+   5,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15
+  ],
+  [
+   1,
+   6,
+   9,
+   11,
+   12,
+   13,
+   15,
+   16
+  ],
+  [
+   4,
+   7,
+   8,
+   10,
+   12,
+   13,
+   14
+  ],
+  [
+   2,
+   5,
+   9,
+   10,
+   12,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Üslü ve köklü:</strong> <math><msup><mi>a</mi><mi>m</mi></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mi>a</mi><mi>n</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>m</mi><mo lspace=\"0em\" rspace=\"0em\">+</mo><mi>n</mi></mrow></msup></math>, <math><msup><mrow><mo>(</mo><msup><mi>a</mi><mi>m</mi></msup><mo>)</mo></mrow><mi>n</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>m</mi><mi>n</mi></mrow></msup></math>, <math><msqrt><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi></msqrt><mo>=</mo><mi>a</mi><msqrt><mi>b</mi></msqrt></math> (<math><mi>a</mi><mo>,</mo><mi>b</mi><mo>≥</mo><mn>0</mn></math>), <math><msqrt><mi>a</mi></msqrt><mo>=</mo><msup><mi>a</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup></math></li><li><strong>Aralık:</strong> uç dâhilse <math><mrow><mo>[</mo><mrow></mrow><mo>]</mo></mrow></math>, dâhil değilse <math><mrow><mo>(</mo><mrow></mrow><mo>)</mo></mrow></math>. <math><mi>A</mi><mo lspace=\"0.222em\" rspace=\"0.222em\">\\</mo><mi>B</mi></math>: <math><mi>A</mi></math>’da olup <math><mi>B</mi></math>’de olmayanlar.</li><li><strong>Sayı kümeleri:</strong> <math><mi>ℕ</mi><mo>⊂</mo><mi>ℤ</mi><mo>⊂</mo><mi>ℚ</mi><mo>⊂</mo><mi>ℝ</mi></math>. İki rasyonel sayı arasında her zaman başka bir rasyonel sayı vardır.</li><li><strong>Özdeşlikler:</strong> <math><msup><mrow><mo>(</mo><mrow><mi>a</mi><mo>±</mo><mi>b</mi></mrow><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>±</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>, <math><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mrow><mo>(</mo><mrow><mi>a</mi><mo>−</mo><mi>b</mi></mrow><mo>)</mo></mrow><mrow><mo>(</mo><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mo>)</mo></mrow></math></li><li><strong>Doğrusal fonksiyon:</strong> <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>. <math><mi>a</mi><mo>></mo><mn>0</mn></math> ise artan, <math><mi>a</mi><mo>&lt;</mo><mn>0</mn></math> ise azalandır. Sıfırı, <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math> denkleminin çözümüdür.</li><li><strong>Mutlak değer:</strong> <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>+</mo><mi>k</mi></math> grafiğinin köşesi <math><mrow><mo>(</mo><mrow><mi>r</mi><mo>,</mo><mi>k</mi></mrow><mo>)</mo></mrow></math> noktasıdır.</li><li><strong>Üçgen:</strong> Bir dış açı, komşu olmayan iki iç açının toplamıdır. Büyük açının karşısında uzun kenar bulunur. <math><mo stretchy=\"false\">|</mo><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>&lt;</mo><mi>a</mi><mo>&lt;</mo><mi>b</mi><mo>+</mo><mi>c</mi></math></li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Laboratuvarda iki kültür",
+   "kod": "MAT.9.1.1",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "3 saat sonra her kültürdeki bakteri sayısını 2’nin kuvveti olarak yazınız.",
+    "60 dakika ve 120 dakika sonra iki kültürdeki bakteri sayılarını üslü ifadelerle karşılaştırınız.",
+    "Bir bakterinin boyu <math><mn>2</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></math> m’dir. <math><mn>5</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>10</mn><mn>7</mn></msup></math> bakteri uç uca dizilse oluşan uzunluk kaç metre olur? Sonucu bilimsel gösterimle yazınız."
+   ],
+   "cevap": [
+    "3 saat = 180 dk. K: 9 kez katlanır, <math><msup><mn>2</mn><mn>5</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>2</mn><mn>9</mn></msup><mo>=</mo><msup><mn class=\"k\">2</mn><mn class=\"k\">14</mn></msup></math>. L: <math><msup><mn>4</mn><mn>3</mn></msup><mo>=</mo><msup><mn>2</mn><mn>6</mn></msup></math> ve 6 kez katlanır, <math><msup><mn>2</mn><mn>6</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>2</mn><mn>6</mn></msup><mo>=</mo><msup><mn class=\"k\">2</mn><mn class=\"k\">12</mn></msup></math>. <small>(her biri 2 puan)</small>",
+    "60 dk: K <math><mo form=\"infix\" lspace=\"0em\">=</mo><msup><mn>2</mn><mn>5</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><msup><mn>2</mn><mn>8</mn></msup></math>, L <math><mo form=\"infix\" lspace=\"0em\">=</mo><msup><mn>2</mn><mn>6</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><msup><mn>2</mn><mn>8</mn></msup></math>; sayılar <strong>eşittir</strong>. 120 dk: K <math><mo form=\"infix\" lspace=\"0em\">=</mo><msup><mn>2</mn><mn>5</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>2</mn><mn>6</mn></msup><mo>=</mo><msup><mn>2</mn><mn>11</mn></msup></math>, L <math><mo form=\"infix\" lspace=\"0em\">=</mo><msup><mn>2</mn><mn>6</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>2</mn><mn>4</mn></msup><mo>=</mo><msup><mn>2</mn><mn>10</mn></msup></math>; K, L’nin <strong>2 katıdır</strong>. <small>(60 dk 1, 120 dk 2 puan)</small>",
+    "<math><mn>5</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>10</mn><mn>7</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>2</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><mo>=</mo><mn>10</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>10</mn><mn>1</mn></msup><mo>=</mo><mn class=\"k\">1</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn class=\"k\">10</mn><mn class=\"k\">2</mn></msup></math> m. <small>(çarpım 2, gösterim 1 puan)</small>"
+   ],
+   "hata": "<math><msup><mn>4</mn><mn>3</mn></msup></math> ile <math><msup><mn>2</mn><mn>5</mn></msup></math> ifadelerini tabanları eşitlemeden karşılaştırmak. Önce <math><msup><mn>4</mn><mn>3</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mn>2</mn><mn>6</mn></msup></math> yazılmalıdır.",
+   "metin": "K kültüründe başlangıçta <math><msup><mn>2</mn><mn>5</mn></msup></math> bakteri vardır ve sayı <strong>20 dakikada</strong> bir 2 katına çıkmaktadır. L kültüründe başlangıçta <math><msup><mn>4</mn><mn>3</mn></msup></math> bakteri vardır ve sayı <strong>30 dakikada</strong> bir 2 katına çıkmaktadır. (Noktalar yalnızca çoğalma biçimini gösterir.)",
+   "sekil": "<img data-svg=\"matematik-9-1d2y-s1.svg\" width=\"399\" height=\"134\" alt=\"K kültüründe bakteriler 20 dakikada bir, L kültüründe 30 dakikada bir 2 katına çıkıyor\">"
+  },
+  {
+   "no": 6,
+   "ad": "Mozaikteki özdeşlik",
+   "kod": "MAT.9.1.4",
+   "puan": [
+    2,
+    4,
+    2,
+    2
+   ],
+   "sik": [
+    "Dıştaki büyük karenin ve iç karenin kenar uzunluklarını <math><mi>a</mi></math> ve <math><mi>b</mi></math> cinsinden yazınız.",
+    "Alanlardan yararlanarak <math><msup><mrow><mo>(</mo><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mo>)</mo></mrow><mn>2</mn></msup></math>, <math><msup><mrow><mo>(</mo><mrow><mi>a</mi><mo>−</mo><mi>b</mi></mrow><mo>)</mo></mrow><mn>2</mn></msup></math> ve <math><mi>a</mi><mi>b</mi></math> arasındaki eşitliği yazınız ve sol tarafı açarak doğrulayınız.",
+    "Mozaiğin dış kenarı 12 dm, iç karenin kenarı 4 dm ise bir dikdörtgenin alanı kaç dm²’dir?",
+    "Aynı eşitlikle <math><msup><mtext>10,5</mtext><mn>2</mn></msup><mo>−</mo><msup><mtext>9,5</mtext><mn>2</mn></msup></math> işleminin sonucunu bulunuz."
+   ],
+   "cevap": [
+    "Büyük kare: <strong><math><mi>a</mi><mo>+</mo><mi>b</mi></math></strong>, iç kare: <strong><math><mi>a</mi><mo>−</mo><mi>b</mi></math></strong>. <small>(her biri 1 puan)</small>",
+    "<math><msup><mrow><mo>(</mo><mrow><mi class=\"k\">a</mi><mo>+</mo><mi class=\"k\">b</mi></mrow><mo>)</mo></mrow><mn class=\"k\">2</mn></msup><mo>−</mo><msup><mrow><mo>(</mo><mrow><mi class=\"k\">a</mi><mo>−</mo><mi class=\"k\">b</mi></mrow><mo>)</mo></mrow><mn class=\"k\">2</mn></msup><mo>=</mo><mn class=\"k\">4</mn><mi class=\"k\">a</mi><mi class=\"k\">b</mi></math>. <math><mrow><mo>(</mo><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mo>)</mo></mrow><mo>−</mo><mrow><mo>(</mo><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mi>a</mi><mi>b</mi></math> <small>(eşitlik 2, doğrulama 2 puan)</small>",
+    "<math><msup><mn>12</mn><mn>2</mn></msup><mo>−</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><mi>a</mi><mi>b</mi></math>, <math><mn>128</mn><mo>=</mo><mn>4</mn><mi>a</mi><mi>b</mi></math>, <math><mi>a</mi><mi>b</mi><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>32 dm²</strong>.",
+    "<math><mi>a</mi><mo>=</mo><mn>10</mn></math>, <math><mi>b</mi><mo>=</mo><mtext>0,5</mtext></math> alınır: <math><mn>4</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>10</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mtext>0,5</mtext><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>20</strong>."
+   ],
+   "hata": "<math><msup><mrow><mo>(</mo><mrow><mi>a</mi><mo>−</mo><mi>b</mi></mrow><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></math> yazmak. Ortadaki <math><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi></math> terimi unutulmamalıdır.",
+   "metin": "Bir mozaik, kenar uzunlukları <math><mi>a</mi></math> ve <math><mi>b</mi></math> (<math><mi>a</mi><mo>></mo><mi>b</mi></math>) olan dört eş dikdörtgen ile ortadaki bir kareden oluşuyor.",
+   "sekil": "<img data-svg=\"matematik-9-1d2y-s6.svg\" width=\"172\" height=\"175\" alt=\"Dört eş a×b dikdörtgen ile ortadaki iç kareden oluşan kare mozaik\">"
+  },
+  {
+   "no": 8,
+   "ad": "Yüzeye çıkan dalgıç",
+   "kod": "MAT.9.2.1",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "Doğrunun eğimini bulup <math><mi>f</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math>’yi yazınız. Eğim dalgıcın hareketi hakkında ne söyler?",
+    "<math><mi>f</mi></math> fonksiyonunun sıfırını bulunuz ve anlamını yazınız.",
+    "<math><mi>f</mi></math>’nin tanım ve görüntü kümelerini yazınız; artan mı azalan mı olduğunu belirtiniz.",
+    "<math><mi>g</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mi>t</mi></math> referans fonksiyonunun grafiğine hangi dönüşümler uygulanırsa <math><mi>f</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mi>g</mi><mrow><mo>(</mo><mrow><mi>t</mi><mo>−</mo><mn>6</mn></mrow><mo>)</mo></mrow></math> kuralı elde edilir?"
+   ],
+   "cevap": [
+    "Eğim <math><mo form=\"infix\" lspace=\"0em\">=</mo><mfrac><mrow><mn>0</mn><mo lspace=\"0em\" rspace=\"0em\">−</mo><mrow><mo>(</mo><mrow><mo>−</mo><mn>24</mn></mrow><mo>)</mo></mrow></mrow><mrow><mn>6</mn><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>0</mn></mrow></mfrac><mo>=</mo><mn>4</mn></math>, <math><mi>f</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mn class=\"k\">4</mn><mi class=\"k\">t</mi><mo>−</mo><mn class=\"k\">24</mn></math>. Dalgıç dakikada 4 m yükselir. <small>(eğim 1, kural 2, anlam 1 puan)</small>",
+    "<math><mn>4</mn><mi>t</mi><mo>−</mo><mn>24</mn><mo>=</mo><mn>0</mn></math>, <math><mi>t</mi><mo>=</mo><mn class=\"k\">6</mn></math>. Dalgıç 6. dakikada yüzeye ulaşır. <small>(her biri 1 puan)</small>",
+    "Tanım kümesi <math><mrow><mo>[</mo><mrow><mn class=\"k\">0</mn><mo>,</mo><mn class=\"k\">6</mn></mrow><mo>]</mo></mrow></math>, görüntü kümesi <math><mrow><mo>[</mo><mrow><mo>−</mo><mn class=\"k\">24</mn><mo>,</mo><mn class=\"k\">0</mn></mrow><mo>]</mo></mrow></math>. Eğim pozitif olduğundan <strong>artandır</strong>. <small>(kümeler 1, artanlık 1 puan)</small>",
+    "Grafik <strong>6 birim sağa</strong> ötelenir ve <strong>dikey doğrultuda 4 kat</strong> gerilir. (<math><mn>4</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mrow><mo>(</mo><mrow><mi>t</mi><mo>−</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mi>t</mi><mo>−</mo><mn>24</mn></math>) Eş değer olarak, 4 kat dikey germeden sonra 24 birim aşağı öteleme de kabul edilir. <small>(her biri 1 puan)</small>"
+   ],
+   "hata": "<math><mi>t</mi><mo>−</mo><mn>6</mn></math> ifadesini “6 birim sola öteleme” diye yorumlamak. <math><mi>g</mi><mrow><mo>(</mo><mrow><mi>t</mi><mo>−</mo><mn>6</mn></mrow><mo>)</mo></mrow></math> grafiği sağa ötelenir.",
+   "metin": "Bir dalgıcın deniz yüzeyine göre konumunu (m) zamana (dk) bağlı veren <math><mi>f</mi></math> doğrusal fonksiyonunun grafiği verilmiştir. Yüzey 0, yüzeyin altı negatif kabul edilmiştir.",
+   "sekil": "<img data-svg=\"matematik-9-1d2y-s8.svg\" width=\"381\" height=\"237\" alt=\"Dalgıcın konum-zaman grafiği: 0. dakikada −24 m, 6. dakikada 0 m, doğrusal\">"
+  },
+  {
+   "no": 11,
+   "ad": "Sulama kanalının kesiti",
+   "kod": "MAT.9.2.2",
+   "puan": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "sik": [
+    "Kanalın en derin noktasını ve <math><mi>f</mi></math>’nin <math><mrow><mo>[</mo><mrow><mn>0</mn><mo>,</mo><mn>6</mn></mrow><mo>]</mo></mrow></math> aralığındaki görüntü kümesini yazınız.",
+    "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math> denklemini çözerek kanalın zemin seviyesindeki genişliğini bulunuz.",
+    "<math><mi>f</mi></math>’nin parçalı gösterimini ve azalan olduğu aralığı yazınız.",
+    "Su yüzeyi <math><mi>y</mi><mo>=</mo><mo form=\"prefix\">−</mo><mn>2</mn></math> seviyesindeyken su yüzeyinin genişliği kaç metredir?"
+   ],
+   "cevap": [
+    "En derin nokta <math><mrow><mo>(</mo><mrow><mn class=\"k\">3</mn><mo>,</mo><mo form=\"prefix\">−</mo><mn class=\"k\">4</mn></mrow><mo>)</mo></mrow></math>. Görüntü kümesi <math><mrow><mo>[</mo><mrow><mo>−</mo><mn class=\"k\">4</mn><mo>,</mo><mn class=\"k\">2</mn></mrow><mo>]</mo></mrow></math>. <small>(her biri 1 puan)</small>",
+    "<math><mo stretchy=\"false\">|</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mn>4</mn></math>; <math><mn>2</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo>=</mo><mn>4</mn></math> ise <math><mi>x</mi><mo>=</mo><mn>5</mn></math>, <math><mn>2</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo>=</mo><mo form=\"prefix\">−</mo><mn>4</mn></math> ise <math><mi>x</mi><mo>=</mo><mn>1</mn></math>. Genişlik <math><mn>5</mn><mo>−</mo><mn>1</mn><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>4 m</strong>. <small>(kökler 2, genişlik 1 puan)</small>",
+    "<math><mn>0</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>3</mn></math> için <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo form=\"prefix\">−</mo><mn class=\"k\">2</mn><mi class=\"k\">x</mi><mo>+</mo><mn class=\"k\">2</mn></math>, <math><mn>3</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>6</mn></math> için <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn class=\"k\">2</mn><mi class=\"k\">x</mi><mo>−</mo><mn class=\"k\">10</mn></math>. <math><mrow><mo>[</mo><mrow><mn class=\"k\">0</mn><mo>,</mo><mn class=\"k\">3</mn></mrow><mo>]</mo></mrow></math> aralığında azalandır. <small>(her biri 1 puan)</small>",
+    "<math><mo stretchy=\"false\">|</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mn>2</mn></math>, <math><mi>x</mi><mo>=</mo><mn>4</mn></math> veya <math><mi>x</mi><mo>=</mo><mn>2</mn></math>. Genişlik <math><mn>4</mn><mo>−</mo><mn>2</mn><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>2 m</strong>. <small>(kökler 1, genişlik 1 puan)</small>"
+   ],
+   "hata": "<math><mo stretchy=\"false\">|</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mn>4</mn></math> denkleminde yalnız <math><mn>2</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo>=</mo><mn>4</mn></math> durumunu çözmek. İfade <math><mo>−</mo><mn>4</mn></math>’e de eşit olabilir.",
+   "metin": "Bir sulama kanalının kesiti, <math><mrow><mo>[</mo><mrow><mn>0</mn><mo>,</mo><mn>6</mn></mrow><mo>]</mo></mrow></math> aralığında <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>−</mo><mn>4</mn></math> fonksiyonunun grafiğiyle modelleniyor. Zemin seviyesi <math><mi>y</mi><mo>=</mo><mn>0</mn></math> doğrusudur.",
+   "sekil": "<img data-svg=\"matematik-9-1d2y-s11.svg\" width=\"307\" height=\"231\" alt=\"Kanal kesiti: (0, 2) noktasından (3, −4) noktasına inip (6, 2) noktasına çıkan V biçimli grafik\">"
+  },
+  {
+   "no": 15,
+   "ad": "Çatı makasının açıları",
+   "kod": "MAT.9.3.1",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "<math><mi>m</mi><mrow><mo>(</mo><mover accent=\"true\"><mrow><mi>A</mi><mi>B</mi><mi>D</mi></mrow><mo>̂</mo></mover><mo>)</mo></mrow><mo>=</mo><mi>x</mi></math> olsun. BAD, ACD, ADC ve DAC açılarının ölçülerini <math><mi>x</mi></math> cinsinden, kullandığınız özellikleri belirterek yazınız.",
+    "<math><mi>x</mi></math> değerini ve BAC açısının ölçüsünü bulunuz.",
+    "ABC üçgeninin en uzun kenarını, açılardan yararlanarak gerekçesiyle belirleyiniz."
+   ],
+   "cevap": [
+    "<math><mo stretchy=\"false\">|</mo><mi>A</mi><mi>D</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mi>B</mi><mi>D</mi><mo stretchy=\"false\">|</mo></math>: BAD <math><mo form=\"infix\" lspace=\"0em\">=</mo><mi class=\"k\">x</mi></math>. <math><mo stretchy=\"false\">|</mo><mi>A</mi><mi>B</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mi>A</mi><mi>C</mi><mo stretchy=\"false\">|</mo></math>: ACD <math><mo form=\"infix\" lspace=\"0em\">=</mo><mi class=\"k\">x</mi></math>. ADC, ABD üçgeninin dış açısıdır: <math><mi>x</mi><mo>+</mo><mi>x</mi><mo>=</mo><mn class=\"k\">2</mn><mi class=\"k\">x</mi></math>. <math><mo stretchy=\"false\">|</mo><mi>A</mi><mi>C</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mi>D</mi><mi>C</mi><mo stretchy=\"false\">|</mo></math>: DAC = ADC <math><mo form=\"infix\" lspace=\"0em\">=</mo><mn class=\"k\">2</mn><mi class=\"k\">x</mi></math>. <small>(her biri 1 puan)</small>",
+    "ADC üçgeninde <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mi>x</mi><mo>=</mo><mn>180</mn><mi>°</mi></math>, <math><mn>5</mn><mi>x</mi><mo>=</mo><mn>180</mn><mi>°</mi></math>, <math><mi>x</mi><mo>=</mo><mtext class=\"k\">36°</mtext></math>. BAC <math><mo form=\"infix\" lspace=\"0em\">=</mo><mi>x</mi><mo>+</mo><mn>2</mn><mi>x</mi><mo>=</mo><mtext class=\"k\">108°</mtext></math>. <small>(denklem 1, <math><mi>x</mi></math> 1, BAC 1 puan)</small>",
+    "Açılar <math><mn>36</mn><mi>°</mi><mo>,</mo><mn>36</mn><mi>°</mi><mo>,</mo><mn>108</mn><mi>°</mi></math>. En büyük açı A olduğundan en uzun kenar karşısındaki <strong>[BC]</strong>’dir. <small>(kenar 1, gerekçe 2 puan)</small>"
+   ],
+   "hata": "İkizkenar üçgende eşit açıları yanlış yerde aramak. Eşit açılar, eşit kenarların karşısındaki açılardır.",
+   "metin": "Bir çatı makası ABC üçgeni biçimindedir ve D noktası [BC] üzerindedir. <math><mo stretchy=\"false\">|</mo><mi>A</mi><mi>B</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mi>A</mi><mi>C</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mi>D</mi><mi>C</mi><mo stretchy=\"false\">|</mo></math> ve <math><mo stretchy=\"false\">|</mo><mi>A</mi><mi>D</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mi>B</mi><mi>D</mi><mo stretchy=\"false\">|</mo></math> olduğu biliniyor. (Eşit uzunluklar şekilde aynı işaretle gösterilmiştir.)",
+   "sekil": "<img data-svg=\"matematik-9-1d2y-s15.svg\" width=\"295\" height=\"126\" alt=\"ABC üçgeni; D noktası [BC] üzerinde, eşit uzunluklar işaretli\">"
+  }
+ ],
+ "hatalar": [
+  "Kökleri toplarken içlerini toplamak: <math><msqrt><mn>8</mn></msqrt><mo>+</mo><msqrt><mn>32</mn></msqrt><mo>+</mo><msqrt><mn>18</mn></msqrt><mo>≠</mo><msqrt><mn>58</mn></msqrt></math>.",
+  "Kök işareti gören her sayıyı irrasyonel saymak. <math><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></math> doğal sayıdır.",
+  "Birkaç örnekte doğru çıkan bir gözlemi kanıtlanmış saymak. Genelleme için <math><mi>n</mi></math> ile cebirsel işlem yapılmalıdır.",
+  "Eğim negatif olduğu için fonksiyonun hep negatif değer aldığını düşünmek. Azalan olmak ile negatif olmak farklı özelliklerdir.",
+  "<math><mo stretchy=\"false\">|</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy=\"false\">|</mo></math> ifadesinden tepe noktasının apsisini <math><mo>+</mo><mn>1</mn></math> sanmak. Mutlak değerin içi <math><mi>x</mi><mo>=</mo><mo form=\"prefix\">−</mo><mn>1</mn></math>’de sıfır olur."
+ ],
+ "ulkeGeneli": true,
+ "tarih": "6 Ocak 2027 Çarşamba",
+ "giris": "Tablo, MEB’in bu yazılı için <strong>2025-2026’da</strong> yayımladığı dört senaryonun dağılımıdır. Bu yılın 2. yazılısı <strong>6 Ocak 2027 Çarşamba</strong> günü bütün ülkede aynı sorularla yapılacak; okullar senaryo seçmeyecek. MEB bu sınavın dağılımını sınavdan önce kılavuzla yayımlayacak. O zamana kadar bütün konulara çalış, senaryoları sırayla çöz."
+}

@@ -1,0 +1,311 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "MAT.10.1.1",
+   "Trigonometrik oranlar ve özdeşlikler",
+   [
+    0,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "MAT.10.1.2",
+   "Üçgende yardımcı elemanlar",
+   [
+    1,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "MAT.10.1.3",
+   "Üçgenin alanı",
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "MAT.10.1.4",
+   "Sinüs ve kosinüs teoremleri",
+   [
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "MAT.10.2.1",
+   "İki kategorik değişkenli veriler",
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "MAT.10.2.2",
+   "Başkalarının verilerini inceleme",
+   [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "MAT.10.3.1",
+   "Asal çarpanlar ve bölenler",
+   [
+    1,
+    1,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "MAT.10.3.2",
+   "EBOB ve EKOK",
+   [
+    2,
+    2,
+    3,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.10.3.3",
+   "Bölünebilme ve kalanlar",
+   [
+    2,
+    2,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.10.4.1",
+   "Fonksiyon olma şartları, nitel özellikler",
+   [
+    0,
+    1,
+    1,
+    2,
+    1
+   ]
+  ],
+  [
+   "MAT.10.4.2",
+   "Karesel fonksiyon ve nitel özellikleri",
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   12,
+   13
+  ],
+  [
+   1,
+   3,
+   5,
+   6,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14,
+   16
+  ],
+  [
+   1,
+   2,
+   5,
+   7,
+   9,
+   10,
+   11,
+   12,
+   15
+  ],
+  [
+   2,
+   3,
+   7,
+   8,
+   9,
+   13,
+   14,
+   15
+  ],
+  [
+   1,
+   4,
+   8,
+   11,
+   12,
+   14,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Dik üçgen:</strong> <math><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>x</mi><mo>=</mo><mfrac><mtext>karşı</mtext><mtext>hipotenüs</mtext></mfrac></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">cos</mo><mi>x</mi><mo>=</mo><mfrac><mtext>komşu</mtext><mtext>hipotenüs</mtext></mfrac></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">tan</mo><mi>x</mi><mo>=</mo><mfrac><mrow><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>x</mi></mrow><mrow><mo lspace=\"0em\" rspace=\"0.166em\">cos</mo><mi>x</mi></mrow></mfrac></math>, <math><msup><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mn>2</mn></msup><mi>x</mi><mo>+</mo><msup><mo form=\"prefix\" lspace=\"0em\" rspace=\"0.166em\">cos</mo><mn>2</mn></msup><mi>x</mi><mo>=</mo><mn>1</mn></math></li><li><strong>Yardımcı elemanlar:</strong> İç açıortaylar iç teğet çemberin, orta dikmeler çevrel çemberin merkezinde kesişir. <math><mfrac><mrow><mo stretchy=\"false\">|</mo><mrow><mi>B</mi><mi>D</mi></mrow><mo stretchy=\"false\">|</mo></mrow><mrow><mo stretchy=\"false\">|</mo><mrow><mi>D</mi><mi>C</mi></mrow><mo stretchy=\"false\">|</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">|</mo><mrow><mi>A</mi><mi>B</mi></mrow><mo stretchy=\"false\">|</mo></mrow><mrow><mo stretchy=\"false\">|</mo><mrow><mi>A</mi><mi>C</mi></mrow><mo stretchy=\"false\">|</mo></mrow></mfrac></math></li><li><strong>Teoremler:</strong> <math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><msup><mi>c</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>b</mi><mi>c</mi><mo form=\"prefix\" lspace=\"0.166em\" rspace=\"0.166em\">cos</mo><mi>A</mi></math>, <math><mfrac><mi>a</mi><mrow><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>A</mi></mrow></mfrac><mo>=</mo><mfrac><mi>b</mi><mrow><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>B</mi></mrow></mfrac><mo>=</mo><mfrac><mi>c</mi><mrow><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>C</mi></mrow></mfrac></math></li><li><strong>İki yönlü tablo:</strong> İlişkiye sayılarla değil, <strong>koşullu göreli sıklıklarla</strong> karar verilir.</li><li><strong>Bölen sayısı:</strong> <math><mi>n</mi><mo>=</mo><msup><mi>p</mi><mi>a</mi></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mi>q</mi><mi>b</mi></msup></math> ise <math><mrow><mo>(</mo><mrow><mi>a</mi><mo>+</mo><mn>1</mn></mrow><mo>)</mo></mrow><mrow><mo>(</mo><mrow><mi>b</mi><mo>+</mo><mn>1</mn></mrow><mo>)</mo></mrow></math>. <math><mi>a</mi><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mi>b</mi><mo>=</mo><mtext>EBOB</mtext><mrow><mo>(</mo><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow><mo>)</mo></mrow><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mtext>EKOK</mtext><mrow><mo>(</mo><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow><mo>)</mo></mrow></math></li><li><strong>Fonksiyon:</strong> Tanım kümesindeki her eleman, tam olarak bir elemanla eşlenir.</li><li><strong>Karesel:</strong> <math><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>a</mi><msup><mrow><mo>(</mo><mrow><mi>x</mi><mo>−</mo><mi>r</mi></mrow><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>k</mi></math> grafiğinin tepe noktası <math><mrow><mo>(</mo><mrow><mi>r</mi><mo>,</mo><mi>k</mi></mrow><mo>)</mo></mrow></math>’dir.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "İtfaiye merdiveni",
+   "kod": "MAT.10.1.1",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "|AB| uzunluğunu bulunuz; <math><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>α</mi></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">cos</mo><mi>α</mi></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">tan</mo><mi>α</mi></math> ve <math><mo lspace=\"0em\" rspace=\"0.166em\">cot</mo><mi>α</mi></math> değerlerini yazınız.",
+    "Dik kenarları <math><mi>a</mi></math>, <math><mi>b</mi></math> ve hipotenüsü <math><mi>c</mi></math> olan bir dik üçgende <math><mi>x</mi></math> dar açısı için <math><msup><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mn>2</mn></msup><mi>x</mi><mo>+</mo><msup><mo form=\"prefix\" lspace=\"0em\" rspace=\"0.166em\">cos</mo><mn>2</mn></msup><mi>x</mi><mo>=</mo><mn>1</mn></math> olduğunu gösteriniz.",
+    "Güvenlik kuralına göre merdivenin yerle yaptığı açı 75°’den küçük olmalıdır. <math><mo lspace=\"0em\" rspace=\"0.166em\">tan</mo><mn>75</mn><mi>°</mi><mo>≈</mo><mtext>3,73</mtext></math> olduğuna göre bu merdiven kurala uygun mudur? Gerekçelendiriniz."
+   ],
+   "cevap": [
+    "<math><mo stretchy=\"false\">|</mo><mi>A</mi><mi>B</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><msqrt><msup><mn>17</mn><mn>2</mn></msup><mo>−</mo><msup><mn>15</mn><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>64</mn></msqrt><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>8 m</strong>. <math><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>α</mi><mo>=</mo><mfrac><mn class=\"k\">15</mn><mn class=\"k\">17</mn></mfrac></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">cos</mo><mi>α</mi><mo>=</mo><mfrac><mn class=\"k\">8</mn><mn class=\"k\">17</mn></mfrac></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">tan</mo><mi>α</mi><mo>=</mo><mfrac><mn class=\"k\">15</mn><mn class=\"k\">8</mn></mfrac></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">cot</mo><mi>α</mi><mo>=</mo><mfrac><mn class=\"k\">8</mn><mn class=\"k\">15</mn></mfrac></math>. <small>(uzunluk 2, oranlar 2 puan)</small>",
+    "<math><mi>x</mi></math>’in karşısındaki kenar <math><mi>a</mi></math> olsun: <math><msup><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mn>2</mn></msup><mi>x</mi><mo>+</mo><msup><mo form=\"prefix\" lspace=\"0em\" rspace=\"0.166em\">cos</mo><mn>2</mn></msup><mi>x</mi><mo>=</mo><mfrac><msup><mi>a</mi><mn>2</mn></msup><msup><mi>c</mi><mn>2</mn></msup></mfrac><mo>+</mo><mfrac><msup><mi>b</mi><mn>2</mn></msup><msup><mi>c</mi><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><mrow><msup><mi>a</mi><mn>2</mn></msup><mo lspace=\"0em\" rspace=\"0em\">+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><msup><mi>c</mi><mn>2</mn></msup></mfrac></math>. Pisagor’dan <math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></math>, sonuç <math><mfrac><msup><mi>c</mi><mn>2</mn></msup><msup><mi>c</mi><mn>2</mn></msup></mfrac><mo>=</mo><mn>1</mn></math>. <small>(oranlar 1, Pisagor 2 puan)</small>",
+    "<math><mo lspace=\"0em\" rspace=\"0.166em\">tan</mo><mi>α</mi><mo>=</mo><mfrac><mn>15</mn><mn>8</mn></mfrac><mo>=</mo><mtext>1,875</mtext><mo>&lt;</mo><mtext>3,73</mtext></math>. Dar açılarda açı büyüdükçe tanjant büyür; <math><mi>α</mi><mo>&lt;</mo><mn>75</mn><mi>°</mi></math>, merdiven <strong>uygundur</strong>. <small>(karşılaştırma 1, gerekçe 2 puan)</small>"
+   ],
+   "hata": "<math><msup><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mn>2</mn></msup><mi>x</mi></math> ifadesini <math><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><msup><mi>x</mi><mn>2</mn></msup></math> gibi okumak. <math><msup><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mn>2</mn></msup><mi>x</mi><mo>=</mo><msup><mrow><mo>(</mo><mrow><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>x</mi></mrow><mo>)</mo></mrow><mn>2</mn></msup></math> demektir.",
+   "metin": "Uzunluğu 17 m olan bir itfaiye merdiveni, yerden 15 m yükseklikteki pencereye dayanmıştır. Merdivenin yerle yaptığı açı <math><mi>α</mi></math>’dır.",
+   "sekil": "<img data-svg=\"matematik-10-1d2y-s1.svg\" width=\"278\" height=\"197\" alt=\"Binanın 15 m yüksekteki penceresine dayanan 17 m’lik merdiven; yerle yaptığı açı alfa\">"
+  },
+  {
+   "no": 4,
+   "ad": "Gölün genişliği",
+   "kod": "MAT.10.1.4",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Kosinüs teoremini kullanarak |BC| uzunluğunu bulunuz.",
+    "B’den [AC]’ye inen dikmenin ayağı H olsun. |AH|, |BH| ve |HC| uzunluklarını bulup sonucu Pisagor teoremiyle doğrulayınız.",
+    "Sinüs teoremini kullanarak <math><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>C</mi></math> değerini bulunuz."
+   ],
+   "cevap": [
+    "<math><mo stretchy=\"false\">|</mo><mi>B</mi><mi>C</mi><msup><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mn>2</mn></msup><mo>=</mo><msup><mn>80</mn><mn>2</mn></msup><mo>+</mo><msup><mn>150</mn><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>80</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>150</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math> <math><mo form=\"infix\" lspace=\"0em\">=</mo><mn>6400</mn><mo>+</mo><mn>22500</mn><mo>−</mo><mn>12000</mn></math> <math><mo form=\"infix\" lspace=\"0em\">=</mo><mn>16900</mn></math>, |BC| = <strong>130 m</strong>. <small>(teorem 1, işlem 2 puan)</small>",
+    "<math><mo stretchy=\"false\">|</mo><mi>A</mi><mi>H</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mn>80</mn><mo form=\"prefix\" lspace=\"0.166em\" rspace=\"0.166em\">cos</mo><mn>60</mn><mi>°</mi><mo>=</mo><mn class=\"k\">40</mn></math> m, <math><mo stretchy=\"false\">|</mo><mi>B</mi><mi>H</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mn>80</mn><mo form=\"prefix\" lspace=\"0.166em\" rspace=\"0.166em\">sin</mo><mn>60</mn><mi>°</mi><mo>=</mo><mn class=\"k\">40</mn><msqrt><mn class=\"k\">3</mn></msqrt></math> m, <math><mo stretchy=\"false\">|</mo><mi>H</mi><mi>C</mi><mo stretchy=\"false\" lspace=\"0em\" rspace=\"0em\">|</mo><mo>=</mo><mn>150</mn><mo>−</mo><mn>40</mn><mo>=</mo><mn class=\"k\">110</mn></math> m. <math><msup><mrow><mo>(</mo><mrow><mn>40</mn><msqrt><mn>3</mn></msqrt></mrow><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mn>110</mn><mn>2</mn></msup></math> <math><mo form=\"infix\" lspace=\"0em\">=</mo><mn>4800</mn><mo>+</mo><mn>12100</mn></math> <math><mo form=\"infix\" lspace=\"0em\">=</mo><mn>16900</mn><mo>=</mo><msup><mn>130</mn><mn>2</mn></msup></math> <small>(her uzunluk 1, doğrulama 1 puan)</small>",
+    "<math><mfrac><mn>130</mn><mrow><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mn>60</mn><mi>°</mi></mrow></mfrac><mo>=</mo><mfrac><mn>80</mn><mrow><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>C</mi></mrow></mfrac></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mi>C</mi><mo>=</mo><mfrac><mrow><mn>80</mn><mo lspace=\"0em\" rspace=\"0em\">⋅</mo><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn></mrow><mn>130</mn></mfrac><mo>=</mo><mfrac><mrow><mn class=\"k\">4</mn><msqrt><mn class=\"k\">3</mn></msqrt></mrow><mn class=\"k\">13</mn></mfrac></math> <small>(teorem 1, sonuç 2 puan)</small>"
+   ],
+   "hata": "Kosinüs teoreminde açının karşısındaki kenarı yanlış seçmek. 60°’lik A açısının karşısındaki kenar [BC]’dir.",
+   "metin": "Bir ölçüm ekibi, gölün iki yanındaki B ve C noktaları arasındaki uzaklığı doğrudan ölçemediği için A noktasından yararlanıyor. (<math><mo lspace=\"0em\" rspace=\"0.166em\">sin</mo><mn>60</mn><mi>°</mi><mo>=</mo><mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac></math>, <math><mo lspace=\"0em\" rspace=\"0.166em\">cos</mo><mn>60</mn><mi>°</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>)",
+   "sekil": "<img data-svg=\"matematik-10-1d2y-s4.svg\" width=\"322\" height=\"182\" alt=\"Göl kenarında ABC üçgeni: |AB| = 80 m, |AC| = 150 m, A açısı 60°\">"
+  },
+  {
+   "no": 6,
+   "ad": "Haberdeki yüzde",
+   "kod": "MAT.10.2.2",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Haberdeki %60 değerinin nasıl bulunduğunu işlemle gösteriniz.",
+    "Her konut türü için atığını ayrıştıran hanelerin koşullu göreli sıklığını bulunuz.",
+    "Haberdeki sonucu değerlendiriniz ve verilere uygun yeni bir sonuç cümlesi yazınız."
+   ],
+   "cevap": [
+    "Ayrıştıran 200 hanenin 120’si apartmandadır: <math><mfrac><mn>120</mn><mn>200</mn></mfrac><mo>=</mo><mfrac><mn>60</mn><mn>100</mn></mfrac></math>. <small>(doğru sayılar 1, işlem 1 puan)</small>",
+    "Apartman: <math><mfrac><mn>120</mn><mn>400</mn></mfrac><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>%30</strong>. Müstakil ev: <math><mfrac><mn>80</mn><mn>160</mn></mfrac><mo form=\"infix\" rspace=\"0em\">=</mo></math> <strong>%50</strong>. <small>(her biri 2 puan)</small>",
+    "Sonuç <strong>yanlıştır</strong>. %60, ayrıştıranların içindeki payı gösterir ve apartman sayısı fazla olduğu için yüksek çıkmıştır. Doğrusu: “Araştırmaya katılan hanelerde ayrıştırma oranı müstakil evlerde (%50), apartmanlardan (%30) yüksektir.” (Benzer yanıtlar kabul edilir.) <small>(değerlendirme 2, cümle 2 puan)</small>"
+   ],
+   "hata": "“Ayrıştıranların %60’ı apartmanda” ile “apartmandakilerin %60’ı ayrıştırıyor” ifadelerini aynı sanmak.",
+   "metin": "Bir ilçede 560 haneyle yapılan araştırmanın haberi ve verileri aşağıdadır.",
+   "sekil": "<img data-svg=\"matematik-10-1d2y-s6.svg\" width=\"514\" height=\"115\" alt=\"İlçe Haber kupürü, “Apartmanda oturanlar daha duyarlı!”: “Atığını ayrıştıran hanelerin %60’ı apartmanda oturuyor. Demek ki apartmanda oturanların atık ayrıştırma olasılığı, müstakil evde oturanlardan daha yüksektir.”\">",
+   "tablo": "<table><tr><th></th><th>Ayrıştırıyor</th><th>Ayrıştırmıyor</th><th>Toplam</th></tr><tr><td>Apartman</td><td>120</td><td>280</td><td>400</td></tr><tr><td>Müstakil ev</td><td>80</td><td>80</td><td>160</td></tr><tr><td>Toplam</td><td>200</td><td>360</td><td>560</td></tr></table>"
+  },
+  {
+   "no": 9,
+   "ad": "İstasyonun üstünden geçen uydular",
+   "kod": "MAT.10.3.2",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Üç uydu ilk kez saat kaçta yeniden birlikte geçer? Asal çarpanlarla bulunuz.",
+    "Bu iki an arasında 1. ve 2. uydunun birlikte geçtiği, 3. uydunun ise geçmediği saatleri bulunuz.",
+    "09.00’dan ertesi gün 09.00’a kadar (iki an da dâhil) üç uydu kaç kez birlikte geçer?"
+   ],
+   "cevap": [
+    "<math><mn>40</mn><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>5</mn></math>, <math><mn>60</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>3</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>5</mn></math>, <math><mn>90</mn><mo>=</mo><mn>2</mn><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>5</mn></math>. EKOK <math><mo form=\"infix\" lspace=\"0em\">=</mo><msup><mn>2</mn><mn>3</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mn>5</mn><mo>=</mo><mn>360</mn></math> dk = 6 saat. Saat <strong>15.00</strong>. <small>(çarpanlar 1, EKOK 2, saat 1 puan)</small>",
+    "EKOK(40, 60) = 120 dk = 2 saat: <strong>11.00</strong> ve <strong>13.00</strong>. 120 ve 240, 90’ın katı olmadığından 3. uydu bu saatlerde geçmez. <small>(EKOK 1, saatler 2 puan)</small>",
+    "24 ÷ 6 = 4 aralık vardır; ilk geçişle birlikte 4 + 1 = <strong>5 kez</strong>. <small>(aralık 2, sonuç 1 puan)</small>"
+   ],
+   "hata": "Başlangıçtaki ortak geçişi saymayı unutup 4 yazmak.",
+   "metin": "Üç uydu, bir yer istasyonunun tam üstünden şekilde verilen sürelerde bir geçiyor. Üçü de saat <strong>09.00</strong>’da birlikte geçmiştir.",
+   "sekil": "<img data-svg=\"matematik-10-1d2y-s9.svg\" width=\"481\" height=\"109\" alt=\"Yer istasyonunun üstünden geçen üç uydu: 1. uydu 40, 2. uydu 60, 3. uydu 90 dakikada bir\">"
+  },
+  {
+   "no": 16,
+   "ad": "Süs havuzunun fıskiyesi",
+   "kod": "MAT.10.4.2",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "<math><mi>h</mi></math>’nin grafiğini en az beş noktasını belirleyerek çiziniz.",
+    "Bu kural, <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> referans fonksiyonundan hangi dönüşümlerle elde edilir?",
+    "Tepe noktasını, simetri eksenini ve verilen aralıktaki görüntü kümesini yazınız.",
+    "Suyun 6 m veya daha yüksekte olduğu bölümün yatay genişliği kaç metredir?"
+   ],
+   "cevap": [
+    "<math><mi>h</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>, <math><mi>h</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>6</mn></math>, <math><mi>h</mi><mrow><mo>(</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>8</mn></math>, <math><mi>h</mi><mrow><mo>(</mo><mn>6</mn><mo>)</mo></mrow><mo>=</mo><mn>6</mn></math>, <math><mi>h</mi><mrow><mo>(</mo><mn>8</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>. Noktalar düzgün bir eğriyle birleştirilir. <small>(noktalar 2, eğri 1 puan)</small>",
+    "<strong>4 birim sağa</strong> öteleme, <math><mi>a</mi><mo>=</mo><mo form=\"prefix\">−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math> ile <strong><math><mi>x</mi></math> eksenine göre yansıma ve dikey yönde 1/2 oranında sıkıştırma</strong>, <strong>8 birim yukarı</strong> öteleme. <small>(her biri 1 puan)</small>",
+    "Tepe noktası <math><mrow><mo>(</mo><mrow><mn class=\"k\">4</mn><mo>,</mo><mn class=\"k\">8</mn></mrow><mo>)</mo></mrow></math>, simetri ekseni <math><mi class=\"k\">x</mi><mo>=</mo><mn class=\"k\">4</mn></math>, görüntü kümesi <math><mrow><mo>[</mo><mrow><mn class=\"k\">0</mn><mo>,</mo><mn class=\"k\">8</mn></mrow><mo>]</mo></mrow></math>. <small>(tepe ve eksen 1, küme 1 puan)</small>",
+    "<math><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mrow><mo>(</mo><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn><mo>≥</mo><mn>6</mn></math>, <math><msup><mrow><mo>(</mo><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><mo>)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>4</mn></math>, <math><mn>2</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>6</mn></math>. Genişlik <strong>4 m</strong>. <small>(aralık 1, genişlik 1 puan)</small>"
+   ],
+   "hata": "<math><msup><mrow><mo>(</mo><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><mo>)</mo></mrow><mn>2</mn></msup></math> ifadesine bakıp tepe noktasının apsisini <math><mo>−</mo><mn>4</mn></math> yazmak.",
+   "metin": "Bir fıskiyeden çıkan suyun izlediği yol, <math><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>8</mn></math> olmak üzere <math><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo form=\"prefix\">−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mrow><mo>(</mo><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn></math> fonksiyonuyla modelleniyor. <math><mi>x</mi></math>, fıskiyeye yatay uzaklık; <math><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>, suyun yüksekliğidir (metre).",
+   "sekil": "<img data-svg=\"matematik-10-1d2y-s16.svg\" width=\"268\" height=\"244\" alt=\"Fıskiye grafiğinin çizileceği boş x-h(x) düzlemi\">",
+   "csekil": "<img data-svg=\"matematik-10-1d2y-s16c.svg\" width=\"268\" height=\"244\" alt=\"Çözüm grafiği: (0, 0), (2, 6), (4, 8), (6, 6), (8, 0) noktalarından geçen parabol\">"
+  }
+ ],
+ "hatalar": [
+  "Kenarlara eşit uzaklık ile köşelere eşit uzaklığı karıştırmak. İlki açıortaylarla, ikincisi orta dikmelerle bulunur.",
+  "%20 artış ile %20 azalışın birbirini götürdüğünü sanmak. <math><mtext>1,2</mtext><mo lspace=\"0.222em\" rspace=\"0.222em\">⋅</mo><mtext>0,8</mtext><mo>=</mo><mtext>0,96</mtext></math> olduğundan alan azalır.",
+  "Yüzdeleri 240’a bölerek bulmak. Koşullu göreli sıklıkta her satır kendi toplamına bölünür.",
+  "Bölenleri sayarken sayının kendisini unutmak. Bu durumda tek-çift sonucu tersine döner."
+ ]
+}

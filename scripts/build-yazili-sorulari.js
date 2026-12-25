@@ -1,5 +1,6 @@
 /**
- * Ücretsiz Yazılı Soruları bölümünü üretir: /yazili-sorulari ve /yazili-sorulari/<dönem>
+ * Ücretsiz Yazılı Soruları bölümünü üretir: /yazili-sorulari, /yazili-sorulari/<dönem> ve
+ * içeriği olan setler için /yazili-sorulari/<dönem>/<sınıf>-sinif-<ders>
  *
  * Yeni dönem ekleme:
  *   1. yazili-sorulari/veri.json içine dönemi ekleyin (en yeni en üstte)
@@ -11,6 +12,8 @@
  *        (önceki yılın kitapçıkları meb.arsiv içine, yalnız programı değişmeyen sınıflar için;
  *        MEB'in dönem çalışma kitapları meb.kitaplar içine)
  *   3. python scripts/yazili-pdf-ekle.py --paylasim <dönem>
+ *      Ders sayfası (konu tablosu, çözümlü sorular): yazili-sorulari/icerik/<cevap adresi>.json dosyasını ve
+ *      assets/yazili-sorulari/<dönem>/soru/ içindeki şekilleri ekleyin; sayfa kendiliğinden oluşur.
  *   4. npm run yazili:build && npm run seo:build && npm test
  *
  * Menü ve alt bilgi programlar/yazili.html sayfasından alınır; orada değişince yeniden üretin.
@@ -54,6 +57,20 @@ function cevapPdf(slug) {
   return `${kok}/${v}/${f}`;
 }
 
+// ---------- ders sayfası içeriği: sablon/web/aktar.py ile soru setlerinin kaynağından üretilir
+const TR = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' };
+const kucuk = (s) => s.toLocaleLowerCase('tr');
+const dersAdres = (d, s) => `${adres(d)}/${s.sinif}-sinif-${kucuk(s.ders).replace(/[çğıöşü]/g, (c) => TR[c]).replace(/ /g, '-')}`;
+const icerikler = {};
+const dersler = (d) => d.setler.filter((s) => icerik(s));
+function icerik(s) {
+  if (!(s.cevap in icerikler)) {
+    const p = `yazili-sorulari/icerik/${s.cevap}.json`;
+    icerikler[s.cevap] = fs.existsSync(path.join(ROOT, p)) ? JSON.parse(read(p)) : null;
+  }
+  return icerikler[s.cevap];
+}
+
 const STIL = `
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
 body{font-family:"Nunito",sans-serif;background:#fff;color:#1a1f36;font-size:16px;line-height:1.6}
@@ -72,7 +89,7 @@ h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-bottom:12px}
 .ys-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr));gap:18px}
 .ys-kart{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;border:1px solid #dfe4f0;border-radius:14px;padding:16px;align-items:start}
 .ys-kart>img{width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:top;border:1px solid #dfe4f0;border-radius:8px;background:#fff}
-.ys-kart h3{font-size:20px;font-weight:800;margin-bottom:2px}
+.ys-kart h3{font-size:20px;font-weight:800;margin-bottom:2px}.ys-kart h3 a{display:inline-block;padding:4px 0}.ys-kart h3 a:hover{color:#1a3fad;text-decoration:underline;text-underline-offset:3px}
 .ys-bilgi{font-size:14px;color:#565d70}.ys-not{font-size:14px;color:#1a3fad;font-weight:700}
 .ys-kart details{margin-top:8px;font-size:14px}.ys-kart summary{cursor:pointer;color:#1a3fad;font-weight:700;padding:4px 0}
 .ys-kart li{margin:3px 0 3px 18px;color:#434a5e}
@@ -101,7 +118,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid #e8232a;outline-offset:2
 @media(max-width:520px){.ys-sinif{gap:8px}.ys-sinif a{padding:10px 0;flex:1 1 70px;text-align:center;font-size:15px}.ys-kart{grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px}.ys-dugme .ys-b{flex:1 1 100%}.ys-kart .ys-dugme,.ys-kart details,.ys-kart .ys-ekran,.ys-kart .ys-yuz{grid-column:1/-1}.ys-metin{display:contents}.ys-kart .ys-dugme,.ys-kart details{margin-top:0}}
 `;
 
-function sayfa({ url, title, desc, image, ld, body }) {
+function sayfa({ url, title, desc, image, ld, body, bas = '', son = '' }) {
   const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c');
   return `<!DOCTYPE html>
 <html lang="tr">
@@ -128,7 +145,7 @@ function sayfa({ url, title, desc, image, ld, body }) {
 <link rel="stylesheet" href="/assets/program-nav.css?v=20260922d">
 <link rel="stylesheet" href="/assets/free-trial.css?v=20261221b" id="ovd-ft-css">
 <style>${STIL}</style>
-<!-- Google tag (gtag.js) -->
+${bas}<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17235832134"></script>
 <script src="/assets/analytics-config.js"></script>
 <script src="/assets/gtag-init.js"></script>
@@ -148,7 +165,7 @@ ${FOOTER}
 <script src="/assets/icons.js" defer></script>
 <script src="/assets/wa-float.js" defer></script>
 <script src="/assets/perf-analytics.js" defer></script>
-</body>
+${son}</body>
 </html>
 `;
 }
@@ -163,9 +180,9 @@ function kart(d, s, ilk) {
   return `<article class="ys-kart">
 <img src="/${kok}.webp?v=${surum(`${kok}.webp`)}" width="480" height="679" alt="${esc(ad)} ${adi(d).toLowerCase()} sorularından bir sayfa"${ilk ? '' : ' loading="lazy"'}>
 <div class="ys-metin">
-<div><h3>${esc(s.ders)}</h3>
+<div><h3>${icerik(s) ? `<a href="${dersAdres(d, s)}">${esc(s.ders)}</a>` : esc(s.ders)}</h3>
 <p class="ys-bilgi">${s.soru} açık uçlu soru · ${s.sayfa} sayfa · ${boyut(`${kok}.pdf`).replace(" ", "&nbsp;")}</p>${s.ozet ? `\n<p class="ys-bilgi">${s.ozet.sayfa} sayfa konu özeti · ${s.ozet.pratik} pratik soru</p>` : ''}${s.video ? `\n<p class="ys-bilgi">${Object.keys(s.video.sureler).length} soruda video çözüm</p>` : ''}${s.not ? `\n<p class="ys-not">${esc(s.not)}</p>` : ''}</div>
-<details><summary>Konular</summary><ul>${s.konular.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></details>
+${icerik(s) ? `<a class="ys-ekran" href="${dersAdres(d, s)}" aria-label="${esc(ad)} senaryoları ve çözümlü sorular">Senaryolar ve çözümlü sorular</a>` : ''}<details><summary>Konular</summary><ul>${s.konular.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></details>
 <div class="ys-dugme">${ozet ? `<a class="ys-b" href="/${ozet}" download aria-label="${esc(ad)} konu özetini indir">Konu özeti</a>` : ''}<a class="ys-b ana" href="/${kok}.pdf" download aria-label="${esc(ad)} sorularını indir">Sorular</a><a class="ys-b" href="/${cevap}" download aria-label="${esc(ad)} cevap anahtarını indir">Cevaplar</a></div>
 <a class="ys-ekran" href="/cevap/${s.cevap}" aria-label="${esc(ad)} çözümlerine ekrandan bak">${s.video ? 'Çözümlere ve videolara bak' : 'Çözümlere ekrandan bak'}</a>${s.yuz ? `
 <p class="ys-yuz">100 soruluk çalışma: <a href="/assets/yazili-sorulari/${d.id}/${s.yuz.dosya}.pdf" download aria-label="${esc(ad)} 100 soruluk seti indir">Sorular</a> · <a href="/cevap/${s.yuz.cevap}" aria-label="${esc(ad)} 100 soruluk setin çözümleri">Çözümler</a></p>` : ''}
@@ -299,13 +316,170 @@ function videolu(html, video) {
   return h;
 }
 
+// ---------- ders sayfası
+const DERS_STIL = `<style>
+.yd{max-width:820px;margin:0 auto}.yd-sec{padding:36px 5% 4px;scroll-margin-top:68px}.yd h2{font-size:clamp(22px,2.8vw,30px);font-weight:800;margin-bottom:12px}
+.yd p,.yd li{color:#2c3347}.yd>p{margin-bottom:12px}.yd a:not(.ys-b){color:#1a3fad;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.ys-hero .ys-dugme{margin-top:20px}.ys-hero p+p{margin-top:10px}
+.yd-tablo{overflow-x:auto;margin:14px 0 16px}.yd table{border-collapse:collapse;width:100%;font-size:15px}
+.yd th,.yd td{border:1px solid #d3dbec;padding:8px 10px;text-align:left;vertical-align:middle}.yd th{background:#1f478f;color:#fff;font-weight:700}
+.yd-sen th:not(:first-child),.yd-sen td:not(:first-child){text-align:center;font-variant-numeric:tabular-nums}.yd-sen tbody th{background:#fff;color:#1a1f36;font-weight:600}.yd-sen td b{color:#1a3fad}.yd-sen tr.top>*{background:#eef3fb;color:#1a1f36;font-weight:700}
+.yd-gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.yd-tablo{position:relative}.yd-plan{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px 18px;margin-bottom:12px}.yd-plan b{color:#1a1f36}
+.yd-liste{display:grid;gap:8px;margin:0 0 12px 20px}.yd-liste li::marker{color:#d91f26}
+.yd-soru{border:1px solid #dfe4f0;border-radius:14px;padding:20px;margin:0 0 18px;scroll-margin-top:80px}.yd-soru h3{font-size:20px;font-weight:800;margin-bottom:2px}.yd-soru>.ys-bilgi{margin-bottom:12px}
+.yd-m{margin-bottom:12px}.yd-sekil{margin:14px 0;text-align:center}.yd-sekil img,.yansekil img{max-width:100%;height:auto}
+.yd-sik{list-style:none;counter-reset:s;display:grid;gap:10px;margin:12px 0}.yd-sik>li{counter-increment:s;position:relative;padding-left:28px}.yd-sik>li::before{content:counter(s,lower-alpha) ")";position:absolute;left:0;color:#1a3fad;font-weight:700}
+.yd-puan{color:#565d70;font-size:14px;white-space:nowrap}.yd small{color:#565d70;font-size:14px}
+.yd-soru details{border-top:1px solid #e3e8f3;margin-top:14px}.yd-soru summary{cursor:pointer;color:#1a3fad;font-weight:700;padding:12px 0;min-height:44px}
+.yd-hata{background:#fdf0ef;border-radius:8px;padding:10px 14px;margin:12px 0 4px;font-size:15px}.yd-hata b{color:#b3161c}
+.okuma{background:#f7f9fd;border-radius:10px;padding:16px 18px;margin-bottom:14px}.okuma figcaption{font-weight:800;color:#1f478f;margin-bottom:8px;font-size:17px}.okuma p{margin-bottom:10px}.okuma .kaynak{font-size:14px;color:#565d70;margin:8px 0 0}.okuma .kim{font-weight:700;margin-bottom:4px}
+.yansekil{float:right;margin:0 0 10px 16px}.okuma::after{content:"";display:block;clear:both}.yd-sozluk{font-size:15px}
+.yd-sss h3{font-size:18px;font-weight:800;margin:16px 0 4px}
+.yd-diger{display:flex;flex-wrap:wrap;gap:8px 10px;margin-bottom:16px;list-style:none}.yd-diger a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1.5px solid #c9d5f3;border-radius:10px;text-decoration:none!important}.yd-diger a:hover{background:#eef3ff}
+math{font-family:"Noto Sans Math","Cambria Math","STIX Two Math",math;font-size:1.02em;math-style:normal}math .k{font-weight:700}
+.vc{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;margin:12px 0 0;background:#1F478F;color:#fff!important;font-weight:700;text-decoration:none!important;border-radius:8px}.vc:hover{background:#173870}.vc[hidden]{display:none}.vk{display:block;width:100%;aspect-ratio:16/9;border:0;margin:12px 0 0;border-radius:8px}
+.yd-video{position:relative;display:block;border-radius:12px;overflow:hidden;padding:0;margin:0 0 12px;background:#0a1a4e}.yd-video img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.yd-video span{position:absolute;left:14px;bottom:14px;background:#d91f26;color:#fff;border-radius:8px;padding:10px 16px}
+.ys-hero .yd-ust{max-width:820px}
+@media(max-width:520px){.yd-soru{padding:16px 14px}.yd th,.yd td{padding:7px 6px;font-size:14px}.yansekil{float:none;margin:0 0 10px;text-align:center}}
+@media(max-width:360px){.yd-sik>li{min-width:0;overflow-x:auto}}
+</style>
+`;
+// Google Fonts yalnız sayfadaki formüllerde geçen işaretleri gönderir (Android'de matematik yazı tipi yok)
+function mathFont(html) {
+  const harf = new Set('()[]|√');
+  for (const [m] of html.matchAll(/<math[\s\S]*?<\/math>/g)) {
+    for (const h of duz(m).replace(/\s/g, '')) harf.add(h);
+    // Tek harfli değişkenler eğik çizilir: eğik karşılıkları ayrı işaretlerdir
+    for (const [, h] of m.matchAll(/<mi[^>]*>([A-Za-zα-ω])<\/mi>/g)) {
+      const k = h.charCodeAt(0);
+      harf.add(h === 'h' ? 'ℎ' : String.fromCodePoint(k > 900 ? 0x1d6fc + k - 0x3b1 : k > 96 ? 0x1d44e + k - 97 : 0x1d434 + k - 65));
+    }
+  }
+  return `<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Math&display=swap&text=${encodeURIComponent([...harf].sort().join(''))}" rel="stylesheet">\n`;
+}
+const duz = (h) => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const saat = (n) => `PT${Math.floor(n / 60)}M${n % 60}S`;
+const aralik = (a) => { const x = Math.min(...a), y = Math.max(...a); return x === y ? `${x}` : `${x} ile ${y} arasında`; };
+
+function soruKarti(d, s, c, q, sira) {
+  const sekil = (h) => h.replace(/data-svg="([^"]+)"/g, (_, f) => { const p = `assets/yazili-sorulari/${d.id}/soru/${f}`; return `src="/${p}?v=${surum(p)}" loading="lazy"`; });
+  const sen = c.plan.map((p, i) => (p.includes(q.no) ? i + 1 : 0)).filter(Boolean);
+  const v = s.video && s.video.sureler[q.no] !== undefined ? s.video.sureler[q.no] : null;
+  const sonra = v === null ? null : Object.values(s.video.sureler).filter((t) => t > v).sort((a, b) => a - b)[0];
+  return `<article class="yd-soru" id="soru-${sira}">
+<h3>Soru ${sira}: ${esc(q.ad)}</h3>
+<p class="ys-bilgi">${c.ulkeGeneli ? '' : `Senaryo ${liste(sen.map(String))} · `}10 puan · setteki ${q.no}. soru</p>
+${q.on ? `${sekil(q.on)}\n` : ''}<div class="yd-m">${q.metin}</div>
+${q.sekil ? `<div class="yd-sekil">${sekil(q.sekil)}</div>\n` : ''}${q.tablo ? `<div class="yd-tablo">${q.tablo}</div>\n` : ''}<ol class="yd-sik">${q.sik.map((x, i) => `<li>${x.replace(/^<p>([^]*?)<\/p>$/, '$1')} <span class="yd-puan">(${q.puan[i]} puan)</span></li>`).join('')}</ol>
+<details><summary>Çözümü göster</summary>
+${q.csekil ? `<div class="yd-sekil">${sekil(q.csekil)}</div>\n` : ''}<ol class="yd-sik">${q.cevap.map((x) => `<li>${x}</li>`).join('')}</ol>
+<p class="yd-hata"><b>Sık yapılan hata:</b> ${q.hata}</p>
+</details>${v === null ? '' : `
+<a class="vc" href="https://youtu.be/${s.video.youtube}?t=${v}" target="_blank" rel="noopener" data-v="https://www.youtube-nocookie.com/embed/${s.video.youtube}?start=${v}${sonra ? `&end=${sonra}` : ''}&autoplay=1&rel=0&playsinline=1"><span aria-hidden="true">▶</span> Bu sorunun video çözümü</a>`}
+</article>`;
+}
+
+function dersSayfasi(d, s) {
+  const c = icerik(s);
+  const url = dersAdres(d, s);
+  const sd = `${s.sinif}. sınıf ${kucuk(s.ders)}`;
+  const SD = `${s.sinif}. Sınıf ${s.ders}`;
+  const kok = `assets/yazili-sorulari/${d.id}`;
+  const n = c.plan.length;
+  const adet = c.plan.map((p) => p.length);
+  const meb = d.meb && d.meb.dersler.find((x) => x.sinif === s.sinif && x.ders === s.ders);
+  const tarih = c.tarih ? `${c.tarih} günü bütün ülkede aynı sorularla yapılır` : `${d.tarih} tarihlerinde yapılır`;
+  const konuAdlari = c.kapsam.map((k) => k[1]);
+  const sss = [
+    [`${sd} ${d.yazili}. yazılı ne zaman?`, c.tarih ? `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılı ${esc(tarih)}.` : `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılılar ${esc(tarih)}. Kesin günü ve saati okulun duyurur.`],
+    [`${sd} ${d.donem}. dönem ${d.yazili}. yazılı konuları neler?`, `${c.ulkeGeneli ? 'MEB’in 2025-2026 dağılımında şu konular vardı: ' : ''}${esc(konuAdlari.join('; '))}.`],
+    c.ulkeGeneli
+      ? ['Bu yazılıda senaryo var mı?', `Hayır. Ülke geneli ortak sınavda okullar senaryo seçmez, herkes aynı soruları çözer. Tablodaki dağılım MEB’in 2025-2026’da yayımladığı ${n} senaryoya aittir ve yalnız fikir verir.`]
+      : ['Okulum hangi senaryoyu uygulayacak?', `MEB bu yazılı için ${n} senaryo yayımladı. Okul bunlardan birini seçer ve sorular o senaryoya göre hazırlanır. Hangisinin seçildiğini ders öğretmenine sor.`],
+    ...(c.ulkeGeneli ? [] : [[`${sd} ${d.yazili}. yazılıda kaç soru çıkar?`, `MEB’in senaryolarında ${aralik(adet)} soru var. Sayı, okulunun seçtiği senaryoya göre değişir.`]]),
+    ['Bu sorular okuldaki yazılıda çıkar mı?', `Bunlar Online VIP Dershane’nin hazırladığı özgün çalışma sorularıdır, okulunun yazılısındaki sorular değildir. ${c.ulkeGeneli ? 'Aynı konuları ve açık uçlu soru tarzını' : 'MEB senaryolarındaki konuları ve açık uçlu soru tarzını'} çalışman için hazırlandı.`],
+    ['PDF ücretsiz mi?', `Evet. ${s.soru} soruluk set, ${s.ozet ? `${s.ozet.sayfa} sayfalık konu özeti ve` : ''} puanlı cevap anahtarı ücretsizdir, üyelik gerekmez.`],
+  ];
+  const ayniSinif = setleri(d, s.sinif).filter((x) => x !== s && icerik(x));
+  const ayniDers = d.setler.filter((x) => x.ders === s.ders && x !== s && icerik(x)).sort((a, b) => a.sinif - b.sinif);
+  const video = s.video && s.video.yayin ? s.video : null;
+  const kapak = `${kok}/${s.dosya}.webp`;
+  const title = `${SD} ${adi(d)} Soruları ${d.yil} (PDF)`;
+  const desc = `${SD} ${adi(d).toLowerCase()} soruları ve cevapları ${d.yil}: ${c.ulkeGeneli ? 'soru dağılımı' : `${n} MEB senaryosu`}, konular, ${c.sorular.length} çözümlü örnek soru, ${s.soru} soruluk ücretsiz PDF${s.ozet ? ' ve konu özeti' : ''}.`;
+  const html = JSON.stringify(c);
+  return sayfa({
+    url, title, desc,
+    image: `assets/yazili-sorulari/${d.id}/paylasim.jpg`,
+    bas: (html.includes('<math') ? mathFont(html) : '') + DERS_STIL,
+    son: s.video ? `${V_KOD.replace(/<!--\/?video-->/g, '')}\n` : '',
+    ld: [
+      yol(['Ana Sayfa', '/'], ['Yazılı Soruları', '/yazili-sorulari'], [`${d.yil} ${adi(d)}`, adres(d)], [SD, url]),
+      { '@type': 'LearningResource', '@id': `${SITE}${url}#set`, name: `${SD} ${adi(d)} Soruları ve Cevapları`, url: SITE + url, inLanguage: 'tr-TR', isAccessibleForFree: true, datePublished: c.yayin,
+        learningResourceType: 'Yazılıya hazırlık soruları', educationalLevel: `${s.sinif}. sınıf`, about: s.ders, teaches: konuAdlari, image: `${SITE}/${kapak}`,
+        publisher: { '@type': 'EducationalOrganization', '@id': `${SITE}/#kurum`, name: 'Online VIP Dershane', url: `${SITE}/` },
+        associatedMedia: [[`${kok}/${s.dosya}.pdf`, 'Sorular'], [cevapPdf(s.cevap), 'Cevap anahtarı'], ...(s.ozet ? [[`${kok}/${s.ozet.dosya}.pdf`, 'Konu özeti']] : [])].map(([p, ad]) => ({ '@type': 'MediaObject', name: `${SD} ${adi(d)} ${ad}`, contentUrl: `${SITE}/${p}`, encodingFormat: 'application/pdf' })) },
+      { '@type': 'FAQPage', mainEntity: sss.map(([a, b]) => ({ '@type': 'Question', name: a, acceptedAnswer: { '@type': 'Answer', text: duz(b) } })) },
+      ...(video ? [{ '@type': 'VideoObject', name: `${SD} ${adi(d)} Soruları ve Çözümleri`, description: `${SD} ${adi(d).toLowerCase()} setindeki ${Object.keys(video.sureler).length} açık uçlu sorunun adım adım çözümü.`, thumbnailUrl: `https://i.ytimg.com/vi/${video.youtube}/hqdefault.jpg`, uploadDate: video.yayin, duration: saat(video.uzunluk), embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtube}`, inLanguage: 'tr-TR' }] : []),
+    ],
+    body: `<header class="ys-hero"><div class="yd-ust ys-in">
+<p class="ys-yol"><a href="/">Ana Sayfa</a> › <a href="/yazili-sorulari">Yazılı Soruları</a> › <a href="${adres(d)}">${d.yil} ${adi(d)}</a> › ${esc(sd)}</p>
+<h1>${esc(SD)} ${adi(d)} Soruları ve Cevapları</h1>
+<p>${esc(sd)}${s.ders === 'Edebiyat' ? ' (Türk dili ve edebiyatı)' : ''} ${d.donem}. dönem ${d.yazili}. yazılısı ${esc(tarih)}. ${c.ulkeGeneli ? 'MEB soru dağılımını sınavdan önce kılavuzla duyuracak.' : `MEB ${n} senaryo yayımladı, okulun bunlardan birini uygular.`} Aşağıda konuları, ${c.ulkeGeneli ? 'geçen yılın soru dağılımını' : 'her senaryoda hangi konudan kaç soru geleceğini'} ve ${c.sorular.length} çözümlü soruyu bulacaksın.</p>
+<p>${s.soru} soruluk setin tamamı ücretsiz PDF.</p>
+<div class="ys-dugme"><a class="ys-b ana" href="/${kok}/${s.dosya}.pdf" download aria-label="${esc(sd)} sorularını indir">Sorular (PDF)</a>${s.ozet ? `<a class="ys-b" href="/${kok}/${s.ozet.dosya}.pdf" download aria-label="${esc(sd)} konu özetini indir">Konu özeti (PDF)</a>` : ''}<a class="ys-b" href="/${cevapPdf(s.cevap)}" download aria-label="${esc(sd)} cevap anahtarını indir">Cevap anahtarı (PDF)</a></div>
+</div></header>
+<section class="yd-sec" id="konular"><div class="yd">
+<h2>Yazılı konuları ve ${c.ulkeGeneli ? 'soru dağılımı' : 'MEB senaryoları'}</h2>
+${c.giris ? `<p>${c.giris}</p>` : `<p>Sütunlar MEB’in ${n} senaryosunu, sayılar o senaryoda konudan gelecek soru sayısını gösterir. Okulunun senaryosunda çizgi olan konudan soru gelmez.</p>`}
+<div class="yd-tablo"><table class="yd-sen"><thead><tr><th scope="col">Konu</th>${c.plan.map((_, i) => `<th scope="col"><span aria-hidden="true">${n > 5 ? '' : 'S'}${i + 1}</span><span class="yd-gizli">Senaryo ${i + 1}</span></th>`).join('')}</tr></thead><tbody>
+${c.kapsam.map((k) => `<tr><th scope="row">${esc(k[1])}</th>${k[2].map((x) => `<td>${x ? `<b>${x}</b>` : '–'}</td>`).join('')}</tr>`).join('\n')}
+<tr class="top"><th scope="row">Toplam soru</th>${adet.map((x) => `<td>${x}</td>`).join('')}</tr>
+</tbody></table></div>
+<p>Setimizde her senaryo için çözeceğin sorular:</p>
+<ul class="yd-plan">${c.plan.map((p, i) => `<li><b>Senaryo ${i + 1}:</b> ${p.join(', ')}</li>`).join('')}</ul>${meb ? `
+<p>MEB’in kendi hazırladığı sorulara da bak: <a href="${esc(meb.pdf)}" target="_blank" rel="noopener">MEB ${esc(sd)} örnek soruları (PDF, ${meb.sayfa} sayfa)</a></p>` : ''}
+</div></section>
+<section class="yd-sec" id="hatirla"><div class="yd">
+<h2>Yazılıdan önce hatırla</h2>
+${c.hatirla.replace('<ul>', '<ul class="yd-liste">')}${s.ozet ? `
+<p>Konuların tamamı ${s.ozet.sayfa} sayfalık özette, ${s.ozet.pratik} pratik soruyla: <a href="/${kok}/${s.ozet.dosya}.pdf" download>${esc(sd)} konu özetini indir</a></p>` : ''}
+</div></section>
+<section class="yd-sec" id="sorular"><div class="yd">
+<h2>Çözümlü örnek sorular</h2>
+<p>Setimizden ${c.sorular.length} soru. Önce kendin çöz, sonra çözümü açıp puanını hesapla.</p>
+${c.sorular.map((q, i) => soruKarti(d, s, c, q, i + 1)).join('\n')}
+<p>Setteki ${s.soru} sorunun tamamı: <a href="/${kok}/${s.dosya}.pdf" download>soruları indir</a>, <a href="/cevap/${s.cevap}">çözümlere ekrandan bak</a>.</p>
+</div></section>
+${video ? `<section class="yd-sec" id="video"><div class="yd">
+<h2>Video çözümler</h2>
+<p>Setteki ${Object.keys(video.sureler).length} sorunun çözümünü öğretmenimizle adım adım izle.</p>
+<a class="vc yd-video" href="https://youtu.be/${video.youtube}" target="_blank" rel="noopener" data-v="https://www.youtube-nocookie.com/embed/${video.youtube}?autoplay=1&rel=0&playsinline=1"><img src="https://i.ytimg.com/vi/${video.youtube}/hqdefault.jpg" width="480" height="360" loading="lazy" alt=""><span>▶ ${esc(sd)} video çözümlerini aç</span></a>
+</div></section>
+` : ''}<section class="yd-sec" id="hatalar"><div class="yd">
+<h2>En çok puan kaybettiren hatalar</h2>
+<ul class="yd-liste">${c.hatalar.map((h) => `<li>${h}</li>`).join('')}</ul>
+</div></section>
+<section class="yd-sec yd-sss" id="sss"><div class="yd">
+<h2>Sık sorulan sorular</h2>
+${sss.map(([a, b]) => `<h3>${esc(a)}</h3>\n<p>${b}</p>`).join('\n')}
+</div></section>
+<section class="yd-sec"><div class="yd">
+<h2>Diğer yazılı soruları</h2>
+<ul class="yd-diger">${[...ayniSinif, ...ayniDers].map((x) => `<li><a href="${dersAdres(d, x)}">${x.sinif}. sınıf ${esc(kucuk(x.ders))}</a></li>`).join('')}<li><a href="${adres(d)}">Bütün sınıflar ve dersler</a></li></ul>
+</div></section>`,
+  });
+}
+
 function yaz(p, s) {
   fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursive: true });
   fs.writeFileSync(path.join(ROOT, p), s, 'utf8');
 }
 if (require.main === module) {
   yaz('yazili-sorulari/index.html', merkez());
-  for (const d of donemler) yaz(`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d));
+  for (const d of donemler) {
+    yaz(`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d));
+    for (const s of dersler(d)) yaz(`${dersAdres(d, s).slice(1)}/index.html`, dersSayfasi(d, s));
+  }
   for (const s of donemler.flatMap((d) => d.setler)) {
     const p = `cevap/${s.cevap}/index.html`;
     const eski = read(p);
@@ -314,4 +488,4 @@ if (require.main === module) {
   }
   console.log(`yazili sorulari: ${donemler.length} donem, ${donemler.reduce((t, d) => t + d.setler.length, 0)} set`);
 }
-module.exports = { videolu, donemler, cevapPdf, merkez, donemSayfasi, adres };
+module.exports = { videolu, donemler, cevapPdf, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik };

@@ -1,0 +1,270 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "BİY.11.1.2",
+   "Bitkisel hormonların etkileri",
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "BİY.11.1.3",
+   "Bitkilerde tepki mekanizmaları",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "BİY.11.1.4",
+   "Yönelme hareketleri deneyi",
+   [
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "BİY.11.1.5",
+   "Duyu reseptörleri ve duyu organları",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "BİY.11.1.6",
+   "Nöron, sinaps ve hayvanlarda sinir sistemi",
+   [
+    1,
+    2,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "BİY.11.1.7",
+   "İnsan sinir sisteminin yapısı",
+   [
+    1,
+    1,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "BİY.11.1.8",
+   "Refleksler",
+   [
+    1,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "BİY.11.1.9",
+   "Kemik, eklem ve kasların birlikte çalışması",
+   [
+    2,
+    2,
+    1,
+    2,
+    2
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   4,
+   7,
+   8,
+   11,
+   13,
+   14
+  ],
+  [
+   3,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13,
+   15
+  ],
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   14
+  ],
+  [
+   5,
+   7,
+   9,
+   10,
+   11,
+   13,
+   15
+  ],
+  [
+   1,
+   4,
+   6,
+   8,
+   9,
+   12,
+   14,
+   15
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Tropizma</strong> uyaranın yönüne bağlı yönelmedir; <strong>nasti</strong> uyaranın yönüne bağlı değildir.</li><li><strong>Reseptör</strong> uyaranı uyartıya çevirir. Kemoreseptör kimyasal; mekanoreseptör, termoreseptör ve fotoreseptör fiziksel uyaranları algılar.</li><li><strong>Uyartının yolu:</strong> dendrit, hücre gövdesi, akson, akson ucu. <strong>Sinapsta</strong> iletim nörotransmitterlerle ve tek yönlüdür.</li><li><strong>Hayvanlarda sinir sistemi:</strong> ağsı, ip merdiven, karın tarafında sinir kordonu ve omurgalılarda sırt tarafında sinir kordonu.</li><li><strong>Merkezî:</strong> beyin, omurilik. <strong>Çevresel:</strong> duyu bölümü ve motor bölüm (somatik, otonom).</li><li><strong>Omurilik:</strong> duyu nöronları sırt (dorsal) kökten girer, motor nöronlar karın (ventral) kökten çıkar.</li><li><strong>Refleks yayı:</strong> reseptör, duyu nöronu, (ara nöron), motor nöron, tepki organı.</li><li><strong>Antagonist kaslar</strong> zıt çalışır; kas yalnız kasılarak çeker. <strong>Tendon</strong> kası kemiğe bağlar.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Aynı hormon, iki farklı etki",
+   "kod": "BİY.11.1.2",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Derişim 10 birim iken kök ve gövde büyümesi nasıl etkilenir? Değerleri yazarak karşılaştırınız.",
+    "Karanlıkta yatay bırakılan bir fidede oksin, kökün ve gövdenin <strong>alt yüzünde</strong> birikir. Alt yüzdeki derişimi 10 birim, üst yüzdekini etkisiz kabul ederek gövdenin yukarı, kökün aşağı kıvrılmasını grafikle açıklayınız.",
+    "Şu durumlarda en etkili olan bitkisel hormonu yazınız: <strong>I.</strong> Kasadaki olgun bir elmanın yanındaki ham meyveleri olgunlaştırması, <strong>II.</strong> Tohumun kış boyunca uyku hâlinde kalması, <strong>III.</strong> Kesilmiş yaprakların yaşlanmasının gecikmesi."
+   ],
+   "cevap": [
+    "Kök: −%50, büyüme yavaşlar. Gövde: +%70, büyüme hızlanır. Kök oksine gövdeden daha duyarlıdır. <small>(değerler 2, karşılaştırma 1 puan)</small>",
+    "Gövdede alt yüz üst yüzden hızlı büyür; gövde <strong>yukarı</strong> kıvrılır. Kökte bu derişim büyümeyi yavaşlatır, üst yüz alt yüzden hızlı büyür; kök <strong>aşağı</strong> kıvrılır. <small>(her biri 2 puan)</small>",
+    "I: etilen, II: absisik asit, III: sitokinin. <small>(her biri 1 puan)</small>"
+   ],
+   "hata": "Oksinin her derişimde ve her organda büyümeyi hızlandırdığını düşünmek. Fazlası özellikle kökte büyümeyi engeller.",
+   "metin": "Grafikte, farklı derişimlerdeki oksinin bir bitkinin kök ve gövde büyümesine etkisi temsilî değerlerle verilmiştir. Pozitif değerler büyümenin hızlandığını, negatif değerler yavaşladığını gösterir.",
+   "sekil": "<img data-svg=\"biyoloji-11-1d2y-s1.svg\" width=\"409\" height=\"194\" alt=\"Oksin derişiminin kök ve gövde büyümesine etkisi: 10 birimde gövde yüzde 70, kök yüzde eksi 50; 100 birimde gövde yüzde 100, kök yüzde eksi 80\">"
+  },
+  {
+   "no": 4,
+   "ad": "Işığın gözdeki yolu",
+   "kod": "BİY.11.1.5",
+   "puan": [
+    5,
+    2,
+    3
+   ],
+   "sik": [
+    "1, 2, 3, 4 ve 5 numaralı yapıların adlarını yazınız.",
+    "Loş bir odada eşyaların biçimi seçilebilirken renkleri ayırt edilemez. Bunun nedenini 4 numaralı yapıdaki iki reseptör çeşidiyle açıklayınız.",
+    "Gözdeki, dildeki ve derideki sıcaklığa duyarlı reseptörlerin çeşidini yazınız. Bunlardan hangisi kimyasal uyaranı algılar?"
+   ],
+   "cevap": [
+    "1: kornea (saydam tabaka), 2: iris, 3: göz merceği, 4: ağ tabaka (retina), 5: görme siniri. <small>(her biri 1 puan)</small>",
+    "Loş ışıkta <strong>çubuk</strong> reseptörler çalışır; biçimleri siyah, beyaz ve gri tonlarda algılatır. Renkleri algılayan <strong>koni</strong> reseptörler yeterli ışık olmadığı için uyarılamaz. <small>(her biri 1 puan)</small>",
+    "Göz: fotoreseptör, dil: kemoreseptör, deri: termoreseptör. Kimyasal uyaranı <strong>kemoreseptör</strong> algılar. <small>(dört yanıtın her biri 0,75 puan)</small>"
+   ],
+   "hata": "Çubuk ve koni reseptörlerin görevlerini ters yazmak. Koniler renkli ve ayrıntılı, çubuklar loş ışıkta görmeyi sağlar.",
+   "metin": "Şekilde göz küresinin yandan kesiti sadeleştirilerek verilmiştir.",
+   "sekil": "<img data-svg=\"biyoloji-11-1d2y-s4.svg\" width=\"285\" height=\"168\" alt=\"Göz küresinin yandan kesiti; ışığın geçtiği yapılar 1’den 5’e numaralandırılmış\">"
+  },
+  {
+   "no": 5,
+   "ad": "Kulağın iki görevi",
+   "kod": "BİY.11.1.5",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "1, 3, 4 ve 5 numaralı yapıların adlarını yazınız.",
+    "3 ve 4 numaralı yapılardaki tüylü reseptör hücreleri aynı reseptör çeşidindendir. Bu çeşidin adını ve her yapıda hangi duyuyla ilgili olduğunu yazınız.",
+    "2 numaralı kemikler kaynaşıp hareket edemez hâle gelirse sesin iletimi nasıl etkilenir? Sesin 1’den 4’e kadar izlediği yolu belirterek açıklayınız."
+   ],
+   "cevap": [
+    "1: kulak zarı, 3: yarım daire kanalları, 4: salyangoz (kohlea), 5: östaki borusu. <small>(her biri 1 puan)</small>",
+    "<strong>Mekanoreseptör</strong>. 3 numaralı yapı denge, 4 numaralı yapı işitme duyusuyla ilgilidir. <small>(her biri 1 puan)</small>",
+    "Ses dalgaları kulak zarını titreştirir; titreşim çekiç, örs ve üzengi kemikleriyle güçlendirilip salyangozdaki sıvıya aktarılır. Kemikler hareket edemezse titreşim iç kulağa yeterince ulaşmaz, işitme azalır. <small>(yol 1,5, sonuç 1,5 puan)</small>"
+   ],
+   "hata": "Yarım daire kanallarının işitmeyi sağladığını düşünmek. İşitme reseptörleri salyangozda, dengeyle ilgili reseptörler yarım daire kanalları ile tulumcuk ve kesecikte bulunur.",
+   "metin": "Şekilde kulağın bölümleri sadeleştirilerek gösterilmiştir. 2 numara üç küçük kemikten oluşan yapıyı göstermektedir.",
+   "sekil": "<img data-svg=\"biyoloji-11-1d2y-s5.svg\" width=\"507\" height=\"166\" alt=\"Kulağın kesiti; dış, orta ve iç kulaktaki yapılar 1’den 5’e numaralandırılmış\">"
+  },
+  {
+   "no": 10,
+   "ad": "Havlama sesinden sonra",
+   "kod": "BİY.11.1.7",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "2–4 ve 4–10. dakikalar arasında kalp atış hızının değişiminde otonom sinir sisteminin hangi bölümü daha etkindir? Grafikle gerekçelendiriniz.",
+    "2–4. dakikalar arasında göz bebeklerinde ve sindirim organlarının çalışmasında beklenen değişikliği yazınız.",
+    "Selin’in koşarken bacak kaslarını çalıştırması sinir sisteminin hangi bölümüyle sağlanır? Bu bölümün otonom sinir sisteminden <strong>bir</strong> farkını yazınız.",
+    "Otonom sistemin iki bölümünün zıt etki göstermesi vücuda ne yarar sağlar?"
+   ],
+   "cevap": [
+    "2–4: <strong>sempatik</strong>; hız 72’den 132 atım/dakikaya çıkmıştır. 4–10: <strong>parasempatik</strong>; hız 132’den 74 atım/dakikaya inmiştir. <small>(adlar 2, veriler 2 puan)</small>",
+    "Göz bebekleri <strong>büyür</strong>, sindirim <strong>yavaşlar</strong>. <small>(her biri 1 puan)</small>",
+    "<strong>Somatik</strong> sinir sistemi. İskelet kaslarını istemli çalıştırır; otonom sistem ise iç organları, bezleri ve kalbi istemsiz düzenler. <small>(ad 1, fark 1 puan)</small>",
+    "Organların çalışması gerektiğinde hızlanır, gerektiğinde yavaşlar; vücut değişen koşullara uyum sağlar ve iç denge (homeostazi) korunur."
+   ],
+   "hata": "Sempatik sistemin bütün organları hızlandırdığını düşünmek. Kalbi hızlandırır, sindirimi ise yavaşlatır.",
+   "metin": "Parkta oturan Selin, 2. dakikada yakınında ansızın havlayan bir köpekten korkup birkaç metre koşuyor, sonra bir banka oturuyor. Kolundaki saatin kaydettiği kalp atış hızı grafikte verilmiştir. (Veriler temsilîdir.)",
+   "sekil": "<img data-svg=\"biyoloji-11-1d2y-s10.svg\" width=\"358\" height=\"167\" alt=\"Kalp atış hızı grafiği: 2. dakikadaki havlama sesine kadar 72, 4. dakikada 132, 12. dakikada yeniden 72 atım/dakika\">"
+  },
+  {
+   "no": 12,
+   "ad": "Zil çalınca ne olur?",
+   "kod": "BİY.11.1.8",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "1 ve 4 numaralı aşamalardaki salya salgılama tepkilerini doğuştan gelen ya da sonradan kazanılan refleks olarak sınıflandırınız. Gerekçenizi yazınız.",
+    "2 numaralı aşama yapılmasaydı 4 numaralı aşamadan güvenilir bir sonuç çıkarılabilir miydi? Açıklayınız.",
+    "Limon gören bir kişinin ağzı sulanır. Limonu daha önce hiç görmemiş ve tatmamış bir kişide aynı tepkinin beklenip beklenmeyeceğini nedeniyle yazınız."
+   ],
+   "cevap": [
+    "1: <strong>doğuştan gelen</strong> refleks; öğrenme gerekmeden yiyecek salya salgılatır. 4: <strong>sonradan kazanılan (koşullu)</strong> refleks; zil ile yiyecek defalarca birlikte verildiği için öğrenilmiştir. <small>(her biri 2 puan)</small>",
+    "Çıkarılamazdı. 2. aşama, zilin eğitimden önce salya salgılatmadığını gösterir. Bu bilgi olmadan 4. aşamadaki tepkinin öğrenmeyle kazanıldığı kanıtlanamazdı. <small>(karar 1, gerekçe 2 puan)</small>",
+    "Beklenmez. Limonu <strong>görünce</strong> ağzın sulanması, limonun görüntüsü ile ekşi tadının daha önceki deneyimlerde eşleşmesiyle kazanılmıştır. (Limonun ağza değmesiyle salya salgılanması ise doğuştan gelir.) <small>(karar 1, gerekçe 2 puan)</small>"
+   ],
+   "hata": "Bütün reflekslerin doğuştan geldiğini düşünmek. Bazı refleksler tekrar ve öğrenmeyle kazanılır.",
+   "metin": "Rus bilim insanı İvan Pavlov, köpeklerle yaptığı çalışmalarda yiyecek ve zil sesinin salya salgısına etkisini incelemiştir. Şekilde çalışmanın dört aşaması özetlenmiştir.",
+   "sekil": "<img data-svg=\"biyoloji-11-1d2y-s12.svg\" width=\"593\" height=\"121\" alt=\"Pavlov deneyinin dört aşaması: yalnız yiyecek salya artışı var; eğitimden önce yalnız zil yok; zil ve yiyecek birlikte var; eğitimden sonra yalnız zil var\">"
+  }
+ ],
+ "hatalar": [
+  "Klinostatın yer çekimini yok ettiğini düşünmek. Yer çekimi vardır, ancak sürekli aynı yönden etki edemez.",
+  "Nöronların sinapsta birbirine değdiğini düşünmek. Arada sinaps boşluğu vardır, uyartı burada kimyasal maddelerle iletilir.",
+  "Talamus ile hipotalamusu karıştırmak. Talamus duyu bilgilerini yönlendirir, hipotalamus iç dengeyi düzenler.",
+  "Duyu ve motor kökün yerini ters yazmak. Üzerinde gangliyon şişkinliği bulunan sırt kökü duyu köküdür.",
+  "Tendon ile eklem bağını (ligament) karıştırmak. Tendon kası kemiğe, ligament kemiği kemiğe bağlar.",
+  "Her eklemde sinovyal sıvı bulunduğunu düşünmek. Bu sıvı oynar eklemlere özgüdür."
+ ]
+}

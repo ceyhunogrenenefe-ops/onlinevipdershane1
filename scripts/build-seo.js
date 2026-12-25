@@ -113,7 +113,10 @@ for (const f of fs.readdirSync(path.join(ROOT, 'programlar')).sort()) if (f.ends
 pages.push(['/deneme-kulubu', 'deneme-kulubu.html']);
 for (const f of fs.readdirSync(path.join(ROOT, 'deneme-kulubu')).sort()) if (f.endsWith('.html')) pages.push([`/deneme-kulubu/${f.replace('.html', '')}`, `deneme-kulubu/${f}`]);
 pages.push(['/yazili-sorulari', 'yazili-sorulari/index.html']);
-for (const d of JSON.parse(read('yazili-sorulari/veri.json')).donemler) pages.push([`/yazili-sorulari/${d.id}`, `yazili-sorulari/${d.id}/index.html`]);
+const yazili = require('./build-yazili-sorulari.js');
+for (const d of yazili.donemler) {
+  for (const u of [yazili.adres(d), ...yazili.dersler(d).map((s) => yazili.dersAdres(d, s))]) pages.push([u, `${u.slice(1)}/index.html`]);
+}
 const blog = read('blog.html');
 const rows = pages.map(([u, f]) => [u, lastmod(f)]);
 rows.push(['/blog', lastmod('blog.html')]);

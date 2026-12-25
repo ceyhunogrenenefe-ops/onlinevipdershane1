@@ -1,0 +1,242 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "TDE2.2 · T1",
+   "“Sözün Ezgisi” (1. tema): türkü ve masalda anlam oluşturma",
+   [
+    0,
+    1,
+    1,
+    1,
+    2
+   ]
+  ],
+  [
+   "TDE2.3 · T1",
+   "“Sözün Ezgisi” (1. tema): koşuk ve koşmayı çözümleme",
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "TDE2.2 · T2",
+   "“Kelimelerin Ritmi” (2. tema): şiir ve söyleşide anlam oluşturma",
+   [
+    1,
+    0,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "TDE2.3 · T2",
+   "“Kelimelerin Ritmi” (2. tema): gazel ve saf şiiri çözümleme",
+   [
+    1,
+    2,
+    2,
+    1,
+    1
+   ]
+  ],
+  [
+   "TDE2.4 · T2",
+   "“Kelimelerin Ritmi” (2. tema): okuma sürecini değerlendirme",
+   [
+    1,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "TDE4.3",
+   "Öğretici metni edebî metne dönüştürme ve yazım kuralları",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   4,
+   8,
+   9,
+   13,
+   14
+  ],
+  [
+   1,
+   9,
+   10,
+   12,
+   15
+  ],
+  [
+   2,
+   7,
+   10,
+   11,
+   14
+  ],
+  [
+   3,
+   5,
+   6,
+   8,
+   11,
+   12,
+   15
+  ],
+  [
+   1,
+   2,
+   6,
+   7,
+   10,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Redif</strong> aynı görevdeki ek ya da sözcüklerin tekrarıdır; önce redifi ayır, geriye kalan ses benzerliği <strong>kafiyedir</strong> (tek ses yarım, iki ses tam, üç ve daha çok ses zengin).</li><li><strong>Türkü</strong> ezgiyle söylenir. Her bendin sonunda tekrarlanan bölüme <strong>kavuştak (nakarat)</strong> denir. Aynı türkünün yöreden yöreye değişen biçimleri <strong>varyanttır</strong>.</li><li><strong>Koşuk</strong> İslamiyet öncesi sözlü dönemin doğa, aşk ve yiğitlik şiiridir. <strong>Koşma</strong> âşık edebiyatında çoğunlukla 11’li heceyle söylenir, son dörtlükte <strong>mahlas</strong> bulunur.</li><li><strong>Gazel</strong> beyitlerle, aa ba ca… düzeninde yazılır. İlk beyti <strong>matla</strong>, son beyti <strong>makta</strong>, en güzel beyti <strong>beytülgazeldir</strong>.</li><li><strong>Saf şiir</strong> öğüt vermeyi değil estetik güzelliği amaçlar; ahenk, imge ve sezdirme öndedir.</li><li><strong>İmge</strong>, duyguyu ya da düşünceyi zihinde yeni bir görüntüye dönüştüren söyleyiştir.</li><li>Bir şiiri değerlendirirken <strong>ölçüt + yargı + gerekçe + dize</strong> sırasını izle. “Çok güzel” tek başına değerlendirme değildir.</li><li>Öğretici metni edebî metne dönüştürürken bilgiyi olayın içine yerleştir; kişi, yer, zaman ve duygu ekle.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Kavakların türküsü",
+   "kod": "TDE2.2 · T1",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "“Yel”, “gurbet” ve “yolumu kollar” sözlerinin türküdeki anlamlarını yazınız.",
+    "“Gurbetin akşamları / İçime sızı eker.” dizelerinde ne anlatılmaktadır? Buradaki söz sanatlarından birini de belirtiniz.",
+    "Her bendin sonunda tekrarlanan bölümün adını yazınız. Bu bölümün türkünün ezgisine ve duygusuna katkısını açıklayınız."
+   ],
+   "cevap": [
+    "<strong>Yel:</strong> rüzgâr. <strong>Gurbet:</strong> doğup büyünen yerden uzak yer. <strong>Yolumu kollar:</strong> yolumu gözler, dönmemi bekler. <small>(her biri 1 puan)</small>",
+    "Uzakta akşam olunca kişinin özlemi ve acısı artmaktadır. Akşamlar, tohum eken bir insan gibi düşünülmüştür: <strong>teşhis (kişileştirme)</strong>. Sızının tohuma benzetilmesi nedeniyle <strong>istiare</strong> de kabul edilir. <small>(anlam 2, sanat 1 puan)</small>",
+    "<strong>Kavuştak (nakarat, bağlama).</strong> Düzenli tekrarlandığı için ritmi güçlendirir, birlikte söylemeyi kolaylaştırır. Annenin bekleyişini her bendin sonunda yeniden duyurarak özlem duygusunu derinleştirir. <small>(ad 1, ezgi 1, duygu 2 puan)</small>"
+   ],
+   "hata": "Nakarata “redif” demek. Redif dize sonundaki ek ya da sözcük tekrarı, nakarat ise bent sonundaki dize tekrarıdır.",
+   "on": "<figure class=\"okuma\"><figcaption>Uzun Yollar</figcaption><div class=\"siir\"><p>Kavaklar yele karşı<br>Döker yaprağın döker;<br>Gurbetin akşamları<br>İçime sızı eker.</p><p><em>Oy yollar, uzun yollar,</em><br><em>Anam yolumu kollar.</em></p><p>Mendilim işli kaldı<br>Sandığın bir ucunda;<br>İki damla yaş durur<br>Anamın avucunda.</p><p><em>Oy yollar, uzun yollar,</em><br><em>Anam yolumu kollar.</em></p></div><div class=\"yansekil\"><img data-svg=\"edebiyat-10-1d2y-s1.svg\" width=\"164\" height=\"127\" alt=\"Dağların önünde kıvrılan uzun yol ve yaprak döken kavaklar\"></div><p class=\"kaynak\">Bu set için, türkü geleneği örnek alınarak yazılmıştır.</p></figure>",
+   "metin": "Soruları yukarıdaki türküye göre cevaplayınız."
+  },
+  {
+   "no": 4,
+   "ad": "Gurbette bir âşık",
+   "kod": "TDE2.3 · T1",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Şiirin nazım birimini, ölçüsünü ve kafiye düzenini yazınız.",
+    "İkinci dörtlüğün ilk üç dizesindeki redifi, kafiyeyi ve kafiyenin türünü yazınız.",
+    "Ölçü ve kafiye düzeni dışında, şiirin âşık tarzı geleneğe ait olduğunu gösteren <strong>iki</strong> özelliği örnekleriyle yazınız."
+   ],
+   "cevap": [
+    "Nazım birimi <strong>dörtlük</strong>, ölçüsü <strong>11’li hece</strong> (6+5 duraklı), kafiye düzeni <strong>abab cccb dddb</strong>. <small>(her biri 1 puan)</small>",
+    "bak-ar / yak-ar / ak-ar: redif <strong>“-ar”</strong> (geniş zaman eki), kafiye <strong>“-ak”</strong>, türü <strong>tam kafiye</strong>. <small>(her biri 1 puan)</small>",
+    "Şunlardan ikisi: Son dörtlükte şairin <strong>mahlası</strong> geçer (“Kul Sabri’yim”). Halkın konuştuğu <strong>yalın Türkçe</strong> kullanılmıştır (“Kimseye geçmiyor burada sözüm”). <strong>Gurbet, sıla, hasret</strong> gibi halk şiirinin ortak konuları işlenmiştir. Doğa ögeleriyle duygu birleştirilmiştir (“Duman çöktü yine dağın başına”). <small>(her özellik 1, her örnek 1 puan)</small>"
+   ],
+   "hata": "“-akar” seslerinin tamamını kafiye saymak. Önce geniş zaman eki olan “-ar” redif olarak ayrılmalıdır.",
+   "on": "<figure class=\"okuma\"><figcaption>Beni</figcaption><div class=\"izgara\"><div><div class=\"siir\"><p>Duman çöktü yine dağın başına,<br>Yollar uzadıkça yoruyor beni.<br>Bakmadı kimseler gözüm yaşına,<br>Bir eski hatıra sarıyor beni.</p><p>Gözlerim kapıya, yollara bakar,<br>Bu hasret bağrımı durmadan yakar,<br>Sel olur yüreğim, içime akar;<br>Gurbetin ayazı kırıyor beni.</p></div></div><div><div class=\"siir\"><p>Kul Sabri’yim, benim sılada özüm,<br>Kimseye geçmiyor burada sözüm,<br>Uykuya hasrettir şu iki gözüm;<br>Her seher bir türkü arıyor beni.</p></div></div></div><p class=\"kaynak\">Bu set için, âşık tarzı şiir geleneği örnek alınarak yazılmıştır.</p></figure>",
+   "metin": "Soruları yukarıdaki koşmaya göre cevaplayınız."
+  },
+  {
+   "no": 6,
+   "ad": "Işıklar kesilince",
+   "kod": "TDE2.2 · T2",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Şiirden <strong>iki</strong> imge seçerek her birinin sizde uyandırdığı duygu ya da düşünceyi yazınız.",
+    "“O karanlıkta gördük ilk kez yüzümüzü.” dizesindeki karşıtlığı ve bu dizeyle anlatılmak isteneni açıklayınız.",
+    "Söyleyicinin ruh hâli birinci bölümden ikinci bölüme nasıl değişmektedir? Her bölümden bir dizeyle gösteriniz."
+   ],
+   "cevap": [
+    "Örnekler: “Yedi kat yalnızlık”: kalabalık içinde kopukluk, sıkışma. “Merdivenler birbirini tanır”: insanların cansız varlıklardan bile uzak kalması. “Mumlar pencere pencere yıldız oldu”: umut, yakınlık. <small>(her imge 1, her yorum 1 puan)</small>",
+    "Karanlıkta görmek mümkün değilken insanlar birbirini o anda görmüştür (<strong>tezat</strong>). Işıklar varken herkes kendi dünyasına kapanır; ortak bir sıkıntı onları birbirine yaklaştırır. <small>(karşıtlık 1, anlam 2 puan)</small> <em>Benzer yanıtlar kabul edilir.</em>",
+    "Birinci bölümde <strong>yalnız ve yakınan</strong> bir ruh hâli (“Biz tanımayız basamakta karşılaşanı.”), ikinci bölümde <strong>şaşkın ve umutlu</strong> bir ruh hâli vardır (“Kapılar aralandı”). <small>(değişim 1, her dize 1 puan)</small>"
+   ],
+   "hata": "Son dizeyi gerçek anlamıyla alıp “Karanlıkta aynaya baktılar.” gibi yorumlamak.",
+   "on": "<figure class=\"okuma\"><figcaption>Apartman</figcaption><div class=\"siir\"><p>Yedi kat yalnızlık dizilmiş üst üste,<br>Her kapının ardında bir televizyon ışığı.<br>Merdivenler birbirini tanır da<br>Biz tanımayız basamakta karşılaşanı.</p><p>Bir akşam elektrikler kesildi;<br>Mumlar pencere pencere yıldız oldu.<br>Kapılar aralandı: “Sizde de mi yok?”<br>O karanlıkta gördük ilk kez yüzümüzü.</p></div><div class=\"yansekil\"><img data-svg=\"edebiyat-10-1d2y-s6.svg\" width=\"150\" height=\"141\" alt=\"Gece, pencerelerinde mum ışığı yanan yedi katlı apartman\"></div><p class=\"kaynak\">Bu set için yazılmıştır.</p></figure>",
+   "metin": "Soruları “Apartman” şiirine göre cevaplayınız."
+  },
+  {
+   "no": 8,
+   "ad": "Beklenen sultan",
+   "kod": "TDE2.2 · T2",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "“Cânân”, “bârân” ve “pâyân” sözcüklerinin anlamlarını dizelerden hareketle tahmin ediniz.",
+    "İkinci beyitteki “gönül” ve “sultân” ilişkisini açıklayınız.",
+    "Şair son beyitte kendisine ne öğütlemektedir? Bu öğüdün nedenini de yazınız."
+   ],
+   "cevap": [
+    "<strong>Cânân:</strong> sevgili. <strong>Bârân:</strong> yağmur (bağlar yandığına ve damlası beklendiğine göre). <strong>Pâyân:</strong> son, sınır. <small>(her biri 1 puan)</small>",
+    "Gönül boş bir ülkeye ya da saraya, sevgili onun sultanına benzetilmiştir. Sevgili gelmediği için âşığın gönlü sahipsiz kalmıştır. <small>(benzetme 2, anlam 1 puan)</small> <em>Benzer yanıtlar kabul edilir.</em>",
+    "Derdini <strong>sabra dönüştürmesini</strong>, sabretmesini öğütler. Nedeni: Aşk derdi <strong>ucu bucağı olmayan bir deniz</strong> gibidir, sona ermez. <small>(öğüt 2, neden 2 puan)</small>"
+   ],
+   "hata": "“Sultân” sözcüğünü gerçek bir hükümdar sanmak. Divan şiirinde sultan, şah gibi sözler çoğu kez sevgiliyi anlatır.",
+   "on": "<figure class=\"okuma\"><figcaption>Gazel</figcaption><div class=\"izgara\"><div><div class=\"siir\"><p>Gözlerim yolda, o cânân gelmedi,<br>Derdime bir türlü dermân gelmedi.</p><p>Bekledim her gün kapımda bir nefes,<br>Boş duran gönlüme sultân gelmedi.</p><p>Goncalar açtı da bülbül söylemez,<br>Yandı bağlar, katre bârân gelmedi.</p><p>Ey sabâ, uğra da bir gün söyle ki<br>Ol şehimden bir de fermân gelmedi.</p><p>Ey Serâbî, sabra döndür derdini,<br>Bil ki bu deryâya pâyân gelmedi.</p></div></div><div>Sözlük<br><strong>katre:</strong> damla<br><strong>sabâ:</strong> sabahları esen hafif rüzgâr<br><strong>şeh:</strong> şah, padişah<br><strong>deryâ:</strong> deniz<br><strong>ol:</strong> o</div></div><p class=\"kaynak\">Bu set için, divan şiiri geleneği örnek alınarak yazılmıştır.</p></figure>",
+   "metin": "Aşağıdaki iki soruyu yukarıdaki gazele göre cevaplayınız."
+  },
+  {
+   "no": 14,
+   "ad": "Bilgiden hikâyeye",
+   "kod": "TDE4.3",
+   "puan": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "Hikâye 80-120 sözcükten oluşmalıdır.",
+    "Öğretici metindeki bilgilerden en az <strong>ikisi</strong> olayın içinde kullanılmalıdır.",
+    "Kişi, yer ve zaman belirtilmeli; bir olay anlatılmalıdır.",
+    "En az bir söz sanatı ve duyulara seslenen bir betimleme bulunmalıdır.",
+    "<p>Yazım ve noktalama kurallarına uyulmalıdır.</p>"
+   ],
+   "cevap": [
+    "80-120 sözcük 2 puan; 65-79 ya da 121-135 sözcük 1 puan.",
+    "Olay içinde kullanılan her bilgi 1 puan. Bilgiler yalnız sıralanmışsa puan verilmez.",
+    "Kişi, yer ve zaman öğelerinin üçü varsa 1, başı sonu olan bir olay varsa 1 puan.",
+    "Söz sanatı 1, betimleme 1 puan.",
+    "En çok bir yanlış varsa 2, iki ya da üç yanlış varsa 1 puan.<br><strong>Örnek yazı:</strong> Ağustosun son gecesiydi. Zeynep, dedesiyle kumsalda oturmuş, denizin soluğunu dinliyordu. Birden kum kıpırdadı; avuç içi kadar küçük kaplumbağalar birer birer yüzeye çıktı. Fakat yavrulardan biri denize değil, kıyıdaki lokantanın parlak ışıklarına yürüdü. “Dede, yanlış yöne gidiyor!” dedi Zeynep. Koşup lokantacıya durumu anlattı. Işıklar söndü, kumsal derin bir sessizliğe gömüldü. O zaman ay, suyun üstüne gümüşten bir yol serdi. Küçük kaplumbağa durdu, başını çevirdi, sonra bu yola doğru yürümeye başladı. İlk dalga onu bir anne gibi kucağına aldı. “Bir daha gelir mi?” diye sordu Zeynep. Dedesi gülümsedi: “Yıllar sonra, yine bu kumsala.”"
+   ],
+   "hata": "Bilgileri sıralamaya devam etmek (“Yavrular gece çıkar, denize gider.”). Hikâyede belirli bir kişinin yaşadığı bir olay olmalıdır.",
+   "on": "<figure class=\"okuma\"><figcaption>Kumsaldaki Yolculuk</figcaption><p>Deniz kaplumbağası (<em>Caretta caretta</em>) yavruları yumurtadan genellikle gece çıkar. Kumun yüzeyine ulaşınca denizin üzerindeki aydınlık ufka doğru ilerlerler. Kıyıdaki yapay ışıklar yavruların yönünü şaşırtabilir. Dişiler yıllar sonra yumurtlamak için çoğunlukla doğdukları bölgenin kumsallarına döner.</p><p class=\"kaynak\">Bu set için yazılmıştır.</p></figure>",
+   "metin": "Yukarıdaki öğretici metni <strong>kısa bir hikâyeye</strong> dönüştürünüz. Hikâyeniz aşağıdaki maddelere uygun olsun."
+  }
+ ],
+ "hatalar": [
+  "Varyantlardan birini “yanlış” saymak. İkisi de halkın benimsediği geçerli biçimlerdir.",
+  "Matla ile maktayı karıştırmak. Matla ilk, makta mahlasın geçtiği son beyittir.",
+  "“gibi” sözcüğünü kafiyeye katmak. Aynen tekrarlanan sözcük rediftir.",
+  "Değerlendirmede yalnızca “Şiiri beğendim.” demek. Ölçüt, gerekçe ve dize birlikte yazılmalıdır.",
+  "“bende” sözcüğünü doğru sanmak. “Bende kalem var.” cümlesinde ek, “Ben de geldim.” cümlesinde bağlaçtır."
+ ]
+}

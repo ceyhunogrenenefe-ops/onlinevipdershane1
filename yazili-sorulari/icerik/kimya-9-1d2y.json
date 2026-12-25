@@ -1,0 +1,355 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "KİM.9.1.3",
+   "Atom teorileri ve bilimsel bilginin değişebilirliği",
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "KİM.9.1.4",
+   "Atom orbitallerinin bağıl enerjileri",
+   [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "KİM.9.1.5",
+   "Elektronların orbitallere yerleşimi",
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "KİM.9.1.6",
+   "Elementlerin periyodik tablodaki yeri",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.9.1.7",
+   "İyon oluşumu",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.9.1.8",
+   "Periyodik özelliklerin değişimi",
+   [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "KİM.9.2.1",
+   "Metalik bağ",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.9.2.2",
+   "İyonik bağ",
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "KİM.9.2.3",
+   "Kovalent bağ",
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   3,
+   5,
+   7,
+   9,
+   10,
+   12
+  ],
+  [
+   2,
+   6,
+   8,
+   10,
+   11,
+   13
+  ],
+  [
+   5,
+   8,
+   9,
+   11,
+   12,
+   14
+  ],
+  [
+   2,
+   4,
+   6,
+   7,
+   10,
+   13,
+   15
+  ],
+  [
+   5,
+   7,
+   9,
+   10,
+   13,
+   14,
+   16
+  ],
+  [
+   3,
+   6,
+   8,
+   10,
+   11,
+   12,
+   15,
+   16
+  ],
+  [
+   4,
+   5,
+   8,
+   9,
+   13,
+   14,
+   15,
+   16
+  ],
+  [
+   3,
+   6,
+   7,
+   9,
+   11,
+   12,
+   14,
+   15,
+   16
+  ],
+  [
+   2,
+   5,
+   8,
+   10,
+   11,
+   13,
+   14,
+   15,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Yerleşim:</strong> Elektronlar önce düşük enerjili orbitale girer (Aufbau). Eş enerjili orbitaller önce birer birer dolar (Hund). Bir orbitalde en çok iki, zıt yönlü elektron bulunur (Pauli).</li><li><strong>Sıra:</strong> 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p. 4s orbitali 3d’den önce dolar.</li><li><strong>Yer bulma:</strong> En büyük enerji düzeyi periyodu verir. A gruplarında en dıştaki s ve p elektronlarının toplamı grup numarasıdır.</li><li><strong>İyon:</strong> Proton sayısı değişmez. Metaller elektron verip katyon, ametaller elektron alıp anyon oluşturur. İzoelektronik taneciklerin elektron sayısı ve dizilimi aynıdır.</li><li><strong>Periyotta soldan sağa:</strong> atom yarıçapı azalır; iyonlaşma enerjisi ve elektronegatiflik genel olarak artar. <strong>Grupta aşağıya:</strong> yarıçap artar, diğer ikisi azalır.</li><li><strong>Metalik bağ:</strong> katyonlar ile serbest valans elektronları arasındaki çekimdir. Valans elektronu çok, katyonu küçük olan metalde daha güçlüdür.</li><li><strong>İyonik bağ:</strong> elektron alışverişiyle oluşan zıt yüklü iyonların çekimidir. Formülde toplam yük sıfırdır.</li><li><strong>Kovalent bağ:</strong> elektronların ortaklaşa kullanılmasıdır. Aynı atomlar arasında apolar, farklı ametal atomları arasında polardır.</li></ul>",
+ "sorular": [
+  {
+   "no": 2,
+   "ad": "Etiketsiz enerji merdiveni",
+   "kod": "KİM.9.1.4",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "A, D, E, G, J, L, M ve R ile gösterilen orbitallerin adlarını (1s, 2s, …) yazınız.",
+    "L orbitalinin bulunduğu enerji düzeyi M’ninkinden büyüktür, buna karşın L’nin bağıl enerjisi daha düşüktür. Bu durum elektronların yerleşme sırasını nasıl etkiler?",
+    "E ile gösterilen üç orbitalin enerjilerini birbiriyle karşılaştırınız. J orbitallerinin enerjisi E’ninkinden neden büyüktür?",
+    "Şekil yukarıya doğru sürdürülürse R’den sonra gelecek ilk iki orbital türünü tahmin ediniz. Tahmininizi L, M ve R’nin sırasına dayandırınız."
+   ],
+   "cevap": [
+    "A: 1s, D: 2s, E: 2p, G: 3s, J: 3p, L: 4s, M: 3d, R: 4p. <small>(her biri 0,5 puan)</small>",
+    "L 4s, M 3d’dir. Elektronlar önce düşük enerjili orbitale yerleştiği için <strong>4s, 3d’den önce dolar</strong>.",
+    "Üç 2p orbitalinin enerjisi <strong>eşittir</strong> (eş enerjili). J 3p’dir. Tür aynı kalıp enerji düzeyi büyüdükçe orbitalin enerjisi artar. <small>(her biri 1 puan)</small>",
+    "Önce <strong>5s</strong>, sonra <strong>4d</strong>. 4. düzeyde sıra 4s, 3d, 4p olduğuna göre örüntü 5s, 4d, 5p biçiminde yinelenir. <small>(her orbital 0,5, gerekçe 1 puan)</small>"
+   ],
+   "hata": "3d’yi 4s’nin altına yazmak. Orbitalin enerjisini yalnız enerji düzeyinin numarası belirlemez, türü de etkiler.",
+   "metin": "Şekilde çok elektronlu bir atomun orbitalleri, bağıl enerjilerine göre aşağıdan yukarıya dizilmiştir. Her kutu bir orbitali gösterir. En alttaki A, birinci enerji düzeyindeki orbitaldir.",
+   "sekil": "<img data-svg=\"kimya-9-1d2y-s2.svg\" width=\"355\" height=\"210\" alt=\"Orbitallerin bağıl enerji sıralaması: aşağıdan yukarıya A, D, E, G, J, L, M, R; E, J ve R üç, M beş kutulu\">"
+  },
+  {
+   "no": 5,
+   "ad": "Tablodaki dört gizli element",
+   "kod": "KİM.9.1.6",
+   "puan": [
+    8,
+    2
+   ],
+   "sik": [
+    "Tablodaki boşlukları doldurunuz.",
+    "D ve G’nin dizilimlerinden yararlanarak bir A grubu elementinin periyot ve grup numarasının nasıl bulunacağına ilişkin bir genelleme yazınız."
+   ],
+   "cevap": [
+    "A: 6, 1s² 2s² 2p², p bloku. D: 12, 1s² 2s² 2p⁶ 3s², s bloku.<br>E: 23, 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d³, d bloku. G: 35, 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵, p bloku.<br><small>(her elementte dizilim 1, atom numarası ve blok 0,5 + 0,5 puan)</small>",
+    "Dizilimdeki en büyük enerji düzeyi periyodu, bu düzeydeki s ve p elektronlarının toplamı A grubu numarasını verir. Örnek: D 3s² → 3. periyot 2A; G 4s² 4p⁵ → 4. periyot 7A. <small>(her kural 1 puan)</small>"
+   ],
+   "hata": "G’nin grubunu bulurken 3d¹⁰ elektronlarını da saymak. A gruplarında yalnız en dıştaki s ve p elektronları toplanır.",
+   "metin": "Periyodik tablonun ilk dört periyodunda dört elementin yeri A, D, E ve G harfleriyle işaretlenmiştir. Harfler element sembolü değildir.",
+   "sekil": "<img data-svg=\"kimya-9-1d2y-s5.svg\" width=\"491\" height=\"113\" alt=\"Periyodik tablonun ilk dört periyodu: A 2. periyot 14. grup, D 3. periyot 2. grup, E 4. periyot 5. grup, G 4. periyot 17. grup\">",
+   "tablo": "<table><tr><th>Element</th><th>Atom numarası</th><th>Elektron dizilimi</th><th>Blok</th></tr><tr><td>A</td><td></td><td></td><td></td></tr><tr><td>D</td><td></td><td></td><td></td></tr><tr><td>E</td><td></td><td></td><td></td></tr><tr><td>G</td><td></td><td></td><td></td></tr></table>"
+  },
+  {
+   "no": 7,
+   "ad": "Maden suyu etiketi",
+   "kod": "KİM.9.1.7",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Na, Cl ve Ca atomlarının oluşturduğu kararlı iyonların simgelerini ve elektron dizilimlerini yazınız.",
+    "Bu iyonlardan hangi ikisi izoelektroniktir? Gerekçenizi yazınız.",
+    "Sodyum bileşiklerinde neden Na²⁺ iyonuna rastlanmaz? Elektron dizilimini kullanarak açıklayınız."
+   ],
+   "cevap": [
+    "Na⁺: 1s² 2s² 2p⁶. Cl⁻: 1s² 2s² 2p⁶ 3s² 3p⁶. Ca²⁺: 1s² 2s² 2p⁶ 3s² 3p⁶. <small>(her simge 1, her dizilim 1 puan)</small>",
+    "<strong>Cl⁻ ve Ca²⁺</strong>. İkisinde de 18 elektron vardır ve dizilimleri aynıdır.",
+    "Na 3s’deki tek valans elektronunu verince neon dizilimine ulaşır. İkinci elektron tam dolu 2. enerji düzeyinden kopacağı için çok yüksek enerji gerekir."
+   ],
+   "hata": "Ca²⁺ iyonunun dizilimini 4s² ile bitirmek. Verilen iki elektron 4s’dedir, iyonda 4s boştur.",
+   "metin": "Bir maden suyunun etiketinde kalsiyum, sodyum ve klorür iyonlarının miktarları yazılıdır. (₁₁Na, ₁₇Cl, ₂₀Ca)",
+   "sekil": "<img data-svg=\"kimya-9-1d2y-s7.svg\" width=\"249\" height=\"146\" alt=\"Maden suyu etiketi: 1 litrede kalsiyum 184 mg, sodyum 92 mg, klorür 46 mg\">"
+  },
+  {
+   "no": 9,
+   "ad": "Grafikte atom yarıçapı",
+   "kod": "KİM.9.1.8",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Bir periyotta soldan sağa gidildikçe atom yarıçapı nasıl değişir? Nedenini proton sayısı ve katman sayısıyla açıklayınız.",
+    "F ve Cl atomlarının yarıçaplarını grafikten okuyarak karşılaştırınız. Farkın nedenini açıklayınız.",
+    "Bir öğrenci grafikte yer almayan ₁₉K atomunun yarıçapını 160 pm olarak tahmin ediyor. Bu tahmini grafikteki verilere göre değerlendiriniz."
+   ],
+   "cevap": [
+    "Yarıçap <strong>azalır</strong>. <small>(1 puan)</small> Aynı periyotta katman sayısı değişmez, <small>(1 puan)</small> proton sayısı arttığı için çekirdeğin elektronlara uyguladığı çekim artar ve elektronlar çekirdeğe yaklaşır. <small>(2 puan)</small>",
+    "F yaklaşık 72 pm, Cl yaklaşık 100 pm’dir. (±5 pm kabul edilir.) <small>(okuma 1 puan)</small> Klorda bir katman fazladır. Grupta aşağıya inildikçe katman sayısı arttığından yarıçap büyür. <small>(2 puan)</small>",
+    "Tahmin uygun değildir. K, 1A grubunda Na’nın altındadır ve bir katmanı daha vardır. Yarıçapı Na’nınkinden (yaklaşık 186 pm) <strong>büyük</strong> olmalıdır. <small>(değerlendirme 1, gerekçe 2 puan)</small>"
+   ],
+   "hata": "Atom numarası arttıkça yarıçapın hep küçüldüğünü düşünmek. Yeni periyoda geçilince katman sayısı artar ve yarıçap birden büyür.",
+   "metin": "Grafikte 2. ve 3. periyot elementlerinin (soy gazlar dışında) yaklaşık atom yarıçapları verilmiştir.",
+   "sekil": "<img data-svg=\"kimya-9-1d2y-s9.svg\" width=\"470\" height=\"240\" alt=\"Atom numarasına göre atom yarıçapı grafiği: 2. periyotta Li’den F’ye, 3. periyotta Na’dan Cl’ye yarıçap azalıyor\">"
+  },
+  {
+   "no": 15,
+   "ad": "İyon yapbozu",
+   "kod": "KİM.9.2.2",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Tablodaki iyon çiftlerinden oluşan bileşiklerin formüllerini yazınız.",
+    "Al³⁺ ile SO₄²⁻ iyonlarından oluşan formül biriminde toplam yükün sıfır olduğunu gösteriniz.",
+    "Bir öğrenci “MgCl₂ kristalinde her Mg²⁺ iyonu yalnız iki Cl⁻ iyonuna bağlıdır, bunlar bir moleküldür.” diyor. Bu görüşteki hatayı açıklayınız."
+   ],
+   "cevap": [
+    "K⁺: <strong>KOH, K₂SO₄</strong>. Ca²⁺: <strong>Ca(OH)₂, CaSO₄</strong>. Al³⁺: <strong>Al(OH)₃, Al₂(SO₄)₃</strong>. <small>(her formül 1 puan)</small>",
+    "2 × (3+) + 3 × (2−) = (6+) + (6−) = <strong>0</strong>. <small>(katsayılar 1, işlem 1 puan)</small>",
+    "Kristalde her iyon, çevresindeki zıt yüklü iyonların tümünü çeker ve düzenli bir örgü oluşur; ayrı moleküller yoktur. MgCl₂ yalnız iyonların 1 : 2 oranını gösterir. <small>(her biri 1 puan)</small>"
+   ],
+   "hata": "Çok atomlu iyonu paranteze almadan yazmak: Ca(OH)₂ yerine CaOH₂. Parantez dışındaki 2, hem O hem H sayısını iki katına çıkarır.",
+   "metin": "Bir öğretmen, iyonik bileşik formüllerini öğretmek için yapboz hazırlıyor. Parçalardaki çıkıntı ve girinti sayısı iyonun yük sayısına eşittir. Şekilde bir örnek gösterilmiştir.",
+   "sekil": "<img data-svg=\"kimya-9-1d2y-s15.svg\" width=\"305\" height=\"76\" alt=\"İyon yapbozu: iki çıkıntılı Mg²⁺ parçası iki Cl⁻ parçasıyla birleşip MgCl₂ oluşturuyor\">",
+   "tablo": "<table><tr><th></th><th>OH⁻</th><th>SO₄²⁻</th></tr><tr><td><strong>K⁺</strong></td><td></td><td></td></tr><tr><td><strong>Ca²⁺</strong></td><td></td><td></td></tr><tr><td><strong>Al³⁺</strong></td><td></td><td></td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "Rutherford ile Bohr modelini karıştırmak. Elektronları belirli enerjili, çembersel yörüngelere yerleştiren Bohr’dur.",
+  "Eşleşmemiş elektron sayısını 3d’deki elektron sayısı sanmak. Beş 3d orbitali önce birer birer dolar, sonra eşleşme başlar.",
+  "Aynı elektron sayısına sahip tanecikleri aynı element sanmak. Elementi proton sayısı belirler.",
+  "İyonlaşma enerjisi ile elektronegatifliği aynı özellik sanmak. Biri atomdan elektron koparmak için gereken enerji, diğeri bağ elektronlarını çekme gücüdür.",
+  "Metalik bağı katyonların birbirini çekmesi olarak açıklamak. Katyonlar birbirini iter, onları bir arada tutan serbest elektronlardır.",
+  "Erimiş floritte akımı serbest elektronların taşıdığını yazmak. İyonik bileşiklerde yükü hareketli iyonlar taşır."
+ ]
+}

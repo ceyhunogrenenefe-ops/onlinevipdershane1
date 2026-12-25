@@ -1,0 +1,327 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "KİM.11.1.2",
+   "Maddelerin enerji kaynağı olma potansiyeli",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "KİM.11.1.4",
+   "Oluşum entalpilerinden tepkime entalpisi",
+   [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.11.1.5",
+   "Tepkimelerin gerçekleşme şartları",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.11.1.6",
+   "Tepkime hızının zamanla değişimi",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.11.1.7",
+   "Tepkime hızına etki eden faktörler",
+   [
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "KİM.11.1.8",
+   "Hız denklemi",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.11.2.1",
+   "Tersinir tepkimeler",
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "KİM.11.2.2",
+   "Denge süreci",
+   [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "KİM.11.2.3",
+   "Denge sabiti ifadesi",
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   5,
+   7,
+   8,
+   10,
+   12
+  ],
+  [
+   6,
+   8,
+   9,
+   11,
+   13,
+   14
+  ],
+  [
+   5,
+   7,
+   10,
+   12,
+   15,
+   16
+  ],
+  [
+   6,
+   7,
+   9,
+   11,
+   13,
+   14,
+   16
+  ],
+  [
+   3,
+   5,
+   8,
+   10,
+   12,
+   15,
+   16
+  ],
+  [
+   2,
+   4,
+   6,
+   7,
+   9,
+   11,
+   13
+  ],
+  [
+   1,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   12,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Tepkime entalpisi:</strong> ΔH° = ürünlerin oluşum entalpileri toplamı − tepkenlerinki. Her değer katsayısıyla çarpılır. Elementlerin en kararlı hâlinde ΔH°<sub>f</sub> = 0’dır.</li><li><strong>Çarpışma teorisi:</strong> Ürün oluşması için çarpışma hem uygun geometride hem de en az eşik enerjisinde olmalıdır.</li><li><strong>Enerji diyagramı:</strong> ΔH = Ea<sub>i</sub> − Ea<sub>g</sub>. Katalizör Ea değerlerini düşürür, ΔH’yi ve ürün miktarını değiştirmez.</li><li><strong>Ortalama hız:</strong> derişim değişimi / zaman. Tepkenler tükendikçe hız azalır.</li><li><strong>Hızı artıranlar:</strong> sıcaklık, derişim, temas yüzeyi, katalizör. Hız sabiti k’yi sıcaklık, katalizör ve temas yüzeyi değiştirir, derişim değiştirmez.</li><li><strong>Hız denklemi:</strong> Tek basamaklı tepkimede katsayılar üs olur. Çok basamaklıda yavaş basamak belirler. Katı ve saf sıvılar yazılmaz.</li><li><strong>Denge:</strong> Kapalı kapta, sabit sıcaklıkta ileri ve geri hızlar eşitlenir. Derişimler sabit kalır, tepkimeler durmaz.</li><li><strong>Kc:</strong> Ürünlerin denge derişimleri çarpımı / tepkenlerinki. Katsayılar üs olur, katı ve saf sıvılar yazılmaz. Değeri yalnız sıcaklıkla değişir.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "Hangi yakıt suyu daha çok ısıtır?",
+   "kod": "KİM.11.1.2",
+   "puan": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "sik": [
+    "Bu deneyle sınanabilecek, yakıtların enerji kaynağı olma potansiyeline ilişkin bir hipotez yazınız.",
+    "Bağımsız ve bağımlı değişkeni, ayrıca <strong>iki</strong> kontrol değişkenini belirtiniz.",
+    "1 g parafin yandığında suyun aldığı ısıyı kJ cinsinden hesaplayınız. Parafinin gerçek yanma ısısının (yaklaşık 42 kJ/g) neden daha büyük olduğunu açıklayınız.",
+    "En çok ısı veren yakıt her zaman en uygun enerji kaynağı mıdır? <strong>İki</strong> ölçütle açıklayınız."
+   ],
+   "cevap": [
+    "Örnek: “Eşit kütlede yakıldığında parafin, suyun sıcaklığını etanol ve fındık kabuğundan daha çok artırır.” Yakıt türü ile açığa çıkan ısı arasında sınanabilir bir ilişki kuran yanıtlar kabul edilir.",
+    "Bağımsız: yakıtın türü. Bağımlı: suyun sıcaklık artışı. Kontrol: yakıtın kütlesi, suyun kütlesi (ayrıca kap ve kabın uzaklığı). <small>(her değişken türü 1 puan)</small>",
+    "Q = 200 × 4,2 × 25 = 21 000 J = <strong>21 kJ</strong>. <small>(2 puan)</small> Isının bir kısmı havaya ve metal kutuya geçer, yanma da tam olmayabilir. <small>(1 puan)</small>",
+    "Hayır. Örnek ölçütler: çevreye verilen zararlı gazlar, yenilenebilir olması, maliyet, güvenli depolama, kolay bulunma. <small>(her ölçüt 1 puan)</small>"
+   ],
+   "hata": "Hipotezi “Hangi yakıt daha iyidir?” gibi soru biçiminde yazmak. Hipotez, değişkenler arasında sınanabilir bir ilişki öne sürer.",
+   "metin": "Bir grup öğrenci, üç yakıttan birer gram yakarak 200 g suyu ısıtıyor ve suyun sıcaklık artışını ölçüyor. (Deney sonuçları varsayımsaldır. Suyun öz ısısı 4,2 J/(g·°C) alınacaktır.)",
+   "sekil": "<img data-svg=\"kimya-11-1d2y-s1.svg\" width=\"267\" height=\"174\" alt=\"1 g yakıt örneğiyle metal kutudaki 200 g suyun ısıtıldığı termometreli düzenek\">",
+   "tablo": "<table><tr><td><strong>Yakıt</strong></td><td>Fındık kabuğu</td><td>Etanol</td><td>Parafin</td></tr><tr><td><strong>Suyun sıcaklık artışı (°C)</strong></td><td>10</td><td>15</td><td>25</td></tr></table>"
+  },
+  {
+   "no": 6,
+   "ad": "Terazide hafifleyen erlen",
+   "kod": "KİM.11.1.6",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Oluşan toplam CO₂ kütlesinin zamanla değişimini yukarıdaki düzleme çiziniz.",
+    "0-1 dk ve 2-3 dk aralıklarında CO₂’nin ortalama oluşma hızını mol/dk cinsinden hesaplayınız.",
+    "5. dakikada erlende hâlâ mermer parçaları görülmektedir. Tepkime neden durmuştur? Grafiğin eğimi bunu nasıl gösterir?"
+   ],
+   "cevap": [
+    "Toplam CO₂: 0; 0,88; 1,32; 1,54; 1,65; 1,65 g (yukarıdaki grafik). <small>(değerler 2, eğri 1 puan)</small>",
+    "0-1 dk: 0,88 g = 0,02 mol → <strong>0,02 mol/dk</strong>. 2-3 dk: 248,68 − 248,46 = 0,22 g = 0,005 mol → <strong>0,005 mol/dk</strong>. <small>(her biri 2 puan)</small>",
+    "HCl tükenmiştir (sınırlayıcı bileşen HCl’dir). <small>(1 puan)</small> Eğim hızı gösterir: başta en diktir, giderek azalır, 4. dakikadan sonra sıfır olur; yani gaz çıkışı durmuştur. <small>(2 puan)</small>"
+   ],
+   "hata": "2-3 dk aralığında o ana kadar çıkan toplam CO₂’yi (1,54 g) kullanmak. Ortalama hızda yalnız o aralıktaki değişim alınır.",
+   "metin": "Ağzı pamukla kapatılan erlende mermer parçaları asitle tepkimeye giriyor:<br><strong>CaCO₃(k) + 2HCl(suda) → CaCl₂(suda) + CO₂(g) + H₂O(s)</strong><br>Düzeneğin toplam kütlesi her dakika okunuyor. (Değerler varsayımsaldır. CO₂: 44 g/mol)",
+   "sekil": "<img data-svg=\"kimya-11-1d2y-s6.svg\" width=\"462\" height=\"192\" alt=\"Terazi üstünde ağzı pamuklu erlenden CO₂ çıkıyor, terazi 250,00 g gösteriyor; yanda boş CO₂ kütlesi-zaman ekseni\">",
+   "tablo": "<table><tr><td><strong>Zaman (dk)</strong></td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td><strong>Kütle (g)</strong></td><td>250,00</td><td>249,12</td><td>248,68</td><td>248,46</td><td>248,35</td><td>248,35</td></tr></table>",
+   "csekil": "<img data-svg=\"kimya-11-1d2y-s6c.svg\" width=\"302\" height=\"192\" alt=\"Çözüm grafiği: toplam CO₂ kütlesi hızla artıp 4. dakikadan sonra 1,65 g’da sabit kalıyor\">"
+  },
+  {
+   "no": 8,
+   "ad": "Köpük fışkırtan deney",
+   "kod": "KİM.11.1.7",
+   "puan": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "sik": [
+    "Katalizörsüz ve katalizörlü tepkimenin ileri aktivasyon enerjilerini yazınız.",
+    "Tepkimenin ΔH değerini ve katalizörlü tepkimenin geri aktivasyon enerjisini bulunuz.",
+    "KI eklenince köpüğün hızla yükselmesini aktivasyon enerjisi ve etkin çarpışmayla açıklayınız.",
+    "KI eklemek oluşan O₂ miktarını ve tepkimenin ΔH değerini değiştirir mi?"
+   ],
+   "cevap": [
+    "Katalizörsüz <strong>75 kJ</strong>, katalizörlü <strong>56 kJ</strong>. <small>(her biri 1 puan)</small>",
+    "ΔH = <strong>−98 kJ</strong>. <small>(1 puan)</small> Ea<sub>g</sub> = 56 − (−98) = <strong>154 kJ</strong>. <small>(2 puan)</small>",
+    "KI, aktivasyon enerjisi daha düşük bir yol açar. Eşiği aşan tanecik ve etkin çarpışma sayısı artar, O₂ gazı çok daha hızlı oluşur ve deterjanla köpük yapar. <small>(eşik 1, etkin çarpışma 1, hızlı gaz oluşumu 1 puan)</small>",
+    "<strong>İkisini de değiştirmez.</strong> Tepken miktarı ve tepken ile ürünlerin enerjileri aynıdır. <small>(her biri 1 puan)</small>"
+   ],
+   "hata": "Katalizörün yalnız ileri aktivasyon enerjisini düşürdüğünü düşünmek. İleri ve geri aktivasyon enerjileri eşit miktarda azalır.",
+   "metin": "“Fil diş macunu” gösterisinde H₂O₂ çözeltisine bulaşık deterjanı ve biraz potasyum iyodür (KI) çözeltisi eklenince köpük hızla yükselir. Grafikte 1 mol H₂O₂’nin ayrışması için <strong>yaklaşık</strong> enerji değerleri verilmiştir.",
+   "sekil": "<img data-svg=\"kimya-11-1d2y-s8.svg\" width=\"395\" height=\"204\" alt=\"H₂O₂ ayrışmasının potansiyel enerji grafiği: katalizörsüz tepe 75 kJ, KI eklenmiş tepe 56 kJ, ürünler −98 kJ\">"
+  },
+  {
+   "no": 10,
+   "ad": "Üç deney, bir hız denklemi",
+   "kod": "KİM.11.1.8",
+   "puan": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "sik": [
+    "Deneyleri ikişer ikişer karşılaştırarak tepkimenin hız denklemini yazınız ve toplam derecesini bulunuz.",
+    "Hız sabitinin değerini birimiyle hesaplayınız.",
+    "[NO] = 0,30 M ve [Cl₂] = 0,10 M alınırsa başlangıç hızı kaç M/s olur?",
+    "Aynı sıcaklıkta kabın hacmi yarıya indirilirse hız kaç katına çıkar?"
+   ],
+   "cevap": [
+    "1-2: [Cl₂] sabit, [NO] 2 kat, hız 4 kat → NO’ya göre 2. derece. 2-3: [NO] sabit, [Cl₂] 3 kat, hız 3 kat → Cl₂’ye göre 1. derece. <small>(her biri 1 puan)</small> <strong>r = k·[NO]²·[Cl₂]</strong>, toplam derece <strong>3</strong>. <small>(her biri 1 puan)</small>",
+    "k = 0,012 / (0,10² × 0,10) = <strong>12 L²/(mol²·s)</strong>. <small>(değer 1, birim 1 puan)</small> (1/(M²·s) biçimi de doğrudur.)",
+    "r = 12 × 0,30² × 0,10 = <strong>0,108 M/s</strong>. <small>(yerine koyma 1, sonuç 1 puan)</small>",
+    "Derişimler 2 katına çıkar: 2² × 2 = <strong>8 kat</strong>. <small>(derişim 1, sonuç 1 puan)</small>"
+   ],
+   "hata": "Derişim 2 katına çıkınca hız 4 katına çıktığı için üssü 4 yazmak. 2² = 4 olduğundan üs 2’dir.",
+   "metin": "Sabit sıcaklıkta gerçekleşen <strong>2NO(g) + Cl₂(g) → 2NOCl(g)</strong> tepkimesi için ölçülen başlangıç hızları tabloda verilmiştir. (Ölçümler varsayımsaldır.)",
+   "tablo": "<table><tr><th>Deney</th><th>[NO] (M)</th><th>[Cl₂] (M)</th><th>Başlangıç hızı (M/s)</th></tr><tr><td>1</td><td>0,10</td><td>0,10</td><td>0,012</td></tr><tr><td>2</td><td>0,20</td><td>0,10</td><td>0,048</td></tr><tr><td>3</td><td>0,20</td><td>0,30</td><td>0,144</td></tr></table>"
+  },
+  {
+   "no": 14,
+   "ad": "Hızlar buluşunca",
+   "kod": "KİM.11.2.2",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "X ve Y eğrilerinin hangi yöndeki tepkimeye ait olduğunu ve dengenin kurulduğu anı yazınız.",
+    "X ve Y’nin dengeye kadar neden farklı yönde değiştiğini derişimlerle ilişkilendirerek açıklayınız.",
+    "Bir öğrenci “40. saniyede tepkime durmuştur.” diyor. Bu görüşü grafiğe göre değerlendiriniz.",
+    "Dengedeki kaba, toplam O₂ derişimini değiştirmeden ¹⁸O atomlarıyla işaretlenmiş çok az O₂ konursa bir süre sonra ¹⁸O atomlarına hangi moleküllerde rastlanır? Tahmininizi gerekçelendiriniz."
+   ],
+   "cevap": [
+    "X: <strong>ileri</strong>, Y: <strong>geri</strong> tepkime. Denge anı <strong>30. saniye</strong>. <small>(her biri 1 puan)</small>",
+    "Tepkenler harcandıkça SO₂ ve O₂ derişimleri azalır, ileri hız düşer. Başta SO₃ olmadığı için geri hız sıfırdır; SO₃ oluştukça geri hız artar. <small>(her biri 1,5 puan)</small>",
+    "Yanlıştır. Her iki hız da 3·10⁻³ M/s’dir, sıfır değildir. Tepkimeler eşit hızla sürdüğü için yalnız <strong>derişimler</strong> sabit kalır. <small>(her biri 1 puan)</small>",
+    "<strong>O₂, SO₃ ve SO₂</strong> moleküllerinde rastlanır. Dengede ileri ve geri tepkimeler sürdüğünden işaretli atomlar moleküller arasında dağılır. <small>(SO₃’ü belirtme 1, gerekçe 1 puan)</small>"
+   ],
+   "hata": "Dengede ileri ve geri hızların sıfır olduğunu düşünmek. Denge dinamiktir, hızlar eşittir ama sıfır değildir.",
+   "metin": "Sabit hacimli kapalı bir kaba SO₂ ve O₂ gazları konuyor. Sabit sıcaklıkta <strong>2SO₂(g) + O₂(g) ⇌ 2SO₃(g)</strong> tepkimesinin ileri ve geri hızlarının zamanla değişimi grafikte verilmiştir. (Değerler varsayımsaldır.)",
+   "sekil": "<img data-svg=\"kimya-11-1d2y-s14.svg\" width=\"371\" height=\"207\" alt=\"Hız-zaman grafiği: X eğrisi 8’den, Y eğrisi 0’dan başlıyor; 30. saniyeden sonra ikisi de 3·10⁻³ M/s\">"
+  }
+ ],
+ "hatalar": [
+  "Süre ile hızı doğru orantılı düşünmek. Kısa süre, büyük hız demektir.",
+  "Enzimin taneciklerin kinetik enerjisini artırdığını yazmak. Katalizör dağılımı değil eşik enerjisini değiştirir.",
+  "Renk değişimini yalnız “ıslanma” ya da “kuruma” saymak. Su, kristalin yapısına katılır ve yeni bir madde oluşur.",
+  "Rengin sabit kalmasını tepkimenin bitmesi sanmak. İki yöndeki tepkime eşit hızla sürer.",
+  "Eğrilerin kesiştiği anı denge anı sanmak. Kesişmede derişimler eşittir, dengede ise derişimler <strong>sabittir</strong>.",
+  "HI’nın katsayısını üs yazmak yerine derişimle çarpmak: 2[HI]. Katsayılar denge sabitinde çarpan değil üs olur."
+ ]
+}
