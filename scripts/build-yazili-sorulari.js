@@ -144,7 +144,9 @@ function sayfa({ url, title, desc, image, ld, body, bas = '', son = '' }) {
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="/assets/img/ovd-logo.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/icons.css">
 <link rel="stylesheet" href="/assets/nav-logo.css">
@@ -385,7 +387,9 @@ function yuzlu(html, d, s, c = yuzVeri(s)) {
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="/assets/img/ovd-logo.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 `)}</head>`);
   koy('<h1>', `${Y(`<p class="yol"><a href="/yazili-sorulari">Yazılı Soruları</a> › <a href="${adres(d)}">${adi(d)}</a>${icerik(s) ? ` › <a href="${dersAdres(d, s)}">${esc(sd)}</a>` : ''} › 100 Soruda</p>`)}<h1>`);
