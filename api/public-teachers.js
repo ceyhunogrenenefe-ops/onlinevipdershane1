@@ -3,6 +3,8 @@
  * GET /api/public-teachers
  * GET /api/public-teachers?slug=
  */
+const ilAdi = require('./_lib/il-adi');
+
 function cors(res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
@@ -113,6 +115,7 @@ function normalizeTeacher(t) {
   }
   var video = videos[0] ? videos[0].url : String(t.video_url || '').trim() || VIDEO_FALLBACKS[slug] || '';
   return Object.assign({}, t, {
+    city: ilAdi(t.city),
     photo_url: photo,
     video_url: video || null,
     videos: videos,

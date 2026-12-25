@@ -23,6 +23,21 @@ const get = (query) => new Promise((r) => { const res = { h: {}, setHeader(k, v)
   assert.ok(yok.s === 404 && yok.b.includes('Öğretmen bulunamadı') && yok.b.includes('noindex,follow'));
   const m = await get({ sitemap: '1' });
   assert.ok(m.b.includes('/ornek-kisi<') && !m.b.includes('/kisa<'));
+  // Panelde şehir yerine açık adres yazılıysa siteye yalnız il çıkmalı.
+  const ilAdi = require('../api/_lib/il-adi');
+  assert.strictEqual(ilAdi.ILLER.length, 81);
+  for (const [k, il] of [
+    ['Örnek Mah. Deneme Cad. Ankara Apt. No: 5/3 Selçuklu / KONYA', 'Konya'], ['İstanbul Küçükçekmece', 'İstanbul'], ['ISTANBUL', 'İstanbul'],
+    ['çanakkale', 'Çanakkale'], ['Aydın Sokak No 4', null], ['Deneme Sitesi A Blok 7', null], ['Online', null], ['', null], [null, null],
+  ]) assert.strictEqual(ilAdi(k), il, `il adı: ${k}`);
+  const api = require('../api/public-teachers.js');
+  const ham = (query) => new Promise((r) => api({ method: 'GET', query }, { setHeader() {}, status() { return this; }, json: r, end: r }));
+  const adresli = { ...T, city: 'Gizli Mah. Saklı Cad. No: 12 Çankaya/Ankara' };
+  up = { ok: true, status: 200, json: async () => ({ teachers: [adresli], teacher: adresli }) };
+  for (const q of [{}, { slug: 'ornek-kisi' }]) {
+    const j = JSON.stringify(await ham(q));
+    assert.ok(j.includes('"city":"Ankara"') && !/Saklı|Gizli|Çankaya/.test(j), 'açık adres dışarı çıkmamalı');
+  }
   up = { ok: false, status: 500, json: async () => ({}) };
   assert.strictEqual((await get({ slug: 'ornek-kisi' })).s, 503);
   console.log('test-ogretmen: OK');
