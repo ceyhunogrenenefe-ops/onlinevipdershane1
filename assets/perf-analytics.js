@@ -1,5 +1,16 @@
+/**
+ * GTM, Clarity, Meta ve TikTok kodları.
+ *
+ * Bu kodlar telefonda ekranı 1 saniyeden uzun kilitliyor; bu yüzden sayfa açılışını beklerler:
+ *  - Reklamdan gelen ziyaret ve sonuç sayfaları: sayfa yüklenince, beklemeden.
+ *  - Diğer ziyaretler: ilk dokunma / kaydırma / tuşta, en geç sayfa yüklendikten 6 sn sonra.
+ * Google Ads kodu (gtag.js) sayfanın başında ayrıca yüklenir ve bundan etkilenmez.
+ */
 (function () {
   var cfg = window.OVD_ANALYTICS || {};
+  var REKLAM = /[?&](gclid|gbraid|wbraid|fbclid|ttclid|msclkid|utm_[a-z]+)=/i;
+  var SONUC = /(tamamlandi|odeme|sepet)/i;
+  var BEKLE_MS = 6000;
   window.dataLayer = window.dataLayer || [];
 
   function load(src, cb) {
@@ -83,11 +94,26 @@
     }
   }
 
-  if ('requestIdleCallback' in window) {
-    requestIdleCallback(run, { timeout: 3000 });
-  } else {
-    window.addEventListener('load', function () {
-      setTimeout(run, 1500);
-    });
+  var basladi = false;
+  function basla() {
+    if (basladi) return;
+    basladi = true;
+    OLAYLAR.forEach(function (o) { window.removeEventListener(o, basla, true); });
+    run();
   }
+  var OLAYLAR = ['pointerdown', 'touchstart', 'keydown', 'scroll', 'mousemove'];
+
+  function bosta() {
+    if ('requestIdleCallback' in window) requestIdleCallback(basla, { timeout: 3000 });
+    else setTimeout(basla, 1500);
+  }
+
+  if (REKLAM.test(location.search) || SONUC.test(location.pathname)) {
+    bosta();
+    return;
+  }
+  OLAYLAR.forEach(function (o) { window.addEventListener(o, basla, { capture: true, passive: true }); });
+  function say() { setTimeout(basla, BEKLE_MS); }
+  if (document.readyState === 'complete') say();
+  else window.addEventListener('load', say);
 })();
