@@ -1,0 +1,268 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "FB.5.1.2",
+   "Ay'ın özellikleri, dönme ve dolanma hareketleri",
+   [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "FB.5.1.3",
+   "Ay'ın evreleri",
+   [
+    0,
+    2,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "FB.5.1.4",
+   "Güneş, Dünya ve Ay: hareketleri ve büyüklükleri",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "FB.5.2.1",
+   "Kuvvet ve kuvvetin ölçülmesi",
+   [
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "FB.5.2.3",
+   "Kütle ve ağırlık",
+   [
+    2,
+    2,
+    2,
+    1,
+    2
+   ]
+  ],
+  [
+   "FB.5.2.4",
+   "Sürtünme kuvveti",
+   [
+    2,
+    2,
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   "FB.5.3.1",
+   "Bitki ve hayvan hücreleri",
+   [
+    2,
+    0,
+    2,
+    2,
+    0
+   ]
+  ],
+  [
+   "FB.5.3.2",
+   "Hücre, doku, organ, sistem, organizma",
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   5,
+   6,
+   8,
+   9,
+   11,
+   12,
+   14,
+   15,
+   16
+  ],
+  [
+   3,
+   4,
+   9,
+   10,
+   12,
+   13,
+   16
+  ],
+  [
+   3,
+   5,
+   8,
+   10,
+   11,
+   14,
+   15,
+   16
+  ],
+  [
+   1,
+   4,
+   7,
+   9,
+   11,
+   13,
+   14,
+   15
+  ],
+  [
+   2,
+   6,
+   8,
+   10,
+   11,
+   12,
+   13
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Ay:</strong> Kendi ekseni etrafında dönme süresi, Dünya çevresinde dolanma süresine eşittir. Bu yüzden hep aynı yüzünü görürüz.</li><li><strong>Ana evreler:</strong> yeni ay → ilk dördün → dolunay → son dördün. İki ana evre arası yaklaşık bir haftadır.</li><li><strong>Büyüklük sırası:</strong> Güneş &gt; Dünya &gt; Ay</li><li><strong>Kütle:</strong> madde miktarıdır, eşit kollu teraziyle ölçülür, birimi kilogramdır (kg). Yere göre değişmez.</li><li><strong>Ağırlık:</strong> cisme etki eden çekim kuvvetidir, dinamometreyle ölçülür, birimi newtondur (N). Yere göre değişir.</li><li><strong>Sürtünme kuvveti:</strong> pürüzlü yüzeyde fazladır. Hava ve su da harekete direnç gösterir.</li><li><strong>Bitki hücresi:</strong> hücre duvarı vardır, köşelidir, yeşil kısımlarında kloroplast bulunur. <strong>Hayvan hücresi:</strong> hücre duvarı ve kloroplast yoktur.</li><li><strong>Basitten karmaşığa:</strong> hücre → doku → organ → sistem → organizma</li></ul>",
+ "sorular": [
+  {
+   "no": 3,
+   "ad": "Dört konum, dört evre",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Ay’ın K, L, M ve N konumlarındaki ana evrelerini yazınız.",
+    "Ay K konumundayken Dünya’dan neden görülemez?",
+    "Ay, L konumundan M konumuna yaklaşık kaç günde gelir?"
+   ],
+   "cevap": [
+    "K: <strong>yeni ay</strong>, L: <strong>ilk dördün</strong>, M: <strong>dolunay</strong>, N: <strong>son dördün</strong>. <small>(her biri 1 puan)</small>",
+    "Ay, Güneş ile Dünya arasındadır. <strong>Aydınlık yüzü Güneş’e, karanlık yüzü Dünya’ya</strong> bakar.",
+    "Ana evreler arasında yaklaşık bir hafta vardır: <strong>yaklaşık 7 gün</strong>."
+   ],
+   "hata": "Ay’ın dolanma yönüne bakmadan ilk dördün ile son dördünün yerini karıştırmak.",
+   "metin": "Modelde Ay’ın Dünya çevresindeki K, L, M ve N konumları gösterilmiştir. Ay’ın Güneş’e bakan yarısı aydınlıktır. (Model gerçek büyüklük ve uzaklıkta değildir.)",
+   "sekil": "<img data-svg=\"fen-5-1d2y-s3.svg\" width=\"372\" height=\"162\" alt=\"Solda Güneş, sağda Dünya ve çevresinde Ay’ın dört konumu: K Güneş ile Dünya arasında, M Dünya’nın Güneş’e uzak yanında, N üstte, L altta; Ay K’den L’ye doğru dolanıyor\">"
+  },
+  {
+   "no": 5,
+   "ad": "Güneş, Dünya ve Ay modeli",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Numaralı okların gösterdiği hareketleri yazınız.",
+    "Öğrenciler üç boyutlu model için basketbol topu, nohut ve mercimek kullanacaktır. Hangi cisim hangi gök cismini temsil etmelidir?",
+    "Arda, “Güneş ve Ay gökyüzünde yaklaşık aynı büyüklükte görünüyor, o hâlde hacimleri eşittir.” diyor. Bu düşünceyi değerlendiriniz."
+   ],
+   "cevap": [
+    "1: Dünya’nın <strong>kendi ekseni etrafında dönmesi</strong>. 2: Dünya’nın <strong>Güneş çevresinde dolanması</strong>. 3: Ay’ın <strong>Dünya çevresinde dolanması</strong>. <small>(her biri 1 puan)</small>",
+    "Basketbol topu: <strong>Güneş</strong>, nohut: <strong>Dünya</strong>, mercimek: <strong>Ay</strong>. <small>(her biri 1 puan)</small>",
+    "Düşünce <strong>yanlıştır</strong>. Güneş, Ay’dan çok daha büyüktür ama Dünya’ya çok daha <strong>uzak</strong> olduğu için gökyüzünde küçük görünür. <small>(karar 1, açıklama 3 puan)</small>"
+   ],
+   "hata": "Dönme ile dolanmayı karıştırmak. Dönme kendi ekseni etrafında, dolanma başka bir gök cisminin çevresindedir.",
+   "metin": "Bir grup öğrenci Güneş, Dünya ve Ay’ın hareketlerini gösteren bir model çiziyor. Hareketler 1, 2 ve 3 ile numaralandırılmıştır. (Model gerçek büyüklük ve uzaklıkta değildir.)",
+   "sekil": "<img data-svg=\"fen-5-1d2y-s5.svg\" width=\"377\" height=\"133\" alt=\"Solda Güneş, sağda Dünya ve Ay: 1 numaralı ok Dünya’nın eksenini, 2 numaralı ok Dünya’nın yörüngesini, 3 numaralı ok Ay’ın yörüngesini izliyor\">"
+  },
+  {
+   "no": 10,
+   "ad": "Kütle mi, ağırlık mı?",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Hangi öğrencinin söylediği tamamen doğrudur?",
+    "Diğer iki öğrencinin yanlışlarını düzelterek yazınız.",
+    "Dolu bir su şişesindeki suyun yarısı içiliyor. Şişenin kütlesi ve ağırlığı nasıl değişir? Nedenini açıklayınız."
+   ],
+   "cevap": [
+    "<strong>Ela</strong>.",
+    "Kuzey: Ağırlık, bulunulan gök cisminin çekim kuvvetine göre <strong>değişir</strong>. Mira: Ağırlığın birimi <strong>newtondur</strong>. <small>(her düzeltme 2 puan)</small>",
+    "<strong>İkisi de azalır.</strong> Şişedeki madde miktarı azaldığı için kütle azalır, buna bağlı olarak ağırlık da azalır. <small>(değişim 2, neden 2 puan)</small>"
+   ],
+   "hata": "“Kütle hiç değişmez.” diye ezberlemek. Kütle yer değişince değişmez, madde eklenince ya da azalınca değişir.",
+   "metin": "Üç öğrenci kütle ve ağırlık hakkında şunları söylüyor:",
+   "tablo": "<table><tr><td><strong>Ela</strong></td><td>“Kütle, cismin madde miktarıdır ve eşit kollu teraziyle ölçülür.”</td></tr><tr><td><strong>Kuzey</strong></td><td>“Bir cismin ağırlığı bütün gezegenlerde aynıdır.”</td></tr><tr><td><strong>Mira</strong></td><td>“Ağırlık bir kuvvettir ve birimi kilogramdır.”</td></tr></table>"
+  },
+  {
+   "no": 12,
+   "ad": "Sürtünmeyi biz ayarlayalım",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Her işlemde sürtünme kuvvetinin artırıldığını mı, azaltıldığını mı tabloya yazınız.",
+    "Kışın buzlu kaldırımlara neden kum dökülür?",
+    "Bisiklette sürtünmenin <strong>yararlı</strong> olduğu bir yeri ve <strong>istenmediği</strong> bir yeri yazınız."
+   ],
+   "cevap": [
+    "1: <strong>artırılır</strong>, 2: <strong>azaltılır</strong>, 3: <strong>artırılır</strong>, 4: <strong>azaltılır</strong>. <small>(her biri 1 puan)</small>",
+    "Buz pürüzsüz olduğu için sürtünme azdır. Kum yüzeyi pürüzlü yapar, sürtünmeyi <strong>artırır</strong> ve kaymayı önler.",
+    "Yararlı: fren, lastik ile yol arası, gidon tutma yeri. İstenmeyen: zincir, pedal ve tekerlek göbeği. <small>(her örnek 1,5 puan)</small>"
+   ],
+   "hata": "Sürtünme kuvvetinin her zaman zararlı olduğunu düşünmek.",
+   "metin": "Günlük yaşamda sürtünme kuvvetini bazen artırır, bazen azaltırız.",
+   "tablo": "<table><tr><th></th><th>Yapılan işlem</th><th>Artırılır / azaltılır</th></tr><tr><td>1</td><td>Kaleci eldiveninin iç yüzeyini pürüzlü yapmak</td><td></td></tr><tr><td>2</td><td>Bisiklet zincirini yağlamak</td><td></td></tr><tr><td>3</td><td>Merdiven basamaklarına kaydırmaz bant yapıştırmak</td><td></td></tr><tr><td>4</td><td>Ağır dolabın altına tekerlek takmak</td><td></td></tr></table>"
+  },
+  {
+   "no": 14,
+   "ad": "İki hücre modeli",
+   "kod": "",
+   "puan": [
+    5,
+    3,
+    2
+   ],
+   "sik": [
+    "Numaralarla gösterilen kısımların adlarını yazınız.",
+    "Hangi model bitki hücresidir? Modelden <strong>iki</strong> kanıt yazınız.",
+    "2 numaralı kısmın görevi nedir?"
+   ],
+   "cevap": [
+    "1: <strong>hücre duvarı</strong>, 2: <strong>kloroplast</strong>, 3: <strong>çekirdek</strong>, 4: <strong>hücre zarı</strong>, 5: <strong>sitoplazma</strong>. <small>(her biri 1 puan)</small>",
+    "<strong>A hücresi.</strong> Hücre duvarı ve kloroplastları vardır. (Köşeli şekli veya büyük kofulu da kabul edilir.) <small>(hücre 1, her kanıt 1 puan)</small>",
+    "<strong>Fotosentez</strong> yapar, yani ışık yardımıyla besin üretir."
+   ],
+   "hata": "Hücre duvarı ile hücre zarını karıştırmak. Zar her iki hücrede de vardır, duvar bitki hücresinde bulunur.",
+   "metin": "Şekilde bir bitki hücresi ile bir hayvan hücresinin modeli verilmiştir.",
+   "sekil": "<img data-svg=\"fen-5-1d2y-s14.svg\" width=\"439\" height=\"126\" alt=\"İki hücre modeli: A hücresi köşeli, dış kenarı 1, yeşil oval yapıları 2 ile gösterilmiş; B hücresi yuvarlak, ortadaki yuvarlak yapı 3, dış kenarı 4, içini dolduran bölüm 5 ile gösterilmiş\">"
+  }
+ ],
+ "hatalar": [
+  "Ay’ın kendi ekseni etrafında dönmediğini yazmak.",
+  "Günlük dildeki “ağırlık” sözcüğünü kütle yerine kullanmak.",
+  "Ağırlık azalınca kütlenin de azaldığını düşünmek.",
+  "Buruşturulan kâğıdın ağırlaştığını düşünmek. Kâğıdın kütlesi değişmez, yalnız şekli değişir."
+ ]
+}

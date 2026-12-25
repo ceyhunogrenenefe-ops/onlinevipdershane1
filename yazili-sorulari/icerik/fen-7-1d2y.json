@@ -1,0 +1,267 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "FB.7.1.3",
+   "Uzay araştırmalarının yol açabileceği problemler",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "FB.7.2.1",
+   "Fiziksel anlamda iş",
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "FB.7.2.2",
+   "Kinetik ve potansiyel enerji",
+   [
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "FB.7.2.3",
+   "Enerji dönüşümü ve enerjinin korunumu",
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ]
+  ],
+  [
+   "FB.7.3.1",
+   "Sindirim sistemi",
+   [
+    2,
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "FB.7.3.3",
+   "Dolaşım sistemi",
+   [
+    1,
+    2,
+    0,
+    2,
+    2
+   ]
+  ],
+  [
+   "FB.7.3.4",
+   "Kan bağışı ve toplumsal dayanışma",
+   [
+    0,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "FB.7.3.6",
+   "Solunum sistemi",
+   [
+    1,
+    1,
+    2,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   3,
+   5,
+   6,
+   8,
+   9,
+   11,
+   15
+  ],
+  [
+   2,
+   5,
+   7,
+   8,
+   10,
+   12,
+   13,
+   14,
+   16
+  ],
+  [
+   3,
+   5,
+   7,
+   9,
+   14,
+   15,
+   16
+  ],
+  [
+   1,
+   2,
+   6,
+   7,
+   9,
+   10,
+   11,
+   12
+  ],
+  [
+   4,
+   6,
+   8,
+   10,
+   11,
+   12,
+   14
+  ]
+ ],
+ "hatirla": "<ul><li><strong>İş</strong> = kuvvet × kuvvet doğrultusunda alınan yol. Birimi joule’dür (J).</li><li><strong>Kinetik enerji</strong> harekete, <strong>çekim potansiyel enerjisi</strong> yüksekliğe, <strong>esneklik potansiyel enerjisi</strong> şekil değişikliğine bağlıdır.</li><li><strong>Enerji korunur:</strong> Yok olmaz, türü değişir. Sürtünme varsa ısı da oluşur.</li><li><strong>Fiziksel sindirim</strong> besini küçültür, <strong>kimyasal sindirim</strong> enzimlerle yapı taşlarına ayırır.</li><li><strong>Dolaşım:</strong> kalp, kan ve damarlar. Küçük kan dolaşımı kalp ile akciğer, büyük kan dolaşımı kalp ile vücut arasındadır.</li><li><strong>Solunum:</strong> Gaz alışverişi akciğerlerdeki alveollerde olur.</li><li><strong>Deney sorusunda</strong> önce iki durum arasında neyin farklı olduğunu bul, sonra sonuçları karşılaştır.</li><li><strong>Açıklama sorusunda</strong> nedenini yaz; tablo ya da grafik varsa oradan bir sayı göster.</li></ul>",
+ "sorular": [
+  {
+   "no": 3,
+   "ad": "Gökyüzünde dört dron",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "K ve L’nin yere göre çekim potansiyel enerjilerini karşılaştırınız. Nedenini yazınız.",
+    "Hızın kinetik enerjiye etkisini görmek için hangi iki dron karşılaştırılmalıdır? Neden?",
+    "Havada asılı duran M’nin kinetik enerjisi var mıdır? M’nin çekim potansiyel enerjisini K’ninkiyle karşılaştırınız."
+   ],
+   "cevap": [
+    "L’ninki daha büyüktür <small>(1 puan)</small>. Kütleleri eşittir, L daha yüksektedir <small>(2 puan)</small>.",
+    "K ve N <small>(2 puan)</small>. Kütleleri eşit, süratleri farklıdır; N daha hızlı olduğu için kinetik enerjisi daha büyüktür <small>(2 puan)</small>.",
+    "Yoktur, çünkü hareket etmez <small>(1 puan)</small>. M’nin çekim potansiyel enerjisi K’ninkinden büyüktür; yükseklikler eşit, M’nin kütlesi (ağırlığı) daha büyüktür <small>(2 puan)</small>."
+   ],
+   "hata": "b şıkkında K ve M’yi seçmek. Bu iki dronun hem kütlesi hem sürati farklıdır.",
+   "metin": "Dört dronun bir andaki yükseklikleri ve süratleri şekilde verilmiştir. K, L ve N dronlarının kütlesi 2 kg, M dronunun kütlesi 4 kg’dır.",
+   "sekil": "<img data-svg=\"fen-7-1d2y-s3.svg\" width=\"473\" height=\"153\" alt=\"Dört dron: K 10 m yükseklikte 5 m/s, L 20 m yükseklikte 5 m/s, M 10 m yükseklikte duruyor, N 10 m yükseklikte 9 m/s\">"
+  },
+  {
+   "no": 6,
+   "ad": "Sırıkla atlama",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "1. aşamada sporcuda, 2. aşamada bükülen sırıkta, 3. aşamada sporcuda bulunan enerjiyi düşününüz. Her aşama için öne çıkan enerji çeşidini yazınız.",
+    "Sporcu 3. aşamadan 4. aşamaya geçerken enerjisi nasıl dönüşür? Minderde durunca bu enerjiye ne olur?",
+    "Daha hızlı koşan bir sporcu neden daha yükseğe çıkabilir? Enerji dönüşümünü kullanarak açıklayınız."
+   ],
+   "cevap": [
+    "1: kinetik enerji, 2: esneklik potansiyel enerjisi, 3: çekim potansiyel enerjisi <small>(her biri 1 puan)</small>.",
+    "Çekim potansiyel enerjisi azalır, kinetik enerjiye dönüşür <small>(2 puan)</small>. Durunca kinetik enerji minderde ısı ve ses gibi enerjilere dönüşür; yok olmaz <small>(2 puan)</small>.",
+    "Hızlı koşanın kinetik enerjisi daha büyüktür <small>(1 puan)</small>. Bu enerji önce sırıkta esneklik, sonra sporcuda çekim potansiyel enerjisine dönüşür; enerji büyükse çıkılan yükseklik de artar <small>(2 puan)</small>."
+   ],
+   "hata": "Sırığın enerjiyi kendisinin ürettiğini sanmak. Sırık, sporcudan aldığı enerjiyi depolar ve geri verir.",
+   "metin": "Bir sporcunun sırıkla atlayışı dört aşamada çizilmiştir. Sporcu 3. aşamada en yüksek noktadadır, 4. aşamada mindere düşmek üzeredir.",
+   "sekil": "<img data-svg=\"fen-7-1d2y-s6.svg\" width=\"493\" height=\"137\" alt=\"Sırıkla atlamanın dört aşaması: 1 sporcu hızla koşuyor, 2 sırık bükülüyor, 3 sporcu en yüksek noktada, 4 mindere düşüyor\">"
+  },
+  {
+   "no": 9,
+   "ad": "Nişastanın izinde",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Nişasta hangi tüpte parçalanmıştır? Bunu nasıl anladınız?",
+    "K tüpüne tükürük yerine neden su konmuştur?",
+    "M tüpünde nişasta neden parçalanmamıştır? Nişastanın kimyasal sindirimi vücudumuzda hangi organda tamamlanır?"
+   ],
+   "cevap": [
+    "L tüpünde <small>(1 puan)</small>. İyot mavi-mor renk vermemiştir; demek ki nişasta kalmamıştır <small>(2 puan)</small>.",
+    "L tüpüyle karşılaştırmak için <small>(1 puan)</small>. İki tüpte yalnızca eklenen sıvı farklıdır; böylece parçalanmanın bekletmeden değil, tükürükten kaynaklandığı anlaşılır <small>(2 puan)</small>.",
+    "Mide öz suyundaki enzimler proteinlere etki eder, karbohidratlara etki etmez <small>(2 puan)</small>. Sindirim ince bağırsakta tamamlanır <small>(2 puan)</small>."
+   ],
+   "hata": "Mavi-mor rengi sindirimin kanıtı saymak. Bu renk nişastanın hâlâ durduğunu gösterir.",
+   "metin": "İyot çözeltisi, nişasta bulunan yerde <strong>mavi-mor</strong> renk verir. Nişasta bir karbohidrattır. Üç tüpe eşit miktarda nişastalı su konuyor. Tüpler vücut sıcaklığında 20 dakika bekletildikten sonra her birine iyot damlatılıyor.",
+   "sekil": "<img data-svg=\"fen-7-1d2y-s9.svg\" width=\"483\" height=\"105\" alt=\"Üç tüp: K tüpüne su eklenmiş, renk mavi-mor; L tüpüne tükürük eklenmiş, renk açık sarı; M tüpüne mide öz suyu eklenmiş, renk mavi-mor\">"
+  },
+  {
+   "no": 12,
+   "ad": "Üç kan tahlili",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Her hastanın sonucunda aralığın dışında kalan hücreyi ve hastanın şikâyetini yazınız.",
+    "Barış’ın şikâyetinin nedenini, sayısı değişen hücrenin göreviyle açıklayınız.",
+    "Bu hücreler kanın hangi sıvı bölümünde bulunur? Bu sıvının taşıdığı <strong>iki</strong> madde yazınız."
+   ],
+   "cevap": [
+    "Asya: akyuvar, mikrop. Barış: alyuvar, çabuk yorulma. Ceyda: kan pulcuğu, kesiğin geç kapanması <small>(her biri 1 puan)</small>.",
+    "Alyuvarlar oksijen taşır <small>(2 puan)</small>. Barış’ta alyuvar az olduğu için kaslarına az oksijen ulaşır, yeterli enerji üretilemez ve çabuk yorulur <small>(2 puan)</small>.",
+    "Kan plazmasında <small>(1 puan)</small>. Örnek: besin, su, karbon dioksit ve başka atıklar, hormon <small>(iki madde, 2 puan)</small>."
+   ],
+   "hata": "Akyuvarın çok olmasını sağlıklı olmanın işareti saymak. Mikrop girince akyuvar sayısı artar.",
+   "metin": "Üç hastanın kan tahlili sonuçları, sağlıklı kişilerde beklenen aralıklarla birlikte verilmiştir. Hastaların birinde ateş ve <strong>mikrop</strong> vardır, biri merdiven çıkarken <strong>çabuk yoruluyor</strong>, birinin de <strong>kesikleri geç kapanıyor</strong>. (Sayılar 1 mm³ kan içindir.)",
+   "tablo": "<table><tr><th>Kan hücresi</th><th>Beklenen aralık</th><th>Asya</th><th>Barış</th><th>Ceyda</th></tr><tr><td>Alyuvar</td><td>4–6 milyon</td><td>4,8 milyon</td><td>2,6 milyon</td><td>5 milyon</td></tr><tr><td>Akyuvar</td><td>4–10 bin</td><td>18 bin</td><td>7 bin</td><td>6 bin</td></tr><tr><td>Kan pulcuğu</td><td>150–400 bin</td><td>250 bin</td><td>310 bin</td><td>40 bin</td></tr></table>"
+  },
+  {
+   "no": 14,
+   "ad": "Üç günlük bağış kampanyası",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Kampanyada toplam kaç ünite kan toplanmıştır? Bu kan en çok kaç hastada kullanılabilir?",
+    "Yılda bir kez büyük bir kampanya yapmak neden yeterli değildir? Metindeki bilgiyi kullanarak açıklayınız.",
+    "“Kan bağışı toplumsal dayanışmayı güçlendirir.” görüşünü bir gerekçeyle destekleyiniz."
+   ],
+   "cevap": [
+    "20 + 30 + 15 = 65 ünite <small>(2 puan)</small>. 65 × 3 = 195 hasta <small>(1 puan)</small>.",
+    "Alyuvarlar en çok 42 gün saklanabilir; bir kampanyada toplanan kan bütün yıl kullanılamaz <small>(2 puan)</small>. Hastaların ihtiyacı ise yıl boyunca sürer; bu yüzden düzenli bağış gerekir <small>(2 puan)</small>.",
+    "Örnek: İnsanlar hiç tanımadıkları hastalar için karşılık beklemeden kan verir <small>(2 puan)</small>. Böylece herkes ihtiyaç duyduğunda yardım bulacağını bilir <small>(1 puan)</small>. Uygun başka gerekçeler de kabul edilir."
+   ],
+   "hata": "c şıkkında görüşü yalnızca tekrarlamak. “Çünkü” ile başlayan bir gerekçe yazılmalıdır.",
+   "metin": "Bir ilçede üç günlük kan bağışı kampanyası yapılıyor. Alınan her ünite kan bileşenlerine ayrılıyor ve <strong>en çok üç hastada</strong> kullanılabiliyor. Bileşenlerden alyuvarlar, uygun koşullarda en çok <strong>42 gün</strong> saklanabiliyor.",
+   "sekil": "<img data-svg=\"fen-7-1d2y-s14.svg\" width=\"403\" height=\"119\" alt=\"Sütun grafiği: toplanan kan cuma 20, cumartesi 30, pazar 15 ünite\">"
+  }
+ ],
+ "hatalar": [
+  "Duran cisimde enerji olmadığını sanmak. Hareketsiz cismin kinetik enerjisi yoktur ama potansiyel enerjisi olabilir.",
+  "Lokmanın karaciğerden geçtiğini sanmak. Karaciğer ve pankreas yardımcı organdır; salgıları ince bağırsağa akar.",
+  "Damarın adını rengine göre vermek. Ad, kanın kalpten çıkmasına ya da kalbe dönmesine göre verilir.",
+  "Kubbe biçimli diyaframı kasılmış sanmak. Diyafram kasılınca düzleşir, gevşeyince kubbeleşir."
+ ]
+}

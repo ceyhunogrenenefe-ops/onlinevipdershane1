@@ -1,0 +1,297 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "SB.6.1.1",
+   "Zamanla değişen gruplar ve roller",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "SB.6.1.2",
+   "Kültürel bağlar, millî değerler ve birlik",
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "SB.6.1.3",
+   "Toplumsal sorunlar ve çözümler",
+   [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "SB.6.2.1",
+   "Ülkemizin, kıtaların ve okyanusların konumu",
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "SB.6.2.2",
+   "Doğal ve beşerî çevre ilişkisi",
+   [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "SB.6.2.3",
+   "Türk dünyasıyla kültürel iş birlikleri",
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2
+   ]
+  ],
+  [
+   "SB.6.3.1",
+   "İlk Türk devletleri",
+   [
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "SB.6.3.2",
+   "İslam medeniyetinin katkıları",
+   [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   5,
+   6,
+   9,
+   10,
+   12,
+   15
+  ],
+  [
+   3,
+   7,
+   9,
+   11,
+   12,
+   13,
+   16
+  ],
+  [
+   2,
+   4,
+   8,
+   10,
+   11,
+   13,
+   14,
+   15
+  ],
+  [
+   5,
+   6,
+   7,
+   9,
+   10,
+   13
+  ],
+  [
+   3,
+   6,
+   8,
+   9,
+   11,
+   12,
+   14
+  ],
+  [
+   4,
+   5,
+   7,
+   8,
+   9,
+   12,
+   14,
+   15
+  ],
+  [
+   1,
+   6,
+   7,
+   10,
+   11,
+   13,
+   14,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Mutlak konum</strong> paralel ve meridyenle, <strong>göreceli konum</strong> kıta, deniz ve komşulara göre söylenir.</li><li><strong>Doğal çevre:</strong> iklim ve yer şekilleri. <strong>Beşerî çevre:</strong> nüfus, göç, yerleşme. İkisi birbirini etkiler.</li><li>Türk dünyasıyla iş birliği dört alanda yapılır: <strong>eğitim, sanat, spor, turizm</strong>.</li><li><strong>Asya Hun, Göktürk, Uygur:</strong> yönetim, ordu, hukuk, sanat ve ekonomide bugüne miras bıraktılar.</li><li><strong>7–13. yüzyıllarda</strong> İslam medeniyeti eğitim, bilim, hukuk, sanat ve mimaride öne çıktı.</li><li>Çözüm önerisi yazarken <strong>kimin ne yapacağını</strong> belirt; gerekçeni “çünkü” ile bağla.</li></ul>",
+ "sorular": [
+  {
+   "no": 3,
+   "ad": "Kaldırımdaki scooterlar",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Bu durum neden toplumsal bir sorundur?",
+    "Ece ile Okan Bey’e göre sorunun nedeni nedir? Ayrı ayrı yazınız.",
+    "İki nedeni de dikkate alan bir çözüm öneriniz. Kimin ne yapacağını belirtiniz."
+   ],
+   "cevap": [
+    "Kaldırımı kullanan herkesin güvenliğini etkiler. Engelliler, yaşlılar ve bebek arabalılar güvenle yürüyemez. <small>(2 puan)</small>",
+    "Ece: Park yeri olmaması <small>(2 puan)</small>. Okan Bey: Kurala uymayanlara yaptırım uygulanmaması <small>(2 puan)</small>.",
+    "Örnek: Belediye scooterlar için park alanları çizer <small>(2 puan)</small>. Şirket, park alanı dışına bırakan kullanıcıdan ek ücret alır <small>(2 puan)</small>."
+   ],
+   "hata": "“Scooterlar yasaklansın” deyip bırakmak. Çözüm, konuşmalardaki iki nedeni de gidermelidir.",
+   "metin": "Bir ilçede kiralık elektrikli scooterlar kaldırımlara gelişigüzel bırakılıyor. Üç kişi sorun hakkında konuşuyor. (Olay kurgudur.)",
+   "tablo": "<table><tr><td><strong>Selim Bey (görme engelli)</strong></td><td>Bastonum scooterlara takılıyor. Dün düştüm.</td></tr><tr><td><strong>Ece (kullanıcı)</strong></td><td>Park edecek özel bir yer yok ki! Mecburen kaldırıma bırakıyoruz.</td></tr><tr><td><strong>Okan Bey (esnaf)</strong></td><td>Yer olsa da bırakırlar. Kurala uymayana yaptırım yok.</td></tr></table>"
+  },
+  {
+   "no": 6,
+   "ad": "Denizden iç kesime",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "1 numaralı yerde nüfus neden 2 numaralı yerden fazladır? İki neden yazınız.",
+    "3 numaralı yer neden 1 numaralı yerden daha az yağış alır?",
+    "Kıyıyı iç kesime bağlayan bir tünel açılırsa insanların yaşamı nasıl değişir? Bir örnek yazınız."
+   ],
+   "cevap": [
+    "Örnek: Kıyı düzdür, tarıma ve yol yapımına uygundur. Kışlar ılıktır. Deniz, turizm ve ticaret olanağı sağlar. <small>(Her neden 2 puan.)</small>",
+    "Dağlar denizden gelen nemli havayı keser. Hava yağışını kıyıya bakan yamaçlara bırakır, iç kesime kuru ulaşır. <small>(3 puan)</small>",
+    "Örnek: İç kesimin ürünleri limana daha çabuk ulaşır, yolculuk kısalır, ticaret gelişir. <small>(3 puan)</small>"
+   ],
+   "hata": "“Denize uzak olduğu için” deyip bırakmak. Şekildeki dağların nemli havayı kestiğini de yazmalısın.",
+   "metin": "Şekilde, Akdeniz kıyısındaki bir yörenin yandan görünüşü verilmiştir. (Şekil ölçekli değildir.)",
+   "sekil": "<img data-svg=\"sos-6-1d2y-s6.svg\" width=\"433\" height=\"139\" alt=\"Yörenin yandan görünüşü: Akdeniz, 1 kıyı ovası, 2 dağların denize bakan yamacı, 3 dağların ardındaki iç kesim; nemli hava denizden karaya doğru esiyor\">"
+  },
+  {
+   "no": 9,
+   "ad": "Göçebe Oyunları",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Bu oyunlar kültürel iş birliğinin hangi alanına örnektir?",
+    "Oyunların İznik’te yapılması ilçe halkına ve ülkemize nasıl katkı sağlar? Birer örnek yazınız.",
+    "Yarışılan dallara bakarak Türk topluluklarının ortak kültürü hakkında hangi sonuca ulaşırsınız?"
+   ],
+   "cevap": [
+    "Spor <small>(2 puan)</small>.",
+    "Örnek ilçe: Konuklar gelir, esnafın kazancı artar <small>(2 puan)</small>. Örnek ülke: Türkiye tanıtılır, öteki ülkelerle dostluk güçlenir <small>(2 puan)</small>.",
+    "Ok atma, ata binme ve güreş, atalarımızın yaşamında önemli yer tutar <small>(2 puan)</small>. Bu sporların bugün farklı Türk ülkelerinde yaşaması ortak bir geçmişimiz ve kültürümüz olduğunu gösterir <small>(2 puan)</small>."
+   ],
+   "hata": "“Eğlenceli olur” yazmak. Katkıyı kime (halka, ülkeye) sağladığını belirterek açıkla.",
+   "metin": "<figure class=\"okuma\"><p>İlk Dünya Göçebe Oyunları 2014’te Kırgızistan’ın Çolpon-Ata şehrinde yapıldı. Dördüncüsüne 2022’de Türkiye ev sahipliği yaptı: Bursa’nın İznik ilçesinde geleneksel okçuluk, atlı sporlar ve güreş dallarında yarışıldı. Beşinci oyunlar 2024’te Kazakistan’ın başkenti Astana’da düzenlendi.</p></figure>"
+  },
+  {
+   "no": 11,
+   "ad": "Bakü’den gelen mesaj",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Tablodaki benzerlik, ülkelerin hangi ortak bağını gösterir?",
+    "Sınıflar arasındaki bu yazışma hangi iş birliği alanına girer? Öğrencilere bir yararını yazınız.",
+    "Kazakistanlı bir genç, ülkesinde Türkçe öğrenmek istiyor. Hangi kurumumuza başvurabilir? Türkçe öğrenmesi iki ülkeye ne kazandırır?"
+   ],
+   "cevap": [
+    "Dil bağını <small>(2 puan)</small>.",
+    "Eğitim <small>(2 puan)</small>. Örnek yarar: Öğrenciler yeni arkadaşlar edinir, ortak kültürlerini tanır <small>(2 puan)</small>.",
+    "Yunus Emre Enstitüsü <small>(2 puan)</small>. Örnek: İki ülkenin insanları daha kolay anlaşır, ortak iş ve kültür çalışmaları artar <small>(2 puan)</small>."
+   ],
+   "hata": "Ortak bağ sorulunca “alfabe” yazmak. Yazılışlar farklıdır, ortak olan dildir.",
+   "metin": "Bursa’daki bir sınıf, Bakü’deki bir sınıfla yazışıyor. Öğrenciler sözcükleri karşılaştırıp bir tablo hazırladı. (Olay kurgu, sözcükler gerçektir.)",
+   "tablo": "<table><tr><th>Türkiye</th><th>Azerbaycan</th><th>Kazakistan</th><th>Özbekistan</th></tr><tr><td>göz</td><td>göz</td><td>köz</td><td>ko‘z</td></tr><tr><td>baş</td><td>baş</td><td>bas</td><td>bosh</td></tr><tr><td>beş</td><td>beş</td><td>bes</td><td>besh</td></tr></table>"
+  },
+  {
+   "no": 15,
+   "ad": "Telefonundaki Hârizmî",
+   "kod": "",
+   "puan": [
+    4,
+    2,
+    4
+   ],
+   "sik": [
+    "Hârizmî’nin çalışmaları hangi alandadır? Çalıştığı kurum hangi devlet döneminde açılmıştır?",
+    "Bu bilgiler Avrupa’ya nasıl ulaşmıştır?",
+    "“İslam medeniyeti insanlığın ortak mirasına katkı sağlamıştır.” Bu yargıyı metinden iki kanıtla destekleyiniz."
+   ],
+   "cevap": [
+    "Bilim; matematik de kabul edilir <small>(2 puan)</small>. Abbasiler <small>(2 puan)</small>.",
+    "Eserler Latinceye çevrilmiştir <small>(2 puan)</small>.",
+    "Cebir dalının adı onun kitabından gelir <small>(2 puan)</small>. Algoritma sözcüğü onun adından gelir ve bugün telefon uygulamalarında kullanılır <small>(2 puan)</small>. Eserlerin başka dile çevrilip okunması da kabul edilir."
+   ],
+   "hata": "Yargıyı başka sözlerle yinelemek. Kanıt, metinden alınmış somut bir bilgidir.",
+   "metin": "<figure class=\"okuma\"><p>Hârizmî, 9. yüzyılda Bağdat’taki Beytülhikme’de çalıştı. Yazdığı hesap kitabının adında geçen “el-cebr” sözü, matematiğin cebir dalına adını verdi. Eserleri 12. yüzyılda Latinceye çevrildi. Avrupalılar onun adını “Algoritmi” diye yazdılar. Bugün telefonlardaki uygulamaların adım adım izlediği işlemlere algoritma diyoruz.</p></figure>"
+  }
+ ],
+ "hatalar": [
+  "Paralelleri “doğu”, meridyenleri “kuzey” diye yazmak. Yatay çizgiler kuzey ya da güney, dikey çizgiler doğu ya da batı diye adlandırılır.",
+  "Geri çekilmeyi yenilgi sanmak. Bu, düşmanı tuzağa çekmek için yapılan bir oyundur.",
+  "Sözü olduğu gibi yazmak. “Kendi cümlenizle” diyen soruda anlamı açıklamalısın.",
+  "Konargöçerlerin sanatı olmadığını düşünmek. Sanatlarını taşınabilir eşyalar üzerinde gösterdiler."
+ ]
+}

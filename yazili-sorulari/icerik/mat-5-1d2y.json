@@ -1,0 +1,253 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "MAT.5.3.5",
+   "Çokgenler: kesişen doğruların oluşturduğu şekiller",
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "MAT.5.3.6",
+   "Çokgenlerin özellikleri ve köşegenler",
+   [
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.5.3.7",
+   "Kesişen iki çember ve üçgenler",
+   [
+    2,
+    2,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "MAT.5.1.1",
+   "Çok basamaklı sayıları okuma ve yazma",
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ]
+  ],
+  [
+   "MAT.5.1.2",
+   "Dört işlem problemleri",
+   [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "MAT.5.4.1",
+   "Dikdörtgenin çevre uzunluğu",
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "MAT.5.4.2",
+   "Dikdörtgenin alanı",
+   [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   5,
+   6,
+   8,
+   9,
+   11,
+   12,
+   14,
+   16
+  ],
+  [
+   3,
+   5,
+   7,
+   8,
+   10,
+   12,
+   13,
+   15
+  ],
+  [
+   1,
+   6,
+   9,
+   10,
+   11,
+   13,
+   14
+  ],
+  [
+   4,
+   5,
+   8,
+   10,
+   11,
+   13
+  ],
+  [
+   2,
+   3,
+   7,
+   9,
+   12,
+   13
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Çokgen:</strong> kenarları doğru parçası olan kapalı şekildir. Kenar sayısı köşe sayısına eşittir.</li><li><strong>Köşegen:</strong> komşu olmayan iki köşeyi birleştirir. Bir köşeden, kenar sayısının 3 eksiği kadar köşegen çizilir.</li><li><strong>Üçgenler:</strong> üç kenarı eşitse eşkenar, iki kenarı eşitse ikizkenar, kenarları farklıysa çeşitkenardır.</li><li><strong>Kesişen çemberler:</strong> merkezleri kesişim noktasına birleştiren kenarlar yarıçaptır.</li><li><strong>Bölükler:</strong> sağdan sola birler, binler, milyonlar, milyarlar. En soldaki dışında her bölükte üç basamak bulunur.</li><li><strong>Problem çözerken:</strong> işlemi yaz, sonucu birimiyle belirt. Bölmede kalanın ne anlama geldiğini düşün.</li><li><strong>Dikdörtgenin çevresi:</strong> kısa ve uzun kenar toplamının 2 katıdır. <strong>Alanı:</strong> bir sıradaki birimkare sayısı × sıra sayısı</li></ul>",
+ "sorular": [
+  {
+   "no": 3,
+   "ad": "Altıgenin köşegenleri",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "A köşesinden çizilebilecek bütün köşegenleri şekil üzerinde çiziniz ve sembolle yazınız.",
+    "Defne, “[AB] da bir köşegendir.” diyor. Defne haklı mıdır? Açıklayınız.",
+    "Bir sekizgenin bir köşesinden kaç köşegen çizilebilir? Nasıl bulduğunuzu yazınız."
+   ],
+   "cevap": [
+    "Çizim <small>(1 puan)</small>. [AC], [AD], [AE] <small>(her biri 1 puan)</small>.",
+    "Haklı değildir <small>(1 puan)</small>. A ve B komşu köşelerdir; [AB] altıgenin kenarıdır. Köşegen, komşu olmayan iki köşeyi birleştirir <small>(2 puan)</small>.",
+    "Köşenin kendisine ve iki komşusuna köşegen çizilemez: 8 − 3 = 5 <small>(2 puan)</small>. 5 köşegen <small>(1 puan)</small>."
+   ],
+   "hata": "Komşu köşeleri de saymak ve sekizgen için 7 yazmak.",
+   "metin": "Şekilde ABCDEF altıgeni verilmiştir.",
+   "sekil": "<img data-svg=\"mat-5-1d2y-s3.svg\" width=\"253\" height=\"135\" alt=\"ABCDEF altıgeni\">"
+  },
+  {
+   "no": 5,
+   "ad": "Pergelin açıklığı değişmedi",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "KLM üçgeninin kenar uzunluklarını yazınız.",
+    "KLM üçgeninin kenarlarına göre çeşidini yazınız. Nedenini açıklayınız.",
+    "Mert pergelini 4 cm yerine 7 cm açsaydı KLM üçgeninin çevre uzunluğu kaç santimetre olurdu?"
+   ],
+   "cevap": [
+    "|KL| = 4 cm, |KM| = 4 cm, |LM| = 4 cm <small>(her biri 1 puan)</small>.",
+    "Eşkenar üçgen <small>(2 puan)</small>. Üç kenar da eşit yarıçaplı çemberlerin yarıçapıdır <small>(2 puan)</small>.",
+    "Üç kenar da 7 cm olur <small>(1 puan)</small>. 3 × 7 = 21 cm <small>(2 puan)</small>."
+   ],
+   "hata": "|KL| uzunluğunun verilmediğini düşünmek. L noktası K merkezli çemberin üzerinde olduğundan |KL| de yarıçaptır.",
+   "metin": "Mert, pergelini 4 cm açıp K merkezli bir çember çiziyor. Açıklığı bozmadan pergelin sivri ucunu çemberin üzerindeki L noktasına koyuyor ve ikinci çemberi çiziyor. Çemberler M ve P noktalarında kesişiyor.",
+   "sekil": "<img data-svg=\"mat-5-1d2y-s5.svg\" width=\"153\" height=\"120\" alt=\"K ve L merkezli eş iki çember M ve P noktalarında kesişiyor; KLM üçgeni çizilmiş\">"
+  },
+  {
+   "no": 8,
+   "ad": "Rekor kıran video",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Sayıyı bölük tablosuna yerleştiriniz.",
+    "Sayının okunuşunu yazınız.",
+    "7 rakamının bulunduğu basamağın adını ve bu rakamın basamak değerini yazınız."
+   ],
+   "cevap": [
+    "305 | 070 | 462 <small>(her bölük 1 puan)</small>.",
+    "Üç yüz beş milyon yetmiş bin dört yüz altmış iki <small>(4 puan; yanlış okunan her bölük için 2 puan kırılır, en az 0)</small>.",
+    "On binler basamağı <small>(1 puan)</small>, 70 000 <small>(2 puan)</small>."
+   ],
+   "hata": "Binler bölüğüne 070 yerine 70 yazıp bir basamağı boş bırakmak.",
+   "metin": "Doğa belgeseli yayımlayan bir kanalın videoları toplam <strong>305 070 462</strong> kez izlenmiştir.",
+   "tablo": "<table><tr><th colspan=\"3\">Milyonlar bölüğü</th><th colspan=\"3\">Binler bölüğü</th><th colspan=\"3\">Birler bölüğü</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table>"
+  },
+  {
+   "no": 11,
+   "ad": "Spor kulübünün bütçesi",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Formalara ve toplara ayrı ayrı kaç lira ödenmiştir?",
+    "Alışverişten sonra kulübün kaç lirası kalmıştır?",
+    "Kalan parayla tanesi 75 TL olan atlama iplerinden en fazla kaç tane alınabilir?"
+   ],
+   "cevap": [
+    "Formalar: 12 × 345 = 4140 TL <small>(2 puan)</small>. Toplar: 5 × 480 = 2400 TL <small>(2 puan)</small>.",
+    "4140 + 2400 = 6540 TL <small>(1 puan)</small>. 8000 − 6540 = 1460 TL <small>(2 puan)</small>.",
+    "1460 ÷ 75 işleminde bölüm 19, kalan 35’tir <small>(2 puan)</small>. En fazla 19 ip alınabilir <small>(1 puan)</small>."
+   ],
+   "hata": "c şıkkında kalanı görünce sonucu 20’ye yuvarlamak. Artan 35 TL bir ip daha almaya yetmez.",
+   "metin": "Bir okulun spor kulübü <strong>8000 TL</strong> bütçesiyle tablodaki malzemeleri alıyor.",
+   "tablo": "<table><tr><th>Malzeme</th><th>Birim fiyatı</th><th>Adet</th></tr><tr><td>Forma</td><td>345 TL</td><td>12</td></tr><tr><td>Basketbol topu</td><td>480 TL</td><td>5</td></tr></table>"
+  },
+  {
+   "no": 13,
+   "ad": "Su deposu",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Aile 12 günde kaç litre su kullanır?",
+    "12 günün sonunda depoda kaç litre su kalır?",
+    "Aile bundan sonra günde 65 litre su kullanırsa kalan su kaç gün yeter?"
+   ],
+   "cevap": [
+    "12 × 135 = 1620 litre <small>(3 puan)</small>.",
+    "2400 − 1620 = 780 litre <small>(3 puan)</small>.",
+    "780 ÷ 65 = 12 gün <small>(4 puan; işlemi kurmak 2, sonuç 2)</small>."
+   ],
+   "hata": "c şıkkında kalan su yerine 2400 litreyi 65’e bölmek.",
+   "metin": "Bir köy evinin deposunda <strong>2400 litre</strong> su vardır. Aile, depoya hiç su eklemeden her gün <strong>135 litre</strong> su kullanıyor.",
+   "sekil": "<img data-svg=\"mat-5-1d2y-s13.svg\" width=\"113\" height=\"79\" alt=\"Yarısından biraz fazlası su dolu, musluklu depo\">"
+  }
+ ],
+ "hatalar": [
+  "Kenarları doğru gibi yazmak. Kenar bir doğru parçasıdır, [KL] biçiminde gösterilir.",
+  "Okunuşta söylenmeyen basamaklara 0 yazmayı unutmak.",
+  "En küçük sayıda sıfırları başa ya da sona koymak. Önce sıfırdan farklı en küçük rakam, sonra sıfırlar yazılır.",
+  "Bölümü cevap sanıp 3 otobüs yazmak. Kalan 42 kişinin de taşınması gerekir."
+ ]
+}

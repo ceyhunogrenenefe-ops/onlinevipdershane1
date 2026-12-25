@@ -1,0 +1,347 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "FB.6.1.1",
+   "Gezegenlerin sınıflandırılması",
+   [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "FB.6.1.3",
+   "Güneş ve Ay tutulması",
+   [
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "FB.6.2.1",
+   "Bileşke kuvvet",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "FB.6.2.3",
+   "Sürat ve hız",
+   [
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "FB.6.3.1",
+   "Eşeyli ve eşeysiz üreme",
+   [
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FB.6.3.2",
+   "Bitkilerde üreme, büyüme ve gelişme",
+   [
+    1,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "FB.6.3.3",
+   "Tohumun çimlenmesi",
+   [
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "FB.6.3.4",
+   "Hayvanlarda üreme, büyüme ve gelişme",
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "FB.6.3.5",
+   "İnsanda üreme yapı ve organları",
+   [
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "FB.6.3.6",
+   "Sinir sistemi",
+   [
+    1,
+    2,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "FB.6.3.7",
+   "İç salgı bezleri",
+   [
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "FB.6.3.8",
+   "Ergenlikte bedensel ve ruhsal değişimler",
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "FB.6.4.1",
+   "Düzgün ve dağınık yansıma",
+   [
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "FB.6.4.2",
+   "Gelme ve yansıma açısı",
+   [
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "FB.6.4.3",
+   "Ayna çeşitleri",
+   [
+    1,
+    2,
+    0,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   1,
+   4,
+   6,
+   10,
+   11,
+   13,
+   15,
+   16,
+   17
+  ],
+  [
+   2,
+   7,
+   9,
+   11,
+   12,
+   14,
+   16,
+   17,
+   18
+  ],
+  [
+   4,
+   5,
+   6,
+   7,
+   10,
+   12,
+   13,
+   16
+  ],
+  [
+   3,
+   5,
+   6,
+   8,
+   9,
+   12,
+   14,
+   15
+  ],
+  [
+   4,
+   5,
+   8,
+   10,
+   13,
+   15,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Kuvvet:</strong> Aynı yönlü kuvvetler toplanır, zıt yönlülerde büyükten küçük çıkarılır. <strong>Hız ve yer değiştirme</strong> yazarken yönü de belirt.</li><li><strong>Deney:</strong> Değiştirdiğin bağımsız, ölçtüğün bağımlı, aynı tuttuğun kontrol edilen değişkendir.</li><li><strong>Üreme:</strong> Eşeylide iki ata ve döllenme vardır. Eşeysizde tek ata vardır, yeni bireyler ataya benzer.</li><li><strong>Sinir sistemi:</strong> beyin, beyincik, omurilik soğanı, omurilik ve sinirler. İletiler sinirlerle taşınır.</li><li><strong>İç salgı bezleri:</strong> hipofiz, tiroit, böbrek üstü, pankreas ve eşeysel bezler hormon üretir.</li><li><strong>Yansıma:</strong> Açılar yüzey normaline göre ölçülür; gelme açısı yansıma açısına eşittir.</li><li><strong>Aynalar:</strong> düz, çukur ve tümsek. Hangi görüntüyü verdiklerine ve nerede kullanıldıklarına bak.</li><li><strong>Açıklama sorusunda</strong> cevabının nedenini de yaz; tablo ya da grafik varsa oradan bir kanıt göster.</li></ul>",
+ "sorular": [
+  {
+   "no": 3,
+   "ad": "Halatı kim kazanır?",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "Her takımın uyguladığı toplam kuvvetin büyüklüğünü ve yönünü bulunuz.",
+    "Bileşke kuvveti bulunuz. Halat dengelenmiş mi, dengelenmemiş mi kuvvetlerin etkisindedir?",
+    "Kırmızı takıma bir öğrenci daha katılıyor ve halat dengede kalıyor. Bu öğrenci hangi yönde, kaç newtonluk kuvvet uygulamıştır?"
+   ],
+   "cevap": [
+    "Mavi takım: 150 + 180 + 120 = 450, batıya 450 N <small>(2 puan)</small>. Kırmızı takım: 160 + 140 = 300, doğuya 300 N <small>(2 puan)</small>.",
+    "450 − 300 = 150, batıya 150 N <small>(2 puan)</small>. Bileşke sıfır olmadığı için kuvvetler dengelenmemiştir <small>(1 puan)</small>.",
+    "Dengeleyici kuvvet, bileşke kuvvete zıt yönde ve eşit büyüklüktedir: doğuya <small>(1 puan)</small> 150 N <small>(2 puan)</small>."
+   ],
+   "hata": "Zıt yönlü kuvvetleri de toplayıp 750 N bulmak. Zıt yönlü kuvvetlerde büyükten küçük çıkarılır.",
+   "metin": "Beş öğrenci, duran bir halatı aynı anda çekiyor. Her öğrencinin uyguladığı kuvvet okun üzerinde yazmaktadır. Bütün kuvvetler aynı doğrultudadır.",
+   "sekil": "<img data-svg=\"fen-6-1d2y-s3.svg\" width=\"473\" height=\"111\" alt=\"Halat çekme: batıya çeken mavi takımda 150 N, 180 N ve 120 N; doğuya çeken kırmızı takımda 160 N ve 140 N\">"
+  },
+  {
+   "no": 6,
+   "ad": "Üç saksı biber",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Minerallerin büyümeye etkisini görmek için hangi iki saksı karşılaştırılmalıdır? Neden?",
+    "1 ve 3 numaralı saksılardan çıkan sonucu, ölçümleri kullanarak yazınız.",
+    "1 numaralı fide çiçek açıyor. Çiçekten meyve oluşabilmesi için gerçekleşmesi gereken iki olayı sırasıyla yazınız ve kısaca açıklayınız."
+   ],
+   "cevap": [
+    "1 ve 2 <small>(1 puan)</small>. Bu iki saksıda yalnızca mineral durumu farklıdır; su, ışık ve bitki türü aynıdır <small>(2 puan)</small>.",
+    "Yeterli su, büyümeyi artırır <small>(2 puan)</small>. 100 mL su alan fide 34 cm, 20 mL su alan fide 12 cm olmuştur <small>(1 puan)</small>.",
+    "Önce tozlaşma: Polen dişicik tepesine ulaşır <small>(2 puan)</small>. Sonra döllenme: Erkek ve dişi üreme hücrelerinin çekirdekleri birleşir <small>(2 puan)</small>."
+   ],
+   "hata": "a şıkkında 2 ve 3’ü seçmek. Bu saksılarda hem mineral hem su miktarı farklıdır.",
+   "metin": "Boyları aynı olan üç biber fidesi, aynı pencerenin önünde 40 gün yetiştiriliyor. 40. günün sonundaki sonuçlar şekilde verilmiştir.",
+   "sekil": "<img data-svg=\"fen-6-1d2y-s6.svg\" width=\"423\" height=\"167\" alt=\"Üç saksı: 1 mineralli toprak, günde 100 mL su, 34 cm; 2 mineralsiz kum, günde 100 mL su, 15 cm; 3 mineralli toprak, günde 20 mL su, 12 cm\">"
+  },
+  {
+   "no": 10,
+   "ad": "Yumurtanın yolculuğu",
+   "kod": "",
+   "puan": [
+    4,
+    3,
+    3
+   ],
+   "sik": [
+    "1, 2, 3 ve 4 ile gösterilen yapı ve organların adlarını yazınız.",
+    "Döllenme kaç numaralı yapıda gerçekleşir? Oluşan zigot, gelişmek için kaç numaralı organa yerleşir?",
+    "Erkekte sperm hücreleri hangi organda üretilir? Vücut dışına çıkana kadar hangi yapılardan geçer?"
+   ],
+   "cevap": [
+    "1: yumurtalık, 2: yumurta kanalı, 3: döl yatağı (rahim), 4: vajina <small>(her biri 1 puan)</small>.",
+    "Döllenme 2 numaralı yapıda, yumurta kanalında olur <small>(2 puan)</small>. Gelişme 3 numaralı organda, döl yatağında sürer <small>(1 puan)</small>.",
+    "Testiste üretilir <small>(1 puan)</small>. Sperm kanalından ve penisten geçer <small>(2 puan)</small>."
+   ],
+   "hata": "Döllenmenin yeri olarak 3’ü yazmak. Döl yatağı, döllenmiş yumurtanın gelişeceği yerdir.",
+   "metin": "Şematik modelde dişi üreme yapı ve organları numaralandırılmıştır.",
+   "sekil": "<img data-svg=\"fen-6-1d2y-s10.svg\" width=\"343\" height=\"131\" alt=\"Dişi üreme sisteminin şeması: 1 yandaki yumurta biçimli yapı, 2 bu yapıyı ortadaki organa bağlayan kanal, 3 ortadaki geniş organ, 4 bu organın altındaki bölüm\">"
+  },
+  {
+   "no": 14,
+   "ad": "Rehberlik servisinin soru kutusu",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Kartlarda anlatılan değişimleri bedensel ve ruhsal (duygusal) olarak gruplayınız.",
+    "Bu değişimlerin yaklaşık aynı yaşlarda ortaya çıkmasının nedenini açıklayınız.",
+    "1. kartı yazan öğrenciye onu rahatlatacak <strong>bir</strong> cümle, 3. kartı yazan öğrenciye <strong>bir</strong> öneri yazınız."
+   ],
+   "cevap": [
+    "Bedensel: 1. kart (ses değişimi) ve 3. kart (sivilce) <small>(2 puan)</small>. Ruhsal: 2. kart (yalnız kalma isteği) <small>(1 puan)</small>.",
+    "Öğrenciler ergenlik dönemine girmektedir <small>(1 puan)</small>. Bu dönemde eşeysel hormonların salgılanması artar; hormonlar bedende ve duygularda değişime yol açar <small>(2 puan)</small>.",
+    "Örnek 1. kart: “Sesin ergenlikte değişiyor; bu doğal ve geçici bir durum.” <small>(2 puan)</small>. Örnek 3. kart: Sivilceleri sıkmamalı, yüzünü düzenli ve nazikçe yıkamalı, gerekirse doktora danışmalıdır <small>(2 puan)</small>."
+   ],
+   "hata": "Yalnız kalma isteğini bir hastalık belirtisi saymak. Ergenlikte bu istek olağandır; uzun süren mutsuzlukta bir yetişkinden destek istenir.",
+   "metin": "Altıncı sınıf öğrencileri, merak ettiklerini adlarını yazmadan bir kutuya atıyor. Kutudan üç kart çekiliyor.",
+   "tablo": "<table><tr><td><strong>1. kart</strong></td><td>“Konuşurken sesim bazen inceliyor, bazen kalınlaşıyor. Sınıfta gülüyorlar.”</td></tr><tr><td><strong>2. kart</strong></td><td>“Eskiden her şeyimi anneme anlatırdım. Şimdi odamda yalnız kalmak istiyorum.”</td></tr><tr><td><strong>3. kart</strong></td><td>“Alnımda sivilceler çıktı. Geçsin diye sıkıyorum ama daha kötü oluyor.”</td></tr></table>"
+  },
+  {
+   "no": 16,
+   "ad": "Açı diskinde lazer",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "Gelme açısını okuyunuz. Yansıyan ışını şekil üzerinde çiziniz ve yansıma açısını yazınız.",
+    "Lazer kaydırılıyor ve gelme açısı 20° oluyor. Gelen ışın ile yansıyan ışın arasındaki açı, ilk duruma göre kaç derece azalır?",
+    "Gelen ışın 0° çizgisi üzerinden gönderilirse nasıl yansır?"
+   ],
+   "cevap": [
+    "Gelme açısı 50° <small>(1 puan)</small>. Yansıyan ışın, normalin sağındaki 50° çizgisi üzerinden ve aynadan uzaklaşacak biçimde çizilir <small>(2 puan)</small>. Yansıma açısı 50° <small>(1 puan)</small>.",
+    "İlk durumda 50 + 50 = 100° <small>(1 puan)</small>. Yeni durumda 20 + 20 = 40° <small>(2 puan)</small>. 100 − 40 = 60° azalır <small>(1 puan)</small>.",
+    "Gelme açısı 0° olduğundan yansıma açısı da 0°’dir; ışın geldiği yoldan geri döner <small>(2 puan)</small>."
+   ],
+   "hata": "b şıkkında 50 − 20 = 30° yazmak. Hem gelme hem yansıma açısı 30° azalır; aradaki açı 60° azalır.",
+   "metin": "Bir öğrenci düz aynanın üzerine açı diski yerleştiriyor. Diskin 0° çizgisi <strong>yüzey normalidir</strong>. Lazerden çıkan ışın şekildeki gibi aynaya geliyor.",
+   "sekil": "<img data-svg=\"fen-6-1d2y-s16.svg\" width=\"303\" height=\"129\" alt=\"Düz ayna üzerindeki açı diski: 0° çizgisi aynaya dik; lazer ışını soldaki 50° çizgisi üzerinden diskin merkezine geliyor\">"
+  }
+ ],
+ "hatalar": [
+  "Denizyıldızının yalnızca kolunu onardığını düşünmek. Parçadan yeni bir birey oluşuyorsa bu bir üremedir.",
+  "Yumurtadan çıkan her canlıda başkalaşım olduğunu sanmak. Tavuk yumurtayla çoğalır ama başkalaşım geçirmez.",
+  "Omurilik ile omurilik soğanını karıştırmak. Omurilik refleksleri, omurilik soğanı solunum ve dolaşımı yönetir.",
+  "“Buruşuk folyo ışığı yansıtmaz.” yazmak. İki yüzey de ışığı yansıtır; yansıyan ışınların yönleri farklıdır."
+ ]
+}

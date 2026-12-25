@@ -1,0 +1,269 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "DKAB.5.1.1",
+   "Evrendeki mükemmel düzen",
+   [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "DKAB.5.1.2",
+   "Allah’ın varlığı ve birliği",
+   [
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "DKAB.5.1.3",
+   "Allah’ın güzel isimleri",
+   [
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "DKAB.5.1.4",
+   "İhlas suresi ve anlamı",
+   [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "DKAB.5.2.1",
+   "Namaz ibadeti",
+   [
+    1,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "DKAB.5.2.2",
+   "Namazın kılınışı",
+   [
+    1,
+    2,
+    2,
+    2,
+    1
+   ]
+  ],
+  [
+   "DKAB.5.2.3",
+   "Namazın insana kazandırdıkları",
+   [
+    2,
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "DKAB.5.2.4",
+   "Tahiyyat duası ve anlamı",
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "DKAB.5.3.1",
+   "Kur’an’ın iç düzeni",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   2,
+   5,
+   6,
+   8,
+   11,
+   12,
+   14,
+   16
+  ],
+  [
+   3,
+   7,
+   8,
+   9,
+   11,
+   13,
+   14
+  ],
+  [
+   2,
+   4,
+   8,
+   10,
+   12,
+   15,
+   16
+  ],
+  [
+   1,
+   4,
+   6,
+   9,
+   10,
+   11,
+   13
+  ],
+  [
+   1,
+   3,
+   7,
+   9,
+   12,
+   13
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Tevhit:</strong> Allah’ın var ve bir olduğuna, eşi ve ortağı olmadığına inanmaktır.</li><li><strong>İsimler:</strong> Rahman ve Rahîm merhametli, Alîm bilen, Kadir gücü yeten, Semi işiten.</li><li><strong>Namaz çeşitleri:</strong> farz (beş vakit, cuma), vacip (vitir, bayram), nafile (teravih).</li><li><strong>Hazırlık şartları:</strong> abdest, temizlik, örtünme, kıbleye dönme, vakit, niyet.</li><li><strong>Kılınış şartları:</strong> iftitah tekbiri, kıyam, kıraat, rükû, secde, son oturuş.</li><li><strong>Kur’an-ı Kerim:</strong> 114 sure, 30 cüz. İlk sure Fatiha, son sure Nas.</li></ul>",
+ "sorular": [
+  {
+   "no": 3,
+   "ad": "Tevhit",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Tevhit ne demektir?",
+    "Ayete göre evrendeki düzenin sürmesi neyi gösterir?",
+    "Tevhit inancını bildiren cümleyi Türkçe anlamıyla yazınız."
+   ],
+   "cevap": [
+    "Allah’ın var ve bir olduğuna, eşi ve ortağı olmadığına inanmaktır. <small>(3 puan)</small>",
+    "Allah’ın bir olduğunu. Birden çok ilah olsaydı farklı istekler yüzünden düzen bozulurdu; düzen sürdüğüne göre Allah birdir. <small>(4 puan)</small>",
+    "“Allah’tan başka ilah yoktur.” <small>(3 puan; “Lâ ilâhe illallah” yazıp anlamını yazmayan 1 puan alır.)</small>"
+   ],
+   "hata": "Tevhidi yalnızca “Allah’a inanmak” diye tanımlamak. Tanımda “bir” sözcüğü mutlaka geçmelidir.",
+   "metin": "<figure class=\"okuma\"><p>“Eğer yerde ve gökte Allah’tan başka ilahlar olsaydı ikisinin de düzeni bozulurdu…” (Enbiyâ suresi, 22. ayet)</p></figure>"
+  },
+  {
+   "no": 4,
+   "ad": "Allah’ın güzel isimleri",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Her öğrenci Allah’ın hangi ismini anlatıyor? (Alîm, Kadir, Semi)",
+    "“Bismillahirrahmanirrahim” sözünün anlamını yazınız.",
+    "Besmele çektiğiniz iki durum yazınız."
+   ],
+   "cevap": [
+    "Yusuf: Semi, Zehra: Alîm, Emir: Kadir <small>(her biri 2 puan)</small>.",
+    "Rahman ve Rahîm olan Allah’ın adıyla. <small>(2 puan)</small>",
+    "Örnek: Yemeğe başlarken, derse başlarken. <small>(Her biri 1 puan.)</small>"
+   ],
+   "hata": "Semi ile Alîm’i karıştırmak. Semi işiten, Alîm bilendir.",
+   "metin": "Öğrenciler Allah’ın güzel isimlerini hayatlarıyla ilişkilendiriyor.",
+   "tablo": "<table><tr><td><strong>Yusuf</strong></td><td>Odamda sessizce dua ettim. Rabb’im duamı işitir.</td></tr><tr><td><strong>Zehra</strong></td><td>Kimse görmese de doğruyu söylerim. Allah her şeyi bilir.</td></tr><tr><td><strong>Emir</strong></td><td>Dağları ve denizleri yaratan Allah’ın her şeye gücü yeter.</td></tr></table>"
+  },
+  {
+   "no": 6,
+   "ad": "Namaz çeşitleri",
+   "kod": "",
+   "puan": [
+    6,
+    4
+   ],
+   "sik": [
+    "Tablodaki üç boşluğa gelecek bilgileri yazınız.",
+    "Bir günde kaç vakit farz namaz vardır? Adlarını sırayla yazınız."
+   ],
+   "cevap": [
+    "Farz örneği: beş vakit namazın farzları, cuma namazı <small>(2 puan)</small>. Vacip örneği: vitir namazı, bayram namazları <small>(2 puan)</small>. Nafile anlamı: Farz ve vacip dışında, sevap kazanmak için kılınan namazlar <small>(2 puan)</small>.",
+    "Beş vakit <small>(1 puan)</small>: sabah, öğle, ikindi, akşam, yatsı <small>(3 puan; bir eksik ya da sıra yanlışı 1 puan kırar)</small>."
+   ],
+   "hata": "Vitir namazını farz ya da nafile yazmak. Vitir vaciptir.",
+   "metin": "Namazlar dinî hükmüne göre üçe ayrılır.",
+   "tablo": "<table><tr><th>Çeşit</th><th>Anlamı</th><th>Örnek</th></tr><tr><td>Farz</td><td>Allah’ın kesin olarak emrettiği namazlar</td><td></td></tr><tr><td>Vacip</td><td>Farz kadar kesin olmayan ama yapılması gereken namazlar</td><td></td></tr><tr><td>Nafile</td><td></td><td>Teravih namazı</td></tr></table>"
+  },
+  {
+   "no": 8,
+   "ad": "Namaza hazırlık",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    4
+   ],
+   "sik": [
+    "Metinde geçen üç hazırlık şartını yazınız.",
+    "Ömer’in yaptıkları arasında yazılmayan hazırlık şartı hangisidir? Açıklayınız.",
+    "Abdestin farzlarını yazınız."
+   ],
+   "cevap": [
+    "Hadesten taharet (abdest almak), necasetten taharet (temizlik), setrül avret (örtünmek), vakit, niyet. Üçü yeterlidir <small>(her biri 1 puan; Türkçe adları yeterlidir)</small>.",
+    "İstikbalikıble <small>(1 puan)</small>: Namazda Kâbe’nin bulunduğu yöne, kıbleye dönmektir <small>(2 puan)</small>.",
+    "Yüzü yıkamak; kolları dirseklerle birlikte yıkamak; başın dörtte birini meshetmek; ayakları topuklarla birlikte yıkamak <small>(her biri 1 puan)</small>."
+   ],
+   "hata": "Ağza ve burna su vermeyi abdestin farzı saymak. Bunlar abdestte sünnet, gusülde farzdır.",
+   "metin": "<figure class=\"okuma\"><p>Ömer namaz kılacak. Abdest aldı. Üzerindeki çamurlu pantolonu değiştirdi. Uygun biçimde giyindi. Ezanın okunduğunu duydu. Seccadesini serdi ve niyet etti.</p></figure>"
+  },
+  {
+   "no": 12,
+   "ad": "Aynı safta",
+   "kod": "",
+   "puan": [
+    4,
+    4,
+    2
+   ],
+   "sik": [
+    "Cemaatle kılınan namazın topluma iki katkısını yazınız.",
+    "Doktor ile işçinin aynı safta durması hangi değeri gösterir? Açıklayınız.",
+    "Nuri Amca’nın davet edilmesi neyi güçlendirir?"
+   ],
+   "cevap": [
+    "Örnek: İnsanlar tanışır, kaynaşır. Birlik ve beraberlik güçlenir. <small>(Her katkı 2 puan.)</small>",
+    "Eşitlik <small>(2 puan)</small>. Makam ve zenginlik fark etmez, herkes Allah’ın huzurunda aynıdır <small>(2 puan)</small>.",
+    "Yardımlaşmayı ve komşuluk bağını <small>(2 puan)</small>."
+   ],
+   "hata": "Bireysel kazanımı yazmak. Soru “topluma” diyorsa insanlar arasındaki etkiyi yaz.",
+   "metin": "<figure class=\"okuma\"><p>Bayram sabahı cami dolmuştu. Doktor, işçi, öğrenci ve esnaf aynı safta omuz omuza durdu. Namazdan sonra herkes bayramlaştı. Yalnız yaşayan Nuri Amca’yı komşuları kahvaltıya davet etti.</p></figure>"
+  }
+ ],
+ "hatalar": [
+  "Sameddir sözünü “birdir” diye açıklamak. Samed, hiçbir şeye muhtaç olmayan demektir.",
+  "Cuma ile bayram namazını karıştırmak. Cuma her hafta kılınır ve farzdır; bayram namazı yılda iki kez kılınır ve vaciptir.",
+  "Kıyam ile kıraati karıştırmak. Kıyam duruş, kıraat okumadır.",
+  "Sure ile cüzü karıştırmak. Surelerin uzunluğu farklıdır, cüzler ise yirmişer sayfadır."
+ ]
+}

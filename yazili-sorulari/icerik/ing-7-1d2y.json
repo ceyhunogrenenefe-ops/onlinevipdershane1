@@ -1,0 +1,298 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "E7.1.R1",
+   "Appearance and Personality: okuma",
+   [
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "E7.1.W1",
+   "Appearance and Personality: karşılaştırma yazma",
+   [
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "E7.2.R1",
+   "Sports: okuma",
+   [
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "E7.2.W1",
+   "Sports: sıklık zarflarıyla yazma",
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "E7.3.R1",
+   "Biographies: ad ve tarih bulma",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "E7.3.W1",
+   "Biographies: geçmiş olayı yazma",
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "E7.4.R1",
+   "Wild Animals: geçmişi ve bugünü okuma",
+   [
+    1,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "E7.4.R2",
+   "Wild Animals: hayvan adlarını bulma",
+   [
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  ],
+  [
+   "E7.4.W1",
+   "Wild Animals: yaban hayatını yazma",
+   [
+    1,
+    0,
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   "E7.5.R1",
+   "Television: alışkanlık ve tercih okuma",
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "E7.5.R2",
+   "Television: geçmiş olay okuma",
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   3,
+   5,
+   7,
+   9,
+   13
+  ],
+  [
+   1,
+   4,
+   6,
+   8,
+   11
+  ],
+  [
+   2,
+   3,
+   5,
+   8,
+   10,
+   14
+  ],
+  [
+   1,
+   6,
+   7,
+   9,
+   12,
+   14,
+   15
+  ],
+  [
+   1,
+   4,
+   5,
+   8,
+   10,
+   11,
+   13,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Look like</strong> görünüşü sorar, <strong>be like</strong> kişiliği sorar.</li><li><strong>Karşılaştırma:</strong> older than, more honest than.</li><li><strong>Geçmiş zaman:</strong> walked, saw. Soru: Did she walk? Olumsuz: She didn’t walk.</li><li><strong>Tarih: in</strong> 1998, <strong>in</strong> May, <strong>on</strong> 6 May 1998.</li><li><strong>Sıklık:</strong> always, usually, often, sometimes, rarely, never. Fiilden önce yazılır.</li><li><strong>Why</strong> sorusuna <strong>because</strong> ile cevap ver.</li></ul>",
+ "sorular": [
+  {
+   "no": 1,
+   "ad": "The school play",
+   "kod": "",
+   "puan": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "sik": [
+    "What does the grandmother in the play look like?",
+    "Why isn’t Emre the king?",
+    "Is the grandmother selfish or generous? How do you know?",
+    "Compare Pelin and Suna. Write one sentence."
+   ],
+   "cevap": [
+    "She is short and plump, and she wears a (flowered) headscarf. <small>(Her bilgi 1 puan.)</small>",
+    "Because he is often late (for practice). / Because he isn’t punctual. <small>(2 puan)</small>",
+    "Generous <small>(1 puan)</small>. She gives her bread to poor children. <small>(2 puan)</small>",
+    "Pelin is more easy-going than Suna. <small>(2 puan; than eksikse 1 puan.)</small>"
+   ],
+   "hata": "a şıkkına kişilik yazmak: “She is generous.” Look like görünüşü sorar.",
+   "metin": "Read the drama teacher’s blog. (Drama öğretmeninin blog yazısını okuyunuz.)<figure class=\"okuma\"><p>This month we are choosing actors for our school play. The king is the most important person in it. Emre looks like a king because he is taller than Volkan, but he is often late for practice. We need a punctual actor, so Volkan is our king. There is a grandmother in the play, too. She is short and plump, and she wears a flowered headscarf. She gives her bread to poor children. Pelin and Suna both want this role. Suna is a good actor, but Pelin is more easy-going, and she has got a soft voice. So Pelin is our grandmother!</p></figure>"
+  },
+  {
+   "no": 3,
+   "ad": "A silent match",
+   "kod": "",
+   "puan": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "sik": [
+    "How do the players find the ball?",
+    "Why does everybody wear an eye mask?",
+    "When can the spectators shout?",
+    "How many minutes is a match?"
+   ],
+   "cevap": [
+    "There are bells in the ball, and the players listen to it. <small>(3 puan)</small>",
+    "Because some players can see a little. The mask makes the game fair. <small>(Biri yeterlidir, 3 puan.)</small>",
+    "After a goal. <small>(2 puan)</small>",
+    "24 / twenty-four minutes (2 × 12). <small>(2 puan)</small>"
+   ],
+   "hata": "d şıkkına 12 yazmak. Maçta iki bölüm vardır, her biri 12 dakikadır.",
+   "metin": "Read the text about goalball. (Golbol hakkındaki metni okuyunuz.)<figure class=\"okuma\"><p>Goalball is an indoor sport for people who can’t see or can’t see well. There are three players in each team. Some players can see a little, so everybody wears a black eye mask. This makes the game fair. There are bells in the ball. The players listen to the ball and stop it with their bodies. A match has got two parts, and each part is twelve minutes. The spectators must be silent during the game, but they shout and clap after a goal. Türkiye’s women’s team won gold medals in Rio, in Tokyo and in Paris.</p></figure>"
+  },
+  {
+   "no": 5,
+   "ad": "Aziz Sancar",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    2,
+    2
+   ],
+   "sik": [
+    "When and where was Aziz Sancar born?",
+    "What did he do before he moved to the USA? Write two things.",
+    "Did he win the Nobel Prize alone? How do you know?",
+    "When did he give his medal to Anıtkabir?"
+   ],
+   "cevap": [
+    "On 8 September 1946, in Savur, Mardin. <small>(Tarih 1, yer 1 puan.)</small>",
+    "Örnek: He studied medicine. He worked as a doctor. / He played football. <small>(Her doğru bilgi 2 puan.)</small>",
+    "No <small>(1 puan)</small>. He won it with two other scientists. <small>(1 puan)</small>",
+    "On 19 May 2016. <small>(2 puan)</small>"
+   ],
+   "hata": "d şıkkına 2015 yazmak. 2015 ödülü kazandığı yıldır, madalyayı 2016’da verdi.",
+   "metin": "Read the biography. (Yaşam öyküsünü okuyunuz.)<figure class=\"okuma\"><p>Aziz Sancar was born in Savur, Mardin, on 8 September 1946. He grew up in a big family. He was a good student, and he loved football, too. He was the goalkeeper of his school team. He studied medicine at İstanbul University and graduated in 1969. He worked as a doctor near his hometown. Then he moved to the USA and became a scientist. In 2015, he won the Nobel Prize in Chemistry with two other scientists. He didn’t keep his medal at home. He gave it to Anıtkabir on 19 May 2016.</p></figure>"
+  },
+  {
+   "no": 9,
+   "ad": "Quiet caves",
+   "kod": "",
+   "puan": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "sik": [
+    "Where did monk seals have their babies in the past?",
+    "Why did some fishermen kill the seals?",
+    "Why are the caves dangerous for the babies?",
+    "What shouldn’t people do?"
+   ],
+   "cevap": [
+    "On open beaches. <small>(2 puan)</small>",
+    "Because the seals ate the fish in the nets. <small>(3 puan)</small>",
+    "Because big waves sometimes carry them away in bad weather. <small>(3 puan)</small>",
+    "They shouldn’t enter the caves. <small>(2 puan)</small>"
+   ],
+   "hata": "a şıkkına “in caves” yazmak. Soruda in the past var; mağaralar bugünkü yerleridir.",
+   "metin": "Read the text about monk seals. (Akdeniz fokları hakkındaki metni okuyunuz.)<figure class=\"okuma\"><p>Monk seals are large sea mammals. They live in the Mediterranean, and some of them live on the coasts of Türkiye. In the past, they rested on open beaches and had their babies there. Then people came and disturbed them. Some fishermen killed the seals because they ate the fish in the nets. So the seals moved to quiet caves by the sea. But life in the caves is not easy. In bad weather, big waves sometimes carry the babies away. People shouldn’t enter these caves because seals need a quiet home.</p></figure>"
+  },
+  {
+   "no": 13,
+   "ad": "The white hunter",
+   "kod": "",
+   "puan": [
+    8,
+    2
+   ],
+   "sik": [
+    "Write four sentences about polar bears. Use the card.",
+    "What should we do to help wild animals? Write one sentence. Use “should”."
+   ],
+   "cevap": [
+    "Örnek: Polar bears live in the Arctic. They are enormous, and they have got white fur. They hunt seals. They can swim for a long time. They are in danger because the ice is melting. <small>(Dört doğru cümle yeterlidir; her cümle 2 puan: bilgi 1, doğru cümle 1.)</small>",
+    "Örnek: We should protect their habitats. / We shouldn’t harm them. <small>(2 puan)</small>"
+   ],
+   "hata": "“We should to protect” yazmak. Should’dan sonra to gelmez: We should protect.",
+   "metin": "Look at the information card about polar bears. (Kutup ayısı bilgi kartını inceleyiniz.)",
+   "tablo": "<table><tr><th>Habitat</th><th>Appearance</th><th>Prey</th><th>Ability</th><th>Problem</th></tr><tr><td>the Arctic</td><td>enormous, white fur</td><td>seals</td><td>swim for a long time</td><td>the ice is melting</td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "“More tall” ya da “punctualer” yazmak. Kısa sıfat -er alır, uzun sıfattan önce more gelir.",
+  "“He doesn’t never eat” yazmak. Never olumsuzdur, yanına doesn’t gelmez.",
+  "“We eated, we singed” yazmak. Eat → ate, sing → sang düzensiz fiillerdir.",
+  "“It live in the mountains” yazmak. Tek hayvandan söz ederken fiil -s alır: It lives."
+ ]
+}

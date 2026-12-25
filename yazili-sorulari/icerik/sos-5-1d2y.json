@@ -1,0 +1,298 @@
+{
+ "yayin": "2026-12-25",
+ "kapsam": [
+  [
+   "SB.5.1.1",
+   "Gruplar ve roller",
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  [
+   "SB.5.1.2",
+   "Kültürel özelliklere saygı",
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "SB.5.1.3",
+   "Yardımlaşma ve dayanışma",
+   [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  [
+   "SB.5.2.1",
+   "İlimizin göreceli konumu",
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "SB.5.2.2",
+   "Doğal ve beşerî çevredeki değişim",
+   [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "SB.5.2.3",
+   "Afetlerin etkilerini azaltma",
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2
+   ]
+  ],
+  [
+   "SB.5.2.4",
+   "Komşu devletler",
+   [
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ]
+  ],
+  [
+   "SB.5.3.1",
+   "Ortak miras",
+   [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  ]
+ ],
+ "plan": [
+  [
+   5,
+   6,
+   9,
+   10,
+   12,
+   15
+  ],
+  [
+   3,
+   7,
+   9,
+   11,
+   12,
+   13,
+   16
+  ],
+  [
+   2,
+   4,
+   8,
+   10,
+   11,
+   13,
+   14,
+   15
+  ],
+  [
+   5,
+   6,
+   7,
+   9,
+   10,
+   13
+  ],
+  [
+   3,
+   6,
+   8,
+   9,
+   11,
+   12,
+   14
+  ],
+  [
+   4,
+   5,
+   7,
+   8,
+   9,
+   12,
+   14,
+   15
+  ],
+  [
+   1,
+   6,
+   7,
+   10,
+   11,
+   13,
+   14,
+   16
+  ]
+ ],
+ "hatirla": "<ul><li><strong>Rol</strong>, bir gruptaki görevimizdir. Her rolün hakları ve sorumlulukları vardır.</li><li><strong>Göreceli konum:</strong> bir yeri çevresindeki dağ, su, tarihî mekân ve komşu illere göre anlatmaktır.</li><li><strong>Doğa olayı</strong> can ve mal kaybına yol açarsa <strong>afete</strong> dönüşür. Güvenilir kaynak AFAD’dır.</li><li><strong>Kara komşularımız:</strong> Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan, İran, Irak, Suriye.</li><li><strong>Ortak miras:</strong> somut olan (Efes) ve somut olmayan (ebru) diye ikiye ayrılır.</li><li><strong>Neden, açıkla</strong> ve <strong>değerlendir</strong> sorularında gerekçeni “çünkü” ile yaz.</li></ul>",
+ "sorular": [
+  {
+   "no": 4,
+   "ad": "Yardım kampanyası",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "En çok kitap toplayan sınıf hangisidir? Toplam kaç kitap toplanmıştır?",
+    "Yalnızca eşya vererek mi yardım edilir? Tablodan bir kanıtla açıklayınız.",
+    "Yardımlaşmanın toplumsal birliğe bir katkısını yazınız."
+   ],
+   "cevap": [
+    "5/C <small>(1 puan)</small>. 40 + 20 + 60 = 120 kitap <small>(2 puan)</small>.",
+    "Hayır <small>(1 puan)</small>. Emek ve zaman vererek de yardım edilir: 5/B afiş yapmış, 5/C kolileri taşımıştır <small>(3 puan)</small>.",
+    "Örnek: İnsanlar birbirine güvenir, zor durumda yalnız olmadığını bilir; birlik ve beraberlik güçlenir. <small>(3 puan)</small>"
+   ],
+   "hata": "Yardımı yalnızca para ya da eşya sanmak. Emek, bilgi ve zaman paylaşmak da yardımdır.",
+   "metin": "Bir okulda düzenlenen kampanyanın sonuçları tabloda verilmiştir.",
+   "tablo": "<table><tr><th>Sınıf</th><th>Giysi</th><th>Kitap</th><th>Diğer</th></tr><tr><td>5/A</td><td>25</td><td>40</td><td>Koli hazırladı.</td></tr><tr><td>5/B</td><td>30</td><td>20</td><td>Afiş yaptı.</td></tr><tr><td>5/C</td><td>15</td><td>60</td><td>Kolileri taşıdı.</td></tr></table>"
+  },
+  {
+   "no": 5,
+   "ad": "Çınarlı ili",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Çınarlı’nın doğusunda ve batısında hangi iller vardır?",
+    "İl merkezine göre Sazlı Göl ve tarihî kale hangi ara yöndedir?",
+    "Yeryüzü şekli, su kaynağı, tarihî mekân ve komşu il bilgilerini kullanarak Çınarlı’nın konumunu anlatınız."
+   ],
+   "cevap": [
+    "Doğusunda Kayalı, batısında Ormanlı ili vardır <small>(her biri 1 puan)</small>.",
+    "Sazlı Göl güneybatıda, tarihî kale güneydoğudadır <small>(her biri 2 puan)</small>.",
+    "Örnek: Çınarlı, Mavi Deniz’in güneyindedir. Kuzeydoğusunda Kartal Dağı, güneybatısında Sazlı Göl, güneydoğusunda tarihî bir kale bulunur. Güney komşusu Bozdağ ilidir. <small>(Her bilgi türü 1 puan.)</small>"
+   ],
+   "hata": "Yönü kendine göre söylemek: “sağda, aşağıda”. Kuzey okuna bakıp yön adını kullan.",
+   "metin": "Hayalî Çınarlı ilinin krokisi verilmiştir.",
+   "sekil": "<img data-svg=\"sos-5-1d2y-s5.svg\" width=\"403\" height=\"181\" alt=\"Çınarlı ilinin krokisi: üst kenarda Mavi Deniz, solda Ormanlı ili, sağda Kayalı ili, altta Bozdağ ili; il merkezinin sağ üstünde Kartal Dağı, sol altında Sazlı Göl, sağ altında tarihî kale, sol üstünde Çınar Ovası; kuzey yukarıda\">"
+  },
+  {
+   "no": 8,
+   "ad": "Yeni baraj",
+   "kod": "",
+   "puan": [
+    2,
+    4,
+    4
+   ],
+   "sik": [
+    "Barajın yapılma nedenini yazınız.",
+    "Barajın arazi kullanımına ve yerleşime etkisini yazınız.",
+    "Bitki örtüsündeki kaybı azaltmak için ne yapılabilir? Bunun gelecek kuşaklara yararını yazınız."
+   ],
+   "cevap": [
+    "Kuraklık yüzünden az ürün alınması, sulama suyuna gereksinim duyulması <small>(2 puan)</small>.",
+    "Arazi kullanımı: Sulu tarım yapılmaya başlanmış, bir bölüm arazi göl olmuştur <small>(2 puan)</small>. Yerleşim: Bir köy başka yere taşınmıştır <small>(2 puan)</small>.",
+    "Örnek: Yeni alanlara fidan dikilir <small>(2 puan)</small>. Böylece gelecek kuşaklara temiz hava ve yeşil bir çevre kalır <small>(2 puan)</small>."
+   ],
+   "hata": "Neden ile sonucu karıştırmak. Kuraklık nedendir; sulama, göl ve taşınma sonuçtur.",
+   "metin": "<figure class=\"okuma\"><p>Bir ovada çiftçiler kuraklık yüzünden az ürün alıyordu. Akarsu üzerine bir baraj yapıldı. Artık tarlalar yazın da sulanıyor ve daha çok ürün alınıyor. Baraj gölünün altında kalan bir köy ise başka yere taşındı. Bazı ağaçlık alanlar da göl suları altında kaldı.</p></figure>"
+  },
+  {
+   "no": 10,
+   "ad": "Afet farkındalık etkinliği",
+   "kod": "",
+   "puan": [
+    3,
+    4,
+    3
+   ],
+   "sik": [
+    "Etkinliğin amacını bir cümleyle yazınız.",
+    "Yapılabilecek iki çalışma yazınız.",
+    "Bu etkinlik depremin etkilerini azaltmaya nasıl katkı sağlar?"
+   ],
+   "cevap": [
+    "Örnek: Öğrencilere deprem öncesinde, sırasında ve sonrasında ne yapacaklarını öğretmek. <small>(3 puan)</small>",
+    "Örnek: Okulda tahliye tatbikatı yapmak, afet çantası sergisi açmak, afiş hazırlamak. <small>(Her çalışma 2 puan.)</small>",
+    "Örnek: Doğru davranışı bilen öğrenci paniğe kapılmaz, güvenli biçimde çıkar; yaralanmalar azalır. <small>(3 puan)</small>"
+   ],
+   "hata": "“Deprem olmasını önler” yazmak. Depremi önleyemeyiz, yalnızca zararını azaltabiliriz.",
+   "metin": "5/D sınıfı deprem için bir farkındalık etkinliği planlıyor. Planın bazı bölümleri boştur.",
+   "tablo": "<table><tr><th>Planın bölümü</th><th>Açıklama</th></tr><tr><td>Konu</td><td>Depreme hazırlık</td></tr><tr><td>Amaç</td><td></td></tr><tr><td>Yapılacak iki çalışma</td><td></td></tr><tr><td>Kime yönelik?</td><td>Okuldaki bütün öğrenciler</td></tr></table>"
+  },
+  {
+   "no": 13,
+   "ad": "Hangi komşu?",
+   "kod": "",
+   "puan": [
+    6,
+    2,
+    2
+   ],
+   "sik": [
+    "Her öğrencinin gezdiği ülkeyi yazınız.",
+    "Bir devletin bağımsızlık sembollerinden iki örnek veriniz.",
+    "Komşu ülkenin bayrağına neden saygı göstermeliyiz?"
+   ],
+   "cevap": [
+    "Ali: Yunanistan, Beril: İran, Cenk: Suriye <small>(her biri 2 puan)</small>.",
+    "Bayrak, millî marş, başkent, para birimi. İkisi yeterlidir <small>(her biri 1 puan)</small>.",
+    "Örnek: Bayrak o devletin bağımsızlığını simgeler. Kendi bayrağımıza beklediğimiz saygıyı biz de gösteririz. <small>(2 puan)</small>"
+   ],
+   "hata": "Başkent ile en büyük kenti karıştırmak. Örneğin ülkemizin başkenti İstanbul değil Ankara’dır.",
+   "metin": "Üç öğrenci gezdikleri komşu ülkeyi anlatıyor.",
+   "tablo": "<table><tr><td><strong>Ali</strong></td><td>Başkenti Atina’ydı. Ülkemizin batısındaydı.</td></tr><tr><td><strong>Beril</strong></td><td>Başkenti Tahran’dı. Ülkemizin doğusundaydı.</td></tr><tr><td><strong>Cenk</strong></td><td>Başkenti Şam’dı. En uzun kara sınırımız bu ülkeyle.</td></tr></table>"
+  }
+ ],
+ "hatalar": [
+  "Grup ile rolü karıştırmak. Grup birlikte olduğun insanlar, rol o gruptaki görevindir.",
+  "Yağmuru afet saymak. Doğa olayı can ve mal kaybına yol açarsa afete dönüşür.",
+  "Deprem sırasında merdivene ya da asansöre koşmak. Sarsıntı bitene kadar “çök, kapan, tutun” konumunda kal.",
+  "Türk kahvesini somut miras saymak. Listeye giren fincandaki kahve değil, pişirme ve ikram geleneğidir."
+ ]
+}
