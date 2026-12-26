@@ -304,6 +304,11 @@ const V = (s) => `<!--video-->${s}<!--/video-->`;
 const V_STIL = V('<style>.vc{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;margin:0 0 10px;background:#1F478F;color:#fff;font-weight:700;text-decoration:none}figure .vc{margin:0}article .vc{border-radius:8px}.vc:hover{background:#173870}.vc[hidden]{display:none}.vk{display:block;width:100%;aspect-ratio:16/9;border:0;margin-bottom:10px}.vl{margin:12px 0 0!important}.vl a{color:#1F478F;font-weight:700;display:inline-block;padding:4px 5px}</style>');
 const V_KOD = V('<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.vc");if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();document.querySelectorAll("iframe.vk").forEach(function(f){f.previousElementSibling.hidden=false;f.remove()});var f=document.createElement("iframe");f.className="vk";f.title=a.textContent;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.src=a.dataset.v;a.after(f);a.hidden=true;f.focus()})</script>');
 
+/** Videodaki sorular zaman sırasıyla: [soru no, başlangıç, bitiş] (saniye) */
+const bolumler = (video) => Object.entries(video.sureler).map(([n, t]) => [Number(n), t]).sort((a, b) => a[1] - b[1]).map(([n, t], i, d) => [n, t, d[i + 1] ? d[i + 1][1] : video.uzunluk]);
+// Ders sayfası: soru numarası ya da Google'dan gelen ?t=saniye, videoyu o sorudan açar
+const ATLA_KOD = '<script>(function(){var v=document.querySelector("a.yd-video");if(!v)return;var k=v.dataset.v;function git(t){v.dataset.v=k.replace("?","?start="+t+"&");v.click();v.parentNode.scrollIntoView({block:"start",behavior:"instant"})}document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".yd-sn a");if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();git(+a.dataset.t)});var m=/[?&]t=(\\d+)/.exec(location.search);if(m)addEventListener("load",function(){git(+m[1])})})()</script>';
+
 /** Cevap sayfasındaki eski video düğmelerini siler, video varsa yenilerini koyar. */
 function videolu(html, video) {
   let h = html.replace(/<!--video-->[\s\S]*?<!--\/video-->/g, '');
@@ -436,6 +441,7 @@ const DERS_STIL = `<style>
 math{font-family:"Noto Sans Math","Cambria Math","STIX Two Math",math;font-size:1.02em;math-style:normal}math .k{font-weight:700}
 .vc{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;margin:12px 0 0;background:#1F478F;color:#fff!important;font-weight:700;text-decoration:none!important;border-radius:8px}.vc:hover{background:#173870}.vc[hidden]{display:none}.vk{display:block;width:100%;aspect-ratio:16/9;border:0;margin:12px 0 0;border-radius:8px}
 .yd-video{position:relative;display:block;border-radius:12px;overflow:hidden;padding:0;margin:0 0 12px;background:#0a1a4e}.yd-video img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.yd-video span{position:absolute;left:14px;bottom:14px;background:#d91f26;color:#fff;border-radius:8px;padding:10px 16px}
+.yd-sn{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 12px}.yd-sn a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:4px 10px;border:1.5px solid #c9d5f3;border-radius:10px;font-weight:700;text-decoration:none!important}.yd-sn a:hover{background:#eef3ff}
 .ys-hero .yd-ust{max-width:820px}
 @media(max-width:520px){.yd-soru{padding:16px 14px}.yd th,.yd td{padding:7px 6px;font-size:14px}.yansekil{float:none;margin:0 0 10px;text-align:center}}
 @media(max-width:360px){.yd-sik>li{min-width:0;overflow-x:auto}}
@@ -516,7 +522,7 @@ function dersSayfasi(d, s) {
     url, title, desc,
     image: `assets/yazili-sorulari/${d.id}/paylasim.jpg`,
     bas: (html.includes('<math') ? mathFont(html) : '') + DERS_STIL,
-    son: s.video ? `${V_KOD.replace(/<!--\/?video-->/g, '')}\n` : '',
+    son: s.video ? `${V_KOD.replace(/<!--\/?video-->/g, '')}\n${video ? `${ATLA_KOD}\n` : ''}` : '',
     ld: [
       yol(['Ana Sayfa', '/'], ['Yazılı Soruları', '/yazili-sorulari'], [`${d.yil} ${adi(d)}`, adres(d)], [SD, url]),
       { '@type': 'LearningResource', '@id': `${SITE}${url}#set`, name: `${SD} ${adi(d)} Soruları ve Cevapları`, url: SITE + url, inLanguage: 'tr-TR', isAccessibleForFree: true, datePublished: c.yayin,
@@ -524,7 +530,8 @@ function dersSayfasi(d, s) {
         publisher: { '@type': 'EducationalOrganization', '@id': `${SITE}/#kurum`, name: 'Online VIP Dershane', url: `${SITE}/` },
         associatedMedia: [[`${kok}/${s.dosya}.pdf`, 'Sorular'], [cevapPdf(s.cevap), 'Cevap anahtarı'], ...(s.ozet ? [[`${kok}/${s.ozet.dosya}.pdf`, 'Konu özeti']] : [])].map(([p, ad]) => ({ '@type': 'MediaObject', name: `${SD} ${adi(d)} ${ad}`, contentUrl: `${SITE}/${p}`, encodingFormat: 'application/pdf' })) },
       { '@type': 'FAQPage', mainEntity: sss.map(([a, b]) => ({ '@type': 'Question', name: a, acceptedAnswer: { '@type': 'Answer', text: duz(b) } })) },
-      ...(video ? [{ '@type': 'VideoObject', name: `${SD} ${adi(d)} Soruları ve Çözümleri`, description: `${SD} ${adi(d).toLowerCase()} setindeki ${Object.keys(video.sureler).length} açık uçlu sorunun adım adım çözümü.`, thumbnailUrl: `https://i.ytimg.com/vi/${video.youtube}/hqdefault.jpg`, uploadDate: video.yayin, duration: saat(video.uzunluk), embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtube}`, inLanguage: 'tr-TR' }] : []),
+      ...(video ? [{ '@type': 'VideoObject', name: `${SD} ${adi(d)} Soruları ve Çözümleri`, description: `${SD} ${adi(d).toLowerCase()} setindeki ${Object.keys(video.sureler).length} açık uçlu sorunun adım adım çözümü.`, thumbnailUrl: `https://i.ytimg.com/vi/${video.youtube}/hqdefault.jpg`, uploadDate: video.yayin, duration: saat(video.uzunluk), embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtube}`, inLanguage: 'tr-TR',
+        hasPart: bolumler(video).map(([no, bas, son]) => ({ '@type': 'Clip', name: `${no}. sorunun çözümü`, startOffset: bas, endOffset: son, url: `${SITE}${url}?t=${bas}` })) }] : []),
     ],
     body: `<header class="ys-hero"><div class="yd-ust ys-in">
 <p class="ys-yol"><a href="/">Ana Sayfa</a> › <a href="/yazili-sorulari">Yazılı Soruları</a> › <a href="${adres(d)}">${d.yil} ${adi(d)}</a> › ${esc(sd)}</p>
@@ -562,6 +569,8 @@ ${video ? `<section class="yd-sec" id="video"><div class="yd">
 <h2>Video çözümler</h2>
 <p>Setteki ${Object.keys(video.sureler).length} sorunun çözümünü ${video.yapaySes ? '' : 'öğretmenimizle '}adım adım izle.</p>
 <a class="vc yd-video" href="https://youtu.be/${video.youtube}" target="_blank" rel="noopener" data-v="https://www.youtube-nocookie.com/embed/${video.youtube}?autoplay=1&rel=0&playsinline=1"><img src="https://i.ytimg.com/vi/${video.youtube}/hqdefault.jpg" width="480" height="360" loading="lazy" alt=""><span>▶ ${esc(sd)} video çözümlerini aç</span></a>
+<p>İstediğin soruya git:</p>
+<ul class="yd-sn">${bolumler(video).sort((x, y) => x[0] - y[0]).map(([no, bas]) => `<li><a href="?t=${bas}#video" data-t="${bas}" aria-label="${no}. sorunun video çözümü">${no}</a></li>`).join('')}</ul>
 </div></section>
 ` : ''}<section class="yd-sec" id="hatalar"><div class="yd">
 <h2>En çok puan kaybettiren hatalar</h2>

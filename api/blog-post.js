@@ -97,6 +97,7 @@ function postPage(html, post, url, image, desc) {
     publisher: { '@type': 'EducationalOrganization', '@id': `${SITE}/#kurum`, name: 'Online VIP Dershane', logo: `${SITE}/assets/img/ovd-logo.png` },
   };
   if (post.date) ld.datePublished = post.date;
+  if (post.modified || post.date) ld.dateModified = post.modified || post.date;
   return out.replace('</head>', () => `<style>.post-crumb{font-size:14px;margin-bottom:14px;color:#5b6170}.post-crumb a,.other-posts a{color:#1a3fad;text-decoration:underline}.other-posts{margin:28px 0;font-size:16px;line-height:1.6}.other-posts h2{font-size:20px;margin-bottom:8px}.other-posts ul{padding-left:20px;margin-bottom:12px}.other-posts li{margin-bottom:6px}h1.article-title{font-size:clamp(24px,4vw,34px)}</style>\n<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n</head>`);
 }
 
@@ -106,8 +107,9 @@ function findPost(html, id) {
   const title = stripTags((block.match(/<h2 class="article-title"[^>]*>([\s\S]*?)<\/h2>/) || [])[1]);
   const excerpt = stripTags((block.match(/<p class="article-excerpt">([\s\S]*?)<\/p>/) || [])[1]);
   const date = (block.match(/itemprop="datePublished" content="([^"]+)"/) || [])[1] || '';
+  const modified = (block.match(/itemprop="dateModified" content="([^"]+)"/) || [])[1] || '';
   if (!title) return null;
-  return { id, block, title, excerpt, date };
+  return { id, block, title, excerpt, date, modified };
 }
 
 function setMeta(html, attr, key, value) {
@@ -124,10 +126,10 @@ const ARAMA = {
   'yazililara-nasil-calisilir': ['Yazılılara Nasıl Çalışılır? Senaryo Soruları ve OBP', 'Senaryo temelli ve açık uçlu yazılılara nasıl çalışılır? Ortak yazılıların yapısı ve notların OBP üzerinden üniversite puanına etkisi.'],
   '10-11-maarif-tyt': ['10. Sınıftan 11. Sınıfa Geçerken Maarif Model ve TYT', '11. sınıfa geçmeden önce TYT durumunu değerlendir: net, konu hakimiyeti ve hata tipi üzerinden adım adım kontrol.'],
   '9-sinifa-baslarken': ['9. Sınıfa Başlarken Neler Yapmalısın? Hazırlık Rehberi', 'Ortaokuldan liseye geçişte çalışma düzeni, ders sistemi ve TYT altyapısı için adım adım 9. sınıf yol haritası.'],
-  'lgs-hazirlik': ['LGS’de Yüksek Net İçin 5 Altın Kural', 'LGS’de neti artırmanın 5 temel yolu: haftalık tekrar sistemi, deneme analizi ve soru çözüm teknikleri.'],
-  'online-egitim': ['Online Eğitim ile Klasik Dershane Arasındaki 7 Fark', 'Evden ders olur mu? En fazla 10 kişilik gruplar, birebir koçluk ve ders tekrarı açısından online dershane ile klasik dershanenin farkları.'],
-  maarif: ['Maarif Modeli Nedir? LGS’ye Nasıl Hazırlanmalı?', 'Maarif Modeli LGS’yi nasıl etkiliyor? Müfredat değişiklikleri, yeni soru biçimi ve buna göre LGS hazırlık stratejisi.'],
-  'yks-son-ay': ['YKS’ye 1 Ay Kala Ne Yapmalı? Gün Gün Plan', 'YKS’ye 30 gün kala hafta hafta çalışma planı, kaçınılması gereken hatalar ve sınava zihinsel hazırlık.'],
+  'lgs-hazirlik': ['LGS’de Yüksek Net İçin 5 Kural (LGS 2027)', 'LGS 2027’ye kalan ayları iyi kullanmanın 5 yolu: aralıklı tekrar, deneme analizi, katsayıya göre süre, okuma ve haftalık takip.'],
+  'online-egitim': ['Online Eğitim ile Klasik Dershane Arasındaki 7 Fark', 'Evden ders olur mu? Sınıf mevcudu, ders kaydı, koçluk ve masraf açısından online dershane ile klasik dershanenin farkları.'],
+  maarif: ['Maarif Modeli Nedir? LGS ve YKS’yi Ne Zaman Etkiler?', '2026–2027’de 8 ve 12. sınıflar Maarif Modeli’nde değil. MEB yeni soru modelini 2028’de başlatıyor. Hangi sınıf neye göre çalışmalı?'],
+  'yks-son-ay': ['YKS’ye 1 Ay Kala Ne Yapmalı? 2027 İçin Gün Gün Plan', 'YKS 2027 için son bir ay planı: 20 Mayıs’tan 18 Haziran’a hafta hafta çalışma, deneme sayısı ve sınavdan önceki üç gün.'],
 };
 
 module.exports = async function handler(req, res) {
@@ -174,6 +176,7 @@ module.exports = async function handler(req, res) {
   out = setMeta(out, 'name', 'twitter:card', 'summary_large_image');
   out = setMeta(out, 'name', 'twitter:image', image);
   if (post.date) out = setMeta(out, 'property', 'article:published_time', post.date);
+  if (post.modified) out = setMeta(out, 'property', 'article:modified_time', post.modified);
   out = out.replace('</head>', `<script>window.__BLOG_POST_ID=${JSON.stringify(id)};</script>\n</head>`);
 
   return send(res, out);
