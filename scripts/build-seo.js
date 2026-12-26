@@ -7,7 +7,8 @@ const path = require('path');
 const vm = require('vm');
 const { execSync } = require('child_process');
 
-require('./ders-programi.js');
+require('./ders-programi.js').yaz();
+const SINIF_SAYFALARI = require('./build-sinif-sayfalari.js').ADLAR;
 
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://onlinevipdershane.com';
@@ -116,7 +117,7 @@ const lastmod = (file) => {
   } catch (_) { return ''; }
 };
 const pages = [['/', 'index.html']];
-for (const f of ['hakkimizda', 'sss', 'kadromuz', 'ozel-ders', 'online-matematik-ozel-ders', '9-sinif-online-ders', 'premium-paketler', 'basarilarimiz', 'videolar', 'iletisim', 'kayit', 'ucretsiz-ogrenci-analizi', 'kitap-atolyesi', 'kariyer', 'gizlilik', 'cerez', 'satis', 'iade', 'kullanici']) pages.push([`/${f}.html`, `${f}.html`]);
+for (const f of ['hakkimizda', 'sss', 'kadromuz', 'ozel-ders', 'online-matematik-ozel-ders', '9-sinif-online-ders', ...SINIF_SAYFALARI, 'premium-paketler', 'basarilarimiz', 'videolar', 'iletisim', 'kayit', 'ucretsiz-ogrenci-analizi', 'kitap-atolyesi', 'kariyer', 'gizlilik', 'cerez', 'satis', 'iade', 'kullanici']) pages.push([`/${f}.html`, `${f}.html`]);
 // Yaz kampı sayfaları sezon dışında kapalı (vercel.json /programlar'a yönlendirir); yazın bu süzgeci ve yönlendirmeleri kaldırın.
 const YAZ_KAMPI = /^(kamplar|kamp-.+)\.html$/;
 for (const f of fs.readdirSync(path.join(ROOT, 'programlar')).sort()) if (f.endsWith('.html') && !YAZ_KAMPI.test(f)) pages.push([`/programlar/${f}`, `programlar/${f}`]);

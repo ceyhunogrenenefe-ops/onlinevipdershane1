@@ -1,7 +1,7 @@
 /**
  * Program sayfalarındaki örnek haftalık ders programları.
  * Kaynak: ders ve koçluk sistemi, Aralık 2026'da işlenen dersler. Saat değişince aşağıyı düzeltip
- * `npm run seo:build` çalıştırın; tablolar <!--ders-programi--> işaretlerinin arasına yeniden yazılır.
+ * `npm run seo:build` ve `npm run sinif:build` çalıştırın; tablolar <!--ders-programi--> işaretlerinin arasına yeniden yazılır.
  */
 const fs = require('fs');
 const path = require('path');
@@ -73,11 +73,17 @@ function html(keys) {
 ${body}`;
 }
 
-for (const [file, keys] of Object.entries(PAGES)) {
-  const f = path.join(__dirname, '..', file);
-  const s = fs.readFileSync(f, 'utf8');
-  const re = /<!--ders-programi-->[\s\S]*?<!--\/ders-programi-->/;
-  if (!re.test(s)) throw new Error(`${file}: ders-programi işareti yok`);
-  const t = s.replace(re, () => `<!--ders-programi-->${html(keys)}<!--/ders-programi-->`);
-  if (t !== s) fs.writeFileSync(f, t);
+function yaz() {
+  for (const [file, keys] of Object.entries(PAGES)) {
+    const f = path.join(__dirname, '..', file);
+    const s = fs.readFileSync(f, 'utf8');
+    const re = /<!--ders-programi-->[\s\S]*?<!--\/ders-programi-->/;
+    if (!re.test(s)) throw new Error(`${file}: ders-programi işareti yok`);
+    const t = s.replace(re, () => `<!--ders-programi-->${html(keys)}<!--/ders-programi-->`);
+    if (t !== s) fs.writeFileSync(f, t);
+  }
 }
+
+module.exports = { P, html, yaz };
+
+if (require.main === module) yaz();
