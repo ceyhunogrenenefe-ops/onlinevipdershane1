@@ -1,6 +1,6 @@
 /**
  * Özel ders hero — tanıtım videolu öğretmen şeridi
- * Hover / dokununca ilk video oynar (liste kartlarıyla aynı mantık).
+ * Video yalnız fare kartın üstünde durunca ya da dokununca yüklenip oynar (liste kartlarıyla aynı mantık).
  * Sayıya göre kolon: 1–2 → o kadar, 3 → 3, 4 → 4, 5–6 → 3×2
  */
 (function (global) {
@@ -227,9 +227,6 @@
     root.querySelectorAll('.teacher-photo-box.has-video').forEach(function (box) {
       if (box.dataset.heroVideoBound === '1') return;
       box.dataset.heroVideoBound = '1';
-      var layer = box.querySelector('.teacher-video-layer');
-      var url = box.getAttribute('data-video') || '';
-      if (global.OVD_TEACHER_VIDEO) global.OVD_TEACHER_VIDEO.preloadHoverMedia(layer, url);
       var unmuteBtn = box.querySelector('.teacher-unmute-btn');
       if (unmuteBtn) {
         unmuteBtn.addEventListener('click', function (e) {
@@ -242,7 +239,11 @@
         window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
       if (hoverCapable) {
         box.addEventListener('mouseenter', function () {
-          start(box, { muted: true });
+          // Fare yalnız geçip gidiyorsa video yüklenmesin
+          clearTimeout(box._videoInjectTimer);
+          box._videoInjectTimer = setTimeout(function () {
+            start(box, { muted: true });
+          }, 180);
         });
         box.addEventListener('mouseleave', function () {
           stop(box);

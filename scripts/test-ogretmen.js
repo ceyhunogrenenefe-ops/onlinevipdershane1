@@ -6,6 +6,13 @@ const T = { slug: 'ornek-kisi', name: 'örnek kişi', title: 'Matematik Öğretm
 let up = { ok: true, status: 200, json: async () => ({ teachers: [T, { ...T, slug: 'kisa', short_bio: 'Kısa.' }, { ...T, slug: 'tek-brans', name: 'Tek Branş', branch: 'Coğrafya' }], managed_slugs: ['ornek-kisi', 'kisa'] }) };
 global.fetch = async () => up;
 const get = (query) => new Promise((r) => { const res = { h: {}, setHeader(k, v) { this.h[k] = v; }, end(b) { r({ s: this.statusCode, b: b || '', h: this.h }); } }; handler({ query }, res); });
+// Özel Ders sayfası açılırken video yüklenmemeli; yalnız dokununca ya da fare kartın üstünde durunca yüklenir.
+const oku = (f) => require('fs').readFileSync(require('path').join(__dirname, '..', f), 'utf8');
+for (const f of ['assets/premium-teachers-ui.js', 'assets/ozel-ders-hero-teachers.js', 'assets/teacher-video.js']) {
+  assert.ok(!/preloadHoverMedia/.test(oku(f)), `${f}: video sayfa açılışında yüklenmemeli`);
+}
+const izleyici = oku('assets/premium-teachers-ui.js').match(/grid\._videoIO = new IntersectionObserver\(([\s\S]*?)\n        \);/);
+assert.ok(izleyici && !/startHoverVideo/.test(izleyici[1]), 'kaydırınca video kendiliğinden başlamamalı');
 (async () => {
   const a = await get({ slug: 'ornek-kisi' });
   assert.strictEqual(a.s, 200);
