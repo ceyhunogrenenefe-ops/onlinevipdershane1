@@ -19,6 +19,7 @@ GENEL = 'index'
 KART = {
     'index': ('Canlı online dershane', 'Evden canlı ders, küçük gruplarda gerçek takip', '2. sınıftan YKS’ye, en fazla 10 kişilik sınıflar', 'ana', 62),
     'hakkimizda': ('Hakkımızda', 'Online VIP Dershane nedir?', 'Canlı sınıflar ve haftalık birebir koçluk', 'ana', 62),
+    'sss': ('Sık sorulanlar', 'Sık sorulan sorular', 'Ücret, deneme dersi, iade, koçluk ve özel ders', 'ortaokul', 55),
     'basarilarimiz': ('Başarılarımız', 'Öğrencilerimiz konuşuyor', 'Öğrenci yorumları ve başarı videoları', 'ana', 62),
     'blog': ('Blog', 'Eğitimde başarının sırları', 'LGS, YKS ve okul için rehber yazılar', 'lgs', 45),
     'iletisim': ('İletişim', 'Size nasıl yardımcı olabiliriz?', 'Programlar ve ücretsiz deneme için bize yazın', 'ana', 62),
