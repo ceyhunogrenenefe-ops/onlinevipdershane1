@@ -88,25 +88,11 @@ setLd('kadromuz.html', [
   crumbs([['Ana Sayfa', '/'], ['Kadromuz', '/kadromuz.html']]),
 ]);
 
-const COURSES = {
-  'programlar/lgs.html': 'LGS Hazırlık Programı',
-  'programlar/yks.html': 'YKS TYT–AYT Hazırlık Programı',
-  'programlar/yks-matematik-geometri.html': 'YKS Matematik ve Geometri Grup Dersleri',
-  'programlar/brans-dersleri.html': 'Branş Dersleri',
-  'programlar/ortaokul.html': '5, 6 ve 7. Sınıf Programı',
-  'programlar/lise.html': '9, 10 ve 11. Sınıf Programı',
-  'programlar/ilkokul.html': '3 ve 4. Sınıf Programı',
-  'programlar/sinif-2.html': '2. Sınıf Canlı Dönem Programı',
-  'programlar/yazili.html': 'Yazılıya Hazırlık Kampı',
-  'programlar/ara-tatil-kamplari.html': 'Ara Tatil Kampları',
-  'programlar/paragraf-kampi.html': 'Paragraf Kampı',
-  'programlar/start.html': 'VIP Start Eğitim Paketi',
-  'programlar/kocluk.html': 'Yıllık Eğitim Koçluğu',
-};
-for (const [file, name] of Object.entries(COURSES)) {
+const { PROGRAM, kurs } = require('./program-veri.js');
+for (const [file, { ad: name }] of Object.entries(PROGRAM)) {
   setLd(file, [
     ORG,
-    { '@type': 'Course', name, description: pick(read(file), /<meta name="description" content="([^"]*)"/), url: `${SITE}/${file}`, inLanguage: 'tr-TR', provider: ref },
+    kurs(file, pick(read(file), /<meta name="description" content="([^"]*)"/)),
     crumbs([['Ana Sayfa', '/'], ['Programlar', '/programlar/index.html'], [name, `/${file}`]]),
   ]);
 }
@@ -134,8 +120,8 @@ const blog = read('blog.html');
 const rows = pages.map(([u, f]) => [u, lastmod(f)]);
 rows.push(['/blog', lastmod('blog.html')]);
 for (const m of blog.matchAll(/<article class="article-card" id="([^"]+)"[\s\S]*?<\/article>/g)) {
-  rows.push([`/blog/${m[1]}`, pick(m[0], /itemprop="datePublished" content="([^"]+)"/)]);
+  rows.push([`/blog/${m[1]}`, pick(m[0], /itemprop="dateModified" content="([^"]+)"/) || pick(m[0], /itemprop="datePublished" content="([^"]+)"/)]);
 }
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows
   .map(([u, d]) => `<url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
-console.log(`seo: ${kadro.team.length} öğretmen, ${Object.keys(COURSES).length} program, ${rows.length} adres`);
+console.log(`seo: ${kadro.team.length} öğretmen, ${Object.keys(PROGRAM).length} program, ${rows.length} adres`);
