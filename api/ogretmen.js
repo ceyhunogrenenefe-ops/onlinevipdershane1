@@ -55,9 +55,8 @@ function callApi(query) {
 
 const BRANCH_FIX = {
   'Matematik Öğretmeni': 'Matematik',
-  'Tükçe Ve Türk Dili Ve Edebiyatı': 'Türkçe / Edebiyat',
+  'Tükçe ve Türk Dili ve Edebiyatı': 'Türkçe / Edebiyat',
   'Türkçe Edebiyat': 'Türkçe / Edebiyat',
-  'Tarih Ve Sosyal Bilgiler': 'Tarih ve Sosyal Bilgiler',
   'Sınıf Öğretmeni': 'Sınıf',
   Diğer: '',
 };
@@ -184,11 +183,11 @@ module.exports = async function handler(req, res) {
   const [list, tek] = await Promise.all([callApi({}), slug && !q.sitemap ? callApi({ slug }) : null]);
   const panel = ((list.body && list.body.teachers) || []).map(fromPanel);
   const ok = panel.length > 0;
-  // Kadromuz sayfasında görünen herkesin profili açılır; tanıtım metninde dolu olan kullanılır.
+  // Kadromuz sayfasında görünen herkesin profili açılır; paneldeki tanıtım yeterliyse o, değilse kadro metni kullanılır.
   const team = staticTeam();
   for (const p of panel) {
     const k = team.find((x) => x.slug === p.slug);
-    if (k && clean(k.bio).length > p.bio.length) p.bio = clean(k.bio);
+    if (k && p.bio.length < MIN_BIO && clean(k.bio).length > p.bio.length) p.bio = clean(k.bio);
   }
   const extra = team.filter((k) => !panel.some((p) => p.slug === k.slug)).map(fromKadro);
   const all = panel.concat(extra);

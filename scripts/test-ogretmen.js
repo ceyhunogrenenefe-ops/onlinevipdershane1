@@ -57,6 +57,12 @@ assert.ok(izleyici && !/startHoverVideo/.test(izleyici[1]), 'kaydırınca video 
   for (const x of ['İlk paragraf', 'İkinci paragraf', 'Önce seviyeyi belirlerim.', 'Öğretim yaklaşımı', '2009', 'Matematik Bölümü', '10 yıl ve üzeri']) assert.ok(ssr.includes(x), `profil metninde olmalı: ${x}`);
   assert.ok(u.includes('content="Kısa tanıtım'), 'arama açıklaması kısa tanıtımdan gelmeli');
   for (const m of [ssr, JSON.stringify((await ham({ slug: 'ornek-kisi' })).teacher)]) assert.ok(!/Başvuru ekleri|instagram|0532|c\.com|@hocam|\*\*|# Yakla|<script/.test(m), 'ek, bağlantı ve iletişim bilgisi görünmemeli');
+  // Paneldeki tanıtım yeterliyse kadro.js'teki eski ve daha uzun metin onun yerine geçmemeli; panel kısaysa kadro metni kullanılmalı.
+  for (const [short_bio, bekle, olmasin] of [['Panelde onaylanan yeni tanıtım metni burada durur. '.repeat(2), 'Panelde onaylanan', 'Süleyman Demirel'], ['Kısa.', 'Süleyman Demirel', 'Panelde onaylanan']]) {
+    up = { ok: true, status: 200, json: async () => ({ teachers: [{ ...T, slug: 'ali-aktas', title: 'tarih VE sosyal bilgiler öğretmeni', short_bio }] }) };
+    const p = (await get({ slug: 'ali-aktas' })).b;
+    assert.ok(p.includes(bekle) && !p.includes(olmasin) && p.includes('Tarih ve Sosyal Bilgiler Öğretmeni'), bekle);
+  }
   // Başlıkta "Sınıf Öğretmeni Öğretmeni" ya da "Eğitim Koçluğu Öğretmeni" yazmamalı.
   for (const [branch, title, bekle] of [['Sınıf Öğretmeni', 'Sınıf Öğretmeni', 'Örnek Kişi — Sınıf Öğretmeni |'], ['Eğitim Koçluğu', 'Eğitim Koçu', 'Örnek Kişi — Eğitim Koçu |']]) {
     up = { ok: true, status: 200, json: async () => ({ teachers: [{ ...T, branch, title }] }) };
