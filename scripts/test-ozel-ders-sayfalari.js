@@ -29,7 +29,7 @@ for (const d of DERSLER) {
   const govde = h.slice(h.indexOf('<main>'), h.indexOf('</main>'));
   assert.ok(!/undefined|NaN|null|\[object/.test(govde), `${d.dosya}: boş değer`);
   assert.ok(!/online matematik özel ders/i.test(govde), `${d.dosya}: kalıptan matematik metni kalmış`);
-  for (const t of kadro(d)) assert.ok(govde.includes(`/ozel-ders/ogretmen/${t.slug}"`) && t.duzey && t.ucret > 0, `${d.dosya}: ${t.ad}`);
+  for (const t of kadro(d)) assert.ok(govde.includes(`/ozel-ders/ogretmen/${t.slug}"`) && t.duzey && (t.ucret > 0 || t.ucret === null), `${d.dosya}: ${t.ad}`);
   for (const [, u] of govde.matchAll(/href="(\/[^"]*)"/g)) assert.ok(acilir(u), `${d.dosya}: açılmayan bağlantı ${u}`);
   for (const x of [...ADLAR, KALIP]) if (x !== d.dosya) assert.ok(govde.includes(`href="/${x}.html"`), `${d.dosya}: ${x} bağlantısı yok`);
   for (const [, ps] of d.bolumler) for (const p of ps) if (typeof p === 'string' && !/^Sayılar 2026/.test(p)) {

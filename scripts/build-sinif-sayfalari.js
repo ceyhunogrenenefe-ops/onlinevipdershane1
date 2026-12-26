@@ -166,7 +166,7 @@ const SINIFLAR = [
     ],
     secenek: [LISE, KAMP, BRANS, OZEL, deneme('11-sinif', '11. Sınıf Deneme Kulübü')],
     sss: [
-      ['Eşit ağırlık öğrencisi katılabilir mi?', 'Örnek program fen ağırlıklıdır. Eşit ağırlık ve sözel öğrenciler için o dönem açık olan grubu ve ders seçeneklerini WhatsApp’tan sorun.'],
+      ['Eşit ağırlık öğrencisi katılabilir mi?', 'Grubumuzun programı fen ağırlıklıdır. Eşit ağırlık ve sözel için şu an grubumuz yok. Bu alanlarda hazırlanan öğrenci <a href="/programlar/brans-dersleri.html">branş dersi</a> veya <a href="/ozel-ders.html">birebir özel ders</a> alabilir.'],
       ['9 ve 10. sınıftan eksiği olan ne yapmalı?', `Eksik bir iki dersteyse o ders için ${a('/ozel-ders.html', 'özel ders')} grup programına eklenebilir. Hangi konudan başlanacağını koçu belirler.`],
       KACIRMA, ORTADA, DENE],
   },
@@ -190,7 +190,7 @@ const SINIFLAR = [
     secenek: [YKS, MATGEO, BRANS, OZEL, deneme('yks', 'YKS Deneme Kulübü')],
     sss: [
       ['Dönem ortasında başlayan YKS’ye yetişir mi?', 'Kalan süreye ve eksik konulara bağlı, bütün konuları bitirme sözü vermiyoruz. Önce deneme sonucuna bakılır, puan getirecek konular öne alınır. Yalnız kalan ayların ücretini ödersiniz.'],
-      ['Eşit ağırlık ve sözel grubu var mı?', 'Sayfadaki örnek program sayısal grubundandır. Eşit ağırlık ve sözel için o dönem açık olan grupları WhatsApp’tan sorun.'],
+      ['Eşit ağırlık ve sözel grubu var mı?', 'YKS grubumuz sayısaldır. Eşit ağırlık ve sözel için şu an grubumuz yok. Bu alanlarda hazırlanan öğrenci <a href="/programlar/brans-dersleri.html">branş dersi</a> veya <a href="/ozel-ders.html">birebir özel ders</a> alabilir.'],
       ['Mezunlarla aynı programda mıyız?', `Evet, program ortaktır. Mezunların farklı soruları için ${a('/mezun-online-yks.html', 'mezun sayfasına')} bakabilirsiniz.`],
       KACIRMA, DENE],
   },
@@ -213,7 +213,7 @@ const SINIFLAR = [
     sss: [
       ['Mezunlara ayrı sınıf var mı?', `Mezunlar ve 12. sınıflar aynı YKS programına katılır. Sınavın yapısını ${a('/12-sinif-online-ders.html', '12. sınıf sayfasında')} bulabilirsiniz.`],
       ['Çalışıyorum, derslere yetişemezsem?', 'Dersler kaydedilir, sonradan izleyebilirsiniz. Haftalık planı iş saatlerinize göre koçunuzla yaparsınız.'],
-      ['Eşit ağırlık veya sözel hazırlanıyorum, uygun mu?', 'Sayfadaki örnek program sayısal grubundandır. Eşit ağırlık ve sözel için açık grupları WhatsApp’tan sorun.'],
+      ['Eşit ağırlık veya sözel hazırlanıyorum, uygun mu?', 'Canlı grubumuz sayısal öğrencileri içindir. Eşit ağırlık ve sözel için şu an grubumuz yok. Bu alanlarda hazırlanan öğrenci <a href="/programlar/brans-dersleri.html">branş dersi</a> veya <a href="/ozel-ders.html">birebir özel ders</a> alabilir.'],
       ORTADA, DENE],
   },
 ];
