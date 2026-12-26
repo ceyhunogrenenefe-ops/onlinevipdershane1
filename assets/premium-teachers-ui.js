@@ -486,16 +486,8 @@
         grid._videoIO = null;
       }
       grid.querySelectorAll('.teacher-photo-box.has-video').forEach(function (box) {
-        if (box._dwellTimer) {
-          clearTimeout(box._dwellTimer);
-          box._dwellTimer = null;
-        }
         if (box.dataset.videoBound === '1') return;
         box.dataset.videoBound = '1';
-        var layer = box.querySelector('.teacher-video-layer');
-        var url = box.getAttribute('data-video') || '';
-        if (global.OVD_TEACHER_VIDEO) global.OVD_TEACHER_VIDEO.preloadHoverMedia(layer, url);
-
         var unmuteBtn = box.querySelector('.teacher-unmute-btn');
         if (unmuteBtn) {
           unmuteBtn.addEventListener('click', function (e) {
@@ -510,9 +502,13 @@
           window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
         if (hoverCapable) {
           box.addEventListener('mouseenter', function () {
-            stopOtherVideos(box);
-            // Hover'da sessiz başlat (tarayıcı sesli autoplay'i engeller)
-            startHoverVideo(box, { muted: true });
+            // Fare yalnız geçip gidiyorsa video yüklenmesin
+            clearTimeout(box._videoInjectTimer);
+            box._videoInjectTimer = setTimeout(function () {
+              stopOtherVideos(box);
+              // Hover'da sessiz başlat (tarayıcı sesli autoplay'i engeller)
+              startHoverVideo(box, { muted: true });
+            }, 180);
           });
           box.addEventListener('mouseleave', function (e) {
             // iframe/iç elemana geçişte kapanmasın
@@ -522,15 +518,11 @@
             stopHoverVideo(box);
           });
         } else {
-          // Mobil: bekleyince otomatik (sessiz başlar) — ses için Sesi aç / dokun
+          // Telefon: video yalnız dokununca yüklenir ve sesli başlar
           box.addEventListener('click', function (e) {
             if (e.target && e.target.closest && e.target.closest('.teacher-unmute-btn')) return;
             e.preventDefault();
             e.stopPropagation();
-            if (box._dwellTimer) {
-              clearTimeout(box._dwellTimer);
-              box._dwellTimer = null;
-            }
             stopOtherVideos(box);
             box.classList.add('is-touch-playing');
             enableSound(box);
@@ -544,26 +536,12 @@
         grid._videoIO = new IntersectionObserver(
           function (entries) {
             entries.forEach(function (entry) {
+              // Oynayan kart ekrandan çıkınca video durur
               var box = entry.target;
-              if (box._dwellTimer) {
-                clearTimeout(box._dwellTimer);
-                box._dwellTimer = null;
-              }
-              if (entry.isIntersecting && entry.intersectionRatio >= 0.6) {
-                box._dwellTimer = setTimeout(function () {
-                  box._dwellTimer = null;
-                  if (!box.isConnected) return;
-                  stopOtherVideos(box);
-                  box.classList.add('is-touch-playing');
-                  // Tarayıcı izinsiz sesi engeller → sessiz otomatik + Sesi aç
-                  startHoverVideo(box, { muted: true });
-                }, 1200);
-              } else if (box.classList.contains('is-playing')) {
-                stopHoverVideo(box);
-              }
+              if (entry.intersectionRatio < 0.3 && box.classList.contains('is-playing')) stopHoverVideo(box);
             });
           },
-          { threshold: [0.6, 0.75], rootMargin: '0px 0px -8% 0px' }
+          { threshold: [0, 0.3] }
         );
         grid.querySelectorAll('.teacher-photo-box.has-video').forEach(function (box) {
           grid._videoIO.observe(box);

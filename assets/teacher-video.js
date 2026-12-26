@@ -175,19 +175,54 @@
     tryPlay();
   }
 
+  /** Tarayıcı sesli başlatmayı engellerse sessiz oynatır ve "Sesi aç" düğmesini gösterir. */
+  function sesliBaslamazsa(layer, player) {
+    setTimeout(function () {
+      if (layer._durdu || layer._ytPlayer !== player || !player.getPlayerState) return;
+      var s = player.getPlayerState();
+      if (s === 1 || s === 3) return;
+      playYtPlayer(player, true);
+      var box = layer.parentNode;
+      if (box && box.classList.contains('is-playing')) {
+        box.classList.remove('has-sound');
+        box.classList.add('is-muted');
+      }
+    }, 2500);
+  }
+
+  /** Videoyu yükleyip oynatır. Yalnız dokununca ya da fare kartın üstünde durunca çağrılır; sayfa açılışında çağırmayın. */
   function injectHoverMedia(layer, url, muted) {
     if (!layer) return false;
     muted = muted !== false;
+    layer._durdu = false;
+    // Video gelene kadar boş kutu yerine öğretmenin fotoğrafı görünsün
+    var foto = layer.parentNode && layer.parentNode.querySelector('img.teacher-photo');
+    if (foto && foto.currentSrc) {
+      layer.style.background =
+        '#0b1224 url("' + foto.currentSrc.replace(/"/g, '%22') + '") ' + (foto.style.objectPosition || 'center') + ' / cover no-repeat';
+    }
     var yt = youtubeIdFromUrl(url);
     if (yt) {
+      try {
+        if (layer._ytPlayer && layer._ytPlayer.destroy) layer._ytPlayer.destroy();
+      } catch (e) {
+        /* ignore */
+      }
+      layer._ytPlayer = null;
       layer.innerHTML = '<div class="teacher-yt-mount"></div>';
+      // Oynatıcı siyah açılır; video başlayana (en çok 5 sn) kadar fotoğraf görünsün
+      layer.classList.add('video-bekliyor');
+      clearTimeout(layer._bekleme);
+      layer._bekleme = setTimeout(function () {
+        layer.classList.remove('video-bekliyor');
+      }, 5000);
       var mount = layer.querySelector('.teacher-yt-mount');
       ensureYtApi().then(function (YT) {
         if (!layer.isConnected || !mount.isConnected) return;
-        try {
-          if (layer._ytPlayer && layer._ytPlayer.destroy) layer._ytPlayer.destroy();
-        } catch (e) {
-          /* ignore */
+        // Kütüphane inerken karttan çıkıldıysa videoyu hiç yükleme
+        if (layer._durdu) {
+          layer.innerHTML = '';
+          return;
         }
         layer._ytPlayer = new YT.Player(mount, {
           videoId: yt,
@@ -208,10 +243,17 @@
           },
           events: {
             onReady: function (e) {
+              if (layer._durdu) return;
               playYtPlayer(e.target, muted);
+              if (!muted) sesliBaslamazsa(layer, e.target);
             },
             onStateChange: function (e) {
               if (!global.YT) return;
+              if (e.data === YT.PlayerState.PLAYING) layer.classList.remove('video-bekliyor');
+              if (layer._durdu) {
+                if (e.data === YT.PlayerState.PLAYING && e.target.pauseVideo) e.target.pauseVideo();
+                return;
+              }
               if (e.data === YT.PlayerState.CUED || e.data === YT.PlayerState.UNSTARTED) {
                 playYtPlayer(e.target, muted);
               }
@@ -291,6 +333,7 @@
 
   function pauseMedia(layer) {
     if (!layer) return;
+    layer._durdu = true;
     if (layer._ytPlayer && layer._ytPlayer.pauseVideo) {
       try {
         layer._ytPlayer.pauseVideo();
@@ -307,6 +350,7 @@
   function resumeMedia(layer, muted) {
     if (!layer) return;
     muted = muted !== false;
+    layer._durdu = false;
     if (layer._ytPlayer) {
       playYtPlayer(layer._ytPlayer, muted);
       return;
@@ -327,12 +371,6 @@
     }
   }
 
-  function preloadHoverMedia(layer, url) {
-    if (!layer || !url) return false;
-    if (hasMedia(layer)) return true;
-    return injectHoverMedia(layer, url, true);
-  }
-
   global.OVD_TEACHER_VIDEO = {
     youtubeIdFromUrl: youtubeIdFromUrl,
     driveFileIdFromUrl: driveFileIdFromUrl,
@@ -341,7 +379,6 @@
     isPlayableVideoUrl: isPlayableVideoUrl,
     primaryVideoUrl: primaryVideoUrl,
     injectHoverMedia: injectHoverMedia,
-    preloadHoverMedia: preloadHoverMedia,
     pauseMedia: pauseMedia,
     resumeMedia: resumeMedia,
     hasMedia: hasMedia
