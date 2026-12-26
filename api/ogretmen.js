@@ -66,6 +66,7 @@ const DERS_SAYFASI = {
   'Fen Bilimleri': ['fen-bilimleri', 'fen bilimleri'], Türkçe: ['turkce', 'Türkçe'], 'Türkçe / Edebiyat': ['turkce', 'Türkçe'],
   İngilizce: ['ingilizce', 'İngilizce'], Coğrafya: ['sosyal-bilgiler', 'tarih, coğrafya ve sosyal bilgiler'],
   'Tarih ve Sosyal Bilgiler': ['sosyal-bilgiler', 'tarih, coğrafya ve sosyal bilgiler'],
+  'Sosyal Bilgiler': ['sosyal-bilgiler', 'tarih, coğrafya ve sosyal bilgiler'], 'Fen Bilimleri ve Biyoloji': ['fen-bilimleri', 'fen bilimleri'],
 };
 const branchOf = (b) => (b in BRANCH_FIX ? BRANCH_FIX[b] : b || '');
 

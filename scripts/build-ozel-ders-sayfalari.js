@@ -73,8 +73,8 @@ const DERSLER = [
       TANISMA, KAYIT],
   },
   {
-    ad: 'Biyoloji', dosya: 'online-biyoloji-ozel-ders', brans: ['Biyoloji'], yazili: ['Biyoloji'], kim: 'Biyoloji öğretmenimiz',
-    aciklama: `Lise, TYT ve AYT için birebir online biyoloji dersi. Öğretmen, soru sayıları ve ücretler. 40 dakika ${TEK}, 10 derslik pakette ${ON}.`,
+    ad: 'Biyoloji', dosya: 'online-biyoloji-ozel-ders', brans: ['Biyoloji'], yazili: ['Biyoloji'], kim: 'Biyoloji öğretmenlerimiz',
+    aciklama: `Lise, TYT ve AYT için birebir online biyoloji dersi. Öğretmenler, soru sayıları ve ücretler. 40 dakika ${TEK}, 10 derslik pakette ${ON}.`,
     giris: `Lise yazılıları, TYT ve AYT için birebir canlı biyoloji dersi. Ders 40 dakikadır ve ${TEK}’dir; 10 derslik pakette ders başı ${ON}’ye iner.`,
     bolumler: [
       ['Okuyor, anlıyor, sonra unutuyor', [
@@ -216,8 +216,25 @@ async function ogretmenleriYenile() {
   fs.writeFileSync(VERI, `[\n${l.map((t) => `  ${JSON.stringify(t)}`).join(',\n')}\n]\n`);
   console.log(`${l.length} öğretmen yazıldı`);
 }
-const kadro = (d) => JSON.parse(fs.readFileSync(VERI, 'utf8')).filter((t) => (d.ek || {})[t.slug]
-  || (d.brans.includes(t.brans) && !(d.haric || []).includes(t.slug) && (!d.sinav || d.sinav.test(t.duzey))));
+/** Özel ders veren ama paneldeki profili tamamlanmamış öğretmenler (kadro.js'te tanıtımları var). Panelde ücret yazılınca buradan silinir. */
+const PANEL_DISI = {
+  'online-biyoloji-ozel-ders': [
+    { slug: 'gonul-cavusoglu', ad: 'Gönül Çavuşoğlu', brans: 'Fen Bilimleri ve Biyoloji', duzey: '9–12. sınıf, TYT–AYT', yil: 12, ucret: null },
+    { slug: 'tayyibe-ogrenenefe', ad: 'Tayyibe Öğrenenefe', brans: 'Biyoloji', duzey: '9–12. sınıf, TYT–AYT', yil: 16, ucret: null },
+  ],
+  'online-fen-bilimleri-ozel-ders': [
+    { slug: 'gonul-cavusoglu', ad: 'Gönül Çavuşoğlu', brans: 'Fen Bilimleri ve Biyoloji', duzey: '5–8. sınıf, LGS', yil: 12, ucret: null },
+    { slug: 'tayyibe-ogrenenefe', ad: 'Tayyibe Öğrenenefe', brans: 'Biyoloji', duzey: '5–8. sınıf, LGS', yil: 16, ucret: null },
+  ],
+  'online-sosyal-bilgiler-ozel-ders': [
+    { slug: 'nadide-akturk', ad: 'Nadide Aktürk', brans: 'Sosyal Bilgiler', duzey: '5–7. sınıf', yil: 15, ucret: null },
+  ],
+};
+const kadro = (d) => {
+  const l = JSON.parse(fs.readFileSync(VERI, 'utf8')).filter((t) => (d.ek || {})[t.slug]
+    || (d.brans.includes(t.brans) && !(d.haric || []).includes(t.slug) && (!d.sinav || d.sinav.test(t.duzey))));
+  return [...l, ...(PANEL_DISI[d.dosya] || []).filter((t) => !l.some((x) => x.slug === t.slug))].sort((x, y) => x.ad.localeCompare(y.ad, 'tr'));
+};
 
 // ---------- sayfa
 const wa = (t) => `https://wa.me/905061877494?text=${encodeURIComponent(t)}`;
@@ -233,7 +250,7 @@ function ogretmenTablo(d) {
   if (!l.length) throw new Error(`${d.dosya}: öğretmen yok`);
   return `<h2>${d.kim}</h2>
     ${tablo([['Öğretmen', 'Çalıştığı sınıflar', 'Ders ücreti'], ...l.map((t) => [
-    `${a(`/ozel-ders/ogretmen/${t.slug}`, t.ad)}${d.bransGoster ? `<br>${t.brans}` : ''}${(d.ek || {})[t.slug] ? `<br>${t.brans}` : ''}${t.yil ? `<br>${t.yil} yıl deneyim`.replace(/ /g, '\u00a0') : ''}`, ((d.ek || {})[t.slug] || t.duzey).replace(/\. sınıf/g, '.\u00a0sınıf').replace(/–/g, '–\u2060'), tl(t.ucret)])])}
+    `${a(`/ozel-ders/ogretmen/${t.slug}`, t.ad)}${d.bransGoster ? `<br>${t.brans}` : ''}${(d.ek || {})[t.slug] ? `<br>${t.brans}` : ''}${t.yil ? `<br>${t.yil} yıl deneyim`.replace(/ /g, '\u00a0') : ''}`, ((d.ek || {})[t.slug] || t.duzey).replace(/\. sınıf/g, '.\u00a0sınıf').replace(/–/g, '–\u2060'), t.ucret ? tl(t.ucret) : 'WhatsApp’tan sorun'])])}
     <p>Öğretmenin tanıtımı için adına dokunun. Karar veremezseniz sınıfı ve konuyu WhatsApp’tan yazın, birlikte seçelim.</p>`;
 }
 
