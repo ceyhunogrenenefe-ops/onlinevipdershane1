@@ -27,14 +27,14 @@ const BOLUMLER = [
     ['Başka şehirden katılabilir miyiz?', 'Evet. Dersler internet üzerinden yapılır, öğrenciler Türkiye’nin her yerinden evden bağlanır.'],
   ]],
   ['ucret', 'Ücret ve ödeme', [
-    ['Aylık ücretler ne kadar?', `2. sınıf ${ay('sinif2')}, 3-4. sınıf ${ay('ilkokul')}, 5-6-7. sınıf ${ay('ortaokul')}, 8. sınıf (LGS) ${ay('lgs')}, 9-10-11. sınıf ${ay('lise')}, 12. sınıf ve mezun (YKS) ${ay('yks')}. Bunlar aylık ücretlerdir.`],
+    ['Aylık ücretler ne kadar?', `2. sınıf ${ay('sinif2')}, 3-4. sınıf ${ay('ilkokul')}, 5-6-7. sınıf ${ay('ortaokul')}, 8. sınıf (LGS) ${ay('lgs')}, 9-10-11. sınıf ${ay('lise')}, 12. sınıf ve mezun (YKS) ${ay('yks')}. Bunlar aylık ücretlerdir. Ders başına maliyet hesabı ${a('/online-dershane-fiyatlari.html', 'ücret rehberinde')}.`],
     ['Dönem ortasında kayıt olursak ne öderiz?', 'Yalnızca kalan ayların ücretini ödersiniz. Dönem eylülde başlar, haziran sonunda biter.'],
     ['Yalnız bir ders alabilir miyiz?', `Evet. ${a('/programlar/brans-dersleri.html', 'Branş derslerinde')} yalnız ihtiyacınız olan dersi seçersiniz: 1 branş aylık ${ay('brans1')}, 2 branş ${ay('brans2')}, 3 branş ${ay('brans3')}.`],
     ['Özel ders ücreti ne kadar?', `Ders ücreti öğretmene göre değişir ve ${a('/ozel-ders.html', 'öğretmenin profilinde')} yazar. 3, 5 ve 10 derslik paketlerde ders başına ücret düşer; ayrıntısı ${a('/premium-paketler.html', 'özel ders paketleri')} sayfasında.`],
     ['Nasıl ödeme yapılır, taksit var mı?', 'Kredi kartıyla, güvenli ödeme sayfasından ödenir. Visa, Mastercard ve Troy geçerlidir. Taksit seçenekleri kartınızın bankasına göre değişir.'],
   ]],
   ['kayit', 'Deneme, kayıt ve iade', [
-    ['Kayıt olmadan deneyebilir miyiz?', `Evet. 3 günlük ücretsiz deneme var, kredi kartı istenmez. ${a('/kayit.html', 'Kayıt formunu')} doldurmanız ya da WhatsApp’tan yazmanız yeterli.`],
+    ['Kayıt olmadan deneyebilir miyiz?', `Evet. 3 günlük ücretsiz deneme var, kredi kartı istenmez. ${a('/kayit.html', 'Kayıt formunu')} doldurmanız ya da WhatsApp’tan yazmanız yeterli. Kararsızsanız ${a('/online-dershane-mi-yuz-yuze-mi.html', 'online ve yüz yüze karşılaştırmasına')} bakın.`],
     ['Nasıl kayıt oluruz?', `${a('/kayit.html', 'Kayıt formuna')} ad, telefon, sınıf ve program yazmanız yeterli. Ekibimiz sizi arar.`],
     ['Hangi programın uygun olduğunu nasıl anlarız?', `${a('/ucretsiz-ogrenci-analizi.html', 'Ücretsiz öğrenci analizi')} yaklaşık 3 dakika sürer ve bir ön değerlendirme verir. İsterseniz eğitim danışmanımızla da görüşebilirsiniz.`],
     ['Vazgeçersek ücret iadesi var mı?', `Program başlamadan önce iptal ederseniz ödemenin tamamı iade edilir. İlk haftada kullanılan ders sayısına göre kesinti yapılır. İlk haftadan sonra kalan süre üzerinden %20 idari kesintiyle iade yapılır. Programın yarısından sonra iade yapılmaz. Tüm koşullar ${a('/iade.html', 'İade ve İptal Politikası')} sayfasında; 6502 sayılı Kanun’daki tüketici hakları saklıdır.`],
