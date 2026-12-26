@@ -409,12 +409,12 @@
     },
     {
       "source": "/sss",
-      "destination": "/hakkimizda.html#sss",
+      "destination": "/sss.html",
       "permanent": true
     },
     {
       "source": "/sss/",
-      "destination": "/hakkimizda.html#sss",
+      "destination": "/sss.html",
       "permanent": true
     },
     {
