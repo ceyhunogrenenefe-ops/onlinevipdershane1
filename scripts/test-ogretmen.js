@@ -45,6 +45,25 @@ assert.ok(izleyici && !/startHoverVideo/.test(izleyici[1]), 'kaydırınca video 
     const j = JSON.stringify(await ham(q));
     assert.ok(j.includes('"city":"Ankara"') && !/Saklı|Gizli|Çankaya/.test(j), 'açık adres dışarı çıkmamalı');
   }
+  // Uzun özgeçmiş ve öğretim yaklaşımı Google'ın okuduğu metinde de olmalı; başvuru ekleri ve iletişim bilgisi hiçbir yerde görünmemeli.
+  const uzunlu = {
+    ...T, short_bio: 'Kısa tanıtım cümlesi burada duruyor. '.repeat(3), experience_years: 10, institutions_worked: '10 yıl ve üzeri', graduation_year: 2009, department: 'Matematik Bölümü',
+    full_bio: `İlk paragraf ${'uzun özgeçmiş '.repeat(12)}\n\n**İkinci** paragraf <script>x</script> 0532 111 22 33 a.b@c.com @hocam\n\n--- Başvuru ekleri ---\nInstagram: https://instagram.com/x\nDeneyim: 10 yıl ve üzeri`,
+    teaching_approach: '# Yaklaşımım\n\nÖnce seviyeyi belirlerim.',
+  };
+  up = { ok: true, status: 200, json: async () => ({ teachers: [uzunlu], teacher: uzunlu }) };
+  const u = (await get({ slug: 'ornek-kisi' })).b;
+  const ssr = u.slice(u.indexOf('id="teacherSsr"'), u.indexOf('id="teacherDetail"'));
+  for (const x of ['İlk paragraf', 'İkinci paragraf', 'Önce seviyeyi belirlerim.', 'Öğretim yaklaşımı', '2009', 'Matematik Bölümü', '10 yıl ve üzeri']) assert.ok(ssr.includes(x), `profil metninde olmalı: ${x}`);
+  assert.ok(u.includes('content="Kısa tanıtım'), 'arama açıklaması kısa tanıtımdan gelmeli');
+  for (const m of [ssr, JSON.stringify((await ham({ slug: 'ornek-kisi' })).teacher)]) assert.ok(!/Başvuru ekleri|instagram|0532|c\.com|@hocam|\*\*|# Yakla|<script/.test(m), 'ek, bağlantı ve iletişim bilgisi görünmemeli');
+  // Başlıkta "Sınıf Öğretmeni Öğretmeni" ya da "Eğitim Koçluğu Öğretmeni" yazmamalı.
+  for (const [branch, title, bekle] of [['Sınıf Öğretmeni', 'Sınıf Öğretmeni', 'Örnek Kişi — Sınıf Öğretmeni |'], ['Eğitim Koçluğu', 'Eğitim Koçu', 'Örnek Kişi — Eğitim Koçu |']]) {
+    up = { ok: true, status: 200, json: async () => ({ teachers: [{ ...T, branch, title }] }) };
+    assert.ok((await get({ slug: 'ornek-kisi' })).b.includes(`<title>${bekle}`), `başlık: ${bekle}`);
+  }
+  up = { ok: true, status: 200, json: async () => ({ teachers: [adresli], teacher: adresli }) };
+
   // Ağır fotoğraf küçültülerek istenir; açılmayan dış fotoğraf boş gelir, geçici hata fotoğrafı gizletmez.
   const DEPO = 'https://x.supabase.co/storage/v1/object/public/f/a b.jpg';
   const foto = { depo: DEPO, izinsiz: 'https://dis.test/izinsiz.jpg', html: 'https://dis.test/html', iyi: 'https://dis.test/iyi.jpg', yavas: 'https://dis.test/yavas.jpg' };

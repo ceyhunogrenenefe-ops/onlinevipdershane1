@@ -456,7 +456,7 @@
           '<p class="mt-2 text-xl font-bold text-navy sm:text-2xl">' + escapeHtml(role) + '</p>' +
           (t.university ? '<p class="mt-1 text-sm font-semibold text-mute">' + escapeHtml(t.university) + (t.department ? ' · ' + escapeHtml(t.department) : '') + '</p>' : '') +
           '<dl class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">' +
-            '<div class="rounded-xl bg-soft px-3 py-3 text-center"><dt class="text-[10px] font-bold uppercase text-mute">Deneyim</dt><dd class="mt-1 text-sm font-extrabold">' + (t.experience_years != null ? escapeHtml(t.experience_years) + ' yıl' : '—') + '</dd></div>' +
+            '<div class="rounded-xl bg-soft px-3 py-3 text-center"><dt class="text-[10px] font-bold uppercase text-mute">Deneyim</dt><dd class="mt-1 text-sm font-extrabold">' + escapeHtml(t.experience_label || (t.experience_years != null ? t.experience_years + ' yıl' : '—')) + '</dd></div>' +
             '<div class="rounded-xl bg-soft px-3 py-3 text-center"><dt class="text-[10px] font-bold uppercase text-mute">Şehir</dt><dd class="mt-1 text-sm font-extrabold">' + escapeHtml(t.city || 'Online') + '</dd></div>' +
             '<div class="rounded-xl bg-soft px-3 py-3 text-center"><dt class="text-[10px] font-bold uppercase text-mute">Format</dt><dd class="mt-1 text-sm font-extrabold">' + escapeHtml(t.lesson_format || 'online') + '</dd></div>' +
             (t.average_rating != null && Number(t.total_reviews) > 0

@@ -4,6 +4,7 @@
  * GET /api/public-teachers?slug=
  */
 const ilAdi = require('./_lib/il-adi');
+const ogretmenMetni = require('./_lib/ogretmen-metin');
 const { bozuklariAyikla } = require('./_lib/ogretmen-foto');
 
 function cors(res) {
@@ -116,6 +117,10 @@ function normalizeTeacher(t) {
   }
   var video = videos[0] ? videos[0].url : String(t.video_url || '').trim() || VIDEO_FALLBACKS[slug] || '';
   return Object.assign({}, t, {
+    ...(t.short_bio ? { short_bio: ogretmenMetni(t.short_bio) } : {}),
+    ...(t.full_bio ? { full_bio: ogretmenMetni(t.full_bio) } : {}),
+    ...(t.teaching_approach ? { teaching_approach: ogretmenMetni(t.teaching_approach) } : {}),
+    experience_label: ogretmenMetni.deneyim(t),
     city: ilAdi(t.city),
     photo_url: photo,
     video_url: video || null,
