@@ -41,7 +41,8 @@ function titleCaseTr(s) {
     .trim()
     .split(/\s+/)
     .filter(Boolean)
-    .map(function (w) {
+    .map(function (w, i) {
+      if (i && /^ve$/i.test(w)) return 've';
       if (/^(LGS|TYT|AYT|YKS|KPSS|VIP)$/i.test(w)) return w.toUpperCase();
       var lower = w.toLocaleLowerCase('tr-TR');
       return lower.charAt(0).toLocaleUpperCase('tr-TR') + lower.slice(1);
