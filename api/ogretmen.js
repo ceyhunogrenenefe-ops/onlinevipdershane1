@@ -60,6 +60,13 @@ const BRANCH_FIX = {
   'Sınıf Öğretmeni': 'Sınıf',
   Diğer: '',
 };
+/** Branşın özel ders sayfası (scripts/build-ozel-ders-sayfalari.js). */
+const DERS_SAYFASI = {
+  Matematik: ['matematik', 'matematik'], Fizik: ['fizik', 'fizik'], Kimya: ['kimya', 'kimya'], Biyoloji: ['biyoloji', 'biyoloji'],
+  'Fen Bilimleri': ['fen-bilimleri', 'fen bilimleri'], Türkçe: ['turkce', 'Türkçe'], 'Türkçe / Edebiyat': ['turkce', 'Türkçe'],
+  İngilizce: ['ingilizce', 'İngilizce'], Coğrafya: ['sosyal-bilgiler', 'tarih, coğrafya ve sosyal bilgiler'],
+  'Tarih ve Sosyal Bilgiler': ['sosyal-bilgiler', 'tarih, coğrafya ve sosyal bilgiler'],
+};
 const branchOf = (b) => (b in BRANCH_FIX ? BRANCH_FIX[b] : b || '');
 
 function fromPanel(t) {
@@ -108,6 +115,11 @@ function othersHtml(t, others) {
 <h2 class="font-display text-xl font-extrabold text-ink">Diğer ${esc(t.branch)} öğretmenleri</h2>
 <ul class="mt-3 flex flex-wrap gap-2">${others.map((o) => `<li><a class="inline-flex rounded-xl border border-slate-200 px-4 py-3 text-sm font-bold text-navy" href="/ozel-ders/ogretmen/${esc(o.slug)}">${esc(o.name)}</a></li>`).join('')}</ul>
 </nav>`;
+}
+
+function dersHtml(t) {
+  const d = DERS_SAYFASI[t.branch];
+  return d ? `<p class="mt-8"><a class="font-bold text-navy underline" href="/online-${d[0]}-ozel-ders.html">Online ${d[1]} özel ders: ücretler ve sık sorulanlar</a></p>` : '';
 }
 
 /** Her profil bütün öğretmenlere bağlanır; branşında tek olan öğretmen de bağlantısız kalmaz. */
@@ -166,7 +178,7 @@ function page(t, others, all) {
     .replace(/<p id="teacherStatus"[\s\S]*?<\/p>\s*/, '')
     .replace(/<div id="teacherMissing"[\s\S]*?<\/div>\s*/, '')
     .replace('<div id="teacherDetail"', () => `<div id="teacherSsr">${block(t)}</div>\n  <div id="teacherDetail"`)
-    .replace('</main>', () => `${othersHtml(t, others)}${allHtml(t, all)}</main>`);
+    .replace('</main>', () => `${othersHtml(t, others)}${dersHtml(t)}${allHtml(t, all)}</main>`);
 }
 
 function send(res, code, type, body) {
@@ -216,3 +228,4 @@ module.exports = async function handler(req, res) {
   const others = t.branch ? all.filter((x) => x.slug !== t.slug && x.branch === t.branch).slice(0, 8) : [];
   return send(res, 200, 'text/html; charset=utf-8', page(t, others, all));
 };
+module.exports.DERS_SAYFASI = DERS_SAYFASI;
