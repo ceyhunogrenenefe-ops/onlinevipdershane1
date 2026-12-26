@@ -116,7 +116,7 @@ const SINIFLAR = [
     var: ['Türkçe, matematik, fen, inkılap tarihi, din kültürü ve İngilizce canlı dersleri', `Haftada ${dersSaati(8)} saat ders; matematik haftada iki ayrı gün`, 'Cumartesi LGS denemesi, pazar deneme tekrarı', 'Haftalık birebir koçluk ve veli bilgilendirmesi', 'Soru çözüm desteği ve ders kayıtları'],
     bolumler: [
       ['LGS 2027 ne zaman, nasıl bir sınav?', [
-        `LGS 13 Haziran 2027 Pazar günü yapılacak (${a('https://www.meb.gov.tr/lgs-kapsamindaki-merkezi-sinavin-tarihi-belli-oldu/haber/42348/tr', 'MEB duyurusu')}). Aşağıdaki oturum bilgileri 2026 sınavına aittir. 2027 kılavuzu Aralık 2026 itibarıyla yayımlanmadı.`,
+        `LGS 13 Haziran 2027 Pazar günü yapılacak (${a('https://www.meb.gov.tr/lgs-kapsamindaki-merkezi-sinavin-tarihi-belli-oldu/haber/42348/tr', 'MEB duyurusu')}). Aşağıdaki oturum bilgileri 2026 sınavına aittir. 2027 kılavuzu Aralık 2026 itibarıyla yayımlanmadı. Takvim ve net hesaplama aracı ${a('/lgs-2027-rehberi.html', 'LGS 2027 rehberinde')}.`,
         { tablo: [['Oturum', 'Dersler', 'Soru', 'Süre'],
           ['1. oturum', 'Türkçe, inkılap tarihi, din kültürü, yabancı dil', '50', '75 dakika'],
           ['2. oturum', 'Matematik, fen bilimleri', '40', '80 dakika']] }]],
@@ -179,7 +179,7 @@ const SINIFLAR = [
     var: ['En fazla 10 kişilik sınıfta TYT ve AYT alan dersleri', 'Cumartesi ve pazar deneme, aynı gün deneme analizi', 'Hafta içi 20.30–22.00 etüt', 'Haftalık birebir koçluk ve tercih danışmanlığı', 'Soru çözüm desteği ve ders kayıtları'],
     bolumler: [
       ['YKS 2027 takvimi ve sınavın yapısı', [
-        `YKS 19-20 Haziran 2027’de yapılacak, başvurular 4 Şubat–2 Mart arasında alınacak (${YKS_KAYNAK}). Süreler 2026 kılavuzuna göredir; 2027 kılavuzu çıkınca kontrol edin.`,
+        `YKS 19-20 Haziran 2027’de yapılacak, başvurular 4 Şubat–2 Mart arasında alınacak (${YKS_KAYNAK}). Süreler 2026 kılavuzuna göredir; 2027 kılavuzu çıkınca kontrol edin. Net ve OBP hesaplama ${a('/yks-2027-rehberi.html', 'YKS 2027 rehberinde')}.`,
         { tablo: [['Oturum', 'Testler', 'Süre'],
           ['TYT', 'Türkçe, sosyal bilimler, temel matematik, fen bilimleri', '165 dakika'],
           ['AYT', 'Edebiyat–sosyal 1, sosyal 2, matematik, fen bilimleri', '180 dakika']] }]],
@@ -207,7 +207,7 @@ const SINIFLAR = [
         'Dersler hafta içi 17.50’de başlar. Gündüz size kalır; mezun yılında zorlanılan yer de burasıdır. Sabah hangi derse, öğleden sonra kaç soruya çalışacağınızı her hafta koçunuzla yazarsınız.']],
       ['Mezunların okul puanı düşer mi?', [
         `Diploma notunuz aynı kalır. 2026-YKS kılavuzuna göre OBP katsayısı, bir önceki yıl YKS puanıyla bir programa yerleşen adaylarda yarıya iner. Yerleşmeyen mezunun katsayısı düşmez (${a('https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/basvuru_kilavuz06022026.pdf', 'ÖSYM 2026-YKS kılavuzu')}). Bu yıl için 2027 kılavuzunu kontrol edin.`,
-        `YKS 19-20 Haziran 2027’de. Başvurular 4 Şubat–2 Mart arasında (${YKS_KAYNAK}).`]],
+        `YKS 19-20 Haziran 2027’de. Başvurular 4 Şubat–2 Mart arasında (${YKS_KAYNAK}). Net ve OBP hesaplama ${a('/yks-2027-rehberi.html', 'YKS 2027 rehberinde')}.`]],
     ],
     secenek: [YKS, MATGEO, ['Yalnız takip ve planlama', a('/programlar/kocluk.html', 'Yıllık Premium Koçluk'), 'Güncel ücret sayfasında'], BRANS, OZEL, deneme('yks', 'YKS Deneme Kulübü')],
     sss: [
