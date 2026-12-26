@@ -119,7 +119,7 @@ function othersHtml(t, others) {
 }
 
 function dersHtml(t) {
-  const d = DERS_SAYFASI[t.branch];
+  const d = DERS_SAYFASI[t.branch || t.title]; // unvanı yalnız "Sosyal Bilgiler" olanın branşı boş gelir
   return d ? `<p class="mt-8"><a class="font-bold text-navy underline" href="/online-${d[0]}-ozel-ders.html">Online ${d[1]} özel ders: ücretler ve sık sorulanlar</a></p>` : '';
 }
 
