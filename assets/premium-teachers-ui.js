@@ -172,9 +172,8 @@
     function priceMatch(t, key) {
       if (!key) return true;
       if (t.price == null) return true;
-      if (key === '0-650') return t.price <= 650;
-      if (key === '651-800') return t.price >= 651 && t.price <= 800;
-      if (key === '801+') return t.price >= 801;
+      if (key === '0-1100') return t.price <= 1100;
+      if (key === '1101+') return t.price > 1100;
       return true;
     }
 
@@ -747,7 +746,7 @@
       // Statik kadro: panelde hic kaydi olmayanlar kalsin
       (staticList || []).forEach(function (t) {
         if (!t || !t.slug) return;
-        if (managed[t.slug]) return; // panel yonetiyor (pasif dahil) -> statikten gosterme
+        if (managed[t.slug] && !t.panelEksik) return; // panel yonetiyor (pasif dahil) -> statikten gosterme
         bySlug[t.slug] = t;
       });
       // Panel yayinlari ezsin / eklesin; bozuk foto / eksik metin icin statik yedek
