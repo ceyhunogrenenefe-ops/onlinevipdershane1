@@ -35,6 +35,7 @@ function dersSaati(k) {
 const OZEL = ['Yalnız bir ders, birebir', a('/ozel-ders.html', 'Özel ders'), '40 dakika 1.100 ₺'];
 const BRANS = ['Yalnız bir ders, grupla', a('/programlar/brans-dersleri.html', 'Branş dersleri'), `1 branş aylık ${ay('brans1')}`];
 const KAMP = ['Yaklaşan yazılılar', a('/programlar/yazili.html', 'Yazılıya Hazırlık Kampı'), `${tl(U.yazili.price)} · 27 ders saati`];
+const PARAGRAF = ['Paragraf netini artırmak', a('/programlar/paragraf-kampi.html', 'Paragraf Kampı'), `${tl(U.paragrafKampi.price)} · 8 ders saati`];
 const deneme = (yol, ad) => ['Yalnız deneme', a(`/deneme-kulubu/${yol}`, ad), 'Güncel ücret sayfasında'];
 const ORTA = ['Bütün dersler ve yıl boyu takip', a('/programlar/ortaokul.html', '5-6-7. Sınıf VIP Paketi'), `Aylık ${ay('ortaokul')}`];
 const LISE = ['Bütün dersler ve yıl boyu takip', a('/programlar/lise.html', '9-10-11. Sınıf Programı'), `Aylık ${ay('lise')}`];
@@ -124,7 +125,7 @@ const SINIFLAR = [
         'Yürür, çünkü ikisi de aynı konulardan gelir. Farkı soru biçimidir: yazılıda öğrenci cevabını yazar, LGS’de seçenek işaretler. Yazılı haftalarında önce okul konuları tekrar edilir. Diğer haftalarda ağırlık denemededir.',
         'Deneme çözmek tek başına neti artırmaz. Pazar günü yanlışlara geri dönülür, koç görüşmesinde de bir sonraki haftanın konuları seçilir.']],
     ],
-    secenek: [['Bütün LGS dersleri ve yıl boyu takip', a('/programlar/lgs.html', 'LGS Hazırlık Programı'), `Aylık ${ay('lgs')}`], ['Yaklaşan yazılılar', a('/programlar/yazili.html', 'Yazılıya Hazırlık Kampı'), 'Güncel ücret sayfasında'], BRANS, OZEL, deneme('lgs', 'LGS Deneme Kulübü')],
+    secenek: [['Bütün LGS dersleri ve yıl boyu takip', a('/programlar/lgs.html', 'LGS Hazırlık Programı'), `Aylık ${ay('lgs')}`], ['Yaklaşan yazılılar', a('/programlar/yazili.html', 'Yazılıya Hazırlık Kampı'), 'Güncel ücret sayfasında'], PARAGRAF, BRANS, OZEL, deneme('lgs', 'LGS Deneme Kulübü')],
     sss: [
       ['İkinci dönem başlamak için geç mi?', 'Geç değil, ama plan değişir. Önce öğrencinin eksik konuları çıkarılır, kalan haftalara göre öncelik verilir. İkinci dönemin konuları grupla birlikte işlenir.'],
       ['LGS’ye girmeyecek öğrenci için uygun mu?', `LGS’ye girmek zorunlu değil. Amaç yalnız okul derslerini desteklemekse ${a('/programlar/brans-dersleri.html', 'branş dersleri')} ya da ${a('/ozel-ders.html', 'özel ders')} daha uygun olabilir.`],
@@ -187,7 +188,7 @@ const SINIFLAR = [
         'Evet. Diploma notu 5 ile çarpılır ve okul puanı (OBP) bulunur. OBP’nin 0,12 katı sınav puanına eklenir. Diploma notu 80 olana 48, 90 olana 54 puan gelir. 12. sınıf yazılıları bu yüzden bırakılmaz.',
         'Hafta içi okul, akşam ders varken yeni kaynak eklemek kolay değildir. Koç görüşmesinde haftanın yazılıları ve deneme sonucu birlikte değerlendirilir, çalışılacak konu sayısı buna göre belirlenir.']],
     ],
-    secenek: [YKS, MATGEO, BRANS, OZEL, deneme('yks', 'YKS Deneme Kulübü')],
+    secenek: [YKS, MATGEO, PARAGRAF, BRANS, OZEL, deneme('yks', 'YKS Deneme Kulübü')],
     sss: [
       ['Dönem ortasında başlayan YKS’ye yetişir mi?', 'Kalan süreye ve eksik konulara bağlı, bütün konuları bitirme sözü vermiyoruz. Önce deneme sonucuna bakılır, puan getirecek konular öne alınır. Yalnız kalan ayların ücretini ödersiniz.'],
       ['Eşit ağırlık ve sözel grubu var mı?', 'YKS grubumuz sayısaldır. Eşit ağırlık ve sözel için şu an grubumuz yok. Bu alanlarda hazırlanan öğrenci <a href="/programlar/brans-dersleri.html">branş dersi</a> veya <a href="/ozel-ders.html">birebir özel ders</a> alabilir.'],
@@ -209,7 +210,7 @@ const SINIFLAR = [
         `Diploma notunuz aynı kalır. 2026-YKS kılavuzuna göre OBP katsayısı, bir önceki yıl YKS puanıyla bir programa yerleşen adaylarda yarıya iner. Yerleşmeyen mezunun katsayısı düşmez (${a('https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/basvuru_kilavuz06022026.pdf', 'ÖSYM 2026-YKS kılavuzu')}). Bu yıl için 2027 kılavuzunu kontrol edin.`,
         `YKS 19-20 Haziran 2027’de. Başvurular 4 Şubat–2 Mart arasında (${YKS_KAYNAK}). Net ve OBP hesaplama ${a('/yks-2027-rehberi.html', 'YKS 2027 rehberinde')}.`]],
     ],
-    secenek: [YKS, MATGEO, ['Yalnız takip ve planlama', a('/programlar/kocluk.html', 'Yıllık Premium Koçluk'), 'Güncel ücret sayfasında'], BRANS, OZEL, deneme('yks', 'YKS Deneme Kulübü')],
+    secenek: [YKS, MATGEO, ['Yalnız takip ve planlama', a('/programlar/kocluk.html', 'Yıllık Premium Koçluk'), 'Güncel ücret sayfasında'], PARAGRAF, BRANS, OZEL, deneme('yks', 'YKS Deneme Kulübü')],
     sss: [
       ['Mezunlara ayrı sınıf var mı?', `Mezunlar ve 12. sınıflar aynı YKS programına katılır. Sınavın yapısını ${a('/12-sinif-online-ders.html', '12. sınıf sayfasında')} bulabilirsiniz.`],
       ['Çalışıyorum, derslere yetişemezsem?', 'Dersler kaydedilir, sonradan izleyebilirsiniz. Haftalık planı iş saatlerinize göre koçunuzla yaparsınız.'],

@@ -133,6 +133,7 @@ const SAYFALAR = [
         ['Bir ders, grupla', a('/programlar/brans-dersleri.html', 'Branş dersleri'), `1 branş aylık ${ay('brans1')}, 2 branş ${ay('brans2')}, 3 branş ${ay('brans3')}`],
         ['Bir ders, birebir', a('/ozel-ders.html', 'Özel ders'), `40 dakika ${tl(U['ders-1'].price)}; öğretmene göre değişir`],
         ['Yaklaşan yazılılar', a('/programlar/yazili.html', 'Yazılıya Hazırlık Kampı'), `${tl(U.yazili.price)} · 27 ders saati`],
+        ['Paragraf netini artırmak', a('/programlar/paragraf-kampi.html', 'Paragraf Kampı'), `${tl(U.paragrafKampi.price)} · 8 ders saati`],
         ['Yalnız deneme', a('/deneme-kulubu', 'Deneme Kulübü'), 'Sınıfa göre değişir, sayfasında yazar']] }]],
       ['Dönem ortasında kaç para ödenir?', [
         `Dönem eylülde başlar, haziran sonunda biter: 10 ay. Ocakta başlayan LGS öğrencisi 6 ay öder, toplam ${tl(aylik('lgs') * 6)}. Geçmiş ayların ücreti istenmez. Taksit seçenekleri kartınızın bankasına göre değişir.`]],

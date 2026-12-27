@@ -155,7 +155,7 @@ function sayfa({ url, title, desc, image, ld, body, bas = '', son = '' }) {
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/icons.css">
 <link rel="stylesheet" href="/assets/nav-logo.css">
-<link rel="stylesheet" href="/assets/program-nav.css?v=20260922d">
+<link rel="stylesheet" href="/assets/program-nav.css?v=20261227">
 <link rel="stylesheet" href="/assets/free-trial.css?v=20261221b" id="ovd-ft-css">
 <style>${STIL}</style>
 ${bas}<!-- Google tag (gtag.js) -->

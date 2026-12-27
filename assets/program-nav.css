@@ -188,3 +188,16 @@ body.prog-lander-page {
     font-size: 11px !important;
   }
 }
+
+/* Programlar menüsü dizüstü ekranına sığsın: iki sütun, gerekirse kaydırma */
+@media (min-width: 1181px) {
+  #pdMenu {
+    columns: 2;
+    column-gap: 6px;
+    width: max-content;
+    max-height: calc(100vh - 76px);
+    overflow-y: auto;
+  }
+  #pdMenu > a { break-inside: avoid; }
+  #pdMenu > :last-child { column-span: all; }
+}
