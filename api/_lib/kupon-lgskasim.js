@@ -5,6 +5,7 @@
  * Ayrılan yer 3 saat içinde sonuçlanmazsa kontenjana geri döner.
  */
 const storeApi = require('./assessment-store');
+const { normCode } = require('./kupon-kod');
 
 const CODE = 'LGSKASIM';
 const LIMIT = 10;
@@ -12,12 +13,6 @@ const SALE_TL = 5000;
 const HOLD_MS = 3 * 60 * 60 * 1000;
 const CAMP_IDS = ['araTatilMatematik', 'araTatilParagraf'];
 const ROW_TYPE = 'site_coupon_counter';
-
-function normCode(raw) {
-  return String(raw || '')
-    .toUpperCase()
-    .replace(/[^A-Z0-9]/g, '');
-}
 
 function normPhone(raw) {
   let d = String(raw || '').replace(/\D/g, '');

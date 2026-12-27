@@ -1,10 +1,10 @@
 const { resolveLineItems } = require('./products');
 const { sepetOgretmenUcretleri } = require('./ogretmen-ucret-getir.js');
-const kupon = require('./kupon-lgskasim');
+const kupon = require('./kupon');
 
 /**
- * Sepetin tahsil edilecek tutarı. Kupon kodu varsa yer ayırır ve ara tatil
- * kampını 5.000 TL yapar. Kod yoksa katalog fiyatı aynı kalır.
+ * Sepetin tahsil edilecek tutarı. Kupon kodu varsa kuponun fiyatı
+ * uygulanır (kontenjanlı kuponda yer ayrılır). Kod yoksa katalog fiyatı kalır.
  */
 async function resolveChargedItems(body, merchantOid) {
   const items = body && body.items;
