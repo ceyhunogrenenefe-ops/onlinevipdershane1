@@ -207,7 +207,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <input id="couponCode" name="coupon" placeholder="İndirim kodu" autocomplete="off" maxlength="32" spellcheck="false">
           <button type="button" id="coupon-apply">Uygula</button>
         </div>
-        <p class="coupon-note" id="coupon-note">İlk 10 kişi Kasım ara tatil kampını 5.000 TL'ye alır.</p>
+        <p class="coupon-note" id="coupon-note">İndirim kodunuz varsa yazıp Uygula'ya basın.</p>
       </div>
       <div id="order-summary"></div>
     </aside>
@@ -356,7 +356,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if(!code){
       couponQuote=null;
       note.className='coupon-note';
-      note.textContent="İlk 10 kişi Kasım ara tatil kampını 5.000 TL'ye alır.";
+      note.textContent="İndirim kodunuz varsa yazıp Uygula'ya basın.";
       try{ sessionStorage.removeItem('ovd_coupon'); }catch(e){}
       renderSummary();
       return true;

@@ -1,4 +1,4 @@
-const { quote } = require('./_lib/kupon-lgskasim');
+const { quote } = require('./_lib/kupon');
 const { PRODUCTS, resolveLineItems } = require('./_lib/products');
 
 function cors(res) {
