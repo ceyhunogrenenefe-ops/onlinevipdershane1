@@ -1,7 +1,7 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
-const { donemler, videolu, yuzlu, yuzVeri, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik } = require('./build-yazili-sorulari.js');
+const { yaklasan, yaklasanSayfasi, donemler, videolu, yuzlu, yuzVeri, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik } = require('./build-yazili-sorulari.js');
 
 const ROOT = path.join(__dirname, '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8').replace(/\r\n/g, '\n');
@@ -9,7 +9,12 @@ const SITE = 'https://onlinevipdershane.com';
 const duz = (h) => h.replace(/<[^>]+>/g, '').trim();
 const sitemap = read('sitemap.xml');
 const sayfalar = [['yazili-sorulari/index.html', merkez(), '/yazili-sorulari']];
-assert.strictEqual(new Set(donemler.map((d) => d.id)).size, donemler.length, 'tekrarlanan donem');
+assert.strictEqual(new Set([...donemler, ...yaklasan].map((d) => d.id)).size, donemler.length + yaklasan.length, 'tekrarlanan donem');
+for (const y of yaklasan) {
+  assert.strictEqual(y.id, `${y.yil}-${y.donem}-donem-${y.yazili}-yazili`, 'yaklasan donem kimligi hatali');
+  for (const u of [y.takvimKaynak, y.gecenKilavuz]) assert.match(u, /^https:\/\/www\.meb\.gov\.tr\//, 'takvim yalniz resmi adrese baglanir');
+  sayfalar.push([`yazili-sorulari/${y.id}/index.html`, yaklasanSayfasi(y), adres(y)]);
+}
 
 for (const d of donemler) {
   assert.strictEqual(d.id, `${d.yil}-${d.donem}-donem-${d.yazili}-yazili`, 'donem kimligi yil/donem/yazili ile uyusmuyor');

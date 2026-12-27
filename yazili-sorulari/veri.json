@@ -1,4 +1,41 @@
 {
+  "yaklasan": [
+    {
+      "id": "2026-2027-2-donem-1-yazili",
+      "yil": "2026-2027",
+      "donem": 2,
+      "yazili": 1,
+      "guncel": "2026-12-27",
+      "takvim": [
+        {
+          "yazili": 1,
+          "tarih": "6 Nisan 2027 Salı",
+          "sinif": 7,
+          "ders": "Matematik"
+        },
+        {
+          "yazili": 1,
+          "tarih": "7 Nisan 2027 Çarşamba",
+          "sinif": 9,
+          "ders": "Türk dili ve edebiyatı"
+        },
+        {
+          "yazili": 2,
+          "tarih": "8 Haziran 2027 Salı",
+          "sinif": 6,
+          "ders": "Türkçe"
+        },
+        {
+          "yazili": 2,
+          "tarih": "9 Haziran 2027 Çarşamba",
+          "sinif": 10,
+          "ders": "Matematik"
+        }
+      ],
+      "takvimKaynak": "https://www.meb.gov.tr/ulke-geneli-ortak-yazili-sinav-takvimi-belli-oldu/haber/41874/tr",
+      "gecenKilavuz": "https://www.meb.gov.tr/ulke-geneli-ikinci-donem-birinci-ortak-yazili-sinavlara-iliskin-kilavuz-yayimlandi/haber/40138/tr"
+    }
+  ],
   "donemler": [
     {
       "id": "2026-2027-1-donem-2-yazili",

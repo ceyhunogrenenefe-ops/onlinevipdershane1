@@ -4,6 +4,8 @@
  *
  * Yeni dönem ekleme:
  *   1. yazili-sorulari/veri.json içine dönemi ekleyin (en yeni en üstte)
+ *      (setleri daha hazır olmayan dönem "yaklasan" listesinde durur: tarih sayfası çıkar; setler gelince
+ *      aynı kimlikle "donemler"e taşıyın, adres değişmez)
  *   2. her set için: python scripts/yazili-pdf-ekle.py ...
  *      konu özeti varsa: python scripts/yazili-pdf-ekle.py --ozet ...
  *      100 soruluk set varsa: python scripts/yazili-pdf-ekle.py --yuz ...
@@ -28,7 +30,7 @@ const ROOT = path.join(__dirname, '..');
 const SITE = 'https://onlinevipdershane.com';
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const { donemler } = JSON.parse(read('yazili-sorulari/veri.json'));
+const { donemler, yaklasan = [] } = JSON.parse(read('yazili-sorulari/veri.json'));
 const SIRA = ['Türkçe', 'Edebiyat', 'Matematik', 'Fen Bilimleri', 'Fizik', 'Kimya', 'Biyoloji', 'Sosyal Bilgiler', 'İnkılap Tarihi', 'Tarih', 'Coğrafya', 'Felsefe', 'İngilizce', 'Din Kültürü'];
 
 // ---------- ortak menü ve alt bilgi
@@ -272,6 +274,65 @@ ${d.setler.some((s) => s.ozet) ? `<p>Önce konu özetini oku ve sonundaki pratik
   });
 }
 
+// Setleri daha hazır olmayan dönem: yalnız MEB'in açıkladığı tarihler ve hazırlık yolu; konu tahmini yazılmaz
+function yaklasanSayfasi(y) {
+  const url = adres(y);
+  const bu = donemler[0];
+  const ad = `${y.donem}. Dönem ${y.yazili}. Yazılı`;
+  const ilk = y.takvim.filter((x) => x.yazili === y.yazili);
+  const gun = (x) => `${x.tarih}: ${x.sinif}. sınıf ${/^Tür/.test(x.ders) ? x.ders : kucuk(x.ders)}`;
+  const sss = [
+    [`${y.donem}. dönem ${y.yazili}. yazılılar ne zaman?`, `Ülke geneli ortak yazılılar iki gün yapılır. ${ilk.map(gun).join('. ')}. Öbür derslerin gününü okulun duyurur.`],
+    ['8 ve 12. sınıfların ülke geneli ortak yazılısı var mı?', 'Hayır. MEB’in bu yılki takviminde 6, 7, 9 ve 10. sınıflar var. 5, 8, 11 ve 12. sınıfların yazılı günlerini okulundan öğrenebilirsin.'],
+    [`${y.donem}. dönem ${y.yazili}. yazılı konuları belli mi?`, `Henüz değil. MEB, ${y.yil} ${y.donem}. dönem için konu ve soru dağılımını yayımlamadı. Yayımlayınca bu sayfaya ekleyeceğiz.`],
+    ['Sorular test mi, açık uçlu mu?', 'Ülke geneli ortak yazılılarda sorular açık uçludur, cevabını kendin yazarsın. Ocaktaki sınavların süresi 40 dakika.'],
+  ];
+  return sayfa({
+    url,
+    title: `${ad} Ne Zaman? ${y.yil} Tarihleri ve Hazırlık`,
+    desc: `${y.yil} ${ad.toLowerCase()} tarihleri: ${ilk.map((x) => `${x.sinif}. sınıf ${/^Tür/.test(x.ders) ? x.ders : kucuk(x.ders)} ${x.tarih.replace(/ 2027 .*/, '')}`).join(', ')}. MEB takvimi ve ücretsiz açık uçlu sorular.`,
+    image: `assets/yazili-sorulari/${bu.id}/paylasim.jpg`,
+    bas: DERS_STIL,
+    ld: [
+      yol(['Ana Sayfa', '/'], ['Yazılı Soruları', '/yazili-sorulari'], [`${y.yil} ${ad}`, url]),
+      { '@type': 'WebPage', name: `${y.yil} ${ad} Tarihleri`, url: SITE + url, inLanguage: 'tr-TR', dateModified: y.guncel, publisher: { '@type': 'EducationalOrganization', '@id': `${SITE}/#kurum`, name: 'Online VIP Dershane', url: `${SITE}/` } },
+      { '@type': 'FAQPage', mainEntity: sss.map(([a, b]) => ({ '@type': 'Question', name: a, acceptedAnswer: { '@type': 'Answer', text: b } })) },
+    ],
+    body: `<header class="ys-hero"><div class="ys-in"><div class="yd-ust">
+<p class="ys-yol"><a href="/">Ana Sayfa</a> › <a href="/yazili-sorulari">Yazılı Soruları</a> › ${y.yil} ${ad}</p>
+<h1>${y.yil} ${ad} Ne Zaman?</h1>
+<p>Ülke geneli ortak yazılılar ${ilk.map((x) => `<b>${x.tarih}</b> (${x.sinif}. sınıf ${/^Tür/.test(x.ders) ? x.ders : kucuk(x.ders)})`).join(' ve ')} günü yapılır. Öbür derslerin gününü okulun duyurur.</p>
+</div></div></header>
+<section class="yd-sec"><div class="yd">
+<h2>${y.donem}. dönem ülke geneli yazılı takvimi</h2>
+<div class="yd-tablo"><table class="yd-sen"><thead><tr><th scope="col">Tarih</th><th scope="col">Sınıf ve ders</th><th scope="col">Yazılı</th></tr></thead><tbody>
+${y.takvim.map((x) => `<tr><th scope="row">${x.tarih}</th><td>${x.sinif}. sınıf ${esc(/^Tür/.test(x.ders) ? x.ders : kucuk(x.ders))}</td><td>${x.yazili}. yazılı</td></tr>`).join('\n')}
+</tbody></table></div>
+<p>Takvimi MEB duyurdu: <a href="${esc(y.takvimKaynak)}" target="_blank" rel="noopener">MEB’in ülke geneli yazılı takvimi</a>. Bu dört sınavda bütün Türkiye aynı gün yazılı olur.</p>
+</div></section>
+<section class="yd-sec"><div class="yd">
+<h2>Konular açıklandı mı?</h2>
+<p>MEB, ${y.donem}. dönemin konu ve soru dağılımını henüz yayımlamadı (27 Aralık 2026). Geçen yıl bu sınavın kılavuzu 16 Mart’ta çıkmıştı: <a href="${esc(y.gecenKilavuz)}" target="_blank" rel="noopener">2025-2026 duyurusu</a>. Bu yılın dağılımı farklı olabilir, o yüzden yeni tabloyu bekle.</p>
+<p>Dağılım yayımlanınca konu tablosunu, soruları ve cevap anahtarlarını bu sayfaya ekleyeceğiz.</p>
+</div></section>
+<section class="yd-sec"><div class="yd">
+<h2>Şimdiden nasıl hazırlanırsın?</h2>
+<ol class="yd-liste">
+<li><b>Yarıyıl tatilinde (25 Ocak–5 Şubat) eksiğini kapat.</b> 1. dönem yazılılarında puan kaybettiğin soruları yeniden çöz.</li>
+<li><b>Açık uçlu soruya alış.</b> Cevabını adım adım yaz, sonra puanlı cevap anahtarıyla kendin puanla.</li>
+<li><b>Konuyu işlendiği hafta tekrar et.</b> 2. dönem 8 Şubat’ta başlıyor; nisana yaklaşık sekiz hafta var.</li>
+<li><b>Kılavuz çıkınca planını ona göre daralt.</b> Soru gelmeyecek konuları sona bırak.</li>
+</ol>
+<p>Alıştırma için ${bu.donem}. dönem ${bu.yazili}. yazılı setlerimizi kullanabilirsin. Soruları açık uçludur, cevap anahtarları puanlıdır ve ücretsizdir:</p>
+<ul class="yd-diger">${siniflar(bu).map((n) => `<li><a href="${adres(bu)}#${n}-sinif">${n}. sınıf</a></li>`).join('')}</ul>
+</div></section>
+<section class="yd-sec yd-sss" id="sss"><div class="yd">
+<h2>Sık sorulan sorular</h2>
+${sss.map(([a, b]) => `<h3>${esc(a)}</h3>\n<p>${esc(b)}</p>`).join('\n')}
+</div></section>`,
+  });
+}
+
 function merkez() {
   const url = '/yazili-sorulari';
   return sayfa({
@@ -297,6 +358,7 @@ ${donemler.map((d) => {
 <div class="ys-dugme"><a class="ys-b ana" href="${adres(d)}">Soruları gör</a></div>
 </div><img src="/${g}?v=${surum(g)}" width="1200" height="630" alt=""></article>`;
   }).join('\n')}
+${yaklasan.map((y) => `<p class="ys-bilgi">Sıradaki: <a href="${adres(y)}">${y.yil} ${y.donem}. dönem ${y.yazili}. yazılı tarihleri</a></p>`).join('\n')}
 </div></section>`,
   });
 }
@@ -614,6 +676,7 @@ function yaz(p, s) {
 }
 if (require.main === module) {
   yaz('yazili-sorulari/index.html', merkez());
+  for (const y of yaklasan) yaz(`yazili-sorulari/${y.id}/index.html`, yaklasanSayfasi(y));
   for (const d of donemler) {
     yaz(`yazili-sorulari/${d.id}/index.html`, donemSayfasi(d));
     for (const s of dersler(d)) yaz(`${dersAdres(d, s).slice(1)}/index.html`, dersSayfasi(d, s));
@@ -634,4 +697,4 @@ if (require.main === module) {
   }
   console.log(`yazili sorulari: ${donemler.length} donem, ${donemler.reduce((t, d) => t + d.setler.length, 0)} set`);
 }
-module.exports = { videolu, yuzlu, yuzVeri, yuzleri, donemler, cevapPdf, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik };
+module.exports = { yaklasan, yaklasanSayfasi, videolu, yuzlu, yuzVeri, yuzleri, donemler, cevapPdf, merkez, donemSayfasi, adres, dersler, dersAdres, dersSayfasi, icerik };
