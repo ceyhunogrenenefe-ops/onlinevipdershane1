@@ -6,6 +6,7 @@
 const ilAdi = require('./_lib/il-adi');
 const ogretmenMetni = require('./_lib/ogretmen-metin');
 const { bozuklariAyikla } = require('./_lib/ogretmen-foto');
+const KADRO_UCRET = require('./_lib/kadro-ucret');
 
 function cors(res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -167,7 +168,11 @@ module.exports = async function handler(req, res) {
     const data = await upstream.json().catch(() => ({}));
 
     if (!upstream.ok) {
-      if (upstream.status === 404) return res.status(404).json({ error: 'not_found' });
+      if (upstream.status === 404) {
+        // Panelde kaydı olmayan kadro öğretmeni: paket ve sepet ekranı ücreti buradan okur
+        const ucret = Object.prototype.hasOwnProperty.call(KADRO_UCRET, slug) ? KADRO_UCRET[slug] : null;
+        return res.status(404).json({ error: 'not_found', ...(ucret ? { kadro_ucret_tl: ucret } : {}) });
+      }
       return res.status(502).json({ error: 'upstream_error', status: upstream.status });
     }
 

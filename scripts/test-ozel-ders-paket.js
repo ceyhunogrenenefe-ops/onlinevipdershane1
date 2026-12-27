@@ -85,3 +85,48 @@ assert.strictEqual(kamp[0].unitAmount, 350000, 'kamp fiyati ogretmenden etkilenm
 assert.strictEqual(kamp[0].product.teacher, null);
 
 console.log('resolveLineItems ogretmen fiyatlandirmasi ok');
+
+// Panelde kaydi olmayan ogretmenin ucreti uc yerde ayni olmali; sepette gorunen tutar tahsil edilenle ayni olmali
+(async () => {
+  const fs = require('fs');
+  const path = require('path');
+  const vm = require('vm');
+  const oku = (f) => fs.readFileSync(path.join(__dirname, '..', f), 'utf8');
+  const KADRO_UCRET = require('../api/_lib/kadro-ucret.js');
+  const { ogretmenUcretiGetir } = require('../api/_lib/ogretmen-ucret-getir.js');
+  const alan = (f, slug, ad) => { const m = oku(f).split(`slug: '${slug}'`)[1]; return m && Number((m.split(/slug: '/)[0].match(new RegExp(`${ad}: (\\d+)`)) || [])[1]); };
+  for (const [slug, ucret] of Object.entries(KADRO_UCRET)) {
+    assert.strictEqual(alan('assets/kadro.js', slug, 'ucret'), ucret, `${slug}: kadro.js ucreti farkli`);
+    assert.strictEqual(alan('assets/premium-teachers.js', slug, 'price'), ucret, `${slug}: kart ucreti farkli`);
+    delete process.env.KOCLUK_PANEL_URL;
+    assert.strictEqual(await ogretmenUcretiGetir(slug), ucret, `${slug}: odeme ucreti okunamadi`);
+  }
+  assert.strictEqual(await ogretmenUcretiGetir('bilinmeyen'), null);
+
+  const depo = {};
+  const win = { addEventListener() {}, dispatchEvent() {} };
+  const ucretler = { 'ucret-1100': 1100, 'ucret-1500': 1500, 'ucret-1350': 1350 };
+  const ctx = vm.createContext({
+    window: win, console, setTimeout, URLSearchParams, CustomEvent: class {},
+    document: { readyState: 'loading', addEventListener() {}, querySelectorAll: () => [], querySelector: () => null, getElementById: () => null },
+    location: { pathname: '/', search: '' },
+    localStorage: { getItem: (k) => depo[k] || null, setItem: (k, v) => { depo[k] = v; } },
+    fetch: async (u) => { const s = decodeURIComponent(u.split('slug=')[1]); return { json: async () => (ucretler[s] ? { teacher: { private_lesson_fee_tl: ucretler[s] } } : { error: 'not_found', kadro_ucret_tl: KADRO_UCRET[s] }) }; },
+  });
+  for (const f of ['academic-pricing', 'deneme-kulubu-data', 'products', 'cart']) vm.runInContext(oku(`assets/${f}.js`), ctx);
+  const tum = { ...ucretler, ...KADRO_UCRET };
+  const ilk = Object.keys(tum)[0];
+  for (const [teacher, ucret] of Object.entries(tum)) {
+    for (const id of Object.keys(PAKETLER)) {
+      depo.ovd_cart_v1 = JSON.stringify([{ id, qty: 2, teacher }]);
+      if (id === 'ders-1') assert.strictEqual(win.OVD_CART.priceText(1), teacher === ilk ? 'Hesaplanıyor…' : 'Ödeme adımında görünür', `${teacher}: ucret gelmeden tutar yazilmamali`);
+      await win.OVD_CART.loadTeacherFees();
+      assert.strictEqual(win.OVD_CART.priceText(win.OVD_CART.total()), win.VIP_formatPrice(win.OVD_CART.total()));
+      const [satir] = resolveLineItems([{ id, qty: 2, teacher }], undefined, { ogretmenUcretleri: { [teacher]: ucret } });
+      assert.strictEqual(win.OVD_CART.total() * 100, satir.unitAmount * 2, `${teacher} ${id}: gorunen tutar tahsil edilenden farkli`);
+    }
+  }
+  depo.ovd_cart_v1 = JSON.stringify([{ id: 'ders-3', qty: 1 }]);
+  assert.strictEqual(win.OVD_CART.total(), 3000, 'ogretmensiz paket katalog fiyatinda kalmali');
+  console.log('sepet tutari tahsil edilen tutarla ayni');
+})().catch((e) => { console.error(e); process.exit(1); });
