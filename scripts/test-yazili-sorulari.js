@@ -102,6 +102,13 @@ for (const e of ['figure', 'article']) {
   assert.throws(() => videolu(ham, { youtube: 'aaaaaaaaaaa', sureler: { 3: 0 } }));
 }
 
+// Sınav günleri: MEB takvimindeki gün ders sayfasında yazar; takvimde olmayan ders için gün uydurulmaz
+for (const [dosya, metin] of [
+  ['9-sinif-fizik', 'yazılısı 4 Ocak 2027 Pazartesi günü yapılır'], ['5-sinif-turkce', 'yazılısı 8 Ocak 2027 Cuma günü yapılır'],
+  ['7-sinif-turkce', 'yazılısı 5 Ocak 2027 Salı günü bütün ülkede'], ['9-sinif-matematik', 'yazılısı 6 Ocak 2027 Çarşamba günü bütün ülkede'],
+  ['8-sinif-matematik', 'gününü okulun belirler'], ['7-sinif-ingilizce', 'gününü okulun belirler'],
+]) assert.ok(read(`yazili-sorulari/2026-2027-1-donem-2-yazili/${dosya}/index.html`).includes(metin), `${dosya}: sınav günü yanlış`);
+
 let baglanti = 0;
 for (const [dosya, beklenen, url] of sayfalar) {
   const html = read(dosya);

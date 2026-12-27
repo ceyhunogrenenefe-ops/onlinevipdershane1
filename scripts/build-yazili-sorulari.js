@@ -100,6 +100,7 @@ h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-bottom:12px}
 .ys-kart{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;border:1px solid #dfe4f0;border-radius:14px;padding:16px;align-items:start}
 .ys-kart>img{width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:top;border:1px solid #dfe4f0;border-radius:8px;background:#fff}
 .ys-kart h3{font-size:20px;font-weight:800;margin-bottom:2px}.ys-kart h3 a{display:inline-block;padding:4px 0}.ys-kart h3 a:hover{color:#1a3fad;text-decoration:underline;text-underline-offset:3px}
+.ys-hero a[href="#takvim"]{color:#1a3fad;font-weight:700;text-decoration:underline}.ys-takvim{overflow-x:auto;margin:14px 0 16px}.ys-takvim table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}.ys-takvim th,.ys-takvim td{border:1px solid #dfe4f0;padding:9px 10px;text-align:left;vertical-align:top}.ys-takvim thead th{background:#eef3fb}.ys-takvim small{color:#565d70}
 .ys-bilgi{font-size:14px;color:#565d70}.ys-not{font-size:14px;color:#1a3fad;font-weight:700}
 .ys-kart details{margin-top:8px;font-size:14px}.ys-kart summary{cursor:pointer;color:#1a3fad;font-weight:700;padding:4px 0}
 .ys-kart li{margin:3px 0 3px 18px;color:#434a5e}
@@ -238,6 +239,25 @@ ${mebSiniflar(m).map((n) => mebKarti(d, n)).join('\n')}
 `;
 }
 
+/** MEB takviminde bu sınıf ve dersin sınav günü; takvimde olmayan ders (8. sınıf, 7 ve 11. sınıf İngilizce) için null: günü okul belirler. */
+const sinavGunu = (d, sinif, ders) => (d.gunler || []).find((g) => g.siniflar.includes(sinif) && g.dersler.includes(ders)) || null;
+
+/** Dönem sayfasındaki gün gün takvim: ortaokul ve lise yan yana. */
+function takvimBolumu(d) {
+  if (!d.gunler) return '';
+  const ad = (x) => (x === 'Edebiyat' ? 'Türk dili ve edebiyatı' : /^(Tür|İng)/.test(x) ? x : x[0] + kucuk(x.slice(1)));
+  const hucre = (t, lise) => d.gunler.filter((g) => g.tarih === t && (g.siniflar[0] > 8) === lise).map((g) => `${g.dersler.map((x, i) => (i && !/^(Tür|İng|Edeb)/.test(x) ? kucuk(x) : ad(x))).join(', ')}${g.siniflar.length < 3 || g.ulkeGeneli ? ` <small>(${g.siniflar.join(' ve ')}. sınıf${g.ulkeGeneli ? ', ülke geneli' : ''})</small>` : ''}`).join('<br>');
+  const gunler = [...new Set(d.gunler.map((g) => g.tarih))];
+  return `<section class="ys-sec" id="takvim"><div class="ys-in">
+<h2>${adi(d)} takvimi: hangi ders hangi gün?</h2>
+<div class="ys-takvim"><table><thead><tr><th scope="col">Tarih</th><th scope="col">Ortaokul (5, 6, 7)</th><th scope="col">Lise (9, 10, 11)</th></tr></thead><tbody>
+${gunler.map((t) => `<tr><th scope="row">${t.replace(/ \d{4} /, ' ')}</th><td>${hucre(t, false)}</td><td>${hucre(t, true)}</td></tr>`).join('\n')}
+</tbody></table></div>
+<p>8. sınıfın, 7 ve 11. sınıf İngilizcenin ve tabloda olmayan derslerin gününü okulun belirler. Sınav saatini de okulundan öğren. Okul geneli mazeret sınavları 11–19 Ocak’ta. Kaynak: <a href="${esc(d.takvimKaynak)}" target="_blank" rel="noopener">MEB duyurusu</a>.</p>
+</div></section>
+`;
+}
+
 function donemSayfasi(d) {
   const sn = siniflar(d);
   const url = adres(d);
@@ -256,10 +276,10 @@ function donemSayfasi(d) {
     body: `<header class="ys-hero"><div class="ys-in">
 <p class="ys-yol"><a href="/">Ana Sayfa</a> › <a href="/yazili-sorulari">Yazılı Soruları</a> › ${d.yil}</p>
 <h1>${d.yil} ${adi(d)} Soruları</h1>
-<p>Sınıfını seç, dersinin ${d.setler.some((s) => s.ozet) ? 'konu özetini ve sorularını' : 'PDF’ini'} ücretsiz indir. Her setin adım adım puanlanmış cevap anahtarı var.${d.tarih ? ` Yazılılar ${esc(d.tarih)} tarihlerinde.` : ''}</p>
+<p>Sınıfını seç, dersinin ${d.setler.some((s) => s.ozet) ? 'konu özetini ve sorularını' : 'PDF’ini'} ücretsiz indir. Her setin adım adım puanlanmış cevap anahtarı var.${d.tarih ? ` Okul geneli yazılılar ${esc(d.tarih)} tarihlerinde.${d.gunler ? ' <a href="#takvim">Hangi ders hangi gün?</a>' : ''}` : ''}</p>
 <nav class="ys-sinif" aria-label="Sınıflar">${sn.map((n) => `<a href="#${n}-sinif">${n}. sınıf</a>`).join('')}${d.meb ? '<a href="#meb-ornek-sorular">MEB örnek soruları</a>' : ''}</nav>
 </div></header>
-${sn.map((n, i) => `<section class="ys-sec" id="${n}-sinif"><div class="ys-in">
+${takvimBolumu(d)}${sn.map((n, i) => `<section class="ys-sec" id="${n}-sinif"><div class="ys-in">
 <h2>${n}. sınıf ${adi(d).toLowerCase()} soruları</h2>
 <div class="ys-grid">
 ${setleri(d, n).map((s) => kart(d, s, i === 0)).join('\n')}
@@ -573,11 +593,13 @@ function dersSayfasi(d, s) {
   const girisli = d.meb && !meb && !eskiMeb && (d.meb.girisli || []).includes(s.sinif);
   // deneme: ülke geneli sınavın MEB dağılımı yok, tablo setimizden kurduğumuz denemeleri gösterir
   const SEN = c.deneme ? 'Deneme' : 'Senaryo';
-  const tarih = c.tarih ? `${c.tarih} günü bütün ülkede aynı sorularla yapılır` : `${d.tarih} tarihlerinde yapılır`;
+  const gun = sinavGunu(d, s.sinif, s.ders);
+  if (c.tarih && gun && gun.tarih !== c.tarih) throw new Error(`${s.sinif}. sınıf ${s.ders}: içerik ve takvim tarihi farklı`);
+  const tarih = c.tarih ? `${c.tarih} günü bütün ülkede aynı sorularla yapılır` : gun ? `${gun.tarih} günü yapılır` : d.gunler ? `${d.tarih.split(' ').slice(-2).join(' ')} içinde yapılır, gününü okulun belirler` : `${d.tarih} tarihlerinde yapılır`;
   // "Şiir (2); kısa metin (7)": ayraçtaki senaryo numarası yalnız tabloda anlamlı
   const konuAdlari = kl ? kl.dagilim.map((k) => k[0]) : c.kapsam.map((k) => k[1].replace(/ \(\d[\d, ]*\)/g, ''));
   const sss = [
-    [`${sd} ${d.yazili}. yazılı ne zaman?`, c.tarih ? `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılı ${esc(tarih)}.` : `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılılar ${esc(tarih)}. Kesin günü ve saati okulun duyurur.`],
+    [`${sd} ${d.yazili}. yazılı ne zaman?`, c.tarih ? `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılı ${esc(tarih)}.` : `${d.yil} eğitim öğretim yılında ${d.donem}. dönem ${d.yazili}. yazılı ${gun ? `MEB takvimine göre ${esc(tarih)}. Saatini okulun duyurur.` : d.gunler ? `${esc(tarih)}. Bu ders MEB’in ortak sınav takviminde yok.` : `${esc(tarih)}. Kesin günü ve saati okulun duyurur.`}`],
     [`${sd} ${d.donem}. dönem ${d.yazili}. yazılı konuları neler?`, `${kl ? 'MEB’in kılavuzuna göre: ' : c.deneme ? 'MEB konu dağılımını henüz açıklamadı. Setimizde şu konular var: ' : c.ulkeGeneli ? 'MEB’in 2025-2026 dağılımında şu konular vardı: ' : ''}${kl ? esc(kl.dagilim.map(([k, x]) => `${kucuk(k)} (${x} soru)`).join(', ')) : esc(konuAdlari.join('; '))}.`],
     ...(kl ? [
       [`${sd} ${d.yazili}. yazılıda kaç soru çıkacak?`, `${kl.soru} açık uçlu soru çıkacak, süre 40 dakika. ${esc(kl.puan)}, toplam 100.`],
@@ -598,7 +620,10 @@ function dersSayfasi(d, s) {
   // Arama sonucunda kesilmesin: başlık 65, açıklama 160 karakteri geçmez (scripts/test-basliklar.js)
   const kisa = `${SD} ${adi(d)} Soruları ${d.yil}`;
   const title = kisa.length > 59 ? kisa : `${kisa} (PDF)`;
-  const desc = `${SD} ${adi(d).toLowerCase()} soruları ve cevapları ${d.yil}: ${kl ? 'MEB soru dağılımı' : c.deneme ? `${n} deneme` : c.ulkeGeneli ? 'soru dağılımı' : `${n} MEB senaryosu`}, konular, ${c.sorular.length} çözümlü örnek soru, ${s.soru} soruluk ücretsiz PDF.`;
+  const descTemel = `${SD} ${adi(d).toLowerCase()} soruları ve cevapları ${d.yil}: ${kl ? 'MEB soru dağılımı' : c.deneme ? `${n} deneme` : c.ulkeGeneli ? 'soru dağılımı' : `${n} MEB senaryosu`}, konular, ${c.sorular.length} çözümlü örnek soru, ${s.soru} soruluk ücretsiz PDF.`;
+  const sinavTarihi = (c.tarih || (gun && gun.tarih) || '').split(' ').slice(0, 2).join(' ');
+  const descTarihli = `${descTemel} Sınav ${sinavTarihi}.`;
+  const desc = sinavTarihi && descTarihli.length <= 160 ? descTarihli : descTemel;
   const dagilimBolumu = () => `${c.giris ? `<p>${c.giris}</p>` : `<p>Sütunlar MEB’in ${n} senaryosunu, sayılar o senaryoda konudan gelecek soru sayısını gösterir. Okulunun senaryosunda çizgi olan konudan soru gelmez. <a href="/blog/yazilida-senaryo-ne-demek">Senaryo ne demek?</a></p>`}
 <div class="yd-tablo"><table class="yd-sen"><thead><tr><th scope="col">Konu</th>${c.plan.map((_, i) => `<th scope="col"><span aria-hidden="true">${n > 5 ? '' : 'S'}${i + 1}</span><span class="yd-gizli">${SEN} ${i + 1}</span></th>`).join('')}</tr></thead><tbody>
 ${c.kapsam.map((k) => `<tr><th scope="row">${esc(k[1])}</th>${k[2].map((x) => `<td>${x ? `<b>${x}</b>` : '–'}</td>`).join('')}</tr>`).join('\n')}
