@@ -26,6 +26,12 @@ for (const d of donemler) {
       assert.strictEqual(c.kapsam.reduce((t, k) => t + k[2][i], 0), p.length, `${ad}: ${i + 1}. senaryo toplami`);
       assert.ok(new Set(p).size === p.length && p.every((n) => n >= 1 && n <= s.soru), `${ad}: ${i + 1}. senaryo sorulari`);
     });
+    if (c.kilavuz) {
+      const kl = c.kilavuz;
+      assert.strictEqual(kl.dagilim.reduce((t, k) => t + k[1], 0), kl.soru, `${ad}: kilavuz toplami`);
+      assert.match(kl.pdf, /^https:\/\/www\.meb\.gov\.tr\/.+\.pdf$/, `${ad}: kilavuz yalniz resmi adrese baglanir`);
+      for (const p of kl.denemeler) assert.ok(p.length <= kl.soru && new Set(p).size === p.length && p.every((n) => n >= 1 && n <= s.soru), `${ad}: kilavuz denemesi`);
+    }
     assert.ok(c.sorular.length >= 3 && c.hatalar.length >= 3 && c.hatirla.startsWith('<ul>'), `${ad}: icerik eksik`);
     for (const q of c.sorular) {
       assert.ok(q.sik.length === q.cevap.length && q.sik.length === q.puan.length, `${ad} ${q.no}: sik ve cevap sayisi`);
