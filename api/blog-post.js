@@ -120,6 +120,7 @@ function setMeta(html, attr, key, value) {
 
 /** Arama sonucunda görünen kısa başlık ve açıklamalar. Sayfadaki asıl başlık değişmez; listede olmayan yazı kendi başlığını kullanır. */
 const ARAMA = {
+  'yazilida-senaryo-ne-demek': ['Yazılıda Senaryo Ne Demek? 1., 2. ve 3. Senaryo', 'Sınavlarda 1., 2. ve 3. senaryo ne demek? Senaryo, hangi konudan kaç soru çıkacağını gösterir. Kim seçer, nasıl öğrenirsin: örnek tabloyla.'],
   'ara-tatil-bulteni-2026': ['Ara Tatil Bülteni 2026: Ortaokul ve Lise (Ücretsiz PDF)', 'Ara tatil için iki ücretsiz bülten: ortaokul ve lise. Kitap ve film önerileri, evde yapılacak deneyler, LGS ve YKS öğrencisi için tatil planı.'],
   'yazililara-son-bir-hafta': ['Yazılılara Son Bir Hafta: Gün Gün Çalışma Planı', 'Yazılılara bir hafta kala ne yapmalı? Eksik listesinden provaya gün gün çalışma planı ve kaçınılması gereken hatalar.'],
   'oyss-ortak-yazili-sinav-sistemi': ['OYSS Nedir? Ortak Yazılı Sınav Sisteminde Ne Değişiyor?', 'MEB Ortak Yazılı Sınav Sistemi (OYSS) nedir, kimleri kapsar? Soru havuzu, e-Okul’a soru soru puan girişi ve veliler için anlamı.'],

@@ -267,7 +267,7 @@ ${setleri(d, n).map((s) => kart(d, s, i === 0)).join('\n')}
 ${mebBolumu(d)}<section class="ys-nasil"><div class="ys-in">
 <h2>Nasıl çalışmalısın?</h2>
 ${d.setler.some((s) => s.ozet) ? `<p>Önce konu özetini oku ve sonundaki pratik soruları çöz. Zorlandığın konuya özetten geri dön, sonra yazılı setine geç.</p>
-` : ''}<p>Setlerin ilk sayfasında, hangi senaryoda hangi soruları çözeceğini gösteren bir tablo var. Okulunun hangi senaryoyu uygulayacağını öğretmenine sor, önce o soruları çöz.</p>
+` : ''}<p>Setlerin ilk sayfasında, hangi senaryoda hangi soruları çözeceğini gösteren bir tablo var. Okulunun hangi senaryoyu uygulayacağını öğretmenine sor, önce o soruları çöz. <a href="/blog/yazilida-senaryo-ne-demek">Senaryo ne demek?</a></p>
 <p>Soruları cevaplara bakmadan çöz. Sonra PDF’teki karekodu okut ya da cevap anahtarını indir; her adımın kaç puan ettiğini görürsün.</p>
 <p>${d.meb ? 'Setlerimizdeki sorular' : 'Sorular'} Online VIP Dershane’nin hazırladığı özgün çalışma sorularıdır, okulunun yazılısındaki sorular değildir.</p>
 </div></section>`,
@@ -599,7 +599,7 @@ function dersSayfasi(d, s) {
   const kisa = `${SD} ${adi(d)} Soruları ${d.yil}`;
   const title = kisa.length > 59 ? kisa : `${kisa} (PDF)`;
   const desc = `${SD} ${adi(d).toLowerCase()} soruları ve cevapları ${d.yil}: ${kl ? 'MEB soru dağılımı' : c.deneme ? `${n} deneme` : c.ulkeGeneli ? 'soru dağılımı' : `${n} MEB senaryosu`}, konular, ${c.sorular.length} çözümlü örnek soru, ${s.soru} soruluk ücretsiz PDF.`;
-  const dagilimBolumu = () => `${c.giris ? `<p>${c.giris}</p>` : `<p>Sütunlar MEB’in ${n} senaryosunu, sayılar o senaryoda konudan gelecek soru sayısını gösterir. Okulunun senaryosunda çizgi olan konudan soru gelmez.</p>`}
+  const dagilimBolumu = () => `${c.giris ? `<p>${c.giris}</p>` : `<p>Sütunlar MEB’in ${n} senaryosunu, sayılar o senaryoda konudan gelecek soru sayısını gösterir. Okulunun senaryosunda çizgi olan konudan soru gelmez. <a href="/blog/yazilida-senaryo-ne-demek">Senaryo ne demek?</a></p>`}
 <div class="yd-tablo"><table class="yd-sen"><thead><tr><th scope="col">Konu</th>${c.plan.map((_, i) => `<th scope="col"><span aria-hidden="true">${n > 5 ? '' : 'S'}${i + 1}</span><span class="yd-gizli">${SEN} ${i + 1}</span></th>`).join('')}</tr></thead><tbody>
 ${c.kapsam.map((k) => `<tr><th scope="row">${esc(k[1])}</th>${k[2].map((x) => `<td>${x ? `<b>${x}</b>` : '–'}</td>`).join('')}</tr>`).join('\n')}
 <tr class="top"><th scope="row">Toplam soru</th>${adet.map((x) => `<td>${x}</td>`).join('')}</tr>
