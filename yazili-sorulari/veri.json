@@ -45,20 +45,158 @@
       "tarih": "4–12 Ocak 2027",
       "takvimKaynak": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-1-donem-2-ortak-yazili-sinav-tarihleri-aciklandi/haber/42933/tr",
       "gunler": [
-        {"tarih": "4 Ocak 2027 Pazartesi", "siniflar": [5, 6, 7], "dersler": ["Matematik"]},
-        {"tarih": "4 Ocak 2027 Pazartesi", "siniflar": [9, 10, 11], "dersler": ["Fizik", "Felsefe"]},
-        {"tarih": "5 Ocak 2027 Salı", "siniflar": [7], "dersler": ["Türkçe"], "ulkeGeneli": true},
-        {"tarih": "5 Ocak 2027 Salı", "siniflar": [9, 10, 11], "dersler": ["Biyoloji", "Tarih"]},
-        {"tarih": "6 Ocak 2027 Çarşamba", "siniflar": [5, 6, 7], "dersler": ["Din Kültürü"]},
-        {"tarih": "6 Ocak 2027 Çarşamba", "siniflar": [9], "dersler": ["Matematik"], "ulkeGeneli": true},
-        {"tarih": "7 Ocak 2027 Perşembe", "siniflar": [5, 6, 7], "dersler": ["Fen Bilimleri"]},
-        {"tarih": "7 Ocak 2027 Perşembe", "siniflar": [9, 10, 11], "dersler": ["Kimya", "Coğrafya"]},
-        {"tarih": "8 Ocak 2027 Cuma", "siniflar": [5, 6], "dersler": ["Türkçe"]},
-        {"tarih": "8 Ocak 2027 Cuma", "siniflar": [9, 10, 11], "dersler": ["Din Kültürü", "Edebiyat"]},
-        {"tarih": "11 Ocak 2027 Pazartesi", "siniflar": [5, 6], "dersler": ["İngilizce"]},
-        {"tarih": "11 Ocak 2027 Pazartesi", "siniflar": [9, 10], "dersler": ["İngilizce"]},
-        {"tarih": "12 Ocak 2027 Salı", "siniflar": [5, 6, 7], "dersler": ["Sosyal Bilgiler"]},
-        {"tarih": "12 Ocak 2027 Salı", "siniflar": [10, 11], "dersler": ["Matematik"]}
+        {
+          "tarih": "4 Ocak 2027 Pazartesi",
+          "siniflar": [
+            5,
+            6,
+            7
+          ],
+          "dersler": [
+            "Matematik"
+          ]
+        },
+        {
+          "tarih": "4 Ocak 2027 Pazartesi",
+          "siniflar": [
+            9,
+            10,
+            11
+          ],
+          "dersler": [
+            "Fizik",
+            "Felsefe"
+          ]
+        },
+        {
+          "tarih": "5 Ocak 2027 Salı",
+          "siniflar": [
+            7
+          ],
+          "dersler": [
+            "Türkçe"
+          ],
+          "ulkeGeneli": true
+        },
+        {
+          "tarih": "5 Ocak 2027 Salı",
+          "siniflar": [
+            9,
+            10,
+            11
+          ],
+          "dersler": [
+            "Biyoloji",
+            "Tarih"
+          ]
+        },
+        {
+          "tarih": "6 Ocak 2027 Çarşamba",
+          "siniflar": [
+            5,
+            6,
+            7
+          ],
+          "dersler": [
+            "Din Kültürü"
+          ]
+        },
+        {
+          "tarih": "6 Ocak 2027 Çarşamba",
+          "siniflar": [
+            9
+          ],
+          "dersler": [
+            "Matematik"
+          ],
+          "ulkeGeneli": true
+        },
+        {
+          "tarih": "7 Ocak 2027 Perşembe",
+          "siniflar": [
+            5,
+            6,
+            7
+          ],
+          "dersler": [
+            "Fen Bilimleri"
+          ]
+        },
+        {
+          "tarih": "7 Ocak 2027 Perşembe",
+          "siniflar": [
+            9,
+            10,
+            11
+          ],
+          "dersler": [
+            "Kimya",
+            "Coğrafya"
+          ]
+        },
+        {
+          "tarih": "8 Ocak 2027 Cuma",
+          "siniflar": [
+            5,
+            6
+          ],
+          "dersler": [
+            "Türkçe"
+          ]
+        },
+        {
+          "tarih": "8 Ocak 2027 Cuma",
+          "siniflar": [
+            9,
+            10,
+            11
+          ],
+          "dersler": [
+            "Din Kültürü",
+            "Edebiyat"
+          ]
+        },
+        {
+          "tarih": "11 Ocak 2027 Pazartesi",
+          "siniflar": [
+            5,
+            6
+          ],
+          "dersler": [
+            "İngilizce"
+          ]
+        },
+        {
+          "tarih": "11 Ocak 2027 Pazartesi",
+          "siniflar": [
+            9,
+            10
+          ],
+          "dersler": [
+            "İngilizce"
+          ]
+        },
+        {
+          "tarih": "12 Ocak 2027 Salı",
+          "siniflar": [
+            5,
+            6,
+            7
+          ],
+          "dersler": [
+            "Sosyal Bilgiler"
+          ]
+        },
+        {
+          "tarih": "12 Ocak 2027 Salı",
+          "siniflar": [
+            10,
+            11
+          ],
+          "dersler": [
+            "Matematik"
+          ]
+        }
       ],
       "yayin": "2026-12-23",
       "setler": [
@@ -989,6 +1127,29 @@
           "yuz": {
             "dosya": "5-sinif-din-kulturu-1-donem-2-yazili-100-soruda",
             "cevap": "din-5-1d2y-100"
+          },
+          "video": {
+            "youtube": "dAt9TmRcxKI",
+            "sureler": {
+              "1": 6,
+              "2": 52,
+              "3": 98,
+              "4": 146,
+              "5": 189,
+              "6": 233,
+              "7": 277,
+              "8": 319,
+              "9": 373,
+              "10": 420,
+              "11": 476,
+              "12": 518,
+              "13": 561,
+              "14": 613,
+              "15": 650,
+              "16": 696
+            },
+            "yayin": "2026-12-27T22:38:00+03:00",
+            "uzunluk": 740
           }
         },
         {
