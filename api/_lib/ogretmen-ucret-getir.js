@@ -5,14 +5,23 @@
  * taşır, tutar her zaman sunucuda bu ücretle hesaplanır. Böylece
  * tarayıcıda fiyat değiştirip ucuza ders alınamaz.
  *
- * Panel ulaşılamazsa null döner ve katalog fiyatı geçerli olur —
- * ödeme akışı fiyat çekilemedi diye durmaz.
+ * Panelde ücret yoksa kadro-ucret.js'e bakılır; orada da yoksa null döner ve
+ * katalog fiyatı geçerli olur — ödeme akışı fiyat çekilemedi diye durmaz.
  */
+const KADRO_UCRET = require('./kadro-ucret.js');
 
 const ONBELLEK = new Map();
 const ONBELLEK_MS = 60 * 1000;
 
+/** Ücret: önce panel, sonra kadro listesi */
 async function ogretmenUcretiGetir(slug) {
+  const s = String(slug || '').trim();
+  const panel = await panelUcreti(s);
+  if (panel) return panel;
+  return Object.prototype.hasOwnProperty.call(KADRO_UCRET, s) ? KADRO_UCRET[s] : null;
+}
+
+async function panelUcreti(slug) {
   const s = String(slug || '').trim();
   if (!s) return null;
 

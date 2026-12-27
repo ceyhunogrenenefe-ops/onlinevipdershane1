@@ -106,7 +106,7 @@
     },
     {
       slug: 'eda-akturk',
-      ucret: 1100,
+      ucret: 2500,
       name: 'Eda Aktürk',
       role: 'Psikoterapist',
       photo: 'assets/img/kadro/eda-akturk.jpg',

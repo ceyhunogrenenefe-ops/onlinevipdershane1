@@ -221,7 +221,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script src="assets/academic-pricing.js?v=20261001a"></script>
 <script src="assets/deneme-kulubu-data.js?v=20261201"></script>
 <script src="assets/products.js?v=20261223"></script>
-<script src="assets/cart.js?v=20261110b"></script>
+<script src="assets/cart.js?v=20261227"></script>
 <script>
 (function(){
   var provider='none';
@@ -283,6 +283,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function ensurePackageFromQuery(){
     var paket=new URLSearchParams(location.search).get('paket')||'';
     var teacher=new URLSearchParams(location.search).get('ogretmen')||'';
+    var urlTeacher=/^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(teacher)?teacher.toLowerCase():'';
     if(!teacher){
       try{ teacher=sessionStorage.getItem('ovd_premium_teacher')||''; }catch(e){}
     }
@@ -291,9 +292,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     }
     if(paket && VIP_getProduct(paket)){
       var items=OVD_CART.read();
-      var has=items.some(function(it){ return it.id===paket; });
+      // Bağlantıdaki öğretmen sepete de yazılır; yoksa tutar öğretmensiz hesaplanır
+      var has=items.some(function(it){ return it.id===paket&&(!urlTeacher||it.teacher===urlTeacher); });
       if(!has || items.length!==1){
-        OVD_CART.write([{ id:paket, qty:1 }]);
+        OVD_CART.write([{ id:paket, qty:1, teacher:urlTeacher||undefined }]);
       }
     }
     if(selectedTeacherSlug){
@@ -340,9 +342,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         var p=VIP_getProduct(item.id);
         if(!p)return;
         var nm=p.name+(item.branches&&item.branches.length?' ('+item.branches.join(', ')+')':'');
-        html+='<div class="order-line"><span>'+nm+' × '+item.qty+'</span><strong>'+VIP_formatPrice(VIP_getCurrentPrice(p)*item.qty)+'</strong></div>';
+        html+='<div class="order-line"><span>'+nm+' × '+item.qty+'</span><strong>'+OVD_CART.priceText(OVD_CART.itemPrice(item)*item.qty,[item])+'</strong></div>';
       });
-      html+='<div class="order-total"><span>Toplam</span><strong>'+VIP_formatPrice(OVD_CART.total())+'</strong></div>';
+      html+='<div class="order-total"><span>Toplam</span><strong>'+OVD_CART.priceText(OVD_CART.total(),items)+'</strong></div>';
     }
     box.innerHTML=html;
     syncShipFields();
@@ -484,6 +486,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   document.addEventListener('DOMContentLoaded',async function(){
     ensurePackageFromQuery();
     renderSummary();
+    OVD_CART.loadTeacherFees().then(function(yeni){ if(yeni) renderSummary(); });
     syncShipFields();
     var couponBtn=document.getElementById('coupon-apply');
     if(couponBtn) couponBtn.addEventListener('click', function(){ applyCoupon().catch(function(){}); });

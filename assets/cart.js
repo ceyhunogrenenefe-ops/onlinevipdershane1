@@ -16,6 +16,57 @@
     return product.price || 0;
   }
 
+  /**
+   * Özel ders paketinde öğretmen seçiliyse ödenecek tutar o öğretmenin ücretine
+   * göredir. Sunucu aynı hesabı api/_lib/ozel-ders-paket-fiyat.js ile yapar;
+   * burada yalnız gösterilir. Ücret bilinmiyorken tutar yazılmaz (priceText).
+   */
+  var ogretmenUcret = {};
+  var ucretArandi = false;
+
+  function dersSayisi(item) {
+    var m = item && item.teacher && /^ders-(\d+)$/.exec(item.id);
+    return m ? Number(m[1]) : 0;
+  }
+
+  function itemPrice(item) {
+    var product = item && window.VIP_getProduct(item.id);
+    if (!product) return 0;
+    var n = dersSayisi(item);
+    var ucret = n ? Number(ogretmenUcret[item.teacher]) : 0;
+    if (!(ucret > 0)) return currentPrice(product);
+    return Math.round(ucret * (product.price / n / 1100)) * n;
+  }
+
+  /** Tutarın yazısı: öğretmenin ücreti gelmeden yanlış tutar gösterilmez. */
+  function priceText(amount, items) {
+    var eksik = (items || readCart()).some(function (item) {
+      return dersSayisi(item) && !(item.teacher in ogretmenUcret);
+    });
+    if (!eksik) return window.VIP_formatPrice(amount);
+    return ucretArandi ? '\u00d6deme ad\u0131m\u0131nda g\u00f6r\u00fcn\u00fcr' : 'Hesaplan\u0131yor\u2026';
+  }
+
+  /** Sepetteki öğretmenlerin ücretini okur; bitince ekran yeniden çizilir. */
+  function loadTeacherFees() {
+    var eksik = {};
+    readCart().forEach(function (item) {
+      if (dersSayisi(item) && !(item.teacher in ogretmenUcret)) eksik[item.teacher] = 1;
+    });
+    return Promise.all(
+      Object.keys(eksik).map(function (slug) {
+        return fetch('/api/public-teachers?slug=' + encodeURIComponent(slug))
+          .then(function (r) { return r.json(); })
+          .then(function (j) {
+            var t = j && j.teacher;
+            ogretmenUcret[slug] = Number((t && t.private_lesson_fee_tl) || (j && j.kadro_ucret_tl)) || 0;
+            return true;
+          })
+          .catch(function () { return false; });
+      })
+    ).then(function (l) { ucretArandi = true; return l.length > 0; });
+  }
+
   function assetBase() {
     var scripts = document.getElementsByTagName('script');
     for (var i = 0; i < scripts.length; i++) {
@@ -60,7 +111,7 @@
     return items.reduce(function (sum, item) {
       var product = window.VIP_getProduct(item.id);
       if (!product) return sum;
-      return sum + currentPrice(product) * (item.qty || 1);
+      return sum + itemPrice(item) * (item.qty || 1);
     }, 0);
   }
 
@@ -335,7 +386,7 @@
       items.forEach(function (item) {
         var p = window.VIP_getProduct && window.VIP_getProduct(item.id);
         if (!p) return;
-        var line = currentPrice(p) * (item.qty || 1);
+        var line = itemPrice(item) * (item.qty || 1);
         html += '<article class="cart-item" data-id="' + escHtml(p.id) + '">';
         html += '<div class="cart-item-info">';
         html += '<div class="cart-item-name">' + escHtml(p.name) + '</div>';
@@ -361,7 +412,7 @@
           '" data-delta="1" aria-label="Artir">+</button>';
         html += '</div>';
         }
-        var priceHtml = window.VIP_formatPrice(line);
+        var priceHtml = priceText(line, [item]);
         if (p.listPrice && p.listPrice > line) {
           priceHtml =
             '<span style="text-decoration:line-through;color:#8e8e93;font-weight:600;font-size:12px;margin-right:6px;">' +
@@ -410,11 +461,11 @@
       html += '<h2 class="summary-title">Sipari\u015f \u00d6zeti</h2>';
       html +=
         '<div class="summary-row"><span>Ara Toplam</span><strong>' +
-        window.VIP_formatPrice(cartTotal(items)) +
+        priceText(cartTotal(items), items) +
         '</strong></div>';
       html +=
         '<div class="summary-row summary-row-total"><span>Toplam</span><span class="summary-total">' +
-        window.VIP_formatPrice(cartTotal(items)) +
+        priceText(cartTotal(items), items) +
         '</span></div>';
       html +=
         '<a href="' +
@@ -472,6 +523,9 @@
     clear: clearCart,
     count: cartCount,
     total: cartTotal,
+    itemPrice: itemPrice,
+    priceText: priceText,
+    loadTeacherFees: loadTeacherFees,
     pageBase: pageBase,
     assetBase: assetBase,
     showToast: showToast,
@@ -486,6 +540,7 @@
     if (document.getElementById('cart-root')) {
       bindCartPage();
       renderCartPage();
+      loadTeacherFees().then(function (yeni) { if (yeni) renderCartPage(); });
     }
     if (window.OVD_ICONS && window.OVD_ICONS.hydrate) {
       window.OVD_ICONS.hydrate();

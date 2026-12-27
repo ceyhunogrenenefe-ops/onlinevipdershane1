@@ -228,6 +228,7 @@
         var tj = await tr.json();
         var t = tj && tj.teacher ? tj.teacher : null;
         var ucret = t && t.private_lesson_fee_tl != null ? Number(t.private_lesson_fee_tl) : null;
+        if (!(ucret > 0) && tj && tj.kadro_ucret_tl) ucret = Number(tj.kadro_ucret_tl); // panelde kaydı olmayan öğretmen
         ogretmenAdi = (t && t.name) || '';
         if (ucret > 0) {
           packages = packages.map(function (pkg) {
@@ -240,7 +241,7 @@
             bilgi.textContent =
               (ogretmenAdi || 'Seçilen öğretmen') +
               ' · ' +
-              (t.private_lesson_duration_min || 40) +
+              ((t && t.private_lesson_duration_min) || 40) +
               ' dakikalık ders ' +
               formatPrice(ucret) +
               ' — paket fiyatları bu ücrete göre hesaplandı.';

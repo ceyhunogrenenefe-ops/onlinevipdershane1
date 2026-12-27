@@ -241,7 +241,7 @@
       lessons: null,
       live: false,
       available: true,
-      price: 1100,
+      price: 2500,
       grades: ['ilkokul', 'ortaokul', 'lise', 'yks'],
       photo: 'assets/img/kadro/eda-akturk.jpg',
       photoPos: 'center 18%',
