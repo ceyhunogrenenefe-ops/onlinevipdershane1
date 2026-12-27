@@ -141,9 +141,9 @@
     if (driveId) {
       return (
         '<div class="teacher-profile-video-frame aspect-video overflow-hidden rounded-xl border border-slate-200 bg-black">' +
-        '<iframe src="https://drive.google.com/file/d/' +
-        encodeURIComponent(driveId) +
-        '/preview" title="' +
+        '<iframe data-drive="' +
+        escapeHtml(driveId) +
+        '" title="' +
         escapeHtml(label) +
         '" allow="autoplay; encrypted-media" allowfullscreen loading="lazy" class="h-full w-full border-0"></iframe></div>'
       );
@@ -168,8 +168,33 @@
     );
   }
 
+  /** Fotoğraf dosyası ya da Drive ana sayfası video diye gösterilmez. */
+  function videoOlamaz(url) {
+    return /\.(jpe?g|png|gif|webp|avif|svg)(\?|#|$)/i.test(url) || /drive\.google\.com\/drive(\/|$)/i.test(url);
+  }
+
+  /** Drive videosu ancak ziyaretçiye açıksa yüklenir; kapalıysa bölümden çıkar. */
+  function bindDriveVideos() {
+    var kutu = document.getElementById('teacherVideos');
+    if (!kutu || !global.OVD_TEACHER_VIDEO) return;
+    kutu.querySelectorAll('iframe[data-drive]').forEach(function (f) {
+      var id = f.getAttribute('data-drive');
+      global.OVD_TEACHER_VIDEO.driveKapaliMi(id).then(function (kapali) {
+        if (!kapali) {
+          f.src = 'https://drive.google.com/file/d/' + encodeURIComponent(id) + '/preview';
+          return;
+        }
+        f.closest('.teacher-profile-video').remove();
+        if (!kutu.querySelector('.teacher-profile-video')) kutu.remove();
+      });
+    });
+  }
+
   function renderVideosSection(videos) {
-    if (!videos || !videos.length) return '';
+    videos = (videos || []).filter(function (v) {
+      return v && v.url && !videoOlamaz(String(v.url));
+    });
+    if (!videos.length) return '';
     var heading = videos.length > 1 ? 'Tanıtım videoları' : 'Tanıtım videosu';
     var html =
       '<div class="mt-8" id="teacherVideos">' +
@@ -765,6 +790,7 @@
           box.innerHTML = render(t, slots);
           box.classList.remove('hidden');
           bindHoverVideo();
+          bindDriveVideos();
           bindBooking(t.slug);
           if (location.hash === '#reviewsSection') {
             var rev = document.getElementById('reviewsSection');
