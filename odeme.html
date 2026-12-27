@@ -25,7 +25,8 @@ a{text-decoration:none;color:inherit;}
 h1{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(28px,4vw,36px);margin-bottom:8px;}
 .lead{color:var(--muted);margin-bottom:28px;}
 .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start;}
-@media(max-width:800px){.grid{grid-template-columns:1fr;}}
+/* Telefonda özet ve kupon kutusu formun üstünde dursun; altta kalınca veli kodu görmeden ödüyordu. */
+@media(max-width:800px){.grid{grid-template-columns:1fr;}.grid>aside{order:-1;}}
 .card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;}
 .card h2{font-size:18px;margin-bottom:16px;}
 .field{margin-bottom:14px;}
