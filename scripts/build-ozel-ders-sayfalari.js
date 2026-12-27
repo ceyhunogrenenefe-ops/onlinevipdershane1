@@ -216,18 +216,18 @@ async function ogretmenleriYenile() {
   fs.writeFileSync(VERI, `[\n${l.map((t) => `  ${JSON.stringify(t)}`).join(',\n')}\n]\n`);
   console.log(`${l.length} öğretmen yazıldı`);
 }
-/** Özel ders veren ama paneldeki profili tamamlanmamış öğretmenler (kadro.js'te tanıtımları var). Panelde ücret yazılınca buradan silinir. */
+/** Özel ders veren ama paneldeki profili tamamlanmamış öğretmenler (kadro.js'te tanıtımları var). Panelde profil yayına girince buradan silinir. */
 const PANEL_DISI = {
   'online-biyoloji-ozel-ders': [
-    { slug: 'gonul-cavusoglu', ad: 'Gönül Çavuşoğlu', brans: 'Fen Bilimleri ve Biyoloji', duzey: '9–12. sınıf, TYT–AYT', yil: 12, ucret: null },
-    { slug: 'tayyibe-ogrenenefe', ad: 'Tayyibe Öğrenenefe', brans: 'Biyoloji', duzey: '9–12. sınıf, TYT–AYT', yil: 16, ucret: null },
+    { slug: 'gonul-cavusoglu', ad: 'Gönül Çavuşoğlu', brans: 'Fen Bilimleri ve Biyoloji', duzey: '9–12. sınıf, TYT–AYT', yil: 12, ucret: 1100 },
+    { slug: 'tayyibe-ogrenenefe', ad: 'Tayyibe Öğrenenefe', brans: 'Biyoloji', duzey: '9–12. sınıf, TYT–AYT', yil: 16, ucret: 1100 },
   ],
   'online-fen-bilimleri-ozel-ders': [
-    { slug: 'gonul-cavusoglu', ad: 'Gönül Çavuşoğlu', brans: 'Fen Bilimleri ve Biyoloji', duzey: '5–8. sınıf, LGS', yil: 12, ucret: null },
-    { slug: 'tayyibe-ogrenenefe', ad: 'Tayyibe Öğrenenefe', brans: 'Biyoloji', duzey: '5–8. sınıf, LGS', yil: 16, ucret: null },
+    { slug: 'gonul-cavusoglu', ad: 'Gönül Çavuşoğlu', brans: 'Fen Bilimleri ve Biyoloji', duzey: '5–8. sınıf, LGS', yil: 12, ucret: 1100 },
+    { slug: 'tayyibe-ogrenenefe', ad: 'Tayyibe Öğrenenefe', brans: 'Biyoloji', duzey: '5–8. sınıf, LGS', yil: 16, ucret: 1100 },
   ],
   'online-sosyal-bilgiler-ozel-ders': [
-    { slug: 'nadide-akturk', ad: 'Nadide Aktürk', brans: 'Sosyal Bilgiler', duzey: '5–7. sınıf', yil: 15, ucret: null },
+    { slug: 'nadide-akturk', ad: 'Nadide Aktürk', brans: 'Sosyal Bilgiler', duzey: '5–7. sınıf', yil: 15, ucret: 1100 },
   ],
 };
 const kadro = (d) => {

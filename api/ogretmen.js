@@ -83,7 +83,7 @@ function fromKadro(k) {
   const [title] = k.role.split(' · ');
   return {
     slug: k.slug, name: k.name, branch: /Öğretmeni$/.test(title) ? title.replace(/\s*Öğretmeni$/, '') : '', title, job: title,
-    bio: clean(k.bio), photo: k.photo, university: '', deneyim: '', grades: [], fee: 0, minutes: 0,
+    bio: clean(k.bio), photo: k.photo, university: '', deneyim: '', grades: [], fee: k.ucret || 0, minutes: k.ucret ? 40 : 0,
   };
 }
 

@@ -22,6 +22,7 @@
     },
     {
       slug: 'gonul-cavusoglu',
+      ucret: 1100,
       name: 'Gönül Çavuşoğlu',
       role: 'Fen Bilimleri ve Biyoloji Öğretmeni · LGS, TYT, AYT',
       photo: 'assets/img/kadro/gonul-cavusoglu.jpg',
@@ -32,6 +33,7 @@
     },
     {
       slug: 'tayyibe-ogrenenefe',
+      ucret: 1100,
       name: 'Tayyibe Öğrenenefe',
       role: 'Biyoloji Öğretmeni',
       photo: 'assets/img/kadro/tayyibe-ogrenenefe-2.jpg',
@@ -82,6 +84,7 @@
     },
     {
       slug: 'demet',
+      ucret: 1100,
       name: 'Demet',
       role: 'İlköğretim Matematik Öğretmeni',
       photo: 'assets/img/kadro/demet.jpg',
@@ -92,6 +95,7 @@
     },
     {
       slug: 'nadide-akturk',
+      ucret: 1100,
       name: 'Nadide Aktürk',
       role: 'Sosyal Bilgiler · Çocuk Gelişimi Uzmanı',
       photo: 'assets/img/kadro/nadide-akturk.jpg',
@@ -102,6 +106,7 @@
     },
     {
       slug: 'eda-akturk',
+      ucret: 1100,
       name: 'Eda Aktürk',
       role: 'Psikoterapist',
       photo: 'assets/img/kadro/eda-akturk.jpg',
