@@ -190,6 +190,38 @@
     }, 2500);
   }
 
+  var driveDurumu = {};
+  /** Drive dosyası ziyaretçiye kapalı mı ya da silinmiş mi? Emin olunamazsa "açık" sayılır. */
+  function driveKapaliMi(driveId) {
+    if (!driveDurumu[driveId]) {
+      driveDurumu[driveId] = fetch('/api/teacher-media?drive=' + encodeURIComponent(driveId), {
+        method: 'HEAD',
+        headers: { Range: 'bytes=0-0' }
+      }).then(
+        function (r) {
+          return r.status === 403 || r.status === 404;
+        },
+        function () {
+          return false;
+        }
+      );
+    }
+    return driveDurumu[driveId];
+  }
+
+  /** Video izlenemiyorsa kart, videosu olmayan öğretmeninki gibi yalnız fotoğraf gösterir. */
+  function videoyuKaldir(layer) {
+    layer.innerHTML = '';
+    layer.style.display = 'none';
+    var box = layer.parentNode;
+    if (!box) return;
+    box.removeAttribute('data-video');
+    box.classList.remove('has-video', 'is-playing', 'is-muted', 'has-sound', 'is-touch-playing');
+    box.querySelectorAll('.teacher-video-badge, .teacher-unmute-btn').forEach(function (el) {
+      el.remove();
+    });
+  }
+
   /** Videoyu yükleyip oynatır. Yalnız dokununca ya da fare kartın üstünde durunca çağrılır; sayfa açılışında çağırmayın. */
   function injectHoverMedia(layer, url, muted) {
     if (!layer) return false;
@@ -284,17 +316,20 @@
         '" type="video/mp4">' +
         '</video>';
       var driveVideo = layer.querySelector('video');
-      // Akıtılamazsa (ör. dosya paylaşımı kapalı) Drive'ın kendi oynatıcısına düş
+      // Akıtılamazsa Drive'ın kendi oynatıcısına düş; dosya kapalıysa Google'ın izin sayfası yerine fotoğraf kalsın
       if (driveVideo) {
         driveVideo.addEventListener(
           'error',
           function () {
             if (layer._drivePreviewTried) return;
             layer._drivePreviewTried = true;
-            layer.innerHTML =
-              '<iframe src="https://drive.google.com/file/d/' +
-              encodeURIComponent(driveId) +
-              '/preview" title="Tanıtım videosu" allow="autoplay" allowfullscreen loading="eager"></iframe>';
+            driveKapaliMi(driveId).then(function (kapali) {
+              if (kapali) return videoyuKaldir(layer);
+              layer.innerHTML =
+                '<iframe src="https://drive.google.com/file/d/' +
+                encodeURIComponent(driveId) +
+                '/preview" title="Tanıtım videosu" allow="autoplay" allowfullscreen loading="eager"></iframe>';
+            });
           },
           true
         );
@@ -374,6 +409,7 @@
   global.OVD_TEACHER_VIDEO = {
     youtubeIdFromUrl: youtubeIdFromUrl,
     driveFileIdFromUrl: driveFileIdFromUrl,
+    driveKapaliMi: driveKapaliMi,
     instagramEmbedSrc: instagramEmbedSrc,
     isDirectVideoUrl: isDirectVideoUrl,
     isPlayableVideoUrl: isPlayableVideoUrl,
