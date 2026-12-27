@@ -1,5 +1,64 @@
 {
  "yayin": "2026-12-25",
+ "kilavuz": {
+  "guncel": "2026-12-27",
+  "pdf": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/6b2e60c1f2d45933139839_2026-2027_Egitim_Ogretim_Y%C4%B1l%C4%B1_Ulke_Geneli_1_Donem_2_Ortak_Yaz%C4%B1l%C4%B1_S%C4%B1navlar_K%C4%B1lavuzu.pdf",
+  "soru": 7,
+  "puan": "Bir soru 10, iki soru 12, üç soru 14, bir soru 24 puandır",
+  "dagilim": [
+   [
+    "Bağlamdan sözcüğün anlamını çıkarma",
+    1
+   ],
+   [
+    "Metinden derin anlam çıkarma",
+    1
+   ],
+   [
+    "Anahtar kelimeleri belirleme",
+    1
+   ],
+   [
+    "Düşünceyi geliştirme yolları",
+    1
+   ],
+   [
+    "Söz sanatları",
+    1
+   ],
+   [
+    "İkna teknikleri",
+    1
+   ],
+   [
+    "Yazma",
+    1
+   ]
+  ],
+  "denemeler": [
+   [
+    1,
+    4,
+    7,
+    8,
+    9,
+    13
+   ],
+   [
+    1,
+    3,
+    7,
+    8,
+    10,
+    14
+   ]
+  ],
+  "not": "Denemelerde altı soru var, çünkü setimizde ayrı bir anahtar kelime sorusu yok. Yedinci soru olarak 5. sorudaki “Kıyıda kalan gemiler” metninin dört anahtar kelimesini yaz ve her birini neden seçtiğini açıkla. Örnek cevap: Aral Gölü, sulama, kuruma, balıkçılık.",
+  "disi": [
+   5,
+   16
+  ]
+ },
  "ulkeGeneli": true,
  "deneme": true,
  "tarih": "5 Ocak 2027 Salı",

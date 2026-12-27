@@ -1,5 +1,60 @@
 {
  "yayin": "2026-12-25",
+ "kilavuz": {
+  "guncel": "2026-12-27",
+  "pdf": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/6b2e60c1f2d45933139839_2026-2027_Egitim_Ogretim_Y%C4%B1l%C4%B1_Ulke_Geneli_1_Donem_2_Ortak_Yaz%C4%B1l%C4%B1_S%C4%B1navlar_K%C4%B1lavuzu.pdf",
+  "soru": 8,
+  "puan": "Dört soru 10, dört soru 15 puandır",
+  "dagilim": [
+   [
+    "Sayı kümelerinin özellikleri",
+    1
+   ],
+   [
+    "Gerçek sayılarda işlem özellikleri",
+    1
+   ],
+   [
+    "Doğrusal fonksiyonlar ve özellikleri",
+    3
+   ],
+   [
+    "Mutlak değer fonksiyonu",
+    1
+   ],
+   [
+    "Denklem ve eşitsizlik problemleri",
+    2
+   ]
+  ],
+  "denemeler": [
+   [
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14
+   ],
+   [
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  ],
+  "not": "Üslü ve köklü gösterimler, gerçek sayı aralıkları ve üçgenler bu dağılımda yok. Setimizin 1, 2, 3, 4, 15 ve 16. soruları bu konulardandır; onları sona bırak. İki deneme de MEB’in dağılımına uyar, her birinde 8 soru var.",
+  "disi": [
+   1,
+   15
+  ]
+ },
  "kapsam": [
   [
    "MAT.9.1.1",
