@@ -1,6 +1,26 @@
 {
   "redirects": [
     {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/programlar/kitap-atolyesi.html",
+      "destination": "/kitap-atolyesi.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:no([0-9]+)/:rest*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {

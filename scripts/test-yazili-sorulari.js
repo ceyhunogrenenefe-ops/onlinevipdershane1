@@ -111,6 +111,8 @@ for (const [dosya, beklenen, url] of sayfalar) {
   assert.strictEqual((html.match(/<h1[ >]/g) || []).length, 1, `${dosya}: tek h1 olmali`);
   for (const [, u] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
     if (u === '/' || u === '/blog' || u.startsWith('//')) continue;
+    const yazi = u.match(/^\/blog\/([a-z0-9-]+)$/); // blog yazıları dosya değil, blog.html içindeki bölümlerdir
+    if (yazi) { assert.ok(read('blog.html').includes(`<article class="article-card" id="${yazi[1]}"`), `${dosya}: ${u} yok`); baglanti += 1; continue; }
     const p = path.join(ROOT, u);
     assert.ok(fs.existsSync(p) || fs.existsSync(`${p}.html`), `${dosya}: ${u} yok`);
     if (u.endsWith('.pdf')) assert.strictEqual(fs.readFileSync(p).subarray(0, 5).toString(), '%PDF-', u);
