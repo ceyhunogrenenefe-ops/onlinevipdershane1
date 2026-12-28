@@ -31,8 +31,8 @@ h1{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(28px,4vw,36px);m
 .card h2{font-size:18px;margin-bottom:16px;}
 .field{margin-bottom:14px;}
 .field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;}
-.field input,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:10px;font:inherit;font-size:14px;}
-.field input:focus,.field textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(26,63,173,.12);}
+.field input,.field textarea,.field select{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:10px;font:inherit;font-size:14px;}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(26,63,173,.12);}
 .field small{display:block;margin-top:4px;color:var(--muted);font-size:12px;}
 .order-line{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px;}
 .order-line:last-child{border-bottom:none;}
@@ -56,6 +56,11 @@ h1{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(28px,4vw,36px);m
 @media(max-width:520px){.row2{grid-template-columns:1fr;}}
 .ship-box{margin:4px 0 14px;padding:14px;border:1px solid #fcd34d;border-radius:12px;background:#fffbeb;}
 .ship-box h3{font-size:13px;font-weight:800;margin-bottom:10px;color:#92400e;}
+.field select{background:#fff;}
+.student-box{margin:4px 0 14px;padding:14px;border:1px solid #c7d2fe;border-radius:12px;background:#f5f7ff;}
+.student-box h3{font-size:13px;font-weight:800;margin-bottom:10px;color:var(--navy);}
+.student-box .field:last-child,.ship-box>.field:last-child{margin-bottom:0;}
+[hidden]{display:none!important;}
 .coupon-box{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--border);}
 .coupon-box label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;}
 .coupon-row{display:flex;gap:8px;}
@@ -144,22 +149,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div id="ship-fields" class="ship-box" style="display:none">
         <h3>📦 Teslimat adresi (Deneme Kulübü / kargo) *</h3>
-        <div class="field">
-          <label for="addressLine1">Açık adres *</label>
-          <input id="addressLine1" name="addressLine1" autocomplete="street-address" placeholder="Mahalle, cadde, kapı no">
-        </div>
         <div class="row2">
-          <div class="field">
-            <label for="district">İlçe *</label>
-            <input id="district" name="district" autocomplete="address-level2" placeholder="İlçe">
-          </div>
           <div class="field">
             <label for="city">İl *</label>
             <input id="city" name="city" autocomplete="address-level1" placeholder="İl">
           </div>
+          <div class="field">
+            <label for="district">İlçe *</label>
+            <input id="district" name="district" autocomplete="address-level2" placeholder="İlçe">
+          </div>
+        </div>
+        <div class="field" data-club-only hidden>
+          <label for="neighborhood">Mahalle *</label>
+          <input id="neighborhood" name="neighborhood" autocomplete="address-level3" maxlength="80" placeholder="Örn. Sümer Mahallesi">
+        </div>
+        <div class="field">
+          <label for="addressLine1" id="addressLine1-label">Açık adres *</label>
+          <input id="addressLine1" name="addressLine1" autocomplete="street-address" maxlength="240" placeholder="Mahalle, cadde, kapı no">
+        </div>
+        <div class="field" data-club-only hidden>
+          <label for="altPhone">Yedek telefon (isteğe bağlı)</label>
+          <input id="altPhone" name="altPhone" type="tel" autocomplete="off" maxlength="30" placeholder="Kargo size ulaşamazsa aranacak numara">
+        </div>
+        <div class="field" data-club-only hidden>
+          <label for="cargoNote">Kargo notu (isteğe bağlı)</label>
+          <input id="cargoNote" name="cargoNote" autocomplete="off" maxlength="160" placeholder="Örn. Kapıcıya bırakılabilir">
         </div>
       </div>
-      <div class="field">
+      <div id="club-students" hidden></div>
+      <div class="field" id="student-info-field">
         <label for="studentInfo">Öğrenci Bilgisi (isteğe bağlı)</label>
         <textarea id="studentInfo" name="studentInfo" rows="3" placeholder="Öğrenci adı, sınıf seviyesi vb."></textarea>
       </div>
@@ -223,6 +241,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script src="assets/deneme-kulubu-data.js?v=20261201"></script>
 <script src="assets/products.js?v=20261228"></script>
 <script src="assets/cart.js?v=20261227"></script>
+<script src="assets/deneme-kayit-formu.js?v=20261228"></script>
 <script>
 (function(){
   var provider='none';
@@ -249,7 +268,61 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     });
   }
 
+  function clubUnits(){
+    return OVD_DENEME_FORM.clubUnits(OVD_CART.read());
+  }
+
+  /** Deneme Kulübü alanları yalnız sepette deneme kulübü varken açılır. */
+  function syncClubFields(){
+    var units=clubUnits();
+    var on=units.length>0;
+    document.querySelectorAll('[data-club-only]').forEach(function(el){ el.hidden=!on; });
+    document.getElementById('neighborhood').required=on;
+    document.getElementById('student-info-field').hidden=on;
+    var line=document.getElementById('addressLine1');
+    document.getElementById('addressLine1-label').textContent=on?'Cadde / sokak, bina ve daire no *':'Açık adres *';
+    line.placeholder=on?'Örn. Atatürk Cad. No: 12 Daire: 5':'Mahalle, cadde, kapı no';
+
+    var box=document.getElementById('club-students');
+    box.hidden=!on;
+    var key=units.map(function(u){ return u.productId; }).join(',');
+    if(box.dataset.key===key) return;
+    box.dataset.key=key;
+    var options='<option value="">Sınıf seçin</option>'+OVD_DENEME_FORM.GRADES.map(function(g){
+      return '<option value="'+g.value+'">'+g.label+'</option>';
+    }).join('');
+    box.innerHTML=units.map(function(u,i){
+      var title=units.length>1?(i+1)+'. öğrenci · '+u.label+' paketi':'Öğrenci bilgileri';
+      return '<div class="student-box"><h3>🎓 '+title+'</h3>'
+        +'<div class="field"><label for="studentName'+i+'">Öğrenci Adı Soyadı *</label>'
+        +'<input id="studentName'+i+'" required autocomplete="off" maxlength="120" placeholder="Örn. Ali Yılmaz"></div>'
+        +'<div class="row2"><div class="field"><label for="studentGrade'+i+'">Sınıfı *</label>'
+        +'<select id="studentGrade'+i+'" required>'+options+'</select></div>'
+        +'<div class="field"><label for="studentPhone'+i+'">Öğrenci telefonu (isteğe bağlı)</label>'
+        +'<input id="studentPhone'+i+'" type="tel" autocomplete="off" maxlength="30" placeholder="05xx xxx xx xx"></div></div></div>';
+    }).join('');
+  }
+
+  function clubPayload(){
+    var units=clubUnits();
+    if(!units.length) return null;
+    var val=function(id){ var el=document.getElementById(id); return el?el.value.trim():''; };
+    return {
+      address:{neighborhood:val('neighborhood'),line1:val('addressLine1'),district:val('district'),city:val('city')},
+      students:units.map(function(u,i){
+        return {name:val('studentName'+i),grade:val('studentGrade'+i),phone:val('studentPhone'+i)};
+      }),
+      alt_phone:val('altPhone'),
+      cargo_note:val('cargoNote')
+    };
+  }
+
+  function checkClub(){
+    return OVD_DENEME_FORM.check(clubPayload(),OVD_CART.read(),document.getElementById('parentName').value);
+  }
+
   function syncShipFields(){
+    syncClubFields();
     var box=document.getElementById('ship-fields');
     if(!box) return;
     var show=needsShipping();
@@ -264,14 +337,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   }
 
   function addressPayload(){
+    var line=document.getElementById('addressLine1').value.trim();
+    var mahalle=clubUnits().length?document.getElementById('neighborhood').value.trim():'';
     return {
-      address_line1:document.getElementById('addressLine1').value.trim(),
+      address_line1:[mahalle,line].filter(Boolean).join(' '),
       district:document.getElementById('district').value.trim(),
       city:document.getElementById('city').value.trim()
     };
   }
 
   function assertShipping(){
+    var club=checkClub();
+    if(!club.ok){
+      showError(club.error);
+      var bad=club.field&&document.getElementById(club.field);
+      if(bad) bad.focus();
+      else document.getElementById('form-error').scrollIntoView({block:'center'});
+      return false;
+    }
     if(!needsShipping()) return true;
     var addr=addressPayload();
     if(!addr.address_line1 || !addr.district || !addr.city){
@@ -395,6 +478,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function customerPayload(){
     var addr=addressPayload();
     var studentInfo=document.getElementById('studentInfo').value.trim();
+    var club=checkClub();
+    if(club.details) studentInfo=[studentInfo,OVD_DENEME_FORM.studentText(club.details)].filter(Boolean).join(' · ');
     if(needsShipping() && addr.address_line1){
       var line=[addr.address_line1, addr.district, addr.city].filter(Boolean).join(', ');
       studentInfo=[studentInfo, 'Teslimat: '+line].filter(Boolean).join(' · ');
@@ -406,6 +491,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       studentInfo:studentInfo,
       teacherSlug:selectedTeacherSlug||'',
       address:addr,
+      club:club.details||undefined,
       address_line1:addr.address_line1,
       district:addr.district,
       city:addr.city

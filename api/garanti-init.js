@@ -1,5 +1,6 @@
 const { postPanelWebhook } = require('./_lib/panel-webhook');
 const { resolveChargedItems, releaseCoupon } = require('./_lib/checkout-amount');
+const denemeForm = require('../assets/deneme-kayit-formu.js');
 const {
   garantiConfig,
   buildCommonPaymentForm,
@@ -26,6 +27,7 @@ async function notifyPanelLead({
   productIds,
   packageTitle,
   amountKurus,
+  clubDetails,
 }) {
   const url = process.env.KOCLUK_PANEL_URL;
   const secret = process.env.OZEL_DERS_WEBHOOK_SECRET;
@@ -50,6 +52,7 @@ async function notifyPanelLead({
       package_id: packageId,
       package_title: packageTitle,
       amount_kurus: amountKurus,
+      ...(clubDetails ? { club_details: clubDetails } : {}),
       source: 'onlinevipdershane.com',
       payment_provider: 'garanti',
     }, { tag: 'garanti-init' });
@@ -101,6 +104,9 @@ module.exports = async function handler(req, res) {
     if (!phone || phone.replace(/\D/g, '').length < 10) {
       return res.status(400).json({ error: 'Geçerli bir telefon numarası girin.' });
     }
+    // Deneme Kulübü: öğrenci ve kargo bilgisi eksikse ödeme başlatılmaz.
+    const club = denemeForm.check(customer.club, body.items, parentName);
+    if (!club.ok) return res.status(400).json({ error: club.error });
 
     // Ucret istemciden GELMEZ: sepet yalniz ogretmen slug'ini tasir,
     // tutar panelden okunan ucretle sunucuda hesaplanir.
@@ -164,6 +170,7 @@ module.exports = async function handler(req, res) {
       productIds: resolved.map((r) => r.product.id).join(','),
       packageTitle: resolved.map((r) => r.product.name).join(', '),
       amountKurus: paymentAmount,
+      clubDetails: club.details,
     }).catch((err) => console.warn('[garanti-init] panel lead notify failed', err));
 
     return res.status(200).json({
