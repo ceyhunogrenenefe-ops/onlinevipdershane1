@@ -173,6 +173,11 @@
       "permanent": true
     },
     {
+      "source": "/lgs-matematik-kampi.html",
+      "destination": "/programlar/lgs-matematik-kampi.html",
+      "permanent": true
+    },
+    {
       "source": "/kitap.html",
       "destination": "/programlar/kitap.html",
       "permanent": true

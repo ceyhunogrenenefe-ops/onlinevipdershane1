@@ -36,6 +36,7 @@ const OZEL = ['Yalnız bir ders, birebir', a('/ozel-ders.html', 'Özel ders'), '
 const BRANS = ['Yalnız bir ders, grupla', a('/programlar/brans-dersleri.html', 'Branş dersleri'), `1 branş aylık ${ay('brans1')}`];
 const KAMP = ['Yaklaşan yazılılar', a('/programlar/yazili.html', 'Yazılıya Hazırlık Kampı'), `${tl(U.yazili.price)} · 27 ders saati`];
 const PARAGRAF = ['Paragraf netini artırmak', a('/programlar/paragraf-kampi.html', 'Paragraf Kampı'), `${tl(U.paragrafKampi.price)} · 8 ders saati`];
+const LGSMAT = ['1. dönem matematiğini toparlamak', a('/programlar/lgs-matematik-kampi.html', 'LGS Matematik Kampı'), `${tl(U.araTatil8Matematik.price)} · 12 ders saati`];
 const deneme = (yol, ad) => ['Yalnız deneme', a(`/deneme-kulubu/${yol}`, ad), 'Güncel ücret sayfasında'];
 const ORTA = ['Bütün dersler ve yıl boyu takip', a('/programlar/ortaokul.html', '5-6-7. Sınıf VIP Paketi'), `Aylık ${ay('ortaokul')}`];
 const LISE = ['Bütün dersler ve yıl boyu takip', a('/programlar/lise.html', '9-10-11. Sınıf Programı'), `Aylık ${ay('lise')}`];
@@ -125,7 +126,7 @@ const SINIFLAR = [
         'Yürür, çünkü ikisi de aynı konulardan gelir. Farkı soru biçimidir: yazılıda öğrenci cevabını yazar, LGS’de seçenek işaretler. Yazılı haftalarında önce okul konuları tekrar edilir. Diğer haftalarda ağırlık denemededir.',
         'Deneme çözmek tek başına neti artırmaz. Pazar günü yanlışlara geri dönülür, koç görüşmesinde de bir sonraki haftanın konuları seçilir.']],
     ],
-    secenek: [['Bütün LGS dersleri ve yıl boyu takip', a('/programlar/lgs.html', 'LGS Hazırlık Programı'), `Aylık ${ay('lgs')}`], ['Yaklaşan yazılılar', a('/programlar/yazili.html', 'Yazılıya Hazırlık Kampı'), 'Güncel ücret sayfasında'], PARAGRAF, BRANS, OZEL, deneme('lgs', 'LGS Deneme Kulübü')],
+    secenek: [['Bütün LGS dersleri ve yıl boyu takip', a('/programlar/lgs.html', 'LGS Hazırlık Programı'), `Aylık ${ay('lgs')}`], ['Yaklaşan yazılılar', a('/programlar/yazili.html', 'Yazılıya Hazırlık Kampı'), 'Güncel ücret sayfasında'], PARAGRAF, LGSMAT, BRANS, OZEL, deneme('lgs', 'LGS Deneme Kulübü')],
     sss: [
       ['İkinci dönem başlamak için geç mi?', 'Geç değil, ama plan değişir. Önce öğrencinin eksik konuları çıkarılır, kalan haftalara göre öncelik verilir. İkinci dönemin konuları grupla birlikte işlenir.'],
       ['LGS’ye girmeyecek öğrenci için uygun mu?', `LGS’ye girmek zorunlu değil. Amaç yalnız okul derslerini desteklemekse ${a('/programlar/brans-dersleri.html', 'branş dersleri')} ya da ${a('/ozel-ders.html', 'özel ders')} daha uygun olabilir.`],
