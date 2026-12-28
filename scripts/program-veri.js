@@ -33,6 +33,7 @@ const PROGRAM = {
   'programlar/yazili.html': { ad: 'Yazılıya Hazırlık Kampı', urunler: ['yazili', 'yaziliOrtaokulPaket', 'yaziliLisePaket'], duzey: '5–11. sınıf', toplam: 27 * 40, bas: '2026-12-28' },
   'programlar/ara-tatil-kamplari.html': { ad: 'Ara Tatil Kampları', urunler: ['araTatil7Paragraf', 'araTatil8Paragraf', 'araTatil8Matematik', 'araTatilLiseMatematik', 'yksParagrafSifreleri', 'yksProblemSifreleri', 'yksSifrelerPaket'], bas: '2027-01-22', son: '2027-02-07' },
   'programlar/paragraf-kampi.html': { ad: 'Paragraf Kampı', urunler: ['paragrafKampi'], toplam: 8 * 40 },
+  'programlar/lgs-matematik-kampi.html': { ad: 'LGS Matematik Kampı', urunler: ['araTatil8Matematik'], duzey: '8. sınıf', toplam: 12 * 40, bas: '2027-01-22', son: '2027-02-07' },
   'programlar/start.html': { ad: 'VIP Start Eğitim Paketi', urunler: ['start'] },
   'programlar/kocluk.html': { ad: 'Yıllık Eğitim Koçluğu', urunler: ['kocluk'], ay: 7 },
 };

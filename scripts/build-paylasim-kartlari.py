@@ -67,6 +67,7 @@ KART = {
     'programlar/yazili': ('Yazılı hazırlığı', 'Yazılıya Hazırlık Kampı', '3 haftada 27 ders saati', 'yazili-kampi', 30),
     'programlar/ara-tatil-kamplari': ('Ara tatil', 'Ara Tatil Kampları', '7. sınıf, LGS, lise ve YKS', 'ana', 62),
     'programlar/paragraf-kampi': ('LGS ve YKS', 'Paragraf Kampı', '8 ders saati, 10 kişilik gruplar', 'lgs', 45),
+    'programlar/lgs-matematik-kampi': ('8. sınıf LGS', 'LGS Matematik Kampı', '1. dönem konuları, 12 ders saati', 'lgs', 45),
     'programlar/start': ('VIP Start', 'VIP Start Eğitim Paketi', 'Yazılı hazırlığı, deneme, etüt ve koçluk', 'vip-start', 25),
     'programlar/kocluk': ('Koçluk', 'Yıllık Premium Eğitim Koçluğu', 'Yıl boyunca birebir takip ve rehberlik', 'erken-kayit', 60),
     'programlar/kitap': ('Etüt ve okuma', 'Kitap Okuma Atölyesi ve Gece Etüdü', 'Sınıf seviyesine göre kitap listesi', 'kitap', 45),

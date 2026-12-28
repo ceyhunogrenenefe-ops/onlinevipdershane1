@@ -40,17 +40,17 @@ const PRODUCTS = {
   // Yazılıya Hazırlık Kampı. 'yazili' id'si eski sepetlerde duruyor olabilir;
   // kaldırılırsa resolveLineItems 'Geçersiz ürün' atar, o yüzden lise tek dönem olarak korunuyor.
   yazili: { id: 'yazili', name: 'Yazılıya Hazırlık Kampı — Lise (9-10-11)', price: 3500 },
-  paragrafKampi: { id: 'paragrafKampi', name: 'Paragraf Kampı (LGS · YKS) — 8 Ders Saati', price: 3500 },
+  paragrafKampi: { id: 'paragrafKampi', name: 'Paragraf Kampı (LGS · YKS) — 8 Ders Saati', price: 5000, listPrice: 7500 },
   // Kasım 2026 ara tatil kampları (tek seferlik, sabit fiyat)
   araTatilMatematik: { id: 'araTatilMatematik', name: 'Ara Tatil Matematik Kampı — 17-21 Kasım · 10 Ders', price: 7500, listPrice: 10000 },
   araTatilParagraf: { id: 'araTatilParagraf', name: 'Ara Tatil Paragraf Teknikleri Kampı — 17-20 Kasım · 7-8. Sınıf', price: 7500, listPrice: 10000 },
   yksParagrafSifreleri: { id: 'yksParagrafSifreleri', name: 'YKS Paragrafın Şifreleri Kampı — 22-31 Ocak · 8 Saat', price: 7500, listPrice: 10000 },
   yksProblemSifreleri: { id: 'yksProblemSifreleri', name: 'YKS Problemlerin Şifreleri Kampı — 22 Ocak - 7 Şubat · 12 Saat', price: 7500, listPrice: 10000 },
   yksSifrelerPaket: { id: 'yksSifrelerPaket', name: 'YKS Şifreler Paketi — Paragraf + Problemler · 22 Ocak - 7 Şubat', price: 10000, listPrice: 15000 },
-  araTatil7Paragraf: { id: 'araTatil7Paragraf', name: '7. Sınıf Paragraf Kampı — 22-31 Ocak · 8 Saat', price: 7500 },
-  araTatil8Paragraf: { id: 'araTatil8Paragraf', name: '8. Sınıf LGS Paragraf Kampı — 22-31 Ocak · 8 Saat', price: 7500 },
-  araTatil8Matematik: { id: 'araTatil8Matematik', name: '8. Sınıf LGS Matematik Kampı — 22 Ocak - 7 Şubat · 12 Saat', price: 9000 },
-  araTatilLiseMatematik: { id: 'araTatilLiseMatematik', name: '9-10-11. Sınıf Matematik Kampı — 22-31 Ocak · 6-8 Saat', price: 5000 },
+  araTatil7Paragraf: { id: 'araTatil7Paragraf', name: '7. Sınıf Paragraf Kampı — 22-31 Ocak · 8 Ders Saati', price: 5000, listPrice: 7500 },
+  araTatil8Paragraf: { id: 'araTatil8Paragraf', name: '8. Sınıf LGS Paragraf Kampı — 22-31 Ocak · 8 Ders Saati', price: 5000, listPrice: 7500 },
+  araTatil8Matematik: { id: 'araTatil8Matematik', name: '8. Sınıf LGS Matematik Kampı — 22 Ocak - 7 Şubat · 12 Ders Saati', price: 6000, listPrice: 9000 },
+  araTatilLiseMatematik: { id: 'araTatilLiseMatematik', name: '9-10-11. Sınıf Matematik Kampı — 22-31 Ocak · 6-8 Ders Saati', price: 5000, listPrice: 7500 },
   yaziliOrtaokul: { id: 'yaziliOrtaokul', name: 'Yazılıya Hazırlık Kampı — Ortaokul (5-6-7)', price: 3500 },
   yaziliLisePaket: { id: 'yaziliLisePaket', name: 'Yazılıya Hazırlık Kampı — Lise · 4 Dönem Paketi', price: 11990 },
   yaziliOrtaokulPaket: { id: 'yaziliOrtaokulPaket', name: 'Yazılıya Hazırlık Kampı — Ortaokul · 4 Dönem Paketi', price: 9990 },
