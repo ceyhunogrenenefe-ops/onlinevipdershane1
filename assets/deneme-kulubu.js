@@ -152,11 +152,12 @@
     var body = rows.map(function (r, i) {
       var gecti = String(r.exam_date || '') < today;
       return '<tr>'
-        + '<td class="dk-no">' + (i + 1) + '. Deneme</td>'
+        + '<td class="dk-no">' + esc(r.no || (i + 1) + '. Deneme') + '</td>'
         + '<td>' + esc(r.publisher || '—')
         + (r.content ? '<br><span style="font-size:12px;color:#6e6e73">' + esc(r.content) + '</span>' : '')
         + '</td>'
-        + '<td class="dk-date">' + esc(trDate(r.exam_date)) + '</td>'
+        + '<td class="dk-date">' + esc(trDate(r.exam_date))
+        + (r.exam_time && r.no ? '<br>Saat ' + esc(r.exam_time) : '') + '</td>'
         + '<td><span class="dk-state ' + (gecti ? 'dk-state--done' : 'dk-state--plan') + '">'
         + (gecti ? 'Tamamlandı' : 'Planlandı') + '</span></td>'
         + '</tr>';
@@ -167,6 +168,10 @@
   }
 
   var calendarCache = {};
+  /** Panelde kademesi olmayan sınavlar (YÖS): satırları site verisinden gelir */
+  var ekTakvimler = data.EK_TAKVIMLER || [];
+  ekTakvimler.forEach(function (t) { calendarCache[t.level] = t.rows; });
+
   function loadCalendar(level) {
     if (!level) return;
     var host = el('dkCalendar');
@@ -236,8 +241,9 @@
     if (!host) return;
     var list = packagesNow();
     var istenen = state.userLevel || levelFromUrl();
-    var secili = list.some(function (p) { return p.level === istenen; }) ? istenen : defaultLevel(list);
-    host.innerHTML = list.map(function (p) {
+    var sekmeler = list.concat(ekTakvimler);
+    var secili = sekmeler.some(function (p) { return p.level === istenen; }) ? istenen : defaultLevel(list);
+    host.innerHTML = sekmeler.map(function (p) {
       return '<button type="button" class="dk-tab" role="tab" data-level="' + esc(p.level) + '"'
         + ' aria-selected="' + (p.level === secili ? 'true' : 'false') + '">' + esc(p.short) + '</button>';
     }).join('');

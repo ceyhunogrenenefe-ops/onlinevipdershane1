@@ -102,6 +102,23 @@
     { id: 'yks', label: 'YKS', note: '12. sınıf ve mezun' }
   ];
 
+  /**
+   * Paketi satılmayan ama tarihi duyurulan sınavlar. Koçluk panelindeki takvimde
+   * YÖS kademesi yok; bu yüzden tarihleri burada tutulur ve yalnız takvim
+   * sekmelerinde görünür (kart, fiyat ve sepeti etkilemez).
+   */
+  var EK_TAKVIMLER = [
+    {
+      level: 'yos', short: 'YÖS',
+      rows: [
+        {
+          no: '2. Deneme', publisher: 'Online VIP YÖS Denemesi', exam_date: '2027-01-02', exam_time: '12.00',
+          content: '80 soru · 100 dakika · Saatler Türkiye saatidir'
+        }
+      ]
+    }
+  ];
+
   function round(n) {
     return Math.round(Number(n) || 0);
   }
@@ -159,6 +176,7 @@
     CAMPAIGN: CAMPAIGN,
     PACKAGES: PACKAGES,
     GROUPS: GROUPS,
+    EK_TAKVIMLER: EK_TAKVIMLER,
     campaignActiveAt: campaignActiveAt,
     priceFor: priceFor,
     bySlug: bySlug,
