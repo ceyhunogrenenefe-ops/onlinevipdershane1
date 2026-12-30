@@ -24,6 +24,23 @@
   var ogretmenUcret = {};
   var ucretArandi = false;
 
+  /** Euro fiyatlı ürün (YÖS Deneme Kulübü): kur gelmeden TL tutar yazılmaz. */
+  function kurBekliyor(item) {
+    var p = item && window.VIP_getProduct(item.id);
+    return Boolean(p && p.euroPrice && !(window.VIP_EURO_KUR > 0));
+  }
+
+  function loadEuroKur() {
+    if (!readCart().some(kurBekliyor)) return Promise.resolve(false);
+    return fetch('/api/euro-kur')
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j && j.kur > 0) window.VIP_EURO_KUR = j.kur;
+        return true;
+      })
+      .catch(function () { return true; });
+  }
+
   function dersSayisi(item) {
     var m = item && item.teacher && /^ders-(\d+)$/.exec(item.id);
     return m ? Number(m[1]) : 0;
@@ -41,13 +58,13 @@
   /** Tutarın yazısı: öğretmenin ücreti gelmeden yanlış tutar gösterilmez. */
   function priceText(amount, items) {
     var eksik = (items || readCart()).some(function (item) {
-      return dersSayisi(item) && !(item.teacher in ogretmenUcret);
+      return kurBekliyor(item) || (dersSayisi(item) && !(item.teacher in ogretmenUcret));
     });
     if (!eksik) return window.VIP_formatPrice(amount);
     return ucretArandi ? '\u00d6deme ad\u0131m\u0131nda g\u00f6r\u00fcn\u00fcr' : 'Hesaplan\u0131yor\u2026';
   }
 
-  /** Sepetteki öğretmenlerin ücretini okur; bitince ekran yeniden çizilir. */
+  /** Sepetteki öğretmenlerin ücretini ve gerekiyorsa euro kurunu okur; bitince ekran yeniden çizilir. */
   function loadTeacherFees() {
     var eksik = {};
     readCart().forEach(function (item) {
@@ -64,7 +81,9 @@
           })
           .catch(function () { return false; });
       })
-    ).then(function (l) { ucretArandi = true; return l.length > 0; });
+    ).then(function (l) {
+      return loadEuroKur().then(function (kur) { ucretArandi = true; return kur || l.length > 0; });
+    });
   }
 
   function assetBase() {

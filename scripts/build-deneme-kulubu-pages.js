@@ -4,7 +4,8 @@
  * 10 sayfa elle tutulmaz — SEO başlığı, açıklaması ve kanonik adresi dışında
  * hepsi aynı iskelet. Paket eklenince/çıkınca betik yeniden çalıştırılır:
  *
- *   node scripts/build-deneme-kulubu-pages.js
+ *   node scripts/build-deneme-kulubu-pages.js        bütün sayfalar
+ *   node scripts/build-deneme-kulubu-pages.js yos    yalnız bir sayfa
  *
  * Fiyat ve takvim sayfaya GÖMÜLMEZ; çalışma anında /api/deneme-kulubu-config
  * ve koçluk panelindeki takvim ucundan okunur. Böylece kampanya bitince ya da
@@ -18,6 +19,7 @@ const OUT_DIR = path.join(__dirname, '..', 'deneme-kulubu');
 
 /** Paket slug'i -> katalog urun kimligi; api/_lib/products.js ile ayni kural. */
 function productId(pkg) {
+  if (pkg.productId) return pkg.productId;
   const s = String(pkg.slug);
   if (s === 'lgs') return 'denemeLgs';
   if (s === 'yks') return 'denemeYks';
@@ -33,18 +35,70 @@ function seoDescription(pkg) {
   return `${pkg.short} Deneme Kulübü: ${adet}canlı gözetimli sınavlar, düzenli takvim ve dijital analiz karnesi. ${pkg.desc}`;
 }
 
+/** Sayfadan sayfaya değişen metinler. YÖS paketi online: kargo ve canlı gözetim vaadi yok. */
+function metinler(pkg) {
+  if (pkg.slug === 'yos') {
+    return {
+      title: 'YÖS Deneme Kulübü 2027: 13 Online Deneme | Online VIP Dershane',
+      description: `Nisan 2027 TR-YÖS'e kadar her cumartesi bir online YÖS denemesi: ${pkg.denemeSayisi} deneme, 80 soru, 100 dakika, konu bazlı sonuç. ${pkg.euroPrice} €.`,
+      badge: 'YÖS · Her cumartesi online deneme',
+      feats: [
+        [`${pkg.denemeSayisi} online deneme`, '3. Deneme’den 15. Deneme’ye, 9 Ocak - 3 Nisan 2027 arasında her cumartesi saat 12.00’de (Türkiye saati).'],
+        ['TR-YÖS düzeninde', '40 Sayısal Yetenek + 40 Temel Matematik sorusu, 100 dakika. Soru kökleri Türkçe ve İngilizce.'],
+        ['Tamamı online', 'Kitapçık ekranda açılır, cevaplar online optik forma işaretlenir. Kargo beklemezsiniz.'],
+        ['Konu bazlı sonuç', 'Ders ve konu bazlı doğru, yanlış, boş ve net; hangi konuya dönmeniz gerektiği görünür.']
+      ],
+      ekstra: `
+<section class="dk-sec">
+  <div class="dk-wrap">
+    <h2 class="dk-h2">Merak edilenler</h2>
+    <div class="dk-faq">
+      <details><summary>YÖS grup derslerinize kayıtlı değilim, alabilir miyim?</summary><p>Evet. Bu paket derslerimize katılmayan adaylara da açıktır.</p></details>
+      <details><summary>Ödeme euro mu, TL mi?</summary><p>Paketin fiyatı ${pkg.euroPrice} €’dur. Kartınızdan, ödeme anındaki güncel kurla hesaplanan TL karşılığı çekilir. Tutarı ödeme sayfasında görürsünüz.</p></details>
+      <details><summary>Ödedikten sonra denemelere nasıl gireceğim?</summary><p>Ödemenizden sonra ekibimiz sizinle iletişime geçer, sınav sistemindeki hesabınızı açar ve giriş bilgilerinizi iletir.</p></details>
+      <details><summary>2. Deneme pakete dahil mi?</summary><p>Hayır. Paket 9 Ocak 2027’deki 3. Deneme ile başlar, 3 Nisan 2027’deki 15. Deneme ile biter.</p></details>
+    </div>
+  </div>
+</section>
+`,
+      takvimLead: 'Saatler Türkiye saatidir. Pakete 3. Deneme ve sonrası dahildir. 2027-TR-YÖS/1 sınavı 11 Nisan 2027’dedir.',
+      adEtiketi: 'Ad soyad',
+      telefon: 'Yurt dışındaysanız ülke koduyla: +49…',
+      liste: ['YÖS deneme takvimini anlatalım', 'Sınav sistemine nasıl girileceğini gösterelim', 'Örnek sonuç raporunu paylaşalım']
+    };
+  }
+  return {
+    title: `${pkg.short} Deneme Kulübü 2026–2027 | Online VIP Dershane`,
+    description: seoDescription(pkg),
+    badge: `${pkg.groupLabel} · Canlı gözetimli deneme`,
+    feats: [
+      ['Canlı gözetimli sınavlar', 'Belirlenen gün ve saatte çevrim içi oturum; gözetmenler katılımı takip eder.'],
+      ['Düzenli takvim', 'Hangi denemenin ne zaman çözüleceği baştan bellidir.'],
+      ['Dijital analiz karnesi', 'Ders bazlı doğru/yanlış/boş, net, konu bazlı eksik ve gelişim grafiği.'],
+      ['Gelişim takibi', 'Önceki denemelerle karşılaştırma; sezon boyunca gelişim eğrisi.']
+    ],
+    ekstra: '',
+    takvimLead: 'Takvim eğitim sistemimizden canlı okunur; tarih değiştiğinde burası da güncellenir.',
+    adEtiketi: 'Veli adı soyadı',
+    telefon: '05XX XXX XX XX',
+    liste: [`${pkg.short} takvimini anlatalım`, 'Gönderim planını paylaşalım', 'Analiz karnesini örnekle gösterelim']
+  };
+}
+
 function page(pkg) {
+  const m = metinler(pkg);
+  const gorsel = `/${pkg.image.replace(/\.jpg$/, '')}`;
   const url = `https://onlinevipdershane.com/deneme-kulubu/${pkg.slug}`;
   return `<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>${esc(pkg.short)} Deneme Kulübü 2026–2027 | Online VIP Dershane</title>
+<title>${esc(m.title)}</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="${esc(seoDescription(pkg))}">
+<meta name="description" content="${esc(m.description)}">
 <meta property="og:title" content="${esc(pkg.title)} — Online VIP Dershane">
 <meta property="og:description" content="${esc(pkg.desc)}">
 <meta property="og:image" content="https://onlinevipdershane.com/${pkg.image}">
@@ -54,7 +108,7 @@ function page(pkg) {
 <link rel="stylesheet" href="../assets/icons.css">
 <link rel="stylesheet" href="../assets/nav-logo.css">
 <link rel="stylesheet" href="../assets/cart.css?v=4">
-<link rel="stylesheet" href="../assets/deneme-kulubu.css?v=2">
+<link rel="stylesheet" href="../assets/deneme-kulubu.css?v=5">
 <style>
 :root{--navy:#1a3fad;--navy2:#0f2a7a;--navy3:#0a1a4e;--accent:#e8232a;--accent2:#c8191f;--gold:#f5c542;--light:#f5f5f7;--border:#e5e5e7;--text:#1a1f36;--muted:#6e6e73;--shadow:0 4px 24px rgba(26,63,173,.08);}
 *{box-sizing:border-box;}
@@ -95,14 +149,14 @@ footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
 <header class="dk-detail-hero">
   <div class="dk-wrap">
     <div class="dk-breadcrumb"><a href="/">Ana Sayfa</a> › <a href="/deneme-kulubu">Deneme Kulübü</a> › ${esc(pkg.short)}</div>
-    <span class="dk-badge">${esc(pkg.groupLabel)} · Canlı gözetimli deneme</span>
+    <span class="dk-badge">${esc(m.badge)}</span>
     <h1>${esc(pkg.title)}</h1>
     <p style="max-width:640px;line-height:1.65;color:rgba(255,255,255,.9);margin:0 0 6px;">${esc(pkg.desc)}</p>
     <p style="font-weight:800;color:var(--gold);margin:0;" id="dkDetailCount"></p>
     <div class="dk-detail-price" id="dkDetailPrice" data-slug="${esc(pkg.slug)}"></div>
     <div class="dk-deadline" style="color:#ffd9a8;" id="dkDetailDeadline"></div>
     <div class="dk-hero-img" style="max-width:560px;">
-      <img src="/${pkg.image}" alt="${esc(pkg.short)} Deneme Kulübü" width="560" height="315" loading="eager">
+      <img src="${gorsel}-1280.webp" srcset="${gorsel}-480.webp 480w, ${gorsel}-720.webp 720w, ${gorsel}-1280.webp 1280w" sizes="(max-width:600px) 90vw, 560px" alt="${esc(pkg.short)} Deneme Kulübü" width="1280" height="720" loading="eager">
     </div>
     <div class="dk-cta-row" style="margin-top:18px;">
       <a class="dk-btn dk-btn--primary dk-buy" data-urun="${productId(pkg)}" href="/sepet.html?program=${productId(pkg)}">Kredi Kartıyla Hemen Al</a>
@@ -117,10 +171,7 @@ footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
   <div class="dk-wrap">
     <h2 class="dk-h2">Bu pakette neler var?</h2>
     <div class="dk-feats">
-      <div class="dk-feat"><b>Canlı gözetimli sınavlar</b><span>Belirlenen gün ve saatte çevrim içi oturum; gözetmenler katılımı takip eder.</span></div>
-      <div class="dk-feat"><b>Düzenli takvim</b><span>Hangi denemenin ne zaman çözüleceği baştan bellidir.</span></div>
-      <div class="dk-feat"><b>Dijital analiz karnesi</b><span>Ders bazlı doğru/yanlış/boş, net, konu bazlı eksik ve gelişim grafiği.</span></div>
-      <div class="dk-feat"><b>Gelişim takibi</b><span>Önceki denemelerle karşılaştırma; sezon boyunca gelişim eğrisi.</span></div>
+${m.feats.map((f) => `      <div class="dk-feat"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('\n')}
     </div>
   </div>
 </section>
@@ -128,11 +179,11 @@ footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
 <section class="dk-sec dk-sec--alt" id="takvim">
   <div class="dk-wrap">
     <h2 class="dk-h2">${esc(pkg.short)} deneme takvimi</h2>
-    <p class="dk-lead">Takvim eğitim sistemimizden canlı okunur; tarih değiştiğinde burası da güncellenir.</p>
+    <p class="dk-lead">${esc(m.takvimLead)}</p>
     <div id="dkCalendar" data-level="${esc(pkg.level)}"></div>
   </div>
 </section>
-
+${m.ekstra}
 <section class="dk-sec" id="kayit">
   <div class="dk-wrap">
     <h2 class="dk-h2">${esc(pkg.short)} için kayıt</h2>
@@ -140,12 +191,12 @@ footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
     <div class="dk-form-grid">
       <form class="dk-form" id="dkForm" data-paket="${esc(pkg.slug)}" novalidate>
         <div class="dk-field">
-          <label for="dkVeli">Veli adı soyadı</label>
+          <label for="dkVeli">${esc(m.adEtiketi)}</label>
           <input id="dkVeli" name="veli" type="text" autocomplete="name" required placeholder="Ad Soyad">
         </div>
         <div class="dk-field">
           <label for="dkTel">Telefon numarası</label>
-          <input id="dkTel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="05XX XXX XX XX">
+          <input id="dkTel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="${esc(m.telefon)}">
         </div>
         <div class="dk-field">
           <label for="dkPaket">İlgilenilen paket</label>
@@ -174,9 +225,7 @@ footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
       <aside class="dk-side">
         <h3>Hemen konuşalım</h3>
         <ul>
-          <li>${esc(pkg.short)} takvimini anlatalım</li>
-          <li>Gönderim planını paylaşalım</li>
-          <li>Analiz karnesini örnekle gösterelim</li>
+${m.liste.map((l) => `          <li>${esc(l)}</li>`).join('\n')}
         </ul>
         <a class="dk-wa" href="https://wa.me/905061877494?text=${encodeURIComponent('Merhaba, ' + pkg.title + ' hakkında bilgi almak istiyorum.')}" target="_blank" rel="noopener">WhatsApp'tan yazın</a>
       </aside>
@@ -193,10 +242,10 @@ footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
 </footer>
 
 <script>document.getElementById('dkYear').textContent=new Date().getFullYear();</script>
-<script src="../assets/deneme-kulubu-data.js?v=20261201"></script>
-<script src="../assets/products.js?v=20261215"></script>
-<script src="../assets/cart.js?v=20261011a"></script>
-<script src="../assets/deneme-kulubu.js?v=2"></script>
+<script src="../assets/deneme-kulubu-data.js?v=20261230b"></script>
+<script src="../assets/products.js?v=20261230"></script>
+<script src="../assets/cart.js?v=20261230"></script>
+<script src="../assets/deneme-kulubu.js?v=7"></script>
 <script src="../assets/perf-analytics.js" defer></script>
 </body>
 </html>
@@ -206,7 +255,8 @@ footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
 function main() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const written = [];
-  for (const pkg of dk.PACKAGES) {
+  const istenen = process.argv[2];
+  for (const pkg of dk.PACKAGES.concat(dk.YOS_PAKET).filter((p) => !istenen || p.slug === istenen)) {
     const file = path.join(OUT_DIR, `${pkg.slug}.html`);
     fs.writeFileSync(file, page(pkg), 'utf8');
     written.push(`${pkg.slug}.html`);
