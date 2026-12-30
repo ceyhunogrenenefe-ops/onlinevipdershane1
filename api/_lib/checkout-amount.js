@@ -1,4 +1,4 @@
-const { resolveLineItems } = require('./products');
+const { resolveLineItems, sepetEuroKuru } = require('./products');
 const { sepetOgretmenUcretleri } = require('./ogretmen-ucret-getir.js');
 const kupon = require('./kupon');
 
@@ -9,6 +9,7 @@ const kupon = require('./kupon');
 async function resolveChargedItems(body, merchantOid) {
   const items = body && body.items;
   const ogretmenUcretleri = await sepetOgretmenUcretleri(items);
+  const euroKur = await sepetEuroKuru(items);
   const code = String((body && (body.coupon || body.couponCode)) || '').trim();
   let coupon = null;
   if (code) {
@@ -24,7 +25,7 @@ async function resolveChargedItems(body, merchantOid) {
       throw new Error(coupon.error || 'Kupon uygulanamadı.');
     }
   }
-  const resolved = resolveLineItems(items, undefined, { ogretmenUcretleri: ogretmenUcretleri, coupon: coupon });
+  const resolved = resolveLineItems(items, undefined, { ogretmenUcretleri: ogretmenUcretleri, coupon: coupon, euroKur: euroKur });
   const paymentAmount = resolved.reduce((sum, row) => sum + row.unitAmount * row.qty, 0);
   return { resolved: resolved, paymentAmount: paymentAmount, couponApplied: Boolean(coupon && coupon.ok) };
 }

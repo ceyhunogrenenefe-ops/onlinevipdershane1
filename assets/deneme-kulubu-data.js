@@ -103,19 +103,44 @@
   ];
 
   /**
-   * Paketi satılmayan ama tarihi duyurulan sınavlar. Koçluk panelindeki takvimde
-   * YÖS kademesi yok; bu yüzden tarihleri burada tutulur ve yalnız takvim
-   * sekmelerinde görünür (kart, fiyat ve sepeti etkilemez).
+   * YÖS denemeleri: her cumartesi 12.00 (Türkiye saati), 2027-TR-YÖS/1'e
+   * (11 Nisan 2027) kadar. Tarih değişirse yalnız bu liste düzeltilir.
+   */
+  var YOS_DENEMELERI = [
+    [2, '2027-01-02'],
+    [3, '2027-01-09'], [4, '2027-01-16'], [5, '2027-01-23'], [6, '2027-01-30'],
+    [7, '2027-02-06'], [8, '2027-02-13'], [9, '2027-02-20'], [10, '2027-02-27'],
+    [11, '2027-03-06'], [12, '2027-03-13'], [13, '2027-03-20'], [14, '2027-03-27'],
+    [15, '2027-04-03']
+  ];
+  /** Pakete dahil ilk deneme (önceki denemeler takvimde yalnız duyurulur) */
+  var YOS_PAKET_ILK = 3;
+
+  /**
+   * YÖS paketi. PACKAGES'ta DEĞİL: euro fiyatlıdır, %50 kampanya ve YILBAŞI
+   * kodu uygulanmaz, kitapçık kargolanmaz, takvimi panelden gelmez.
+   * TL karşılığı ödeme anındaki kurla sunucuda hesaplanır (api/_lib/euro-kur.js).
+   */
+  var YOS_PAKET = {
+    slug: 'yos', productId: 'yosDeneme', image: 'assets/img/deneme/yos-card.jpg', level: 'yos',
+    group: 'yos', groupLabel: 'YÖS', title: 'YÖS Deneme Kulübü', short: 'YÖS',
+    denemeSayisi: YOS_DENEMELERI.filter(function (d) { return d[0] >= YOS_PAKET_ILK; }).length,
+    euroPrice: 199,
+    desc: 'Nisan TR-YÖS’e kadar her cumartesi bir online deneme. Grup derslerimize kayıtlı olmayan öğrenciler de katılabilir.'
+  };
+
+  /**
+   * Koçluk panelindeki takvimde YÖS kademesi yok; tarihleri buradan okunur.
    */
   var EK_TAKVIMLER = [
     {
       level: 'yos', short: 'YÖS',
-      rows: [
-        {
-          no: '2. Deneme', publisher: 'Online VIP YÖS Denemesi', exam_date: '2027-01-02', exam_time: '12.00',
+      rows: YOS_DENEMELERI.map(function (d) {
+        return {
+          no: d[0] + '. Deneme', publisher: 'Online VIP YÖS Deneme ' + d[0], exam_date: d[1], exam_time: '12.00',
           content: '80 soru · 100 dakika · Saatler Türkiye saatidir'
-        }
-      ]
+        };
+      })
     }
   ];
 
@@ -153,6 +178,7 @@
 
   function bySlug(slug) {
     var s = String(slug || '').trim();
+    if (s === YOS_PAKET.slug) return YOS_PAKET;
     for (var i = 0; i < PACKAGES.length; i += 1) {
       if (PACKAGES[i].slug === s) return PACKAGES[i];
     }
@@ -167,6 +193,11 @@
     return null;
   }
 
+  /** Euro fiyatın TL karşılığı, tam liraya yuvarlanır (sunucu ve sepet aynı hesabı yapar) */
+  function euroTl(euro, kur) {
+    return round(Number(euro) * Number(kur));
+  }
+
   /** "16.500 ₺" */
   function formatTl(n) {
     return round(n).toLocaleString('tr-TR') + ' ₺';
@@ -177,6 +208,8 @@
     PACKAGES: PACKAGES,
     GROUPS: GROUPS,
     EK_TAKVIMLER: EK_TAKVIMLER,
+    YOS_PAKET: YOS_PAKET,
+    euroTl: euroTl,
     campaignActiveAt: campaignActiveAt,
     priceFor: priceFor,
     bySlug: bySlug,

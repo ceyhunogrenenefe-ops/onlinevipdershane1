@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>YÖS Deneme Kulübü 2027: 13 Online Deneme | Online VIP Dershane</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Nisan 2027 TR-YÖS'e kadar her cumartesi bir online YÖS denemesi: 13 deneme, 80 soru, 100 dakika, konu bazlı sonuç. 199 €.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Online VIP Dershane">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://onlinevipdershane.com/deneme-kulubu/yos">
+<meta property="og:title" content="YÖS Deneme Kulübü — Online VIP Dershane">
+<meta property="og:description" content="Nisan TR-YÖS’e kadar her cumartesi bir online deneme. Grup derslerimize kayıtlı olmayan öğrenciler de katılabilir.">
+<meta property="og:image" content="https://onlinevipdershane.com/assets/img/deneme/yos-card.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Kalan paylaşım etiketleri: python scripts/build-paylasim-kartlari.py -->
+<link rel="canonical" href="https://onlinevipdershane.com/deneme-kulubu/yos">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/icons.css">
+<link rel="stylesheet" href="../assets/nav-logo.css">
+<link rel="stylesheet" href="../assets/cart.css?v=4">
+<link rel="stylesheet" href="../assets/deneme-kulubu.css?v=5">
+<style>
+:root{--navy:#1a3fad;--navy2:#0f2a7a;--navy3:#0a1a4e;--accent:#e8232a;--accent2:#c8191f;--gold:#f5c542;--light:#f5f5f7;--border:#e5e5e7;--text:#1a1f36;--muted:#6e6e73;--shadow:0 4px 24px rgba(26,63,173,.08);}
+*{box-sizing:border-box;}
+body{margin:0;font-family:'Nunito',system-ui,-apple-system,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased;}
+a{color:inherit;}
+.dk-nav{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.97);border-bottom:1px solid var(--border);backdrop-filter:blur(12px);}
+.dk-nav-in{max-width:1200px;margin:0 auto;padding:0 5%;display:flex;align-items:center;gap:14px;height:68px;}
+.dk-nav-in img{height:50px;width:auto;object-fit:contain;}
+.dk-nav-mid{flex:1;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;}
+.dk-nav-mid a{font-size:14px;font-weight:600;color:var(--muted);padding:7px 12px;border-radius:9px;text-decoration:none;}
+.dk-nav-mid a.on{color:var(--navy);font-weight:800;background:#f0f5ff;}
+.dk-nav-cta{padding:9px 16px;border-radius:10px;font-size:13px;font-weight:800;background:var(--accent);color:#fff;white-space:nowrap;text-decoration:none;}
+@media(max-width:760px){.dk-nav-mid{display:none;}}
+footer.dk-foot{background:var(--navy3);color:rgba(255,255,255,.82);padding:34px 0;}
+footer.dk-foot .dk-wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;}
+footer.dk-foot a{color:#fff;text-decoration:none;font-size:14px;}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17235832134"></script>
+<script src="../assets/analytics-config.js"></script>
+<script src="../assets/gtag-init.js"></script>
+</head>
+<body>
+
+<nav class="dk-nav">
+  <div class="dk-nav-in">
+    <a href="/"><img src="../assets/img/ovd-logo-200.webp" alt="Online VIP Dershane"></a>
+    <div class="dk-nav-mid">
+      <a href="/">Ana Sayfa</a>
+      <a href="/deneme-kulubu" class="on">Deneme Kulübü</a>
+      <a href="/kitap-atolyesi.html">Kitap Atölyesi</a>
+      <a href="/iletisim.html">İletişim</a>
+    </div>
+    <a class="dk-nav-cta" href="#kayit">Kayıt Ol</a>
+  </div>
+</nav>
+
+<header class="dk-detail-hero">
+  <div class="dk-wrap">
+    <div class="dk-breadcrumb"><a href="/">Ana Sayfa</a> › <a href="/deneme-kulubu">Deneme Kulübü</a> › YÖS</div>
+    <span class="dk-badge">YÖS · Her cumartesi online deneme</span>
+    <h1>YÖS Deneme Kulübü</h1>
+    <p style="max-width:640px;line-height:1.65;color:rgba(255,255,255,.9);margin:0 0 6px;">Nisan TR-YÖS’e kadar her cumartesi bir online deneme. Grup derslerimize kayıtlı olmayan öğrenciler de katılabilir.</p>
+    <p style="font-weight:800;color:var(--gold);margin:0;" id="dkDetailCount"></p>
+    <div class="dk-detail-price" id="dkDetailPrice" data-slug="yos"></div>
+    <div class="dk-deadline" style="color:#ffd9a8;" id="dkDetailDeadline"></div>
+    <div class="dk-hero-img" style="max-width:560px;">
+      <img src="/assets/img/deneme/yos-card-1280.webp" srcset="/assets/img/deneme/yos-card-480.webp 480w, /assets/img/deneme/yos-card-720.webp 720w, /assets/img/deneme/yos-card-1280.webp 1280w" sizes="(max-width:600px) 90vw, 560px" alt="YÖS Deneme Kulübü" width="1280" height="720" loading="eager">
+    </div>
+    <div class="dk-cta-row" style="margin-top:18px;">
+      <a class="dk-btn dk-btn--primary dk-buy" data-urun="yosDeneme" href="/sepet.html?program=yosDeneme">Kredi Kartıyla Hemen Al</a>
+      <a class="dk-btn dk-btn--ghost dk-buy" data-urun="yosDeneme" href="/sepet.html?program=yosDeneme">Sepete Ekle</a>
+      <a class="dk-btn dk-btn--ghost" href="#kayit">Önce Bilgi Alayım</a>
+      <a class="dk-btn dk-btn--ghost" href="#takvim">Takvimi Gör</a>
+    </div>
+  </div>
+</header>
+
+<section class="dk-sec">
+  <div class="dk-wrap">
+    <h2 class="dk-h2">Bu pakette neler var?</h2>
+    <div class="dk-feats">
+      <div class="dk-feat"><b>13 online deneme</b><span>3. Deneme’den 15. Deneme’ye, 9 Ocak - 3 Nisan 2027 arasında her cumartesi saat 12.00’de (Türkiye saati).</span></div>
+      <div class="dk-feat"><b>TR-YÖS düzeninde</b><span>40 Sayısal Yetenek + 40 Temel Matematik sorusu, 100 dakika. Soru kökleri Türkçe ve İngilizce.</span></div>
+      <div class="dk-feat"><b>Tamamı online</b><span>Kitapçık ekranda açılır, cevaplar online optik forma işaretlenir. Kargo beklemezsiniz.</span></div>
+      <div class="dk-feat"><b>Konu bazlı sonuç</b><span>Ders ve konu bazlı doğru, yanlış, boş ve net; hangi konuya dönmeniz gerektiği görünür.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dk-sec dk-sec--alt" id="takvim">
+  <div class="dk-wrap">
+    <h2 class="dk-h2">YÖS deneme takvimi</h2>
+    <p class="dk-lead">Saatler Türkiye saatidir. Pakete 3. Deneme ve sonrası dahildir. 2027-TR-YÖS/1 sınavı 11 Nisan 2027’dedir.</p>
+    <div id="dkCalendar" data-level="yos"></div>
+  </div>
+</section>
+
+<section class="dk-sec">
+  <div class="dk-wrap">
+    <h2 class="dk-h2">Merak edilenler</h2>
+    <div class="dk-faq">
+      <details><summary>YÖS grup derslerinize kayıtlı değilim, alabilir miyim?</summary><p>Evet. Bu paket derslerimize katılmayan adaylara da açıktır.</p></details>
+      <details><summary>Ödeme euro mu, TL mi?</summary><p>Paketin fiyatı 199 €’dur. Kartınızdan, ödeme anındaki güncel kurla hesaplanan TL karşılığı çekilir. Tutarı ödeme sayfasında görürsünüz.</p></details>
+      <details><summary>Ödedikten sonra denemelere nasıl gireceğim?</summary><p>Ödemenizden sonra ekibimiz sizinle iletişime geçer, sınav sistemindeki hesabınızı açar ve giriş bilgilerinizi iletir.</p></details>
+      <details><summary>2. Deneme pakete dahil mi?</summary><p>Hayır. Paket 9 Ocak 2027’deki 3. Deneme ile başlar, 3 Nisan 2027’deki 15. Deneme ile biter.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="dk-sec" id="kayit">
+  <div class="dk-wrap">
+    <h2 class="dk-h2">YÖS için kayıt</h2>
+    <p class="dk-lead">Formu doldurun, size uygun saatte arayalım.</p>
+    <div class="dk-form-grid">
+      <form class="dk-form" id="dkForm" data-paket="yos" novalidate>
+        <div class="dk-field">
+          <label for="dkVeli">Ad soyad</label>
+          <input id="dkVeli" name="veli" type="text" autocomplete="name" required placeholder="Ad Soyad">
+        </div>
+        <div class="dk-field">
+          <label for="dkTel">Telefon numarası</label>
+          <input id="dkTel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Yurt dışındaysanız ülke koduyla: +49…">
+        </div>
+        <div class="dk-field">
+          <label for="dkPaket">İlgilenilen paket</label>
+          <select id="dkPaket" name="paket" required></select>
+        </div>
+        <div class="dk-field">
+          <label for="dkAranma">Tercih edilen aranma zamanı</label>
+          <select id="dkAranma" name="aranma">
+            <option>Fark etmez</option>
+            <option>Sabah (09-12)</option>
+            <option>Öğleden sonra (12-17)</option>
+            <option>Akşam (17-21)</option>
+          </select>
+        </div>
+        <div class="dk-field">
+          <label for="dkNot">Eklemek istedikleriniz <span style="font-weight:400;color:#6e6e73">(isteğe bağlı)</span></label>
+          <textarea id="dkNot" name="not" placeholder="Varsa sorularınız"></textarea>
+        </div>
+        <label class="dk-check">
+          <input type="checkbox" name="kvkk" required>
+          <span>Kişisel verilerimin, başvurumun değerlendirilmesi ve tarafımla iletişime geçilmesi amacıyla işlenmesine onay veriyorum. <a href="/gizlilik.html" target="_blank" rel="noopener">Aydınlatma metni</a></span>
+        </label>
+        <button type="submit" class="dk-btn dk-btn--primary dk-btn--wide">Başvurumu Gönder</button>
+        <div class="dk-msg" id="dkFormMsg" role="status" aria-live="polite"></div>
+      </form>
+      <aside class="dk-side">
+        <h3>Hemen konuşalım</h3>
+        <ul>
+          <li>YÖS deneme takvimini anlatalım</li>
+          <li>Sınav sistemine nasıl girileceğini gösterelim</li>
+          <li>Örnek sonuç raporunu paylaşalım</li>
+        </ul>
+        <a class="dk-wa" href="https://wa.me/905061877494?text=Merhaba%2C%20Y%C3%96S%20Deneme%20Kul%C3%BCb%C3%BC%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yazın</a>
+      </aside>
+    </div>
+    <p style="text-align:center;margin-top:26px;"><a href="/deneme-kulubu" style="color:var(--navy);font-weight:700;">← Bütün sınıfları gör</a></p>
+  </div>
+</section>
+
+<footer class="dk-foot">
+  <div class="dk-wrap">
+    <span>© <span id="dkYear"></span> Online VIP Dershane · Olduğunuz yerden, olmak istediğiniz yere.</span>
+    <span><a href="/">Ana Sayfa</a> · <a href="/deneme-kulubu">Deneme Kulübü</a> · <a href="/gizlilik.html">Gizlilik</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('dkYear').textContent=new Date().getFullYear();</script>
+<script src="../assets/deneme-kulubu-data.js?v=20261230b"></script>
+<script src="../assets/products.js?v=20261230"></script>
+<script src="../assets/cart.js?v=20261230"></script>
+<script src="../assets/deneme-kulubu.js?v=7"></script>
+<script src="../assets/perf-analytics.js" defer></script>
+</body>
+</html>

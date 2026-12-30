@@ -36,13 +36,21 @@ function clip(v, max) {
   return String(v == null ? '' : v).trim().slice(0, max);
 }
 
+/** YÖS adayları yurt dışında yaşayabilir: ülke kodlu (+ ya da 00) numara kabul edilir. */
+function yabanciTelefon(raw) {
+  const s = String(raw || '').trim().replace(/^00/, '+');
+  const d = s.replace(/\D/g, '');
+  return s.startsWith('+') && !d.startsWith('90') && d.length >= 8 && d.length <= 15 ? '+' + d : '';
+}
+
 function normalize(payload) {
   const slug = clip(payload.paket, 40);
   const pkg = dk.bySlug(slug);
   const slot = clip(payload.aranma, 40);
+  const telefon = normalizeTrPhone(payload.telefon) || (pkg && pkg.slug === 'yos' ? yabanciTelefon(payload.telefon) : '');
   return {
     veli: clip(payload.veli, 120),
-    telefon: normalizeTrPhone(payload.telefon) || clip(payload.telefon, 20),
+    telefon: telefon || clip(payload.telefon, 20),
     sinif: pkg ? pkg.short : clip(payload.sinif, 60),
     paketSlug: pkg ? pkg.slug : '',
     paketAdi: pkg ? pkg.title : '',
@@ -61,7 +69,8 @@ function normalize(payload) {
 function validate(d) {
   if (!d.veli) return 'Veli adı soyadı zorunludur.';
   if (!d.telefon) return 'Telefon zorunludur.';
-  if (!isValidTrMobile(d.telefon)) return 'Geçerli bir cep telefonu girin.';
+  const yurtDisi = d.paketSlug === 'yos' && yabanciTelefon(d.telefon);
+  if (!yurtDisi && !isValidTrMobile(d.telefon)) return 'Geçerli bir cep telefonu girin.';
   if (!d.paketSlug) return 'Paket seçin.';
   if (!d.kvkk) return 'Devam etmek için aydınlatma metnini onaylamanız gerekir.';
   return null;
