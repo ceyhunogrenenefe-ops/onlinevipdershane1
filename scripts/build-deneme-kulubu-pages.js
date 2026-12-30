@@ -40,7 +40,7 @@ function metinler(pkg) {
   if (pkg.slug === 'yos') {
     return {
       title: 'YÖS Deneme Kulübü 2027: 13 Online Deneme | Online VIP Dershane',
-      description: `Nisan 2027 TR-YÖS'e kadar her cumartesi bir online YÖS denemesi: ${pkg.denemeSayisi} deneme, 80 soru, 100 dakika, konu bazlı sonuç. ${pkg.euroPrice} €.`,
+      description: `Nisan 2027 TR-YÖS'e kadar her cumartesi bir online YÖS denemesi: ${pkg.denemeSayisi} deneme, 80 soru, 100 dakika, konu bazlı sonuç. ${dk.formatTl(pkg.price)}.`,
       badge: 'YÖS · Her cumartesi online deneme',
       feats: [
         [`${pkg.denemeSayisi} online deneme`, '3. Deneme’den 15. Deneme’ye, 9 Ocak - 3 Nisan 2027 arasında her cumartesi saat 12.00’de (Türkiye saati).'],
@@ -54,7 +54,6 @@ function metinler(pkg) {
     <h2 class="dk-h2">Merak edilenler</h2>
     <div class="dk-faq">
       <details><summary>YÖS grup derslerinize kayıtlı değilim, alabilir miyim?</summary><p>Evet. Bu paket derslerimize katılmayan adaylara da açıktır.</p></details>
-      <details><summary>Ödeme euro mu, TL mi?</summary><p>Paketin fiyatı ${pkg.euroPrice} €’dur. Kartınızdan, ödeme anındaki güncel kurla hesaplanan TL karşılığı çekilir. Tutarı ödeme sayfasında görürsünüz.</p></details>
       <details><summary>Ödedikten sonra denemelere nasıl gireceğim?</summary><p>Ödemenizden sonra ekibimiz sizinle iletişime geçer, sınav sistemindeki hesabınızı açar ve giriş bilgilerinizi iletir.</p></details>
       <details><summary>2. Deneme pakete dahil mi?</summary><p>Hayır. Paket 9 Ocak 2027’deki 3. Deneme ile başlar, 3 Nisan 2027’deki 15. Deneme ile biter.</p></details>
     </div>
@@ -108,7 +107,7 @@ function page(pkg) {
 <link rel="stylesheet" href="../assets/icons.css">
 <link rel="stylesheet" href="../assets/nav-logo.css">
 <link rel="stylesheet" href="../assets/cart.css?v=4">
-<link rel="stylesheet" href="../assets/deneme-kulubu.css?v=5">
+<link rel="stylesheet" href="../assets/deneme-kulubu.css?v=6">
 <style>
 :root{--navy:#1a3fad;--navy2:#0f2a7a;--navy3:#0a1a4e;--accent:#e8232a;--accent2:#c8191f;--gold:#f5c542;--light:#f5f5f7;--border:#e5e5e7;--text:#1a1f36;--muted:#6e6e73;--shadow:0 4px 24px rgba(26,63,173,.08);}
 *{box-sizing:border-box;}
@@ -242,10 +241,10 @@ ${m.liste.map((l) => `          <li>${esc(l)}</li>`).join('\n')}
 </footer>
 
 <script>document.getElementById('dkYear').textContent=new Date().getFullYear();</script>
-<script src="../assets/deneme-kulubu-data.js?v=20261230b"></script>
-<script src="../assets/products.js?v=20261230"></script>
-<script src="../assets/cart.js?v=20261230"></script>
-<script src="../assets/deneme-kulubu.js?v=7"></script>
+<script src="../assets/deneme-kulubu-data.js?v=20261230c"></script>
+<script src="../assets/products.js?v=20261230c"></script>
+<script src="../assets/cart.js?v=20261230c"></script>
+<script src="../assets/deneme-kulubu.js?v=8"></script>
 <script src="../assets/perf-analytics.js" defer></script>
 </body>
 </html>

@@ -117,15 +117,14 @@
   var YOS_PAKET_ILK = 3;
 
   /**
-   * YÖS paketi. PACKAGES'ta DEĞİL: euro fiyatlıdır, %50 kampanya ve YILBAŞI
-   * kodu uygulanmaz, kitapçık kargolanmaz, takvimi panelden gelmez.
-   * TL karşılığı ödeme anındaki kurla sunucuda hesaplanır (api/_lib/euro-kur.js).
+   * YÖS paketi. PACKAGES'ta DEĞİL: fiyatı sabittir (%50 kampanya ve YILBAŞI kodu
+   * uygulanmaz), kitapçık kargolanmaz, takvimi panelden gelmez.
    */
   var YOS_PAKET = {
     slug: 'yos', productId: 'yosDeneme', image: 'assets/img/deneme/yos-card.jpg', level: 'yos',
     group: 'yos', groupLabel: 'YÖS', title: 'YÖS Deneme Kulübü', short: 'YÖS',
     denemeSayisi: YOS_DENEMELERI.filter(function (d) { return d[0] >= YOS_PAKET_ILK; }).length,
-    euroPrice: 199,
+    price: 5500,
     desc: 'Nisan TR-YÖS’e kadar her cumartesi bir online deneme. Grup derslerimize kayıtlı olmayan öğrenciler de katılabilir.'
   };
 
@@ -193,11 +192,6 @@
     return null;
   }
 
-  /** Euro fiyatın TL karşılığı, tam liraya yuvarlanır (sunucu ve sepet aynı hesabı yapar) */
-  function euroTl(euro, kur) {
-    return round(Number(euro) * Number(kur));
-  }
-
   /** "16.500 ₺" */
   function formatTl(n) {
     return round(n).toLocaleString('tr-TR') + ' ₺';
@@ -209,7 +203,6 @@
     GROUPS: GROUPS,
     EK_TAKVIMLER: EK_TAKVIMLER,
     YOS_PAKET: YOS_PAKET,
-    euroTl: euroTl,
     campaignActiveAt: campaignActiveAt,
     priceFor: priceFor,
     bySlug: bySlug,

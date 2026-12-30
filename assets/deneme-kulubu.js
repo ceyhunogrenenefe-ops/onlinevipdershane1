@@ -14,7 +14,7 @@
   var data = window.VIP_DenemeKulubu;
   if (!data) return;
 
-  var state = { campaign: null, packages: null, counts: {}, kur: 0 };
+  var state = { campaign: null, packages: null, counts: {} };
   var yos = data.YOS_PAKET || null;
 
   function el(id) { return document.getElementById(id); }
@@ -75,12 +75,6 @@
     return out;
   }
 
-  /** Euro fiyatlı paket: TL karşılığı kur gelince yazılır */
-  function euroPriceHtml(p) {
-    return '<span class="dk-price-new">' + esc(p.euroPrice) + ' €</span>'
-      + (state.kur ? '<span class="dk-euro-tl">bugünkü kurla ' + esc(data.formatTl(data.euroTl(p.euroPrice, state.kur))) + '</span>' : '');
-  }
-
   function cardHtml(p) {
     var kok = '/' + esc(p.image).replace(/\.jpg$/, '');
     var img = p.image ? '<div class="dk-card-img"><img src="' + kok + '-720.webp" srcset="' + kok + '-480.webp 480w, ' + kok + '-720.webp 720w" sizes="(max-width:600px) 90vw, 360px" alt="' + esc(p.short) + ' Deneme Kulübü" loading="lazy" width="400" height="220"></div>' : '';
@@ -94,7 +88,7 @@
       + '<a class="dk-cal-link" data-level="' + esc(p.level) + '" href="/deneme-kulubu/' + esc(p.slug) + '#takvim">'
       + '📅 Deneme takvimi ve yayınlar</a>'
       + '<p>' + esc(p.desc) + '</p>'
-      + (p.euroPrice ? '<div class="dk-price">' + euroPriceHtml(p) + '</div>' : priceHtml(p))
+      + priceHtml(p)
       + '<a class="dk-btn dk-btn--primary dk-btn--wide dk-buy" data-urun="' + urun + '" href="/sepet.html?program=' + urun + '">Hemen Al</a>'
       + '<a class="dk-btn dk-btn--navy dk-btn--wide" href="' + url + '">İncele</a>'
       + '</article>';
@@ -129,7 +123,7 @@
     if (!host) return;
     var slug = host.getAttribute('data-slug');
     if (yos && slug === yos.slug) {
-      host.innerHTML = euroPriceHtml(yos);
+      host.innerHTML = '<span class="dk-price-new">' + esc(data.formatTl(yos.price)) + '</span>';
       if (el('dkDetailCount')) el('dkDetailCount').textContent = yos.denemeSayisi + ' deneme sınavı';
       return;
     }
@@ -440,17 +434,6 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(applyServerConfig)
       .catch(function () { /* yerel fiyatlarla devam */ });
-
-    // Euro fiyatlı paketin TL karşılığı; gelmezse yalnız euro fiyat görünür
-    fetch('/api/euro-kur')
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (j) {
-        if (!j || !(j.kur > 0)) return;
-        state.kur = j.kur;
-        renderCards();
-        renderDetailPrice();
-      })
-      .catch(function () { /* yalnız euro fiyatla devam */ });
 
     // Detay sayfasında kendi takvimi
     var detail = el('dkCalendar');
