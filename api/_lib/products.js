@@ -37,8 +37,8 @@ const PRODUCTS = {
   deneme10: { id: 'deneme10', name: '10. Sınıf Deneme Kulübü', price: 11000 },
   deneme11: { id: 'deneme11', name: '11. Sınıf Deneme Kulübü', price: 11000 },
   denemeYks: { id: 'denemeYks', name: 'YKS Deneme Kulübü', price: 16500 },
-  // Euro fiyatlı: TL tutarı ctx.euroKur ile hesaplanır, kur yoksa ödeme başlamaz
-  yosDeneme: { id: 'yosDeneme', name: 'YÖS Deneme Kulübü — 13 Online Deneme (199 €)', price: 0, euroPrice: denemeKulubu.YOS_PAKET.euroPrice },
+  // Sabit fiyat; kampanya ve YILBAŞI kodu uygulanmaz
+  yosDeneme: { id: 'yosDeneme', name: 'YÖS Deneme Kulübü — 13 Online Deneme', price: denemeKulubu.YOS_PAKET.price },
   // Yazılıya Hazırlık Kampı. 'yazili' id'si eski sepetlerde duruyor olabilir;
   // kaldırılırsa resolveLineItems 'Geçersiz ürün' atar, o yüzden lise tek dönem olarak korunuyor.
   yazili: { id: 'yazili', name: 'Yazılıya Hazırlık Kampı — Lise (9-10-11)', price: 3500 },
@@ -125,16 +125,9 @@ function resolveLineItems(items, now, ctx) {
      * bitince tutar kendiliginden normal fiyata doner.
      */
     const denemePkg = denemeKulubu.PACKAGES.find((p) => denemeProductId(p) === withBr.id);
-    let currentPrice;
-    if (withBr.euroPrice) {
-      const kur = Number(ctx && ctx.euroKur);
-      if (!(kur > 0)) throw new Error('Euro kuru şu an alınamadı. Lütfen birkaç dakika sonra tekrar deneyin.');
-      currentPrice = denemeKulubu.euroTl(withBr.euroPrice, kur);
-    } else {
-      currentPrice = denemePkg
-        ? denemeKulubu.priceFor(denemePkg, nowMs(now)).current
-        : academicPricing.productPrice(withBr, now);
-    }
+    const currentPrice = denemePkg
+      ? denemeKulubu.priceFor(denemePkg, nowMs(now)).current
+      : academicPricing.productPrice(withBr, now);
     /**
      * Ozel ders paketi bir ogretmene baglanmissa tutar O OGRETMENIN
      * ucretine gore hesaplanir. Sepet yalniz slug tasir; ucret sunucuda
@@ -168,10 +161,4 @@ function resolveLineItems(items, now, ctx) {
   });
 }
 
-/** Sepette euro fiyatlı ürün varsa güncel kuru okur; yoksa istek atmaz. */
-async function sepetEuroKuru(items) {
-  const euroVar = (Array.isArray(items) ? items : []).some((i) => i && PRODUCTS[i.id] && PRODUCTS[i.id].euroPrice);
-  return euroVar ? (await require('./euro-kur').euroKuru()).kur : undefined;
-}
-
-module.exports = { sepetEuroKuru, PRODUCTS, BRANS_BRANCHES, resolveLineItems, academicPricing, denemeProductId };
+module.exports = { PRODUCTS, BRANS_BRANCHES, resolveLineItems, academicPricing, denemeProductId };

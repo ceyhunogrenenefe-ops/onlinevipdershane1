@@ -1,5 +1,5 @@
 const { quote } = require('./_lib/kupon');
-const { PRODUCTS, resolveLineItems, sepetEuroKuru } = require('./_lib/products');
+const { PRODUCTS, resolveLineItems } = require('./_lib/products');
 
 function cors(res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -22,7 +22,7 @@ module.exports = async function handler(req, res) {
         remaining: result.remaining,
       });
     }
-    const resolved = resolveLineItems(body.items, undefined, { coupon: result, euroKur: await sepetEuroKuru(body.items) });
+    const resolved = resolveLineItems(body.items, undefined, { coupon: result });
     const lines = resolved.map((row) => {
       const unit = row.unitAmount / 100;
       const catalog = PRODUCTS[row.product.id] ? PRODUCTS[row.product.id].price : unit;

@@ -382,13 +382,12 @@
       period: 'sezon',
       slug: 'deneme-kulubu/yks.html',
     },
-    // Euro fiyatlı: TL tutarı güncel kurla hesaplanır (euro-kur). digital: kargo adresi istenmez.
+    // digital: online paket, kargo adresi istenmez
     yosDeneme: {
       id: 'yosDeneme',
       name: 'YÖS Deneme Kulübü',
-      subtitle: '13 online deneme · 9 Ocak - 3 Nisan · 199 € karşılığı TL',
-      price: 0,
-      euroPrice: 199,
+      subtitle: '13 online deneme · 9 Ocak - 3 Nisan',
+      price: 5500,
       digital: true,
       period: 'paket',
       slug: 'deneme-kulubu/yos.html',
@@ -553,8 +552,6 @@
   function getCurrentPrice(idOrProduct) {
     var p = typeof idOrProduct === 'string' ? PRODUCTS[idOrProduct] : idOrProduct;
     if (!p) return 0;
-    // Kur henüz gelmediyse 0 döner; sepet bu durumda tutar yazmaz (cart.js priceText)
-    if (p.euroPrice) return Math.round(p.euroPrice * (Number(global.VIP_EURO_KUR) || 0));
     // Deneme Kulübü kendi kampanyasını kullanır; sepette sunucuyla aynı tutar görünsün
     var dkPrice = denemePrice(p);
     if (dkPrice !== null) return dkPrice;

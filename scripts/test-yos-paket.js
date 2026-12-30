@@ -1,4 +1,4 @@
-/** YÖS Deneme Kulübü: takvim, euro fiyat, kampanya dışı kalma ve kargo adresi istenmemesi. */
+/** YÖS Deneme Kulübü: takvim, sabit fiyat, kampanya dışı kalma ve kargo adresi istenmemesi. */
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
@@ -6,7 +6,6 @@ const dk = require('../assets/deneme-kulubu-data.js');
 const prod = require('../api/_lib/products.js');
 const yilbasi = require('../api/_lib/kupon-yilbasi.js');
 const form = require('../assets/deneme-kayit-formu.js');
-const { tcmbdenOku, gecerli } = require('../api/_lib/euro-kur.js');
 
 const rows = dk.EK_TAKVIMLER.find((t) => t.level === 'yos').rows;
 const pakette = rows.filter((r) => parseInt(r.no, 10) >= 3);
@@ -19,25 +18,19 @@ rows.forEach((r, i) => {
   assert.ok(r.exam_date < '2027-04-11', r.no + ' TR-YOS sonrasina kaliyor');
 });
 
-// Tutar: 199 euro x kur, tam lira; adet carpilir; kampanya ve YILBASI etkilemez
+// Tutar sabit 5.500 TL; kampanya ve YILBASI etkilemez
 const sepet = [{ id: 'yosDeneme', qty: 1 }];
 const aralik = new Date('2026-12-30T12:00:00+03:00');
-const satir = prod.resolveLineItems(sepet, aralik, { euroKur: 54.8758 })[0];
-assert.strictEqual(satir.unitAmount, 1092000);
-assert.strictEqual(prod.resolveLineItems(sepet, aralik, { euroKur: 54.8758, coupon: { prices: yilbasi.priceMap() } })[0].unitAmount, 1092000);
-[undefined, {}, { euroKur: 0 }, { euroKur: NaN }].forEach((ctx) => assert.throws(() => prod.resolveLineItems(sepet, aralik, ctx), /Euro kuru/));
+const satir = prod.resolveLineItems(sepet, aralik)[0];
+assert.strictEqual(satir.unitAmount, 550000);
+assert.strictEqual(prod.resolveLineItems(sepet, aralik, { coupon: { prices: yilbasi.priceMap() } })[0].unitAmount, 550000);
 assert.ok(!('yosDeneme' in yilbasi.priceMap()));
 
-// Kur okuma: bozuk cevap odemeye yansimaz
-assert.strictEqual(tcmbdenOku('<Currency CrossOrder="0" Kod="USD" CurrencyCode="USD"><ForexSelling>46.1</ForexSelling></Currency><Currency CrossOrder="9" Kod="EUR" CurrencyCode="EUR">\n<ForexSelling>54.8758</ForexSelling></Currency>'), 54.8758);
-assert.ok(!gecerli(tcmbdenOku('')) && !gecerli(0) && !gecerli(5487.58) && gecerli(54.9));
-
-// Tarayici katalogu sunucuyla ayni tutari gosterir, kur yokken 0 doner
+// Tarayici katalogu sunucuyla ayni tutari gosterir
 const pencere = { VIP_DenemeKulubu: dk };
 new Function('window', 'globalThis', fs.readFileSync(path.join(__dirname, '../assets/products.js'), 'utf8')).call(pencere, pencere, pencere);
-assert.strictEqual(pencere.VIP_getCurrentPrice('yosDeneme'), 0);
-pencere.VIP_EURO_KUR = 54.8758;
-assert.strictEqual(pencere.VIP_getCurrentPrice('yosDeneme'), 10920);
+assert.strictEqual(pencere.VIP_getCurrentPrice('yosDeneme'), 5500);
+assert.strictEqual(dk.YOS_PAKET.price, 5500);
 assert.strictEqual(pencere.VIP_getProduct('yosDeneme').digital, true);
 
 // Online paket: ogrenci/kargo formu istenmez
