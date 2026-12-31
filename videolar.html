@@ -126,6 +126,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <button type="button" class="contact-dropdown-btn active" aria-haspopup="true">Videolar <span class="contact-arrow">▾</span></button>
         <div class="contact-list">
           <a href="videolar.html">Tüm Videolar</a>
+          <a href="videolar.html#derslerimizden">Derslerimizden</a>
           <a href="videolar.html#basari-kulturu">Başarı Kültürü</a>
           <a href="videolar.html#veli-yorumlari">Veli Yorumları</a>
         </div>
@@ -153,12 +154,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="lead">Canlı dersler, maksimum 10 kişilik VIP gruplar, birebir koçluk ve 7/24 soru desteği — sistemimizi tanıtım videosuyla keşfedin.</p>
       <div class="hero-btns">
         <a href="/?deneme=1" data-open-ft class="btn-primary">3 Gün Ücretsiz Dene</a>
-        <a href="#ornek-dersler" class="btn-outline">Örnek Ders Videoları ↓</a>
+        <a href="#derslerimizden" class="btn-outline">Örnek Ders Videoları ↓</a>
       </div>
     </div>
     <div class="video-shell video-shell--portrait">
       <iframe src="https://www.youtube.com/embed/Xwm1hzD0kJk" title="Online VIP Dershane Nasıl Çalışır? — Tanıtım" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
+  </div>
+</section>
+
+<section class="section" id="derslerimizden">
+  <div class="container">
+    <div class="section-head">
+      <div class="sec-label">Canlı Derslerimiz</div>
+      <h2>Derslerimizden Görüntüler</h2>
+      <p>Öğretmenlerimizin canlı derslerinden kısa anlar. Öğrencilerimizin görüntüsü gizlilik için buğuludur.</p>
+    </div>
+    <div class="video-grid" id="dersGrid"></div>
   </div>
 </section>
 
@@ -285,7 +297,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p>© 2026 Online VIP Dershane · <a href="/" style="color:var(--navy);font-weight:700;">Ana Sayfa</a> · <a href="iletisim.html" style="color:var(--navy);font-weight:700;">İletişim</a></p>
 </footer>
 
-<script src="assets/videos.js?v=20261027intro"></script>
+<script src="assets/videos.js?v=20261231"></script>
 <script src="assets/video-gallery.js?v=1"></script>
 <script src="assets/academic-pricing.js?v=20261001a"></script>
 <script src="assets/deneme-kulubu-data.js?v=20261201"></script>
@@ -378,6 +390,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     applyHashFilter();
     renderVideos();
   });
+
+  (function renderDersler(){
+    var host = document.getElementById('dersGrid');
+    if(!host || !OVD_VIDEOS.dersler) return;
+    host.innerHTML = OVD_VIDEOS.dersler.map(function(v){
+      return '<article class="video-card video-card--inline">'
+        + '<div class="video-card-thumb">'
+        + '<video controls playsinline preload="none" poster="' + v.poster + '" src="' + v.src + '" width="720" height="1280" aria-label="' + v.title + '" style="display:block;width:100%;height:auto;"></video>'
+        + '</div>'
+        + '<div class="video-card-body">'
+        + '<h3>' + v.title + '</h3>'
+        + '<p>' + v.desc + '</p>'
+        + '<div class="video-card-meta"><a href="' + v.href + '" style="color:var(--navy);">' + v.hrefText + ' →</a></div>'
+        + '</div></article>';
+    }).join('');
+  })();
 
   (function renderFromYou(){
     var host = document.getElementById('fromYouGrid');

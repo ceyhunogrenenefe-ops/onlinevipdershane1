@@ -8,6 +8,17 @@
       portrait: true,
       date: '27 Ekim 2026',
     },
+    // Ders kayitlarindan sinif sinif gorunumler (sitede barinan mp4)
+    dersler: [
+      {
+        src: 'assets/video/lgs-dersler.mp4',
+        poster: 'assets/img/programlar/lgs-dersler-video.webp',
+        title: 'LGS Derslerimizden Görüntüler',
+        desc: 'Doğan Hoca ile matematik, Kamil Hoca ile fen bilimleri, Reha Hoca ile Türkçe. 8. sınıf canlı derslerimizden gerçek anlar.',
+        href: 'programlar/lgs.html',
+        hrefText: 'LGS programını incele',
+      },
+    ],
     samples: [
       {
         id: 'yet6pg9z0U0',
