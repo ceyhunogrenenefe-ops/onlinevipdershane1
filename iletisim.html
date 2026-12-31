@@ -498,6 +498,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <option>Yazılıya Hazırlık</option>
           <option>VIP Start Paketi</option>
           <option>Yıllık Premium Eğitim Koçluğu</option>
+          <option>YÖS Eğitim Koçluğu</option>
         </select>
       </div>
       <div class="fg"><label>Notunuz</label><textarea name="not" placeholder="Eklemek istediğiniz bilgiler..."></textarea></div>
@@ -573,6 +574,9 @@ if(cf){
     }
     if((program==='kocluk' || program==='kocluk-paketi' || program==='egitim-koclugu') && p){
       p.value='Yıllık Premium Eğitim Koçluğu';
+    }
+    if(program==='yos-koclugu' && p){
+      p.value='YÖS Eğitim Koçluğu';
     }
   })();
   cf.addEventListener('submit', function(e){

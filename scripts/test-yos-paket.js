@@ -40,4 +40,8 @@ assert.ok(fs.readFileSync(path.join(__dirname, '../deneme-kulubu.html'), 'utf8')
 // "Hemen Al" paketi sepete bir kez ekler: tıklama ekledikten sonra ?program= ile gidilmez
 const dkJs = fs.readFileSync(path.join(__dirname, '../assets/deneme-kulubu.js'), 'utf8');
 assert.ok(!/cart\.add\(urun, 1\);[\s\S]{0,250}getAttribute\('href'\)/.test(dkJs), 'Hemen Al iki kez ekliyor');
+// YÖS Eğitim Koçluğu: 2.500 TL x 4 ay = 10.000 TL; ekranda ve ödemede aynı, YILBASI etkilemez
+const koc = [{ id: 'yosKocluk', qty: 1 }];
+assert.strictEqual(prod.resolveLineItems(koc, aralik, { coupon: { prices: yilbasi.priceMap() } })[0].unitAmount, 4 * 250000);
+assert.strictEqual(pencere.VIP_getCurrentPrice('yosKocluk'), 10000);
 console.log('yos paketi: ok');

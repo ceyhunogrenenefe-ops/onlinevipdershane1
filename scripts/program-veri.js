@@ -36,6 +36,7 @@ const PROGRAM = {
   'programlar/lgs-matematik-kampi.html': { ad: 'LGS Matematik Kampı', urunler: ['araTatil8Matematik'], duzey: '8. sınıf', toplam: 12 * 40, bas: '2027-01-22', son: '2027-02-07' },
   'programlar/start.html': { ad: 'VIP Start Eğitim Paketi', urunler: ['start'] },
   'programlar/kocluk.html': { ad: 'Yıllık Eğitim Koçluğu', urunler: ['kocluk'], ay: 7 },
+  'programlar/yos-koclugu.html': { ad: 'YÖS Eğitim Koçluğu', urunler: ['yosKocluk'], ay: 4, bas: '2027-01-01', son: '2027-04-30' },
 };
 
 /** Sayfada öne çıkan tutar: aylık programda aylık, diğerlerinde toplam ücret */

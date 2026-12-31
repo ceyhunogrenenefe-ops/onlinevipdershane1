@@ -416,6 +416,14 @@
       period: '7 ay',
       slug: 'programlar/kocluk.html',
     },
+    yosKocluk: {
+      id: 'yosKocluk',
+      name: 'YÖS Eğitim Koçluğu',
+      subtitle: 'Ocak–Nisan (4 ay) birebir koçluk · Başvuru desteği dahil',
+      price: 10000,
+      period: '4 ay',
+      slug: 'programlar/yos-koclugu.html',
+    },
     'ders-1': {
       id: 'ders-1',
       name: 'Premium Özel Ders — 1 Ders',
@@ -473,6 +481,7 @@
     'kitap-atolyesi.html': 'kitap',
     'start.html': 'start',
     'kocluk.html': 'kocluk',
+    'yos-koclugu.html': 'yosKocluk',
   };
 
   /** Sezon disi yaz kamplari: sepette onerilmez. Yazin bu listeyi bosaltin. */
@@ -513,6 +522,8 @@
     kitap: ['yazili', 'start', 'lgs'],
     start: ['yks', 'lgs', 'kocluk'],
     kocluk: ['start', 'lgs', 'yks'],
+    yosKocluk: ['yosDeneme'],
+    yosDeneme: ['yosKocluk'],
     kamplar: ['kamp9Hazirlik', 'kampLgs', 'kamp56', 'kamp910'],
   };
 
