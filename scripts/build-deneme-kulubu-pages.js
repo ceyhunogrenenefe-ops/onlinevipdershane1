@@ -35,18 +35,20 @@ function seoDescription(pkg) {
   return `${pkg.short} Deneme Kulübü: ${adet}canlı gözetimli sınavlar, düzenli takvim ve dijital analiz karnesi. ${pkg.desc}`;
 }
 
-/** Sayfadan sayfaya değişen metinler. YÖS paketi online: kargo ve canlı gözetim vaadi yok. */
+/** Sayfadan sayfaya değişen metinler. YÖS paketi online: kargo yok. */
 function metinler(pkg) {
   if (pkg.slug === 'yos') {
     return {
       title: 'YÖS Deneme Kulübü 2027: 13 Online Deneme | Online VIP Dershane',
-      description: `Nisan 2027 TR-YÖS'e kadar her cumartesi bir online YÖS denemesi: ${pkg.denemeSayisi} deneme, 80 soru, 100 dakika, konu bazlı sonuç. ${dk.formatTl(pkg.price)}.`,
+      description: `Nisan 2027 TR-YÖS'e kadar her cumartesi bir online YÖS denemesi: ${pkg.denemeSayisi} deneme, 80 özgün soru, canlı sınav, video çözüm, konu bazlı sonuç. ${dk.formatTl(pkg.price)}.`,
       badge: 'YÖS · Her cumartesi online deneme',
       feats: [
         [`${pkg.denemeSayisi} online deneme`, '3. Deneme’den 15. Deneme’ye, 9 Ocak - 3 Nisan 2027 arasında her cumartesi saat 12.00’de (Türkiye saati).'],
-        ['TR-YÖS düzeninde', '40 Sayısal Yetenek + 40 Temel Matematik sorusu, 100 dakika. Soru kökleri Türkçe ve İngilizce.'],
-        ['Tamamı online', 'Kitapçık ekranda açılır, cevaplar online optik forma işaretlenir. Kargo beklemezsiniz.'],
-        ['Konu bazlı sonuç', 'Ders ve konu bazlı doğru, yanlış, boş ve net; hangi konuya dönmeniz gerektiği görünür.']
+        ['TR-YÖS düzeninde özgün sorular', 'Her denemenin sorularını biz hazırlarız: 40 Sayısal Yetenek + 40 Temel Matematik sorusu, 100 dakika. Soru kökleri Türkçe ve İngilizce.'],
+        ['Canlı sınav', 'Deneme günü çevrim içi oturumda, bizim karşımızda sınava girersiniz.'],
+        ['Sanal optik', 'Kitapçık ekranda açılır, cevaplar sanal optik forma kodlanır. Kargo beklemezsiniz.'],
+        ['Video çözüm', 'Sınavdan sonra soruların video çözümlerini izlersiniz.'],
+        ['Değerlendirme', 'Ders ve konu bazlı doğru, yanlış, boş ve net; hangi konuya dönmeniz gerektiği görünür.']
       ],
       ekstra: `
 <section class="dk-sec">
