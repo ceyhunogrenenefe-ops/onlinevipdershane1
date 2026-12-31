@@ -70,6 +70,7 @@ KART = {
     'programlar/lgs-matematik-kampi': ('8. sınıf LGS', 'LGS Matematik Kampı', '1. dönem konuları, 12 ders saati', 'lgs', 45),
     'programlar/start': ('VIP Start', 'VIP Start Eğitim Paketi', 'Yazılı hazırlığı, deneme, etüt ve koçluk', 'vip-start', 25),
     'programlar/kocluk': ('Koçluk', 'Yıllık Premium Eğitim Koçluğu', 'Yıl boyunca birebir takip ve rehberlik', 'erken-kayit', 60),
+    'programlar/yos-koclugu': ('YÖS', 'YÖS Eğitim Koçluğu', 'Haftalık plan, birebir görüşme ve başvuru desteği', 'erken-kayit', 60),
     'programlar/kitap': ('Etüt ve okuma', 'Kitap Okuma Atölyesi ve Gece Etüdü', 'Sınıf seviyesine göre kitap listesi', 'kitap', 45),
 }
 # Kendi kartı olmayanlar genel kartı kullanır.

@@ -59,6 +59,8 @@ const PRODUCTS = {
   kitap: { id: 'kitap', name: 'Kitap Atölyesi', price: 12000 },
   start: { id: 'start', name: 'VIP Start Paketi', price: 28000 },
   kocluk: { id: 'kocluk', name: 'Yıllık Premium Eğitim Koçluğu', price: 27930 },
+  // Ocak-Nisan 2027, ayda 2.500 TL x 4 ay; sabit fiyat
+  yosKocluk: { id: 'yosKocluk', name: 'YÖS Eğitim Koçluğu — Ocak-Nisan (4 ay)', price: 10000 },
   'ders-1': { id: 'ders-1', name: 'Premium Özel Ders — 1 Ders', price: 1100 },
   'ders-3': { id: 'ders-3', name: 'Premium Özel Ders — 3 Ders', price: 3000 },
   'ders-5': { id: 'ders-5', name: 'Premium Özel Ders — 5 Ders', price: 4900 },

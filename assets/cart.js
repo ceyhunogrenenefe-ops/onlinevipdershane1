@@ -301,6 +301,7 @@
       'kitap-atolyesi.html': 'kitap',
       'start.html': 'start',
       'kocluk.html': 'kocluk',
+      'yos-koclugu.html': 'yosKocluk',
     };
     return names[file] || null;
   }

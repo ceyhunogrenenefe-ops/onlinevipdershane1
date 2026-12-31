@@ -98,6 +98,16 @@
       "permanent": true
     },
     {
+      "source": "/yos-kocluk",
+      "destination": "/programlar/yos-koclugu.html?utm_source=instagram&utm_medium=social&utm_campaign=yos-kocluk",
+      "permanent": false
+    },
+    {
+      "source": "/yos-kocluk-grup",
+      "destination": "/programlar/yos-koclugu.html?utm_source=whatsapp&utm_medium=grup&utm_campaign=yos-kocluk",
+      "permanent": false
+    },
+    {
       "source": "/yos",
       "destination": "/deneme-kulubu/yos?utm_source=instagram&utm_medium=social&utm_campaign=yos-deneme",
       "permanent": false

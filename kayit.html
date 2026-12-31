@@ -108,6 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <option>Kitap Okuma Atölyesi</option>
           <option>VIP Start Paketi</option>
           <option>Yıllık Premium Eğitim Koçluğu</option>
+          <option>YÖS Eğitim Koçluğu</option>
         </select>
       </div>
       <div class="fg"><label>Mevcut Okul</label>
@@ -172,6 +173,13 @@ if(form){
       var heroPc=document.querySelector(".page-hero p");
       if(heroH1c) heroH1c.textContent="Yıllık Premium Eğitim Koçluğuna Kayıt";
       if(heroPc) heroPc.textContent="Formu doldurun; koçluk ekibimiz en kısa sürede sizi arasın.";
+    }
+    if(programSel && program==="yos-koclugu"){
+      programSel.value="YÖS Eğitim Koçluğu";
+      var heroH1y=document.querySelector(".page-hero h1");
+      var heroPy=document.querySelector(".page-hero p");
+      if(heroH1y) heroH1y.textContent="YÖS Eğitim Koçluğuna Kayıt";
+      if(heroPy) heroPy.textContent="Formu doldurun; koçluk ekibimiz en kısa sürede sizi arasın.";
     }
     if(programSel && (program==="kitap"||program==="kitap-atolyesi")){
       programSel.value="Kitap Okuma Atölyesi";
