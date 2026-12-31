@@ -98,6 +98,16 @@
       "permanent": true
     },
     {
+      "source": "/yos",
+      "destination": "/deneme-kulubu/yos?utm_source=instagram&utm_medium=social&utm_campaign=yos-deneme",
+      "permanent": false
+    },
+    {
+      "source": "/yos-grup",
+      "destination": "/deneme-kulubu/yos?utm_source=whatsapp&utm_medium=grup&utm_campaign=yos-deneme",
+      "permanent": false
+    },
+    {
       "source": "/deneme-dersi-formu",
       "destination": "/?deneme=1",
       "permanent": false
