@@ -11,8 +11,8 @@
     // Ders kayitlarindan sinif sinif gorunumler (sitede barinan mp4)
     dersler: [
       {
-        src: 'assets/video/lgs-dersler.mp4?v=2',
-        poster: 'assets/img/programlar/lgs-dersler-video.webp',
+        src: 'assets/video/lgs-dersler.mp4?v=3',
+        poster: 'assets/img/programlar/lgs-dersler-video.webp?v=2',
         title: 'LGS Derslerimizden Görüntüler',
         desc: 'Doğan Hoca ile matematik, Kamil Hoca ile fen bilimleri, Reha Hoca ile Türkçe. 8. sınıf canlı derslerimizden gerçek anlar.',
         href: 'programlar/lgs.html',
