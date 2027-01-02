@@ -989,6 +989,14 @@
   ],
   "rewrites": [
     {
+      "source": "/7-sinif-matematik",
+      "destination": "/7-sinif-matematik.html"
+    },
+    {
+      "source": "/7-sinif-matematik/",
+      "destination": "/7-sinif-matematik.html"
+    },
+    {
       "source": "/sitemap-ogretmenler.xml",
       "destination": "/api/ogretmen?sitemap=1"
     },
