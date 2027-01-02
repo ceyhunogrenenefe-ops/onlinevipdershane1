@@ -254,6 +254,12 @@
           "sinif": 9,
           "ders": "Fizik",
           "cevap": "fizik-9-1d2y",
+          "senaryolu": {
+            "dosya": "assets/kitap/2026-2027/9-sinif-fizik-5-senaryo-35-soru.pdf",
+            "senaryo": 5,
+            "soru": 35,
+            "cevap": "fizik-9-1d2y-5s"
+          },
           "dosya": "9-sinif-fizik-1-donem-2-yazili-sorulari",
           "soru": 16,
           "sayfa": 10,
@@ -477,6 +483,12 @@
           "sinif": 10,
           "ders": "Fizik",
           "cevap": "fizik-10-1d2y",
+          "senaryolu": {
+            "dosya": "assets/kitap/2026-2027/10-sinif-fizik-5-senaryo-35-soru.pdf",
+            "senaryo": 5,
+            "soru": 35,
+            "cevap": "fizik-10-1d2y-5s"
+          },
           "dosya": "10-sinif-fizik-1-donem-2-yazili-sorulari",
           "soru": 15,
           "sayfa": 16,
@@ -700,6 +712,12 @@
           "sinif": 11,
           "ders": "Fizik",
           "cevap": "fizik-11-1d2y",
+          "senaryolu": {
+            "dosya": "assets/kitap/2026-2027/11-sinif-fizik-5-senaryo-35-soru.pdf",
+            "senaryo": 5,
+            "soru": 35,
+            "cevap": "fizik-11-1d2y-5s"
+          },
           "dosya": "11-sinif-fizik-1-donem-2-yazili-sorulari",
           "soru": 16,
           "sayfa": 17,
